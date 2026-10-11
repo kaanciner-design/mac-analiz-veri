@@ -26,6 +26,9 @@ PREDICTIONS = DATA / "predictions"
 CREDIT_LOG = DATA / "kredi_log.csv"
 TRACK_RECORD = DATA / "track_record.json"
 PUBLIC_TODAY = ROOT / "public" / "bugun.json"
+PUBLIC_RECORD = ROOT / "public" / "basari.json"
+PUBLIC_HISTORY = ROOT / "public" / "gecmis.json"
+HISTORY_LIMIT = 300
 
 ODDS_API_BASE = "https://api.the-odds-api.com/v4"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
@@ -350,8 +353,8 @@ def save_new_predictions(computed: list[dict], cfg: dict) -> None:
 
 # ---------------------------------------------------------- sonuç eşleştirme
 
-def load_final_scores() -> dict[str, str]:
-    """mac_id -> '1' / 'X' / '2' (sadece biten maçlar)."""
+def load_final_scores() -> dict[str, dict]:
+    """mac_id -> {"sonuc": '1'/'X'/'2', "skor": "2-1"} (sadece biten maçlar)."""
     results = {}
     for f in sorted(RAW_SCORES.glob("*/*.json")):
         raw = read_json(f, {})
@@ -363,7 +366,7 @@ def load_final_scores() -> dict[str, str]:
                 h, a = int(goals[ev["home_team"]]), int(goals[ev["away_team"]])
             except (KeyError, TypeError, ValueError):
                 continue
-            results[ev["id"]] = "1" if h > a else "2" if a > h else "X"
+            results[ev["id"]] = {"sonuc": "1" if h > a else "2" if a > h else "X", "skor": f"{h}-{a}"}
     return results
 
 
@@ -385,12 +388,27 @@ def update_track_record() -> None:
     by_league: dict[str, dict] = {}
     by_bucket = {name: empty() for name, _, _ in CONFIDENCE_BUCKETS}
     pending = 0
+    history = []
     for p in preds:
-        actual = results.get(p["mac_id"])
-        if actual is None:
+        res = results.get(p["mac_id"])
+        if res is None:
             pending += 1
             continue
-        hit = int(p["tahmin"] == actual)
+        hit = int(p["tahmin"] == res["sonuc"])
+        history.append({
+            "mac_id": p["mac_id"],
+            "lig": p["lig"],
+            "ev_sahibi": p["ev_sahibi"],
+            "deplasman": p["deplasman"],
+            "baslama_utc": p["baslama_utc"],
+            "olasiliklar": p["olasiliklar"],
+            "tahmin": p["tahmin"],
+            "guven": p["guven"],
+            "ai_metin": p["ai_metin"],
+            "gercek_sonuc": res["sonuc"],
+            "skor": res["skor"],
+            "tuttu": bool(hit),
+        })
         for stats in (overall, by_league.setdefault(p["lig"], empty()), by_bucket[bucket_of(p["guven"])]):
             stats["toplam_tahmin"] += 1
             stats["tutan"] += hit
@@ -398,13 +416,18 @@ def update_track_record() -> None:
         if stats["toplam_tahmin"]:
             stats["isabet_orani"] = round(stats["tutan"] / stats["toplam_tahmin"], 4)
 
-    write_json(TRACK_RECORD, {
+    record = {
         "guncelleme_utc": iso(NOW),
         **overall,
         "sonuc_bekleyen": pending,
         "lig_bazinda": dict(sorted(by_league.items())),
         "guven_araligi_bazinda": by_bucket,
-    })
+    }
+    write_json(TRACK_RECORD, record)
+    write_json(PUBLIC_RECORD, record)
+    history.sort(key=lambda x: x["baslama_utc"], reverse=True)
+    write_json(PUBLIC_HISTORY, {"guncelleme_utc": iso(NOW), "mac_sayisi": len(history),
+                                "maclar": history[:HISTORY_LIMIT]})
     log(f"track record: {overall['tutan']}/{overall['toplam_tahmin']} tuttu, {pending} bekliyor")
 
 

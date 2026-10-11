@@ -17,8 +17,12 @@ data/
   predictions/YYYY-MM-DD.json        o gün kaydedilen tahminler (sadece ekleme, değiştirme yok)
   track_record.json           isabet istatistikleri
 public/
-  bugun.json                  uygulamanın okuyacağı dosya: önümüzdeki 48 saatin maçları
+  bugun.json                  önümüzdeki 48 saatin maçları
+  basari.json                 track_record.json'un kopyası
+  gecmis.json                 sonuçlanmış tahminler (en yeni 300)
 ```
+
+Uygulama sadece `public/` klasörünü okur: `https://raw.githubusercontent.com/kaanciner-design/mac-analiz-veri/main/public/<dosya>`
 
 ## Dosya formatları
 
@@ -56,6 +60,8 @@ AI çağrısı başarısız olursa `ai_metin` alanı `null` olur.
    "durum": "ok", "olasiliklar": {...}, "tahmin": "1", "guven": 0.20, "ai_metin": "..."},
   {"...": "...", "durum": "yetersiz_veri", "olasiliklar": null, "tahmin": null, "guven": null, "ai_metin": null}]}
 ```
+
+**public/gecmis.json**: `bugun.json`'daki alanlara ek olarak `gercek_sonuc` (`"1"/"X"/"2"`), `skor` (`"2-1"`) ve `tuttu` (bool). En yeni maç en başta.
 
 ## Olasılık hesabı
 
