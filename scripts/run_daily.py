@@ -399,26 +399,28 @@ def update_track_record() -> None:
         targets = (overall, by_league.setdefault(p["lig"], empty()), by_bucket[bucket],
                    by_league_bucket.setdefault(p["lig"], buckets())[bucket])
         res = results.get(p["mac_id"])
+        started = parse_time(p["baslama_utc"]) <= NOW
+        if started:  # başlamış maçlar skor beklenirken de geçmişte görünür
+            history.append({
+                "mac_id": p["mac_id"],
+                "lig": p["lig"],
+                "ev_sahibi": p["ev_sahibi"],
+                "deplasman": p["deplasman"],
+                "baslama_utc": p["baslama_utc"],
+                "olasiliklar": p["olasiliklar"],
+                "tahmin": p["tahmin"],
+                "guven": p["guven"],
+                "ai_metin": p["ai_metin"],
+                "gercek_sonuc": res["sonuc"] if res else None,
+                "skor": res["skor"] if res else None,
+                "tuttu": p["tahmin"] == res["sonuc"] if res else None,
+            })
         if res is None:
             pending += 1
             for stats in targets:
                 stats["sonuc_bekleyen"] += 1
             continue
         hit = int(p["tahmin"] == res["sonuc"])
-        history.append({
-            "mac_id": p["mac_id"],
-            "lig": p["lig"],
-            "ev_sahibi": p["ev_sahibi"],
-            "deplasman": p["deplasman"],
-            "baslama_utc": p["baslama_utc"],
-            "olasiliklar": p["olasiliklar"],
-            "tahmin": p["tahmin"],
-            "guven": p["guven"],
-            "ai_metin": p["ai_metin"],
-            "gercek_sonuc": res["sonuc"],
-            "skor": res["skor"],
-            "tuttu": bool(hit),
-        })
         for stats in targets:
             stats["toplam_tahmin"] += 1
             stats["tutan"] += hit
