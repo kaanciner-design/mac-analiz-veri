@@ -1,1 +1,68 @@
-# mac-analiz-veri
+# Futbol Veri Arşivi
+
+Futbol maçlarının oranlarını, bunlardan hesaplanan olasılıkları, kısa AI analizlerini ve maç sonuçlarını her gün toplayan arşiv. GitHub Actions günde bir kez (06:00 UTC) `scripts/run_daily.py` dosyasını çalıştırır ve değişen dosyaları `data: YYYY-MM-DD` mesajıyla commit'ler. Sunucu, veritabanı ya da ücretli servis kullanılmaz.
+
+Gerekli GitHub Secrets: `ODDS_API_KEY`, `OPENROUTER_API_KEY`.
+
+## Klasör yapısı
+
+```
+config.json                   ligler, kredi eşiği, olasılık filtreleri, OpenRouter modeli
+scripts/run_daily.py          günlük akışın tamamı
+.github/workflows/daily.yml   zamanlanmış + elle tetiklenebilen workflow
+data/
+  kredi_log.csv               The Odds API'ye yapılan her isteğin kredi durumu
+  raw/odds/YYYY-MM-DD/{lig}.json     ham oran yanıtları (her gün)
+  raw/scores/YYYY-MM-DD/{lig}.json   ham skor yanıtları (3 günde bir)
+  predictions/YYYY-MM-DD.json        o gün kaydedilen tahminler (sadece ekleme, değiştirme yok)
+  track_record.json           isabet istatistikleri
+public/
+  bugun.json                  uygulamanın okuyacağı dosya: önümüzdeki 48 saatin maçları
+```
+
+## Dosya formatları
+
+Tüm zamanlar UTC ve ISO 8601 (`2026-10-12T18:00:00Z`) biçimindedir. Sonuç kodları: `"1"` ev sahibi, `"X"` beraberlik, `"2"` deplasman.
+
+**raw/…/{lig}.json**: API yanıtı `response` alanında hiç değiştirilmeden durur.
+```json
+{"fetched_at_utc": "...", "league": "soccer_epl", "endpoint": "/v4/sports/soccer_epl/odds",
+ "params": {"regions": "eu", "markets": "h2h", "oddsFormat": "decimal"}, "response": [ ... ]}
+```
+
+**kredi_log.csv**: `zaman_utc, endpoint, lig, http_durum, kalan, kullanilan, son_istek_maliyeti`
+
+**predictions/YYYY-MM-DD.json**: liste. Her eleman:
+```json
+{"mac_id": "...", "lig": "soccer_epl", "ev_sahibi": "...", "deplasman": "...",
+ "baslama_utc": "...", "olasiliklar": {"1": 0.48, "X": 0.28, "2": 0.24},
+ "tahmin": "1", "guven": 0.20, "gecerli_kaynak_sayisi": 12,
+ "ai_metin": "...", "ai_model": "openai/gpt-4o-mini", "kayit_utc": "..."}
+```
+AI çağrısı başarısız olursa `ai_metin` alanı `null` olur.
+
+**track_record.json**
+```json
+{"guncelleme_utc": "...", "toplam_tahmin": 40, "tutan": 22, "isabet_orani": 0.55, "sonuc_bekleyen": 9,
+ "lig_bazinda": {"soccer_epl": {"toplam_tahmin": 8, "tutan": 5, "isabet_orani": 0.625}},
+ "guven_araligi_bazinda": {"0-0.15": {...}, "0.15-0.30": {...}, "0.30+": {...}}}
+```
+`toplam_tahmin` sadece sonucu belli olan tahminleri sayar. Bu dosya her çalışmada tüm tahminler ve skorlar kullanılarak sıfırdan hesaplanır.
+
+**public/bugun.json**: oran ve bahis şirketi bilgisi içermez.
+```json
+{"guncelleme_utc": "...", "mac_sayisi": 2, "maclar": [
+  {"mac_id": "...", "lig": "...", "ev_sahibi": "...", "deplasman": "...", "baslama_utc": "...",
+   "durum": "ok", "olasiliklar": {...}, "tahmin": "1", "guven": 0.20, "ai_metin": "..."},
+  {"...": "...", "durum": "yetersiz_veri", "olasiliklar": null, "tahmin": null, "guven": null, "ai_metin": null}]}
+```
+
+## Olasılık hesabı
+
+Sadece `h2h` marketi kullanılır. Her şirket için ham olasılık `1/oran` olarak hesaplanır. Toplamı (overround) 1.00 ile 1.15 arasında olmayan şirket o maç için elenir. Kalan şirketlerin olasılıkları normalize edilip ortalaması alınır. En az 3 geçerli şirket yoksa maç `yetersiz_veri` olarak işaretlenir. Güven skoru, en yüksek iki olasılık arasındaki farktır.
+
+## Kredi bütçesi
+
+The Odds API dokümanına göre `/v4/sports` kota harcamaz. `/odds` isteği 1 kredi (1 market × 1 bölge), `daysFrom` ile yapılan `/scores` isteği 2 kredi tutar. 7 aktif ligle aylık tüketim yaklaşık 7×30 + 7×2×10 = 350 kredidir. Kalan kredi 30'un altına düşerse istek atılmaz ve son 3 günün mevcut oran verisiyle devam edilir.
+
+Skorlar, mutlak gün sayısı 3'e bölünen günlerde çekilir (`date.toordinal() % 3 == 0`). Böylece ay geçişlerinde de aralık tam 3 gün kalır. Elle zorlamak için: `FORCE_SCORES=1`.

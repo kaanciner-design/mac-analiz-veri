@@ -1,0 +1,52 @@
+name: daily
+
+on:
+  schedule:
+    - cron: "0 6 * * *"  # 06:00 UTC = 09:00 Türkiye
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Bağımlılıklar
+        run: pip install -r requirements.txt
+
+      - name: Günlük script
+        id: daily
+        continue-on-error: true  # bir adım hata verse de topladığımız veriyi commit'le
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python scripts/run_daily.py
+
+      - name: Commit ve push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data public
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok"
+            exit 0
+          fi
+          git commit -m "data: $(date -u +%F)"
+          git pull --rebase
+          git push
+
+      - name: Hata uyarısı
+        if: steps.daily.outcome == 'failure'
+        run: echo "::warning::run_daily.py bazı adımlarda hata verdi; 'Günlük script' logunu inceleyin."
