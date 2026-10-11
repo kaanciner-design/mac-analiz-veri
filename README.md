@@ -2,7 +2,9 @@
 
 Futbol maçlarının oranlarını, bunlardan hesaplanan olasılıkları, kısa AI analizlerini ve maç sonuçlarını her gün toplayan arşiv. GitHub Actions günde bir kez (06:00 UTC) `scripts/run_daily.py` dosyasını çalıştırır ve değişen dosyaları `data: YYYY-MM-DD` mesajıyla commit'ler. Sunucu, veritabanı ya da ücretli servis kullanılmaz.
 
-Gerekli GitHub Secrets: `ODDS_API_KEY`, `OPENROUTER_API_KEY`.
+Gerekli GitHub Secrets: `ODDS_API_KEY`, `OPENROUTER_API_KEY`, `PUBLIC_DEPLOY_KEY` (yayın reposuna yazma izni olan deploy key).
+
+Bu repo **private**: ham oranlar The Odds API şartları gereği yeniden dağıtılmaz. Workflow her çalışmada `public/*.json` dosyalarını (oran içermez) public [mac-analiz-public](https://github.com/kaanciner-design/mac-analiz-public) reposuna kopyalar. Sadece yayınlamak için workflow'u `sadece_yayinla` seçeneğiyle elle çalıştırabilirsin; bu kredi harcamaz.
 
 ## Klasör yapısı
 
@@ -22,7 +24,7 @@ public/
   gecmis.json                 sonuçlanmış tahminler (en yeni 300)
 ```
 
-Uygulama sadece `public/` klasörünü okur: `https://raw.githubusercontent.com/kaanciner-design/mac-analiz-veri/main/public/<dosya>`
+Uygulama bu dosyaları yayın reposundan okur: `https://raw.githubusercontent.com/kaanciner-design/mac-analiz-public/main/<dosya>`
 
 ## Dosya formatları
 
