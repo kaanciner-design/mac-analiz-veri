@@ -382,17 +382,27 @@ def update_track_record() -> None:
     results = load_final_scores()
 
     def empty():
-        return {"toplam_tahmin": 0, "tutan": 0, "isabet_orani": None}
+        return {"toplam_tahmin": 0, "tutan": 0, "isabet_orani": None, "beklenen_isabet": None,
+                "sonuc_bekleyen": 0, "_olasilik_toplami": 0.0}
+
+    def buckets():
+        return {name: empty() for name, _, _ in CONFIDENCE_BUCKETS}
 
     overall = empty()
     by_league: dict[str, dict] = {}
-    by_bucket = {name: empty() for name, _, _ in CONFIDENCE_BUCKETS}
+    by_bucket = buckets()
+    by_league_bucket: dict[str, dict] = {}
     pending = 0
     history = []
     for p in preds:
+        bucket = bucket_of(p["guven"])
+        targets = (overall, by_league.setdefault(p["lig"], empty()), by_bucket[bucket],
+                   by_league_bucket.setdefault(p["lig"], buckets())[bucket])
         res = results.get(p["mac_id"])
         if res is None:
             pending += 1
+            for stats in targets:
+                stats["sonuc_bekleyen"] += 1
             continue
         hit = int(p["tahmin"] == res["sonuc"])
         history.append({
@@ -409,19 +419,26 @@ def update_track_record() -> None:
             "skor": res["skor"],
             "tuttu": bool(hit),
         })
-        for stats in (overall, by_league.setdefault(p["lig"], empty()), by_bucket[bucket_of(p["guven"])]):
+        for stats in targets:
             stats["toplam_tahmin"] += 1
             stats["tutan"] += hit
-    for stats in (overall, *by_league.values(), *by_bucket.values()):
+            # Tahmin edilen sonucun olasılığı; ortalaması "beklenen isabet" oranını verir.
+            stats["_olasilik_toplami"] += p["olasiliklar"][p["tahmin"]]
+
+    all_stats = (overall, *by_league.values(), *by_bucket.values(),
+                 *(s for lb in by_league_bucket.values() for s in lb.values()))
+    for stats in all_stats:
+        prob_sum = stats.pop("_olasilik_toplami")
         if stats["toplam_tahmin"]:
             stats["isabet_orani"] = round(stats["tutan"] / stats["toplam_tahmin"], 4)
+            stats["beklenen_isabet"] = round(prob_sum / stats["toplam_tahmin"], 4)
 
     record = {
         "guncelleme_utc": iso(NOW),
         **overall,
-        "sonuc_bekleyen": pending,
         "lig_bazinda": dict(sorted(by_league.items())),
         "guven_araligi_bazinda": by_bucket,
+        "lig_guven_bazinda": dict(sorted(by_league_bucket.items())),
     }
     write_json(TRACK_RECORD, record)
     write_json(PUBLIC_RECORD, record)
