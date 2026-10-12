@@ -74,3 +74,13 @@ Sadece `h2h` marketi kullanılır. Her şirket için ham olasılık `1/oran` ola
 The Odds API dokümanına göre `/v4/sports` kota harcamaz. `/odds` isteği 1 kredi (1 market × 1 bölge), `daysFrom` ile yapılan `/scores` isteği 2 kredi tutar. 7 aktif ligle aylık tüketim yaklaşık 7×30 + 7×2×10 = 350 kredidir. Kalan kredi 30'un altına düşerse istek atılmaz ve son 3 günün mevcut oran verisiyle devam edilir.
 
 Skorlar, mutlak gün sayısı 3'e bölünen günlerde çekilir (`date.toordinal() % 3 == 0`). Böylece ay geçişlerinde de aralık tam 3 gün kalır. Elle zorlamak için: `FORCE_SCORES=1`.
+
+## Günlük tetikleme
+
+GitHub bu repoda `schedule` olaylarını başlatmadığı için (2026-10-12'de doğrulandı) workflow her sabah [cron-job.org](https://cron-job.org) üzerinden API ile başlatılır:
+
+- `POST https://api.github.com/repos/kaanciner-design/mac-analiz-veri/actions/workflows/daily.yml/dispatches`
+- Başlıklar: `Accept: application/vnd.github+json`, `Authorization: Bearer <token>`, `X-GitHub-Api-Version: 2022-11-28`
+- Gövde: `{"ref":"main","inputs":{"otomatik":"true"}}`, başarılı yanıt `204`
+
+Token, sadece bu repoya erişen ve yalnızca **Actions: Read and write** izni olan fine-grained bir token'dır. Süresi dolunca yenilenmelidir. `otomatik=true` ile başlatılan çalışma, günün verisi zaten varsa veri çekmez; bu yüzden aynı gün iki kez tetiklenmesi kredi harcamaz.
