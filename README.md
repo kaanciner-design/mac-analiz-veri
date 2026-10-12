@@ -87,3 +87,14 @@ GitHub bu repoda `schedule` olaylarını başlatmadığı için (2026-10-12'de d
 - Gövde: `{"ref":"main","inputs":{"otomatik":"true"}}`, başarılı yanıt `204`
 
 Token, sadece bu repoya erişen ve yalnızca **Actions: Read and write** izni olan fine-grained bir token'dır. Süresi dolunca yenilenmelidir. `otomatik=true` ile başlatılan çalışma, günün verisi zaten varsa veri çekmez; bu yüzden aynı gün iki kez tetiklenmesi kredi harcamaz.
+
+## Otomatik izleme
+
+Her çalışmanın sonunda `scripts/health_check.py` çalışır ve sistemin durumunu değerlendirir. Kontrol ettiği durumlar:
+
+- **Hata:** script, commit ya da yayın adımı başarısız oldu; bir ligin oran veya skor isteği hata verdi; API anahtarı eksik.
+- **Uyarı:** AI metni olmadan kaydedilen tahminler; skoru gelmeyen ya da 3 günü geçtiği için artık alınamayacak maçlar; atlanan çalışma günleri; kalan kredinin 100'ün altına düşmesi; aylık tüketimin limite yaklaşması; tetikleyici token'ın süresinin dolmasına 30 günden az kalması.
+
+Sorun olduğunda `sistem-uyarisi` etiketli bir GitHub Issue açılır (zaten açıksa yorum eklenir) ve repo sahibi e-postayla bilgilendirilir. Sorunlar düzeldiğinde issue otomatik kapanır. Her pazartesi kredi ve isabet oranlarını içeren `haftalik-ozet` issue'su gönderilir. Her çalışmanın ayrıntıları `data/health/YYYY-MM-DD.json` dosyasında saklanır. Eşikler `config.json` → `izleme` bölümündedir.
+
+Bilinen sınır: cron-job.org tamamen durursa hiç çalışma olmaz, dolayısıyla uyarı da üretilmez. Bu durumda cron-job.org'un kendi hata bildirimleri devreye girer. Atlanan günler, bir sonraki çalışmada uyarı olarak bildirilir.
