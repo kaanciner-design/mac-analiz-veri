@@ -1,0 +1,58 @@
+name: oran-test
+
+# Elle çalıştırılır: bir lig için bir marketin (ör. totals = alt/üst) kapsamını loga yazar.
+# Hiçbir dosyayı değiştirmez. Maliyet: 1 kredi (1 market × 1 bölge).
+on:
+  workflow_dispatch:
+    inputs:
+      lig:
+        description: "Lig anahtarı"
+        default: soccer_turkey_super_league
+      market:
+        description: "Market anahtarı"
+        default: totals
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Oranları çek ve özetle
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          LIG: ${{ inputs.lig }}
+          MARKET: ${{ inputs.market }}
+        shell: python
+        run: |
+          import json, os, urllib.request, urllib.parse
+          from collections import Counter
+          q = urllib.parse.urlencode({"apiKey": os.environ["ODDS_API_KEY"], "regions": "eu",
+                                      "markets": os.environ["MARKET"], "oddsFormat": "decimal"})
+          url = f"https://api.the-odds-api.com/v4/sports/{os.environ['LIG']}/odds?{q}"
+          with urllib.request.urlopen(url, timeout=30) as r:
+              h = r.headers
+              print(f"kredi: kalan={h.get('x-requests-remaining')} kullanılan={h.get('x-requests-used')} son={h.get('x-requests-last')}")
+              data = json.load(r)
+          print(f"{len(data)} maç\n")
+          for e in data:
+              lines = Counter()
+              valid_25 = []
+              for bm in e.get("bookmakers", []):
+                  for m in bm.get("markets", []):
+                      if m.get("key") != os.environ["MARKET"]:
+                          continue
+                      by_point = {}
+                      for o in m.get("outcomes", []):
+                          by_point.setdefault(o.get("point"), {})[o.get("name")] = o.get("price")
+                      for point, prices in by_point.items():
+                          lines[point] += 1
+                          if point == 2.5 and {"Over", "Under"} <= prices.keys():
+                              raw = 1 / prices["Over"] + 1 / prices["Under"]
+                              if 1.0 <= raw <= 1.15:
+                                  valid_25.append((1 / prices["Over"]) / raw)
+              over = f"%{sum(valid_25) / len(valid_25) * 100:.0f}" if valid_25 else "-"
+              print(f"{e['commence_time'][:16]}  {e['home_team']} - {e['away_team']}")
+              print(f"    çizgiler (şirket sayısı): {dict(sorted(lines.items(), key=lambda x: (x[0] is None, x[0])))}")
+              print(f"    2.5 için filtreden geçen şirket: {len(valid_25)}, ortalama 2.5 üst olasılığı: {over}")
