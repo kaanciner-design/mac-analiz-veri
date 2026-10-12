@@ -2,7 +2,10 @@ name: daily
 
 on:
   schedule:
-    - cron: "0 6 * * *"  # 06:00 UTC = 09:00 Türkiye
+    # Saat başı GitHub'da en yoğun an; dakikayı kaydırmak gecikme/atlanma riskini azaltır.
+    - cron: "37 5 * * *"  # 05:37 UTC = 08:37 Türkiye (asıl çalışma)
+    - cron: "37 7 * * *"  # 07:37 UTC = 10:37 Türkiye (yedek: asıl çalışma atlandıysa)
+    - cron: "*/15 * * * *"  # GEÇİCİ: zamanlamanın tetiklendiğini doğrulamak için
   workflow_dispatch:
     inputs:
       sadece_yayinla:
@@ -27,18 +30,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Yedek zamanlama, günün verisi zaten çekildiyse kredi harcamasın.
+      - name: Bugün zaten çalıştı mı?
+        id: guard
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -d "data/raw/odds/$(date -u +%F)" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Bugünün verisi zaten var, veri çekme atlanıyor."
+          fi
+
       - uses: actions/setup-python@v5
-        if: ${{ !inputs.sadece_yayinla }}
+        if: ${{ !inputs.sadece_yayinla && steps.guard.outputs.skip != 'true' }}
         with:
           python-version: "3.11"
 
       - name: Bağımlılıklar
-        if: ${{ !inputs.sadece_yayinla }}
+        if: ${{ !inputs.sadece_yayinla && steps.guard.outputs.skip != 'true' }}
         run: pip install -r requirements.txt
 
       - name: Günlük script
         id: daily
-        if: ${{ !inputs.sadece_yayinla }}
+        if: ${{ !inputs.sadece_yayinla && steps.guard.outputs.skip != 'true' }}
         continue-on-error: true  # bir adım hata verse de topladığımız veriyi commit'le
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
@@ -46,7 +58,7 @@ jobs:
         run: python scripts/run_daily.py
 
       - name: Commit ve push
-        if: ${{ !inputs.sadece_yayinla }}
+        if: ${{ !inputs.sadece_yayinla && steps.guard.outputs.skip != 'true' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
