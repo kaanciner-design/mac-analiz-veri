@@ -1,0 +1,42 @@
+name: skor-test
+
+# Elle çalıştırılır: bir lig için son N günün skorlarını çekip özetini loga yazar.
+# Hiçbir dosyayı değiştirmez. Maliyet: 2 kredi (daysFrom ile).
+on:
+  workflow_dispatch:
+    inputs:
+      lig:
+        description: "Lig anahtarı"
+        default: soccer_turkey_super_league
+      gun:
+        description: "daysFrom (1-3)"
+        default: "1"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Skorları çek
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          LIG: ${{ inputs.lig }}
+          GUN: ${{ inputs.gun }}
+        shell: python
+        run: |
+          import json, os, urllib.request, urllib.parse
+          q = urllib.parse.urlencode({"apiKey": os.environ["ODDS_API_KEY"], "daysFrom": os.environ["GUN"]})
+          url = f"https://api.the-odds-api.com/v4/sports/{os.environ['LIG']}/scores?{q}"
+          with urllib.request.urlopen(url, timeout=30) as r:
+              h = r.headers
+              print(f"kredi: kalan={h.get('x-requests-remaining')} kullanılan={h.get('x-requests-used')} son={h.get('x-requests-last')}")
+              data = json.load(r)
+          done = [e for e in data if e.get("completed")]
+          print(f"toplam {len(data)} maç, {len(done)} tanesi bitmiş")
+          for e in data:
+              s = {x["name"]: x["score"] for x in (e.get("scores") or [])}
+              skor = f"{s.get(e['home_team'], '-')}-{s.get(e['away_team'], '-')}" if s else "skor yok"
+              durum = "bitti" if e.get("completed") else "bitmedi"
+              print(f"{e['commence_time']}  {e['home_team']} - {e['away_team']}  {skor}  ({durum})")
