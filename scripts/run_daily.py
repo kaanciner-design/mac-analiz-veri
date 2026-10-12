@@ -15,6 +15,7 @@ import sys
 import traceback
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -29,6 +30,9 @@ PUBLIC_TODAY = ROOT / "public" / "bugun.json"
 PUBLIC_RECORD = ROOT / "public" / "basari.json"
 PUBLIC_HISTORY = ROOT / "public" / "gecmis.json"
 HEALTH_DIR = DATA / "health"
+FREE_PICKS = DATA / "ucretsiz_tahminler.json"
+LOCAL_TZ = ZoneInfo("Europe/Istanbul")  # "gün" kavramı (günün ücretsiz tahmini, aylık kırılım) Türkiye saatine göre
+HIGH_CONFIDENCE = 0.30
 HISTORY_LIMIT = 300
 
 ODDS_API_BASE = "https://api.the-odds-api.com/v4"
@@ -450,6 +454,7 @@ def bucket_of(conf: float) -> str:
 def update_track_record() -> None:
     preds = load_all_predictions()
     results = load_final_scores()
+    free_ids = {mid for ids in read_json(FREE_PICKS, {}).values() for mid in ids}
 
     def empty():
         return {"toplam_tahmin": 0, "tutan": 0, "isabet_orani": None, "beklenen_isabet": None,
@@ -462,12 +467,16 @@ def update_track_record() -> None:
     by_league: dict[str, dict] = {}
     by_bucket = buckets()
     by_league_bucket: dict[str, dict] = {}
+    by_month: dict[str, dict] = {}  # "2026-10" -> {"genel": stats, "0.30+": stats, ...}
     pending = 0
     history = []
     for p in preds:
         bucket = bucket_of(p["guven"])
+        month = parse_time(p["baslama_utc"]).astimezone(LOCAL_TZ).strftime("%Y-%m")
+        month_stats = by_month.setdefault(month, {"genel": empty(), **buckets()})
         targets = (overall, by_league.setdefault(p["lig"], empty()), by_bucket[bucket],
-                   by_league_bucket.setdefault(p["lig"], buckets())[bucket])
+                   by_league_bucket.setdefault(p["lig"], buckets())[bucket],
+                   month_stats["genel"], month_stats[bucket])
         res = results.get(p["mac_id"])
         started = parse_time(p["baslama_utc"]) <= NOW
         if started:  # başlamış maçlar skor beklenirken de geçmişte görünür
@@ -484,6 +493,7 @@ def update_track_record() -> None:
                 "gercek_sonuc": res["sonuc"] if res else None,
                 "skor": res["skor"] if res else None,
                 "tuttu": p["tahmin"] == res["sonuc"] if res else None,
+                "ucretsiz": p["mac_id"] in free_ids,
             })
         if res is None:
             pending += 1
@@ -498,7 +508,8 @@ def update_track_record() -> None:
             stats["_olasilik_toplami"] += p["olasiliklar"][p["tahmin"]]
 
     all_stats = (overall, *by_league.values(), *by_bucket.values(),
-                 *(s for lb in by_league_bucket.values() for s in lb.values()))
+                 *(s for lb in by_league_bucket.values() for s in lb.values()),
+                 *(s for mb in by_month.values() for s in mb.values()))
     for stats in all_stats:
         prob_sum = stats.pop("_olasilik_toplami")
         if stats["toplam_tahmin"]:
@@ -511,6 +522,7 @@ def update_track_record() -> None:
         "lig_bazinda": dict(sorted(by_league.items())),
         "guven_araligi_bazinda": by_bucket,
         "lig_guven_bazinda": dict(sorted(by_league_bucket.items())),
+        "aylik": dict(sorted(by_month.items(), reverse=True)),
     }
     write_json(TRACK_RECORD, record)
     write_json(PUBLIC_RECORD, record)
@@ -555,9 +567,37 @@ def write_public(computed: list[dict], cfg: dict) -> None:
             item.update(durum="yetersiz_veri", olasiliklar=None, tahmin=None, guven=None, ai_metin=None)
         matches.append(item)
     matches.sort(key=lambda x: x["baslama_utc"])
+
+    free = choose_free_picks(matches, cfg["premium"]["gunluk_ucretsiz_guclu"], NOW + window)
+    for item in matches:
+        item["ucretsiz"] = item["mac_id"] in free
     write_json(PUBLIC_TODAY, {"guncelleme_utc": iso(NOW), "mac_sayisi": len(matches), "maclar": matches})
     log(f"public/bugun.json: {len(matches)} maç")
     HEALTH["sayilar"]["bugun_mac"] = len(matches)
+
+
+def choose_free_picks(matches: list[dict], per_day: int, visible_until: datetime) -> set[str]:
+    """Her gün (TR saati, maç günü) en güçlü N yüksek güvenli tahmini herkese açar.
+    Seçim kaydedilir ve değişmez: bir kez ücretsiz gösterilen tahmin ertesi gün kilitlenmez."""
+    picks: dict[str, list[str]] = read_json(FREE_PICKS, {})
+    by_day: dict[str, list[dict]] = {}
+    for m in matches:
+        if m["durum"] == "ok" and m["guven"] >= HIGH_CONFIDENCE:
+            day = parse_time(m["baslama_utc"]).astimezone(LOCAL_TZ).date().isoformat()
+            by_day.setdefault(day, []).append(m)
+    for day, candidates in by_day.items():
+        # Günün tüm maçları henüz tahmin penceresine girmediyse seçimi sonraki çalışmaya bırak.
+        day_end = datetime.combine(date.fromisoformat(day) + timedelta(days=1), datetime.min.time(), LOCAL_TZ)
+        if day not in picks and day_end > visible_until:
+            continue
+        chosen = picks.setdefault(day, [])
+        for m in sorted(candidates, key=lambda x: x["guven"], reverse=True):
+            if len(chosen) >= per_day:
+                break
+            if m["mac_id"] not in chosen:
+                chosen.append(m["mac_id"])
+    write_json(FREE_PICKS, dict(sorted(picks.items())))
+    return {mid for ids in picks.values() for mid in ids}
 
 
 # ---------------------------------------------------------------------- main
