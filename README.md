@@ -15,7 +15,7 @@ scripts/run_daily.py          günlük akışın tamamı
 data/
   kredi_log.csv               The Odds API'ye yapılan her isteğin kredi durumu
   raw/odds/YYYY-MM-DD/{lig}.json     ham oran yanıtları (her gün)
-  raw/scores/YYYY-MM-DD/{lig}.json   ham skor yanıtları (3 günde bir)
+  raw/scores/YYYY-MM-DD/{lig}.json   ham skor yanıtları (skoru beklenen maçı olan günlerde)
   predictions/YYYY-MM-DD.json        o gün kaydedilen tahminler (sadece ekleme, değiştirme yok)
   track_record.json           isabet istatistikleri
 public/
@@ -71,9 +71,12 @@ Sadece `h2h` marketi kullanılır. Her şirket için ham olasılık `1/oran` ola
 
 ## Kredi bütçesi
 
-The Odds API dokümanına göre `/v4/sports` kota harcamaz. `/odds` isteği 1 kredi (1 market × 1 bölge), `daysFrom` ile yapılan `/scores` isteği 2 kredi tutar. 7 aktif ligle aylık tüketim yaklaşık 7×30 + 7×2×10 = 350 kredidir. Kalan kredi 30'un altına düşerse istek atılmaz ve son 3 günün mevcut oran verisiyle devam edilir.
+The Odds API dokümanına göre `/v4/sports` kota harcamaz. `/odds` isteği 1 kredi (1 market × 1 bölge), `daysFrom` ile yapılan `/scores` isteği 2 kredi tutar. Krediyi korumak için istekler lig bazında seçilir:
 
-Skorlar, mutlak gün sayısı 3'e bölünen günlerde çekilir (`date.toordinal() % 3 == 0`). Böylece ay geçişlerinde de aralık tam 3 gün kalır. Elle zorlamak için: `FORCE_SCORES=1`.
+- **Oran:** Sadece önümüzdeki 72 saatte maçı olan ligler (`odds_lookahead_hours`). Yeni fikstürleri görmek için her lig en geç 3 günde bir yenilenir (`odds_refresh_days`).
+- **Skor:** Sadece başlamasının üzerinden 2,5 saat geçmiş (`scores_after_kickoff_hours`) ve skoru henüz alınmamış bir tahmini olan ligler. `daysFrom=3` ile son 3 gün kapsanır; böylece maç bittikten sonraki sabah sonuç gelir.
+
+Ekim 2026 fikstürüyle yapılan hesaba göre aylık tüketim yaklaşık 300 kredidir. Kalan kredi 30'un altına düşerse istek atılmaz ve son 3 günün mevcut oran verisiyle devam edilir. Tüm aktif liglerin skorlarını zorla çekmek için: `FORCE_SCORES=1`.
 
 ## Günlük tetikleme
 

@@ -163,11 +163,57 @@ def fetch_odds(client: OddsClient, leagues: list[str], cfg: dict) -> None:
             log(f"HATA {lg} oran: {e}")
 
 
-def should_fetch_scores(cfg: dict) -> bool:
+def latest_odds_file(league: str) -> tuple[date, dict] | None:
+    """Bir lig için en yeni ham oran dosyası (tarih, içerik)."""
+    if not RAW_ODDS.exists():
+        return None
+    for folder in sorted((p for p in RAW_ODDS.glob("*") if p.is_dir()), reverse=True):
+        raw = read_json(folder / f"{league}.json")
+        if raw is not None:
+            try:
+                return date.fromisoformat(folder.name), raw
+            except ValueError:
+                continue
+    return None
+
+
+def leagues_needing_odds(leagues: list[str], cfg: dict) -> list[str]:
+    """Krediyi korumak için sadece yakında maçı olan ligleri çek.
+    Bilinen fikstür yoksa ya da veri eskiyse (yeni maçları görmek için) yine çek."""
+    oc = cfg["odds"]
+    horizon = NOW + timedelta(hours=oc["odds_lookahead_hours"])
+    needed = []
+    for lg in leagues:
+        latest = latest_odds_file(lg)
+        if latest is None or (TODAY - latest[0]).days >= oc["odds_refresh_days"]:
+            needed.append(lg)
+            continue
+        if any(NOW < parse_time(ev["commence_time"]) <= horizon for ev in latest[1].get("response") or []):
+            needed.append(lg)
+        else:
+            log(f"{lg}: önümüzdeki {oc['odds_lookahead_hours']} saatte maç yok, oran çekilmiyor")
+    return needed
+
+
+def leagues_needing_scores(leagues: list[str], cfg: dict) -> list[str]:
+    """Sadece bitmiş ama skoru henüz alınmamış tahmini olan ligler."""
     if os.environ.get("FORCE_SCORES") == "1":
-        return True
-    # Takvim günü yerine mutlak gün sayısı: ay/yıl geçişlerinde de tam 3 günde bir çalışır.
-    return TODAY.toordinal() % cfg["odds"]["scores_every_n_days"] == 0
+        return leagues
+    oc = cfg["odds"]
+    oldest = NOW - timedelta(days=oc["scores_days_from"])
+    newest = NOW - timedelta(hours=oc["scores_after_kickoff_hours"])
+    results = load_final_scores()
+    needed = set()
+    for p in load_all_predictions():
+        if p["lig"] not in leagues or p["mac_id"] in results:
+            continue
+        start = parse_time(p["baslama_utc"])
+        if oldest < start <= newest:
+            needed.add(p["lig"])
+        elif oldest - timedelta(days=1) < start <= oldest:  # sadece sınırı yeni geçen maç için bir kez uyar
+            log(f"UYARI: {p['mac_id']} ({p['ev_sahibi']} - {p['deplasman']}) skoru "
+                f"{oc['scores_days_from']} günden eski, artık alınamaz")
+    return [lg for lg in leagues if lg in needed]
 
 
 def fetch_scores(client: OddsClient, leagues: list[str], cfg: dict) -> None:
@@ -505,11 +551,13 @@ def main() -> int:
             ok = False
             log(f"HATA aktif lig kontrolü: {e}")
         if active:
-            ok &= step("ORAN ÇEK", fetch_odds, client, active, cfg)
-            if should_fetch_scores(cfg):
-                ok &= step("SONUÇ ÇEK", fetch_scores, client, active, cfg)
-            else:
-                log("Sonuç çekme günü değil, atlanıyor")
+            ok &= step("ORAN ÇEK", fetch_odds, client, leagues_needing_odds(active, cfg), cfg)
+        # Sezonu biten ligin bekleyen tahminleri olabilir; skor için aktiflik şartı yok.
+        score_leagues = leagues_needing_scores(leagues, cfg)
+        if score_leagues:
+            ok &= step("SONUÇ ÇEK", fetch_scores, client, score_leagues, cfg)
+        else:
+            log("Skoru beklenen bitmiş maç yok, sonuç çekilmiyor")
     else:
         ok = False
         log("UYARI: ODDS_API_KEY yok; sadece mevcut veriyle devam ediliyor")

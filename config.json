@@ -13,8 +13,10 @@
     "markets": "h2h",
     "odds_format": "decimal",
     "min_remaining_credits": 30,
-    "scores_every_n_days": 3,
+    "odds_lookahead_hours": 72,
+    "odds_refresh_days": 3,
     "scores_days_from": 3,
+    "scores_after_kickoff_hours": 2.5,
     "stale_odds_max_days": 3
   },
   "probability": {
