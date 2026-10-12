@@ -28,6 +28,7 @@ TRACK_RECORD = DATA / "track_record.json"
 PUBLIC_TODAY = ROOT / "public" / "bugun.json"
 PUBLIC_RECORD = ROOT / "public" / "basari.json"
 PUBLIC_HISTORY = ROOT / "public" / "gecmis.json"
+HEALTH_DIR = DATA / "health"
 HISTORY_LIMIT = 300
 
 ODDS_API_BASE = "https://api.the-odds-api.com/v4"
@@ -45,10 +46,25 @@ TODAY = NOW.date()
 TODAY_STR = TODAY.isoformat()
 
 
+# Çalışma boyunca toplanan sorunlar ve sayılar; sonunda data/health/YYYY-MM-DD.json'a yazılır,
+# scripts/health_check.py buna bakıp gerekirse uyarı (GitHub Issue) açar.
+HEALTH: dict = {"hatalar": [], "uyarilar": [], "sayilar": {}}
+
+
 # ---------------------------------------------------------------- yardımcılar
 
 def log(msg: str) -> None:
     print(f"[{datetime.now(timezone.utc):%H:%M:%S}] {redact(msg)}", flush=True)
+
+
+def error(msg: str) -> None:
+    log(f"HATA {msg}")
+    HEALTH["hatalar"].append(redact(msg))
+
+
+def warn(msg: str) -> None:
+    log(f"UYARI: {msg}")
+    HEALTH["uyarilar"].append(redact(msg))
 
 
 def redact(text: str) -> str:
@@ -94,6 +110,7 @@ class OddsClient:
     def __init__(self, min_remaining: int):
         self.min_remaining = min_remaining
         self.remaining: int | None = None
+        self.spent = 0
 
     @property
     def budget_ok(self) -> bool:
@@ -113,11 +130,12 @@ class OddsClient:
     def _record_credits(self, path: str, league: str, resp) -> None:
         h = resp.headers
         remaining, used, last = h.get("x-requests-remaining"), h.get("x-requests-used"), h.get("x-requests-last")
-        if remaining is not None:
-            try:
+        try:
+            if remaining is not None:
                 self.remaining = int(float(remaining))
-            except ValueError:
-                pass
+            self.spent += int(float(last or 0))
+        except ValueError:
+            pass
         log(f"kredi: {path} [{league or '-'}] kalan={remaining} kullanılan={used} son={last}")
         CREDIT_LOG.parent.mkdir(parents=True, exist_ok=True)
         new_file = not CREDIT_LOG.exists()
@@ -153,14 +171,14 @@ def fetch_odds(client: OddsClient, leagues: list[str], cfg: dict) -> None:
     params = {"regions": oc["regions"], "markets": oc["markets"], "oddsFormat": oc["odds_format"]}
     for lg in leagues:
         if not client.budget_ok:
-            log(f"UYARI: kalan kredi {client.remaining} < {client.min_remaining}, oran çekme durduruldu")
+            warn(f"kalan kredi {client.remaining} < {client.min_remaining}, oran çekme durduruldu")
             return
         try:
             data = client.get(f"/sports/{lg}/odds", lg, **params)
             save_raw(RAW_ODDS, lg, f"/v4/sports/{lg}/odds", params, data)
             log(f"{lg}: {len(data)} maç oranı kaydedildi")
         except Exception as e:
-            log(f"HATA {lg} oran: {e}")
+            error(f"{lg} oran: {e}")
 
 
 def latest_odds_file(league: str) -> tuple[date, dict] | None:
@@ -211,7 +229,7 @@ def leagues_needing_scores(leagues: list[str], cfg: dict) -> list[str]:
         if oldest < start <= newest:
             needed.add(p["lig"])
         elif oldest - timedelta(days=1) < start <= oldest:  # sadece sınırı yeni geçen maç için bir kez uyar
-            log(f"UYARI: {p['mac_id']} ({p['ev_sahibi']} - {p['deplasman']}) skoru "
+            warn(f"{p['ev_sahibi']} - {p['deplasman']} ({p['baslama_utc']}) skoru "
                 f"{oc['scores_days_from']} günden eski, artık alınamaz")
     return [lg for lg in leagues if lg in needed]
 
@@ -220,14 +238,14 @@ def fetch_scores(client: OddsClient, leagues: list[str], cfg: dict) -> None:
     params = {"daysFrom": cfg["odds"]["scores_days_from"]}
     for lg in leagues:
         if not client.budget_ok:
-            log(f"UYARI: kalan kredi {client.remaining} < {client.min_remaining}, sonuç çekme durduruldu")
+            warn(f"kalan kredi {client.remaining} < {client.min_remaining}, sonuç çekme durduruldu")
             return
         try:
             data = client.get(f"/sports/{lg}/scores", lg, **params)
             save_raw(RAW_SCORES, lg, f"/v4/sports/{lg}/scores", params, data)
             log(f"{lg}: {len(data)} maç sonucu kaydedildi")
         except Exception as e:
-            log(f"HATA {lg} sonuç: {e}")
+            error(f"{lg} sonuç: {e}")
 
 
 # ---------------------------------------------------------- olasılık hesabı
@@ -306,7 +324,7 @@ def compute_event(ev: dict, pc: dict) -> dict:
 
 def ai_analysis(m: dict, cfg: dict) -> str | None:
     if not OPENROUTER_API_KEY:
-        log("UYARI: OPENROUTER_API_KEY yok, AI metni boş bırakılıyor")
+        log("OPENROUTER_API_KEY yok, AI metni boş bırakılıyor")
         return None
     oc = cfg["openrouter"]
     p = m["olasiliklar"]
@@ -319,6 +337,8 @@ def ai_analysis(m: dict, cfg: dict) -> str | None:
         "Kurallar:\n"
         "- Sadece yukarıda verilen bilgileri kullan. Sakatlık, form, kadro, puan durumu, geçmiş maçlar, "
         "hava durumu gibi verilmeyen hiçbir bilgiyi uydurma veya varsayma.\n"
+        "- Olasılıkların nedenini açıklamaya çalışma: 'ev sahibi avantajı', 'güçlü kadro', 'motivasyon', "
+        "'tecrübe' gibi gerekçeler yazma. Sadece olasılıkların büyüklüğünü ve aralarındaki farkı yorumla.\n"
         "- Bahis dili kullanma; 'kupon', 'banko', 'iddaa', 'oran' kelimelerini ve türevlerini asla kullanma.\n"
         "- Yeni sayı üretme; sadece verilen olasılıkları yorumla.\n"
         "- Sadece analiz metnini yaz, başlık veya madde işareti ekleme."
@@ -365,7 +385,7 @@ def save_new_predictions(computed: list[dict], cfg: dict) -> None:
     window = timedelta(hours=cfg["prediction"]["window_hours"])
     path = PREDICTIONS / f"{TODAY_STR}.json"
     todays = read_json(path, [])
-    added = 0
+    added = no_ai = 0
     for m in computed:
         if m["durum"] != "ok" or m["mac_id"] in existing_ids:
             continue
@@ -375,7 +395,7 @@ def save_new_predictions(computed: list[dict], cfg: dict) -> None:
         try:
             text = ai_analysis(m, cfg)
         except Exception as e:
-            log(f"HATA AI {m['mac_id']}: {redact(str(e))}")
+            log(f"AI hatası {m['mac_id']}: {redact(str(e))}")
             text = None
         todays.append({
             "mac_id": m["mac_id"],
@@ -393,8 +413,12 @@ def save_new_predictions(computed: list[dict], cfg: dict) -> None:
         })
         existing_ids.add(m["mac_id"])
         added += 1
+        no_ai += text is None
         write_json(path, todays)  # her tahminden sonra yaz; yarıda kesilirse kaybolmasın
     log(f"{added} yeni tahmin kaydedildi")
+    HEALTH["sayilar"]["yeni_tahmin"] = added
+    if no_ai:
+        warn(f"{no_ai} tahmin AI metni olmadan kaydedildi (OpenRouter hatası, anahtar ya da yasak kelime)")
 
 
 # ---------------------------------------------------------- sonuç eşleştirme
@@ -494,6 +518,16 @@ def update_track_record() -> None:
     write_json(PUBLIC_HISTORY, {"guncelleme_utc": iso(NOW), "mac_sayisi": len(history),
                                 "maclar": history[:HISTORY_LIMIT]})
     log(f"track record: {overall['tutan']}/{overall['toplam_tahmin']} tuttu, {pending} bekliyor")
+    HEALTH["sayilar"].update(sonuclanan=overall["toplam_tahmin"], tutan=overall["tutan"], bekleyen=pending)
+
+    # Bugün skoru çekilen bir ligde, çoktan bitmiş olması gereken maç hâlâ eşleşmediyse
+    # (ertelendi ya da takım adı farklı) haber ver.
+    for p in preds:
+        start = parse_time(p["baslama_utc"])
+        fetched_today = (RAW_SCORES / TODAY_STR / f"{p['lig']}.json").exists()
+        if fetched_today and p["mac_id"] not in results and NOW - timedelta(days=3) < start <= NOW - timedelta(hours=6):
+            warn(f"{p['ev_sahibi']} - {p['deplasman']} ({p['baslama_utc']}) için skor gelmedi; "
+                 "maç ertelenmiş ya da API'de bitmemiş görünüyor olabilir")
 
 
 # ---------------------------------------------------------- uygulama çıktısı
@@ -523,6 +557,7 @@ def write_public(computed: list[dict], cfg: dict) -> None:
     matches.sort(key=lambda x: x["baslama_utc"])
     write_json(PUBLIC_TODAY, {"guncelleme_utc": iso(NOW), "mac_sayisi": len(matches), "maclar": matches})
     log(f"public/bugun.json: {len(matches)} maç")
+    HEALTH["sayilar"]["bugun_mac"] = len(matches)
 
 
 # ---------------------------------------------------------------------- main
@@ -533,7 +568,8 @@ def step(name: str, fn, *args) -> bool:
         fn(*args)
         return True
     except Exception:
-        log(f"HATA ({name}):\n{traceback.format_exc()}")
+        log(traceback.format_exc())
+        error(f"'{name}' adımı çöktü: {traceback.format_exc(limit=1).strip().splitlines()[-1]}")
         return False
 
 
@@ -542,6 +578,7 @@ def main() -> int:
     leagues = cfg["leagues"]
     ok = True
 
+    client = None
     if ODDS_API_KEY:
         client = OddsClient(cfg["odds"]["min_remaining_credits"])
         active = []
@@ -549,18 +586,21 @@ def main() -> int:
             active = fetch_active_leagues(client, leagues)
         except Exception as e:
             ok = False
-            log(f"HATA aktif lig kontrolü: {e}")
+            error(f"aktif lig kontrolü: {e}")
         if active:
-            ok &= step("ORAN ÇEK", fetch_odds, client, leagues_needing_odds(active, cfg), cfg)
+            odds_leagues = leagues_needing_odds(active, cfg)
+            HEALTH["sayilar"]["oran_ligleri"] = odds_leagues
+            ok &= step("ORAN ÇEK", fetch_odds, client, odds_leagues, cfg)
         # Sezonu biten ligin bekleyen tahminleri olabilir; skor için aktiflik şartı yok.
         score_leagues = leagues_needing_scores(leagues, cfg)
+        HEALTH["sayilar"]["skor_ligleri"] = score_leagues
         if score_leagues:
             ok &= step("SONUÇ ÇEK", fetch_scores, client, score_leagues, cfg)
         else:
             log("Skoru beklenen bitmiş maç yok, sonuç çekilmiyor")
     else:
         ok = False
-        log("UYARI: ODDS_API_KEY yok; sadece mevcut veriyle devam ediliyor")
+        error("ODDS_API_KEY yok; sadece mevcut veriyle devam edildi")
 
     computed = []
     try:
@@ -570,14 +610,26 @@ def main() -> int:
         log(f"== OLASILIK: {len(computed)} maç, {insufficient} yetersiz veri")
     except Exception:
         ok = False
-        log(f"HATA (OLASILIK):\n{traceback.format_exc()}")
+        log(traceback.format_exc())
+        error(f"'OLASILIK' adımı çöktü: {traceback.format_exc(limit=1).strip().splitlines()[-1]}")
 
     ok &= step("TAHMİN KAYDET", save_new_predictions, computed, cfg)
     ok &= step("SONUÇ EŞLEŞTİR", update_track_record)
     ok &= step("UYGULAMA ÇIKTISI", write_public, computed, cfg)
 
+    ok = ok and not HEALTH["hatalar"]
+    if client is not None:
+        HEALTH["sayilar"].update(kalan_kredi=client.remaining, harcanan_kredi=client.spent)
+    write_health()
     log("Bitti" + ("" if ok else " (bazı adımlarda hata var, yukarıya bakın)"))
     return 0 if ok else 1
+
+
+def write_health() -> None:
+    try:
+        write_json(HEALTH_DIR / f"{TODAY_STR}.json", {"tarih": TODAY_STR, "zaman_utc": iso(NOW), **HEALTH})
+    except Exception as e:  # durum dosyası yazılamasa da günlük iş tamamlanmış sayılır
+        log(f"durum dosyası yazılamadı: {e}")
 
 
 if __name__ == "__main__":

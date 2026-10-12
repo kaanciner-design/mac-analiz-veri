@@ -21,6 +21,7 @@ on:
 
 permissions:
   contents: write
+  issues: write  # durum uyarıları ve haftalık özet
 
 concurrency:
   group: daily
@@ -65,6 +66,7 @@ jobs:
         run: python scripts/run_daily.py
 
       - name: Commit ve push
+        id: commit
         if: ${{ !inputs.sadece_yayinla && steps.guard.outputs.skip != 'true' }}
         run: |
           git config user.name "github-actions[bot]"
@@ -80,6 +82,8 @@ jobs:
 
       # Bu repo private; uygulama sadece türetilmiş public/*.json dosyalarını ayrı public repodan okur.
       - name: Uygulama verisini yayınla
+        id: publish
+        if: ${{ !cancelled() }}
         env:
           DEPLOY_KEY: ${{ secrets.PUBLIC_DEPLOY_KEY }}
         run: |
@@ -100,6 +104,12 @@ jobs:
           git commit -m "data: $(date -u +%F)"
           git push
 
-      - name: Hata uyarısı
-        if: steps.daily.outcome == 'failure'
-        run: echo "::warning::run_daily.py bazı adımlarda hata verdi; 'Günlük script' logunu inceleyin."
+      # Sorun varsa GitHub Issue açar (e-posta gelir), düzelince kapatır; pazartesi haftalık özet.
+      - name: Durum kontrolü ve bildirim
+        if: ${{ !cancelled() && steps.daily.outcome != 'skipped' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DAILY_OUTCOME: ${{ steps.daily.outcome }}
+          COMMIT_OUTCOME: ${{ steps.commit.outcome }}
+          PUBLISH_OUTCOME: ${{ steps.publish.outcome }}
+        run: python scripts/health_check.py
