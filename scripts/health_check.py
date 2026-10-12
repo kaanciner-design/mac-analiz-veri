@@ -176,6 +176,20 @@ def weekly_summary() -> str:
                      f"{pct(s.get('isabet_orani'))} | {pct(s.get('beklenen_isabet'))} |")
     lines.append(f"| **Genel** | {record.get('tutan', 0)}/{record.get('toplam_tahmin', 0)} | "
                  f"{pct(record.get('isabet_orani'))} | {pct(record.get('beklenen_isabet'))} |")
+
+    au = record.get("alt_ust", {})
+    week_au = [m for m in hist if m.get("alt_ust_tuttu") is not None and parse_time(m["baslama_utc"]) >= since]
+    au_hits = sum(1 for m in week_au if m["alt_ust_tuttu"])
+    lines += [
+        "",
+        "**Alt/Üst 2,5**",
+        "",
+        "| | Tutan | İsabet | Beklenen |",
+        "|---|---|---|---|",
+        f"| Bu hafta | {au_hits}/{len(week_au)} | {pct(au_hits / len(week_au) if week_au else None)} | — |",
+        f"| Tüm zamanlar | {au.get('tutan', 0)}/{au.get('toplam_tahmin', 0)} | "
+        f"{pct(au.get('isabet_orani'))} | {pct(au.get('beklenen_isabet'))} |",
+    ]
     return "\n".join(lines)
 
 

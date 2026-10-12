@@ -296,6 +296,33 @@ def bookmaker_probs(bm: dict, home: str, away: str, pc: dict) -> dict | None:
     return {k: v / overround for k, v in raw.items()}
 
 
+def bookmaker_totals(bm: dict, line: float, pc: dict) -> dict | None:
+    """Bir şirketin alt/üst (totals) fiyatlarından, verilen gol çizgisi için normalize olasılıklar."""
+    market = next((m for m in bm.get("markets", []) if m.get("key") == "totals"), None)
+    if not market:
+        return None
+    prices = {o.get("name"): o.get("price") for o in market.get("outcomes", []) if o.get("point") == line}
+    if set(prices) != {"Over", "Under"} or any(not isinstance(v, (int, float)) or v <= 1.0 for v in prices.values()):
+        return None
+    raw = {"ust": 1.0 / prices["Over"], "alt": 1.0 / prices["Under"]}
+    overround = sum(raw.values())
+    if not (pc["min_overround"] <= overround <= pc["max_overround"]):
+        return None
+    return {k: v / overround for k, v in raw.items()}
+
+
+def compute_totals(ev: dict, pc: dict) -> dict | None:
+    """Alt/üst tahmini; yeterli kaynak yoksa None. Güven = iki olasılık arasındaki fark."""
+    line = pc["totals_line"]
+    valid = [p for bm in ev.get("bookmakers", []) if (p := bookmaker_totals(bm, line, pc))]
+    if len(valid) < pc["min_bookmakers"]:
+        return None
+    probs = {k: round(sum(p[k] for p in valid) / len(valid), 4) for k in ("ust", "alt")}
+    pick = "ust" if probs["ust"] >= probs["alt"] else "alt"
+    return {"cizgi": line, "olasiliklar": probs, "tahmin": pick,
+            "guven": round(abs(probs["ust"] - probs["alt"]), 4), "kaynak_sayisi": len(valid)}
+
+
 def compute_event(ev: dict, pc: dict) -> dict:
     home, away = ev["home_team"], ev["away_team"]
     valid = []
@@ -321,6 +348,7 @@ def compute_event(ev: dict, pc: dict) -> dict:
         "olasiliklar": probs,
         "tahmin": ranked[0],
         "guven": round(probs[ranked[0]] - probs[ranked[1]], 4),
+        "alt_ust": compute_totals(ev, pc),
     }
 
 
@@ -336,7 +364,10 @@ def ai_analysis(m: dict, cfg: dict) -> str | None:
         f"Maç: {m['ev_sahibi']} (ev sahibi) - {m['deplasman']} (deplasman)\n"
         f"Lig: {m['lig']}\n"
         f"Hesaplanmış olasılıklar: {m['ev_sahibi']} kazanır %{p['1'] * 100:.1f}, "
-        f"beraberlik %{p['X'] * 100:.1f}, {m['deplasman']} kazanır %{p['2'] * 100:.1f}\n\n"
+        f"beraberlik %{p['X'] * 100:.1f}, {m['deplasman']} kazanır %{p['2'] * 100:.1f}\n"
+        + (f"Maçta {m['alt_ust']['cizgi']:g} golden fazla (3 ve üzeri) gol olma olasılığı "
+           f"%{m['alt_ust']['olasiliklar']['ust'] * 100:.1f}\n" if m.get("alt_ust") else "")
+        + "\n"
         "Bu maç için Türkçe, en fazla 3 cümlelik kısa bir analiz yaz.\n"
         "Kurallar:\n"
         "- Sadece yukarıda verilen bilgileri kullan. Sakatlık, form, kadro, puan durumu, geçmiş maçlar, "
@@ -411,6 +442,7 @@ def save_new_predictions(computed: list[dict], cfg: dict) -> None:
             "tahmin": m["tahmin"],
             "guven": m["guven"],
             "gecerli_kaynak_sayisi": m["gecerli_kaynak_sayisi"],
+            "alt_ust": m.get("alt_ust"),
             "ai_metin": text,
             "ai_model": cfg["openrouter"]["model"] if text else None,
             "kayit_utc": iso(datetime.now(timezone.utc)),
@@ -428,7 +460,7 @@ def save_new_predictions(computed: list[dict], cfg: dict) -> None:
 # ---------------------------------------------------------- sonuç eşleştirme
 
 def load_final_scores() -> dict[str, dict]:
-    """mac_id -> {"sonuc": '1'/'X'/'2', "skor": "2-1"} (sadece biten maçlar)."""
+    """mac_id -> {"sonuc": '1'/'X'/'2', "skor": "2-1", "toplam_gol": 3} (sadece biten maçlar)."""
     results = {}
     for f in sorted(RAW_SCORES.glob("*/*.json")):
         raw = read_json(f, {})
@@ -440,7 +472,8 @@ def load_final_scores() -> dict[str, dict]:
                 h, a = int(goals[ev["home_team"]]), int(goals[ev["away_team"]])
             except (KeyError, TypeError, ValueError):
                 continue
-            results[ev["id"]] = {"sonuc": "1" if h > a else "2" if a > h else "X", "skor": f"{h}-{a}"}
+            results[ev["id"]] = {"sonuc": "1" if h > a else "2" if a > h else "X", "skor": f"{h}-{a}",
+                                 "toplam_gol": h + a}
     return results
 
 
@@ -451,35 +484,82 @@ def bucket_of(conf: float) -> str:
     return CONFIDENCE_BUCKETS[-1][0]
 
 
+class RecordBuilder:
+    """Bir market için isabet istatistiklerini toplar: genel, lig, güven aralığı, lig × güven, ay."""
+
+    def __init__(self) -> None:
+        self.overall = self._empty()
+        self.by_league: dict[str, dict] = {}
+        self.by_bucket = self._buckets()
+        self.by_league_bucket: dict[str, dict] = {}
+        self.by_month: dict[str, dict] = {}  # "2026-10" -> {"genel": stats, "0.30+": stats, ...}
+        self.pending = 0
+
+    @staticmethod
+    def _empty() -> dict:
+        return {"toplam_tahmin": 0, "tutan": 0, "isabet_orani": None, "beklenen_isabet": None,
+                "sonuc_bekleyen": 0, "_olasilik_toplami": 0.0}
+
+    @classmethod
+    def _buckets(cls) -> dict:
+        return {name: cls._empty() for name, _, _ in CONFIDENCE_BUCKETS}
+
+    def add(self, league: str, kickoff: str, confidence: float, pick_prob: float, hit: bool | None) -> None:
+        """hit None ise sonuç bekleniyor; pick_prob, tahmin edilen sonuca verilen olasılık."""
+        bucket = bucket_of(confidence)
+        month = parse_time(kickoff).astimezone(LOCAL_TZ).strftime("%Y-%m")
+        month_stats = self.by_month.setdefault(month, {"genel": self._empty(), **self._buckets()})
+        targets = (self.overall, self.by_league.setdefault(league, self._empty()), self.by_bucket[bucket],
+                   self.by_league_bucket.setdefault(league, self._buckets())[bucket],
+                   month_stats["genel"], month_stats[bucket])
+        if hit is None:
+            self.pending += 1
+            for stats in targets:
+                stats["sonuc_bekleyen"] += 1
+            return
+        for stats in targets:
+            stats["toplam_tahmin"] += 1
+            stats["tutan"] += int(hit)
+            # Ortalaması "beklenen isabet" oranını verir: olasılıklar doğruysa isabet buna yakın çıkar.
+            stats["_olasilik_toplami"] += pick_prob
+
+    def build(self) -> dict:
+        all_stats = (self.overall, *self.by_league.values(), *self.by_bucket.values(),
+                     *(s for lb in self.by_league_bucket.values() for s in lb.values()),
+                     *(s for mb in self.by_month.values() for s in mb.values()))
+        for stats in all_stats:
+            prob_sum = stats.pop("_olasilik_toplami", 0.0)
+            if stats["toplam_tahmin"]:
+                stats["isabet_orani"] = round(stats["tutan"] / stats["toplam_tahmin"], 4)
+                stats["beklenen_isabet"] = round(prob_sum / stats["toplam_tahmin"], 4)
+        return {
+            **self.overall,
+            "lig_bazinda": dict(sorted(self.by_league.items())),
+            "guven_araligi_bazinda": self.by_bucket,
+            "lig_guven_bazinda": dict(sorted(self.by_league_bucket.items())),
+            "aylik": dict(sorted(self.by_month.items(), reverse=True)),
+        }
+
+
 def update_track_record() -> None:
     preds = load_all_predictions()
     results = load_final_scores()
     free_ids = {mid for ids in read_json(FREE_PICKS, {}).values() for mid in ids}
-
-    def empty():
-        return {"toplam_tahmin": 0, "tutan": 0, "isabet_orani": None, "beklenen_isabet": None,
-                "sonuc_bekleyen": 0, "_olasilik_toplami": 0.0}
-
-    def buckets():
-        return {name: empty() for name, _, _ in CONFIDENCE_BUCKETS}
-
-    overall = empty()
-    by_league: dict[str, dict] = {}
-    by_bucket = buckets()
-    by_league_bucket: dict[str, dict] = {}
-    by_month: dict[str, dict] = {}  # "2026-10" -> {"genel": stats, "0.30+": stats, ...}
-    pending = 0
+    h2h, totals = RecordBuilder(), RecordBuilder()
     history = []
     for p in preds:
-        bucket = bucket_of(p["guven"])
-        month = parse_time(p["baslama_utc"]).astimezone(LOCAL_TZ).strftime("%Y-%m")
-        month_stats = by_month.setdefault(month, {"genel": empty(), **buckets()})
-        targets = (overall, by_league.setdefault(p["lig"], empty()), by_bucket[bucket],
-                   by_league_bucket.setdefault(p["lig"], buckets())[bucket],
-                   month_stats["genel"], month_stats[bucket])
         res = results.get(p["mac_id"])
-        started = parse_time(p["baslama_utc"]) <= NOW
-        if started:  # başlamış maçlar skor beklenirken de geçmişte görünür
+        hit = p["tahmin"] == res["sonuc"] if res else None
+        h2h.add(p["lig"], p["baslama_utc"], p["guven"], p["olasiliklar"][p["tahmin"]], hit)
+
+        au = p.get("alt_ust")  # eski tahminlerde yok
+        au_hit = None
+        if au:
+            if res:
+                au_hit = au["tahmin"] == ("ust" if res["toplam_gol"] > au["cizgi"] else "alt")
+            totals.add(p["lig"], p["baslama_utc"], au["guven"], au["olasiliklar"][au["tahmin"]], au_hit)
+
+        if parse_time(p["baslama_utc"]) <= NOW:  # başlamış maçlar skor beklenirken de geçmişte görünür
             history.append({
                 "mac_id": p["mac_id"],
                 "lig": p["lig"],
@@ -489,48 +569,27 @@ def update_track_record() -> None:
                 "olasiliklar": p["olasiliklar"],
                 "tahmin": p["tahmin"],
                 "guven": p["guven"],
+                "alt_ust": au,
                 "ai_metin": p["ai_metin"],
                 "gercek_sonuc": res["sonuc"] if res else None,
                 "skor": res["skor"] if res else None,
-                "tuttu": p["tahmin"] == res["sonuc"] if res else None,
+                "toplam_gol": res["toplam_gol"] if res else None,
+                "tuttu": hit,
+                "alt_ust_tuttu": au_hit,
                 "ucretsiz": p["mac_id"] in free_ids,
             })
-        if res is None:
-            pending += 1
-            for stats in targets:
-                stats["sonuc_bekleyen"] += 1
-            continue
-        hit = int(p["tahmin"] == res["sonuc"])
-        for stats in targets:
-            stats["toplam_tahmin"] += 1
-            stats["tutan"] += hit
-            # Tahmin edilen sonucun olasılığı; ortalaması "beklenen isabet" oranını verir.
-            stats["_olasilik_toplami"] += p["olasiliklar"][p["tahmin"]]
 
-    all_stats = (overall, *by_league.values(), *by_bucket.values(),
-                 *(s for lb in by_league_bucket.values() for s in lb.values()),
-                 *(s for mb in by_month.values() for s in mb.values()))
-    for stats in all_stats:
-        prob_sum = stats.pop("_olasilik_toplami")
-        if stats["toplam_tahmin"]:
-            stats["isabet_orani"] = round(stats["tutan"] / stats["toplam_tahmin"], 4)
-            stats["beklenen_isabet"] = round(prob_sum / stats["toplam_tahmin"], 4)
-
-    record = {
-        "guncelleme_utc": iso(NOW),
-        **overall,
-        "lig_bazinda": dict(sorted(by_league.items())),
-        "guven_araligi_bazinda": by_bucket,
-        "lig_guven_bazinda": dict(sorted(by_league_bucket.items())),
-        "aylik": dict(sorted(by_month.items(), reverse=True)),
-    }
+    record = {"guncelleme_utc": iso(NOW), **h2h.build(), "alt_ust": totals.build()}
     write_json(TRACK_RECORD, record)
     write_json(PUBLIC_RECORD, record)
     history.sort(key=lambda x: x["baslama_utc"], reverse=True)
     write_json(PUBLIC_HISTORY, {"guncelleme_utc": iso(NOW), "mac_sayisi": len(history),
                                 "maclar": history[:HISTORY_LIMIT]})
-    log(f"track record: {overall['tutan']}/{overall['toplam_tahmin']} tuttu, {pending} bekliyor")
-    HEALTH["sayilar"].update(sonuclanan=overall["toplam_tahmin"], tutan=overall["tutan"], bekleyen=pending)
+    log(f"track record: maç sonucu {record['tutan']}/{record['toplam_tahmin']}, "
+        f"alt/üst {record['alt_ust']['tutan']}/{record['alt_ust']['toplam_tahmin']}, {h2h.pending} bekliyor")
+    HEALTH["sayilar"].update(sonuclanan=record["toplam_tahmin"], tutan=record["tutan"], bekleyen=h2h.pending,
+                             alt_ust_sonuclanan=record["alt_ust"]["toplam_tahmin"],
+                             alt_ust_tutan=record["alt_ust"]["tutan"])
 
     # Bugün skoru çekilen bir ligde, çoktan bitmiş olması gereken maç hâlâ eşleşmediyse
     # (ertelendi ya da takım adı farklı) haber ver.
@@ -562,9 +621,10 @@ def write_public(computed: list[dict], cfg: dict) -> None:
         }
         if p:  # kayıtlı tahmin varsa onu göster (sonradan değişmez)
             item.update(durum="ok", olasiliklar=p["olasiliklar"], tahmin=p["tahmin"],
-                        guven=p["guven"], ai_metin=p["ai_metin"])
+                        guven=p["guven"], alt_ust=p.get("alt_ust"), ai_metin=p["ai_metin"])
         else:
-            item.update(durum="yetersiz_veri", olasiliklar=None, tahmin=None, guven=None, ai_metin=None)
+            item.update(durum="yetersiz_veri", olasiliklar=None, tahmin=None, guven=None, alt_ust=None,
+                        ai_metin=None)
         matches.append(item)
     matches.sort(key=lambda x: x["baslama_utc"])
 

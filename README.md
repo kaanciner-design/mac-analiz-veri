@@ -69,14 +69,18 @@ AI çağrısı başarısız olursa `ai_metin` alanı `null` olur.
 
 Sadece `h2h` marketi kullanılır. Her şirket için ham olasılık `1/oran` olarak hesaplanır. Toplamı (overround) 1.00 ile 1.15 arasında olmayan şirket o maç için elenir. Kalan şirketlerin olasılıkları normalize edilip ortalaması alınır. En az 3 geçerli şirket yoksa maç `yetersiz_veri` olarak işaretlenir. Güven skoru, en yüksek iki olasılık arasındaki farktır.
 
+## Alt/Üst 2,5
+
+Aynı oran isteğinde `totals` marketi de çekilir (`markets=h2h,totals`). Her şirketin 2,5 gol çizgisindeki üst/alt fiyatları aynı overround filtresinden geçirilip normalize edilir ve ortalaması alınır. En az 3 geçerli kaynak yoksa o maç için alt/üst tahmini üretilmez (`alt_ust: null`); bu durum, ana çizgiyi 3,5'e kaydırılan tek taraflı maçlarda görülür. Tahmin, olasılığı yüksek olan taraftır; güven, iki olasılık arasındaki farktır ve maç sonucu tahminiyle aynı seviye sınırlarını kullanır. Sonuç, skorun toplam golünden belirlenir. Başarı kaydı `basari.json` içindeki `alt_ust` bölümünde, maç sonucuyla aynı yapıda tutulur.
+
 ## Kredi bütçesi
 
-The Odds API dokümanına göre `/v4/sports` kota harcamaz. `/odds` isteği 1 kredi (1 market × 1 bölge), `daysFrom` ile yapılan `/scores` isteği 2 kredi tutar. Krediyi korumak için istekler lig bazında seçilir:
+The Odds API dokümanına göre `/v4/sports` kota harcamaz. `/odds` isteği 2 kredi (2 market × 1 bölge), `daysFrom` ile yapılan `/scores` isteği 2 kredi tutar. Krediyi korumak için istekler lig bazında seçilir:
 
 - **Oran:** Sadece önümüzdeki 72 saatte maçı olan ligler (`odds_lookahead_hours`). Yeni fikstürleri görmek için her lig en geç 3 günde bir yenilenir (`odds_refresh_days`).
 - **Skor:** Sadece başlamasının üzerinden 2,5 saat geçmiş (`scores_after_kickoff_hours`) ve skoru henüz alınmamış bir tahmini olan ligler. `daysFrom=3` ile son 3 gün kapsanır; böylece maç bittikten sonraki sabah sonuç gelir.
 
-Ekim 2026 fikstürüyle yapılan hesaba göre aylık tüketim yaklaşık 300 kredidir. Kalan kredi 30'un altına düşerse istek atılmaz ve son 3 günün mevcut oran verisiyle devam edilir. Tüm aktif liglerin skorlarını zorla çekmek için: `FORCE_SCORES=1`.
+Ekim 2026 fikstürüyle yapılan hesaba göre aylık tüketim, alt/üst marketiyle birlikte (oran isteği 2 kredi) yaklaşık 440 kredidir. Kalan kredi 30'un altına düşerse istek atılmaz ve son 3 günün mevcut oran verisiyle devam edilir. Tüm aktif liglerin skorlarını zorla çekmek için: `FORCE_SCORES=1`.
 
 ## Günlük tetikleme
 

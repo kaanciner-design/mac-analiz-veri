@@ -10,7 +10,7 @@
   ],
   "odds": {
     "regions": "eu",
-    "markets": "h2h",
+    "markets": "h2h,totals",
     "odds_format": "decimal",
     "min_remaining_credits": 30,
     "odds_lookahead_hours": 72,
@@ -22,7 +22,8 @@
   "probability": {
     "min_overround": 1.0,
     "max_overround": 1.15,
-    "min_bookmakers": 3
+    "min_bookmakers": 3,
+    "totals_line": 2.5
   },
   "prediction": {
     "window_hours": 48
