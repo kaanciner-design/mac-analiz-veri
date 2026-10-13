@@ -512,9 +512,11 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
             continue
         normalized = text.replace("İ", "i").replace("I", "ı")
         banned = BANNED_WORDS.search(normalized)
-        if not text or banned:
-            reason = f"yasak kelime '{banned.group(0)}'" if banned else "boş yanıt"
-            finish = body["choices"][0].get("finish_reason")
+        finish = body["choices"][0].get("finish_reason")
+        # Yarıda kesilen yanıt (token sınırı ya da sağlayıcı hatası) kullanıcıya yarım cümle olarak gitmesin.
+        truncated = finish not in (None, "stop") or not text.rstrip().endswith((".", "!", "?", "…"))
+        if not text or banned or truncated:
+            reason = f"yasak kelime '{banned.group(0)}'" if banned else ("boş yanıt" if not text else "yarım yanıt")
             log(f"{m['mac_id']}: AI metni kurallara uymadı: {reason}, bitiş={finish} (deneme {attempt + 1}): {text[:160]!r}")
             continue
         return text
