@@ -456,15 +456,18 @@ def ai_prompt(m: dict, facts: list[str]) -> str:
         "- İlk cümlede maçın genel resmini net söyle (kim önde, ne kadar belirgin).\n"
         "- Maç sonucu ve toplam gol olasılıklarını birlikte yorumlayıp maçın nasıl bir senaryoya işaret ettiğini anlat "
         "(ör. favorinin gollü galibiyeti, kontrollü ve az gollü bir maç, iki tarafın da gol bulabileceği açık bir maç).\n"
-        "- Bağlam verildiyse en az birini kullanarak bu maçı ortalamayla ya da geçmişle kıyasla.\n"
-        "- Son cümlede beklenmedik sonuç ihtimalini, yani en olası ikinci sonucu ve ne kadar göz ardı edilemeyeceğini değerlendir.\n"
+        + ("- Verilen bağlam bilgilerinden en az birini kullanarak bu maçı ortalamayla ya da geçmişimizle kıyasla.\n"
+           if facts else "")
+        + 
+        "- Son cümlede en olası ikinci sonucu değerlendir ve ihtimalini olduğu gibi yansıt: %15'in altındaysa düşük "
+        "bir ihtimal olduğunu söyle, abartma.\n"
         "- Kullanıcı tüm olasılıkları ekranda zaten görüyor: hepsini tek tek sıralama, en fazla 3-4 sayı kullan ve "
         "yüzdeleri tam sayıya yuvarla.\n"
         "Kurallar:\n"
         "- Sadece yukarıdaki bilgileri kullan. Sakatlık, ceza, kadro, form, puan durumu, geçmiş maçlar, hava durumu, "
         "taraftar gibi verilmeyen hiçbir bilgiyi uydurma veya varsayma.\n"
-        "- Takımlar hakkında 'güçlü kadro', 'tecrübe', 'motivasyon', 'ev sahibi avantajı' gibi genel kanılar ya da "
-        "gerekçeler yazma; olasılıkların ne anlattığını yorumla.\n"
+        "- Takımlar hakkında 'güçlü kadro', 'tecrübe', 'motivasyon', 'ev sahibi avantajı', 'hücum gücü', 'oyun tarzı', "
+        "'geçmiş karşılaşmalar' gibi genel kanılar ya da gerekçeler yazma; sadece olasılıkların ne anlattığını yorumla.\n"
         "- Kesinlik ya da kazanç vaadi verme; 'kesin', 'garanti' gibi ifadeler kullanma.\n"
         "- Bahis dili kullanma; 'kupon', 'banko', 'iddaa', 'oran' kelimelerini ve türevlerini asla kullanma "
         "('oran' yerine 'olasılık' de).\n"
@@ -500,8 +503,11 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
             log(f"HATA OpenRouter: {type(e).__name__}: {redact(str(e))}")
             continue
         normalized = text.replace("İ", "i").replace("I", "ı")
-        if not text or BANNED_WORDS.search(normalized):
-            log(f"{m['mac_id']}: AI metni kurallara uymadı (deneme {attempt + 1})")
+        banned = BANNED_WORDS.search(normalized)
+        if not text or banned:
+            reason = f"yasak kelime '{banned.group(0)}'" if banned else "boş yanıt"
+            finish = resp.json()["choices"][0].get("finish_reason")
+            log(f"{m['mac_id']}: AI metni kurallara uymadı: {reason}, bitiş={finish} (deneme {attempt + 1}): {text[:160]!r}")
             continue
         return text
     return None
