@@ -495,13 +495,18 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
                     # Kısa bir yorum için modelin ayrıca "düşünmesine" gerek yok; düşünen modellerde
                     # bu, token sınırını yiyip yanıtı boş bırakıyordu.
                     "reasoning": oc.get("reasoning", {"enabled": False}),
+                    "usage": {"include": True},  # yanıtta maliyet bilgisi (izleme için)
                 },
                 timeout=oc["timeout_seconds"],
             )
             if resp.status_code != 200:
                 log(f"HATA OpenRouter HTTP {resp.status_code}: {redact(resp.text[:200])}")
                 continue
-            text = (resp.json()["choices"][0]["message"]["content"] or "").strip()
+            body = resp.json()
+            text = (body["choices"][0]["message"]["content"] or "").strip()
+            cost = float((body.get("usage") or {}).get("cost") or 0)
+            HEALTH["sayilar"]["ai_maliyet_usd"] = round(HEALTH["sayilar"].get("ai_maliyet_usd", 0) + cost, 5)
+            log(f"{m['mac_id']}: AI yanıtı, maliyet ${cost:.5f}, token={(body.get('usage') or {}).get('total_tokens')}")
         except Exception as e:
             log(f"HATA OpenRouter: {type(e).__name__}: {redact(str(e))}")
             continue
@@ -509,7 +514,7 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
         banned = BANNED_WORDS.search(normalized)
         if not text or banned:
             reason = f"yasak kelime '{banned.group(0)}'" if banned else "boş yanıt"
-            finish = resp.json()["choices"][0].get("finish_reason")
+            finish = body["choices"][0].get("finish_reason")
             log(f"{m['mac_id']}: AI metni kurallara uymadı: {reason}, bitiş={finish} (deneme {attempt + 1}): {text[:160]!r}")
             continue
         return text
