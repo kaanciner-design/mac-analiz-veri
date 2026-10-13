@@ -492,6 +492,9 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
                     "messages": [{"role": "user", "content": prompt}],
                     "max_tokens": oc["max_tokens"],
                     "temperature": oc["temperature"],
+                    # Kısa bir yorum için modelin ayrıca "düşünmesine" gerek yok; düşünen modellerde
+                    # bu, token sınırını yiyip yanıtı boş bırakıyordu.
+                    "reasoning": oc.get("reasoning", {"enabled": False}),
                 },
                 timeout=oc["timeout_seconds"],
             )
