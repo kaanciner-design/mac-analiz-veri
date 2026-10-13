@@ -1,0 +1,430 @@
+{
+  "fetched_at_utc": "2026-10-13T05:37:21Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "/v4/sports/soccer_italy_serie_a/scores",
+  "params": {
+    "daysFrom": 3
+  },
+  "response": [
+    {
+      "id": "2f8e871a0f7f66ae22938028645e1066",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-10T13:02:00Z",
+      "completed": true,
+      "home_team": "Genoa",
+      "away_team": "Fiorentina",
+      "scores": [
+        {
+          "name": "Genoa",
+          "score": "2"
+        },
+        {
+          "name": "Fiorentina",
+          "score": "1"
+        }
+      ],
+      "last_update": "2026-10-10T23:02:06Z"
+    },
+    {
+      "id": "1a01b0611dacd334e1558a5097e05023",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-10T16:00:00Z",
+      "completed": true,
+      "home_team": "Inter Milan",
+      "away_team": "Parma",
+      "scores": [
+        {
+          "name": "Inter Milan",
+          "score": "3"
+        },
+        {
+          "name": "Parma",
+          "score": "0"
+        }
+      ],
+      "last_update": "2026-10-10T23:02:06Z"
+    },
+    {
+      "id": "40c1bd70fee927f9bfa8901edab02b48",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-10T18:45:00Z",
+      "completed": true,
+      "home_team": "Napoli",
+      "away_team": "Frosinone",
+      "scores": [
+        {
+          "name": "Napoli",
+          "score": "3"
+        },
+        {
+          "name": "Frosinone",
+          "score": "0"
+        }
+      ],
+      "last_update": "2026-10-10T23:02:06Z"
+    },
+    {
+      "id": "2547c0dbddd26d23fa532228e36348cb",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-11T10:30:00Z",
+      "completed": true,
+      "home_team": "Como",
+      "away_team": "AS Roma",
+      "scores": [
+        {
+          "name": "Como",
+          "score": "0"
+        },
+        {
+          "name": "AS Roma",
+          "score": "0"
+        }
+      ],
+      "last_update": "2026-10-11T23:04:46Z"
+    },
+    {
+      "id": "c0f72699f32ec193b64fd54092fe268d",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-11T13:00:00Z",
+      "completed": true,
+      "home_team": "Lazio",
+      "away_team": "Monza",
+      "scores": [
+        {
+          "name": "Lazio",
+          "score": "3"
+        },
+        {
+          "name": "Monza",
+          "score": "1"
+        }
+      ],
+      "last_update": "2026-10-11T23:04:46Z"
+    },
+    {
+      "id": "946716d7e5e52822f08be8cb95193d9d",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-11T13:02:00Z",
+      "completed": true,
+      "home_team": "Lecce",
+      "away_team": "Bologna",
+      "scores": [
+        {
+          "name": "Lecce",
+          "score": "1"
+        },
+        {
+          "name": "Bologna",
+          "score": "2"
+        }
+      ],
+      "last_update": "2026-10-11T23:04:46Z"
+    },
+    {
+      "id": "1cf64166dda1e0da8b325161deb39662",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-11T16:00:00Z",
+      "completed": true,
+      "home_team": "Sassuolo",
+      "away_team": "AC Milan",
+      "scores": [
+        {
+          "name": "Sassuolo",
+          "score": "1"
+        },
+        {
+          "name": "AC Milan",
+          "score": "1"
+        }
+      ],
+      "last_update": "2026-10-11T23:04:46Z"
+    },
+    {
+      "id": "407f7d03157d1dfad384876e6a6bc910",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-11T18:45:00Z",
+      "completed": true,
+      "home_team": "Cagliari",
+      "away_team": "Juventus",
+      "scores": [
+        {
+          "name": "Cagliari",
+          "score": "1"
+        },
+        {
+          "name": "Juventus",
+          "score": "1"
+        }
+      ],
+      "last_update": "2026-10-11T23:04:46Z"
+    },
+    {
+      "id": "0f2e7ff90b994f31d5cd48a9680943e1",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-12T16:30:00Z",
+      "completed": true,
+      "home_team": "Atalanta BC",
+      "away_team": "Venezia",
+      "scores": [
+        {
+          "name": "Atalanta BC",
+          "score": "3"
+        },
+        {
+          "name": "Venezia",
+          "score": "1"
+        }
+      ],
+      "last_update": "2026-10-12T23:14:44Z"
+    },
+    {
+      "id": "f4a28510bb0c835280a2aca709c19d50",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-12T18:46:00Z",
+      "completed": true,
+      "home_team": "Torino",
+      "away_team": "Udinese",
+      "scores": [
+        {
+          "name": "Torino",
+          "score": "2"
+        },
+        {
+          "name": "Udinese",
+          "score": "1"
+        }
+      ],
+      "last_update": "2026-10-12T23:14:44Z"
+    },
+    {
+      "id": "7d3160040958fe21778fd5ee485666c3",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-16T18:45:00Z",
+      "completed": false,
+      "home_team": "Frosinone",
+      "away_team": "Sassuolo",
+      "scores": null,
+      "last_update": "2026-10-13T02:11:25Z"
+    },
+    {
+      "id": "907639dade64cca45d1ab639195d201e",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-17T13:00:00Z",
+      "completed": false,
+      "home_team": "Venezia",
+      "away_team": "Napoli",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "bfefc309177723410230fee52f650315",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-17T16:00:00Z",
+      "completed": false,
+      "home_team": "Bologna",
+      "away_team": "Inter Milan",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "18d478f469da3bcc654dd4555b85c7e3",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-17T18:45:00Z",
+      "completed": false,
+      "home_team": "AS Roma",
+      "away_team": "Genoa",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "367da93aa21a1e13eeafb94fd2263c75",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-18T10:30:00Z",
+      "completed": false,
+      "home_team": "Udinese",
+      "away_team": "Lecce",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "3ea32a0aa44a5f0ef7fd088155430087",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-18T13:00:00Z",
+      "completed": false,
+      "home_team": "Fiorentina",
+      "away_team": "Como",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "f9403dd597edbfaa73abdc974e55344c",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-18T16:00:00Z",
+      "completed": false,
+      "home_team": "AC Milan",
+      "away_team": "Atalanta BC",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "4c4026e2782f09d6f0ff2bde2a390513",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-18T18:45:00Z",
+      "completed": false,
+      "home_team": "Juventus",
+      "away_team": "Lazio",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "ce94aca384a20f6af459366da6e1dd21",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-19T16:30:00Z",
+      "completed": false,
+      "home_team": "Monza",
+      "away_team": "Cagliari",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "07014d9adc65ca39710bd9f0c7c0d3f0",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-19T18:45:00Z",
+      "completed": false,
+      "home_team": "Parma",
+      "away_team": "Torino",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "124c70f8f3248a845bdb983a54e74720",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-23T18:45:00Z",
+      "completed": false,
+      "home_team": "Torino",
+      "away_team": "Monza",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "b7f0880e3da978f9481f7cb5697e2aa5",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-24T13:00:00Z",
+      "completed": false,
+      "home_team": "Cagliari",
+      "away_team": "Bologna",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "08ffd99b2249c81d8a7410598f32b9b0",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-24T13:00:00Z",
+      "completed": false,
+      "home_team": "Como",
+      "away_team": "Sassuolo",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "0b4894e9fb123ef3045269f97e339eba",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-24T16:00:00Z",
+      "completed": false,
+      "home_team": "Napoli",
+      "away_team": "AS Roma",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "b27cb3ea731fa3f18d05e6a627bdf984",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-24T18:45:00Z",
+      "completed": false,
+      "home_team": "Lazio",
+      "away_team": "Parma",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "c9b6c7048d8dc33dae618f67f462f67a",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-25T11:30:00Z",
+      "completed": false,
+      "home_team": "Inter Milan",
+      "away_team": "Fiorentina",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "63aa6e3f679ee4c68de5b4bd8d3361bb",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-25T14:00:00Z",
+      "completed": false,
+      "home_team": "Atalanta BC",
+      "away_team": "Frosinone",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "95cfaecfe96bb7ced1fb6af974a4110b",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-25T14:00:00Z",
+      "completed": false,
+      "home_team": "Genoa",
+      "away_team": "Venezia",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "63af660d4d0d52f8ac7685172ef939c4",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-25T17:00:00Z",
+      "completed": false,
+      "home_team": "Lecce",
+      "away_team": "Juventus",
+      "scores": null,
+      "last_update": null
+    },
+    {
+      "id": "3564688383b255192409c9deb8e526ed",
+      "sport_key": "soccer_italy_serie_a",
+      "sport_title": "Serie A - Italy",
+      "commence_time": "2026-10-25T19:45:00Z",
+      "completed": false,
+      "home_team": "Udinese",
+      "away_team": "AC Milan",
+      "scores": null,
+      "last_update": null
+    }
+  ]
+}
