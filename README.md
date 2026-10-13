@@ -43,9 +43,11 @@ Tüm zamanlar UTC ve ISO 8601 (`2026-10-12T18:00:00Z`) biçimindedir. Sonuç kod
 {"mac_id": "...", "lig": "soccer_epl", "ev_sahibi": "...", "deplasman": "...",
  "baslama_utc": "...", "olasiliklar": {"1": 0.48, "X": 0.28, "2": 0.24},
  "tahmin": "1", "guven": 0.20, "gecerli_kaynak_sayisi": 12,
- "ai_metin": "...", "ai_model": "openai/gpt-4o-mini", "kayit_utc": "..."}
+ "ai_metin": "...", "ai_model": "anthropic/claude-sonnet-5.5", "kayit_utc": "..."}
 ```
 AI çağrısı başarısız olursa `ai_metin` alanı `null` olur.
+
+AI yorumu (`ai_metin`) yalnızca kendi verimizden üretilir: maç olasılıkları, 2.5 alt/üst olasılığı ve bağlam olarak (yeterli örnek varsa) lig ortalaması, veri kaynakları arasındaki uyum (`kaynak_sapma`, sadece uç durumlarda) ve kendi başarı kaydımız. Sakatlık, form gibi veriler kullanılmaz ve model bunları uydurmaması için kısıtlanır. Model ve düşünme ayarı `config.json` → `openrouter`; istek maliyeti loglanır ve günlük toplamı sağlık raporunda `ai_maliyet_usd` olarak tutulur. Modelleri karşılaştırmak için `ai-test` iş akışı (elle çalıştırılır, dosya değiştirmez).
 
 **track_record.json**
 ```json
