@@ -1,0 +1,32 @@
+name: ai-test
+
+# Elle çalıştırılır: yaklaşan birkaç maç için verilen modellerle AI yorumu üretip loga yazar.
+# Hiçbir dosyayı değiştirmez, The Odds API kredisi harcamaz (sadece OpenRouter kullanımı).
+on:
+  workflow_dispatch:
+    inputs:
+      modeller:
+        description: "Virgülle ayrılmış OpenRouter model kimlikleri"
+        default: "openai/gpt-4o-mini,anthropic/claude-haiku-5.5,anthropic/claude-sonnet-5.5"
+      mac_sayisi:
+        description: "Kaç maç"
+        default: "5"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: AI yorumlarını üret
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MODELLER: ${{ inputs.modeller }}
+          MAC_SAYISI: ${{ inputs.mac_sayisi }}
+        run: python scripts/ai_test.py "$MODELLER" "$MAC_SAYISI"

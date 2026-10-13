@@ -11,6 +11,7 @@ import csv
 import json
 import os
 import re
+import statistics
 import sys
 import traceback
 from datetime import date, datetime, timedelta, timezone
@@ -44,6 +45,24 @@ OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY", "").strip()
 OUTCOMES = ("1", "X", "2")
 CONFIDENCE_BUCKETS = (("0-0.15", 0.0, 0.15), ("0.15-0.30", 0.15, 0.30), ("0.30+", 0.30, float("inf")))
 BANNED_WORDS = re.compile(r"\b(kupon|banko|iddaa|oran)", re.IGNORECASE)
+
+LEAGUE_NAMES = {
+    "soccer_turkey_super_league": "Süper Lig",
+    "soccer_epl": "Premier Lig",
+    "soccer_spain_la_liga": "La Liga",
+    "soccer_italy_serie_a": "Serie A",
+    "soccer_germany_bundesliga": "Bundesliga",
+    "soccer_france_ligue_one": "Ligue 1",
+    "soccer_uefa_champs_league": "UEFA Şampiyonlar Ligi",
+}
+
+# AI bağlamı: lig ortalaması ve kendi başarı kaydımız ancak bu kadar örnekle anlamlı sayılır.
+CONTEXT_MIN_LEAGUE_SAMPLES = 30
+CONTEXT_MIN_RECORD_SAMPLES = 10
+# Kaynak sapması eşikleri, arşivdeki 274 maçın dağılımından (2026-10-13; medyan 0.0077):
+# alt %10 ve üst %10 dilimleri. Sadece uç durumlar yoruma bağlam olarak verilir.
+SPREAD_LOW = 0.005
+SPREAD_HIGH = 0.0125
 
 NOW = datetime.now(timezone.utc)
 TODAY = NOW.date()
@@ -348,43 +367,125 @@ def compute_event(ev: dict, pc: dict) -> dict:
         "olasiliklar": probs,
         "tahmin": ranked[0],
         "guven": round(probs[ranked[0]] - probs[ranked[1]], 4),
+        # Kaynakların en olası sonuca verdiği olasılıkların standart sapması: düşükse kaynaklar hemfikir.
+        "kaynak_sapma": round(statistics.pstdev(p[ranked[0]] for p in valid), 4),
         "alt_ust": compute_totals(ev, pc),
     }
 
 
 # --------------------------------------------------------------- AI analizi
 
-def ai_analysis(m: dict, cfg: dict) -> str | None:
+def _pct(x: float) -> str:
+    return f"%{x * 100:.0f}"
+
+
+def favourite_label(m: dict) -> str:
+    g = m["guven"]
+    if m["tahmin"] == "X":
+        return "beraberlik en olası sonuç"
+    side = "ev sahibi" if m["tahmin"] == "1" else "deplasman"
+    if g >= HIGH_CONFIDENCE:
+        return f"{side} net favori"
+    if g >= 0.15:
+        return f"{side} favori"
+    return f"dengeli maç, {side} çok hafif önde"
+
+
+def ai_context(m: dict, history: list[dict], record: dict | None) -> list[str]:
+    """Yapay zekaya verilecek, sadece kendi verimizden hesaplanmış bağlam cümleleri."""
+    facts: list[str] = []
+    league = LEAGUE_NAMES.get(m["lig"], m["lig"])
+
+    same = [h for h in history if h.get("lig") == m["lig"] and h.get("mac_id") != m["mac_id"] and h.get("olasiliklar")]
+    if len(same) >= CONTEXT_MIN_LEAGUE_SAMPLES:
+        n = len(same)
+        avg = {k: sum(h["olasiliklar"][k] for h in same) / n for k in OUTCOMES}
+        facts.append(
+            f"{league} için arşivimizdeki {n} maçın ortalaması: ev sahibi kazanır {_pct(avg['1'])}, "
+            f"beraberlik {_pct(avg['X'])}, deplasman kazanır {_pct(avg['2'])}."
+        )
+        totals = [h["alt_ust"]["olasiliklar"]["ust"] for h in same if h.get("alt_ust")]
+        if len(totals) >= CONTEXT_MIN_LEAGUE_SAMPLES:
+            facts.append(f"{league} maçlarında 2.5 üst ortalama olasılığı {_pct(sum(totals) / len(totals))}.")
+
+    spread = m.get("kaynak_sapma")
+    if spread is not None and m.get("gecerli_kaynak_sayisi", 0) >= 5:
+        if spread <= SPREAD_LOW:
+            facts.append(
+                f"{m['gecerli_kaynak_sayisi']} veri kaynağı en olası sonuç konusunda alışılmadık ölçüde hemfikir."
+            )
+        elif spread >= SPREAD_HIGH:
+            facts.append(
+                f"{m['gecerli_kaynak_sayisi']} veri kaynağı arasında belirgin görüş farkı var; belirsizlik normalden yüksek."
+            )
+
+    if record:
+        bucket = bucket_of(m["guven"])
+        stats = (record.get("lig_guven_bazinda", {}).get(m["lig"], {}) or {}).get(bucket)
+        scope = f"{league} maçlarında bu güven seviyesindeki"
+        if not stats or stats.get("toplam_tahmin", 0) < CONTEXT_MIN_RECORD_SAMPLES:
+            stats = record.get("guven_araligi_bazinda", {}).get(bucket)
+            scope = "Bu güven seviyesindeki"
+        if stats and stats.get("toplam_tahmin", 0) >= CONTEXT_MIN_RECORD_SAMPLES and stats.get("isabet_orani") is not None:
+            facts.append(
+                f"{scope} geçmiş tahminlerimiz {stats['toplam_tahmin']} maçta {_pct(stats['isabet_orani'])} isabet etti "
+                f"(olasılıklara göre beklenen {_pct(stats['beklenen_isabet'])})."
+            )
+    return facts
+
+
+def ai_prompt(m: dict, facts: list[str]) -> str:
+    p = m["olasiliklar"]
+    home, away = m["ev_sahibi"], m["deplasman"]
+    lines = [
+        f"Maç: {home} (ev sahibi) - {away} (deplasman)",
+        f"Organizasyon: {LEAGUE_NAMES.get(m['lig'], m['lig'])}",
+        f"Olasılıklar: {home} kazanır {_pct(p['1'])}, beraberlik {_pct(p['X'])}, {away} kazanır {_pct(p['2'])}",
+        f"Genel tablo: {favourite_label(m)}",
+    ]
+    if m.get("alt_ust"):
+        au = m["alt_ust"]["olasiliklar"]
+        lines.append(f"Toplam gol: 2.5 üst (3+ gol) {_pct(au['ust'])}, 2.5 alt (en fazla 2 gol) {_pct(au['alt'])}")
+    if facts:
+        lines.append("Bağlam (kendi verilerimizden):")
+        lines += [f"- {f}" for f in facts]
+    return "\n".join(lines) + (
+        "\n\nSen deneyimli bir futbol veri analistisin. Bu maç için uygulama kullanıcısına Türkçe, 3-4 cümlelik, "
+        "akıcı ve içgörü veren bir değerlendirme yaz.\n"
+        "Nasıl yazmalısın:\n"
+        "- İlk cümlede maçın genel resmini net söyle (kim önde, ne kadar belirgin).\n"
+        "- Maç sonucu ve toplam gol olasılıklarını birlikte yorumlayıp maçın nasıl bir senaryoya işaret ettiğini anlat "
+        "(ör. favorinin gollü galibiyeti, kontrollü ve az gollü bir maç, iki tarafın da gol bulabileceği açık bir maç).\n"
+        "- Bağlam verildiyse en az birini kullanarak bu maçı ortalamayla ya da geçmişle kıyasla.\n"
+        "- Son cümlede beklenmedik sonuç ihtimalini, yani en olası ikinci sonucu ve ne kadar göz ardı edilemeyeceğini değerlendir.\n"
+        "- Kullanıcı tüm olasılıkları ekranda zaten görüyor: hepsini tek tek sıralama, en fazla 3-4 sayı kullan ve "
+        "yüzdeleri tam sayıya yuvarla.\n"
+        "Kurallar:\n"
+        "- Sadece yukarıdaki bilgileri kullan. Sakatlık, ceza, kadro, form, puan durumu, geçmiş maçlar, hava durumu, "
+        "taraftar gibi verilmeyen hiçbir bilgiyi uydurma veya varsayma.\n"
+        "- Takımlar hakkında 'güçlü kadro', 'tecrübe', 'motivasyon', 'ev sahibi avantajı' gibi genel kanılar ya da "
+        "gerekçeler yazma; olasılıkların ne anlattığını yorumla.\n"
+        "- Kesinlik ya da kazanç vaadi verme; 'kesin', 'garanti' gibi ifadeler kullanma.\n"
+        "- Bahis dili kullanma; 'kupon', 'banko', 'iddaa', 'oran' kelimelerini ve türevlerini asla kullanma "
+        "('oran' yerine 'olasılık' de).\n"
+        "- Sadece değerlendirme metnini yaz; başlık, madde işareti veya emoji ekleme."
+    )
+
+
+def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: dict | None = None,
+                model: str | None = None) -> str | None:
     if not OPENROUTER_API_KEY:
         log("OPENROUTER_API_KEY yok, AI metni boş bırakılıyor")
         return None
     oc = cfg["openrouter"]
-    p = m["olasiliklar"]
-    prompt = (
-        f"Maç: {m['ev_sahibi']} (ev sahibi) - {m['deplasman']} (deplasman)\n"
-        f"Lig: {m['lig']}\n"
-        f"Hesaplanmış olasılıklar: {m['ev_sahibi']} kazanır %{p['1'] * 100:.1f}, "
-        f"beraberlik %{p['X'] * 100:.1f}, {m['deplasman']} kazanır %{p['2'] * 100:.1f}\n"
-        + (f"Maçta {m['alt_ust']['cizgi']:g} golden fazla (3 ve üzeri) gol olma olasılığı "
-           f"%{m['alt_ust']['olasiliklar']['ust'] * 100:.1f}\n" if m.get("alt_ust") else "")
-        + "\n"
-        "Bu maç için Türkçe, en fazla 3 cümlelik kısa bir analiz yaz.\n"
-        "Kurallar:\n"
-        "- Sadece yukarıda verilen bilgileri kullan. Sakatlık, form, kadro, puan durumu, geçmiş maçlar, "
-        "hava durumu gibi verilmeyen hiçbir bilgiyi uydurma veya varsayma.\n"
-        "- Olasılıkların nedenini açıklamaya çalışma: 'ev sahibi avantajı', 'güçlü kadro', 'motivasyon', "
-        "'tecrübe' gibi gerekçeler yazma. Sadece olasılıkların büyüklüğünü ve aralarındaki farkı yorumla.\n"
-        "- Bahis dili kullanma; 'kupon', 'banko', 'iddaa', 'oran' kelimelerini ve türevlerini asla kullanma.\n"
-        "- Yeni sayı üretme; sadece verilen olasılıkları yorumla.\n"
-        "- Sadece analiz metnini yaz, başlık veya madde işareti ekleme."
-    )
+    prompt = ai_prompt(m, ai_context(m, history or [], record))
     for attempt in range(3):
         try:
             resp = requests.post(
                 OPENROUTER_URL,
                 headers={"Authorization": f"Bearer {OPENROUTER_API_KEY}", "Content-Type": "application/json"},
                 json={
-                    "model": oc["model"],
+                    "model": model or oc["model"],
                     "messages": [{"role": "user", "content": prompt}],
                     "max_tokens": oc["max_tokens"],
                     "temperature": oc["temperature"],
@@ -416,7 +517,9 @@ def load_all_predictions() -> list[dict]:
 
 
 def save_new_predictions(computed: list[dict], cfg: dict) -> None:
-    existing_ids = {p["mac_id"] for p in load_all_predictions()}
+    history = load_all_predictions()
+    existing_ids = {p["mac_id"] for p in history}
+    record = read_json(PUBLIC_RECORD)  # önceki çalışmanın başarı kaydı; AI bağlamı için
     window = timedelta(hours=cfg["prediction"]["window_hours"])
     path = PREDICTIONS / f"{TODAY_STR}.json"
     todays = read_json(path, [])
@@ -428,7 +531,7 @@ def save_new_predictions(computed: list[dict], cfg: dict) -> None:
         if not (NOW < start <= NOW + window):
             continue
         try:
-            text = ai_analysis(m, cfg)
+            text = ai_analysis(m, cfg, history, record)
         except Exception as e:
             log(f"AI hatası {m['mac_id']}: {redact(str(e))}")
             text = None
@@ -442,6 +545,7 @@ def save_new_predictions(computed: list[dict], cfg: dict) -> None:
             "tahmin": m["tahmin"],
             "guven": m["guven"],
             "gecerli_kaynak_sayisi": m["gecerli_kaynak_sayisi"],
+            "kaynak_sapma": m.get("kaynak_sapma"),
             "alt_ust": m.get("alt_ust"),
             "ai_metin": text,
             "ai_model": cfg["openrouter"]["model"] if text else None,
