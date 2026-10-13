@@ -29,12 +29,12 @@
     "window_hours": 48
   },
   "openrouter": {
-    "model": "anthropic/claude-sonnet-5.5",
+    "model": "google/gemini-2.5-flash",
     "max_tokens": 600,
     "temperature": 0.4,
     "timeout_seconds": 60,
     "reasoning": {
-      "effort": "low"
+      "enabled": false
     }
   },
   "izleme": {
