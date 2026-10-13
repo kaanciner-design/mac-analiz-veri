@@ -11,6 +11,9 @@ on:
       mac_sayisi:
         description: "Kaç maç"
         default: "5"
+      reasoning:
+        description: "OpenRouter reasoning ayarı (JSON, boşsa config)"
+        default: ""
 
 permissions:
   contents: read
@@ -29,4 +32,5 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           MODELLER: ${{ inputs.modeller }}
           MAC_SAYISI: ${{ inputs.mac_sayisi }}
-        run: python scripts/ai_test.py "$MODELLER" "$MAC_SAYISI"
+          REASONING: ${{ inputs.reasoning }}
+        run: python scripts/ai_test.py "$MODELLER" "$MAC_SAYISI" "$REASONING"

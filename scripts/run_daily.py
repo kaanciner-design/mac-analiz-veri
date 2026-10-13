@@ -450,8 +450,8 @@ def ai_prompt(m: dict, facts: list[str]) -> str:
         lines.append("Bağlam (kendi verilerimizden):")
         lines += [f"- {f}" for f in facts]
     return "\n".join(lines) + (
-        "\n\nSen deneyimli bir futbol veri analistisin. Bu maç için uygulama kullanıcısına Türkçe, 3-4 cümlelik, "
-        "akıcı ve içgörü veren bir değerlendirme yaz.\n"
+        "\n\nSen deneyimli bir futbol veri analistisin. Bu maç için uygulama kullanıcısına Türkçe, 3-4 cümlelik "
+        "(toplam en fazla 70 kelime), akıcı ve içgörü veren bir değerlendirme yaz. Aynı bilgiyi tekrar etme.\n"
         "Nasıl yazmalısın:\n"
         "- İlk cümlede maçın genel resmini net söyle (kim önde, ne kadar belirgin).\n"
         "- Maç sonucu ve toplam gol olasılıklarını birlikte yorumlayıp maçın nasıl bir senaryoya işaret ettiğini anlat "
@@ -461,8 +461,8 @@ def ai_prompt(m: dict, facts: list[str]) -> str:
         + 
         "- Son cümlede en olası ikinci sonucu değerlendir ve ihtimalini olduğu gibi yansıt: %15'in altındaysa düşük "
         "bir ihtimal olduğunu söyle, abartma.\n"
-        "- Kullanıcı tüm olasılıkları ekranda zaten görüyor: hepsini tek tek sıralama, en fazla 3-4 sayı kullan ve "
-        "yüzdeleri tam sayıya yuvarla.\n"
+        "- Kullanıcı tüm olasılıkları ekranda zaten görüyor: hepsini tek tek sıralama, en fazla 3-4 sayı kullan; "
+        "yüzdeleri tam sayıya yuvarlayıp %49 biçiminde yaz.\n"
         "Kurallar:\n"
         "- Sadece yukarıdaki bilgileri kullan. Sakatlık, ceza, kadro, form, puan durumu, geçmiş maçlar, hava durumu, "
         "taraftar gibi verilmeyen hiçbir bilgiyi uydurma veya varsayma.\n"

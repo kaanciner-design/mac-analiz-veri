@@ -2,7 +2,7 @@
 """AI yorumu denemesi: son ham oran verisinden yaklaşan birkaç maç için, verilen modellerle yorum üretir
 ve sadece ekrana yazar. Hiçbir dosyaya yazmaz, The Odds API kredisi harcamaz.
 
-Kullanım: python scripts/ai_test.py "model1,model2" [maç_sayısı]
+Kullanım: python scripts/ai_test.py "model1,model2" [maç_sayısı] [reasoning_json]
 """
 
 from __future__ import annotations
@@ -18,6 +18,8 @@ def main() -> None:
     models = [m.strip() for m in sys.argv[1].split(",") if m.strip()]
     count = int(sys.argv[2]) if len(sys.argv) > 2 else 5
     cfg = r.load_config()
+    if len(sys.argv) > 3 and sys.argv[3].strip():
+        cfg["openrouter"]["reasoning"] = json.loads(sys.argv[3])
 
     latest: dict[str, dict] = {}
     for path in sorted(glob.glob(str(r.RAW_ODDS / "*" / "*.json"))):
