@@ -513,6 +513,9 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
             log(f"HATA OpenRouter: {type(e).__name__}: {redact(str(e))}")
             continue
         normalized = text.replace("İ", "i").replace("I", "ı")
+        # "isabet oranı" bahis dili değil, kendi başarı kaydımızı anlatıyor; yasak bahis oranları için.
+        # Aynı uzunlukta maskelendiği için banned.start() orijinal metinle hizalı kalır.
+        normalized = re.sub(r"isabet oran", lambda x: "x" * len(x.group(0)), normalized, flags=re.IGNORECASE)
         banned = BANNED_WORDS.search(normalized)
         finish = body["choices"][0].get("finish_reason")
         # Yarıda kesilen yanıt (token sınırı ya da sağlayıcı hatası) kullanıcıya yarım cümle olarak gitmesin.
