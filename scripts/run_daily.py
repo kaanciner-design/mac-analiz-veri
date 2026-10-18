@@ -483,7 +483,7 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
         log("OPENROUTER_API_KEY yok, AI metni boş bırakılıyor")
         return None
     oc = cfg["openrouter"]
-    prompt = ai_prompt(m, ai_context(m, history or [], record))
+    messages = [{"role": "user", "content": ai_prompt(m, ai_context(m, history or [], record))}]
     for attempt in range(3):
         try:
             resp = requests.post(
@@ -491,7 +491,7 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
                 headers={"Authorization": f"Bearer {OPENROUTER_API_KEY}", "Content-Type": "application/json"},
                 json={
                     "model": model or oc["model"],
-                    "messages": [{"role": "user", "content": prompt}],
+                    "messages": messages,
                     "max_tokens": oc["max_tokens"],
                     "temperature": oc["temperature"],
                     # Kısa bir yorum için modelin ayrıca "düşünmesine" gerek yok; düşünen modellerde
@@ -519,7 +519,18 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
         truncated = finish not in (None, "stop") or not text.rstrip().endswith((".", "!", "?", "…"))
         if not text or banned or truncated:
             reason = f"yasak kelime '{banned.group(0)}'" if banned else ("boş yanıt" if not text else "yarım yanıt")
-            log(f"{m['mac_id']}: AI metni kurallara uymadı: {reason}, bitiş={finish} (deneme {attempt + 1}): {text[:160]!r}")
+            shown = text[max(0, banned.start() - 80):banned.end() + 80] if banned else text[:160]
+            log(f"{m['mac_id']}: AI metni kurallara uymadı: {reason}, bitiş={finish} (deneme {attempt + 1}): {shown!r}")
+            if banned:
+                # Aynı istemle tekrar sormak aynı kelimeyi getiriyor; modele hatasını söyleyip düzelttir.
+                messages = messages[:1] + [
+                    {"role": "assistant", "content": text},
+                    {"role": "user", "content": (
+                        f"Yanıtında yasaklı '{banned.group(0)}' ifadesi geçiyor. Aynı değerlendirmeyi bu kelimeyi ve "
+                        "türevlerini (oran, oranı, oranında vb.) hiç kullanmadan yeniden yaz; yerine 'olasılık' ya da "
+                        "'ihtimal' de. Sadece yeni metni yaz."
+                    )},
+                ]
             continue
         return text
     return None
