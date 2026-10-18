@@ -18,6 +18,10 @@ on:
         description: "Veri çekme, sadece mevcut public/*.json dosyalarını yayınla (kredi harcamaz)"
         type: boolean
         default: false
+      sadece_ai:
+        description: "Veri çekme, sadece başlamamış maçların eksik AI yorumlarını tamamla ve yayınla (kredi harcamaz)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -63,6 +67,7 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          SADECE_AI: ${{ inputs.sadece_ai && '1' || '' }}
         run: python scripts/run_daily.py
 
       - name: Commit ve push

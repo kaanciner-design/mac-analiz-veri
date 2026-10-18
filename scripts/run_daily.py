@@ -41,6 +41,8 @@ OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 ODDS_API_KEY = os.environ.get("ODDS_API_KEY", "").strip()
 OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY", "").strip()
+# Sadece eksik AI yorumlarını tamamla ve yayınla: The Odds API'ye hiç istek atılmaz (kredi harcanmaz).
+AI_ONLY = os.environ.get("SADECE_AI") == "1"
 
 OUTCOMES = ("1", "X", "2")
 CONFIDENCE_BUCKETS = (("0-0.15", 0.0, 0.15), ("0.15-0.30", 0.15, 0.30), ("0.30+", 0.30, float("inf")))
@@ -577,6 +579,37 @@ def save_new_predictions(computed: list[dict], cfg: dict) -> None:
         warn(f"{no_ai} tahmin AI metni olmadan kaydedildi (OpenRouter hatası, anahtar ya da yasak kelime)")
 
 
+def fill_missing_ai(cfg: dict) -> None:
+    """Henüz başlamamış maçlardan AI metni eksik kalanları (ör. OpenRouter kesintisi) tamamlar.
+    Tahminin kendisi değişmez; yalnızca ai_metin ve ai_model alanları doldurulur."""
+    history = load_all_predictions()
+    record = read_json(PUBLIC_RECORD)
+    filled = failed = 0
+    for path in sorted(PREDICTIONS.glob("*.json")):
+        preds = read_json(path, [])
+        changed = False
+        for p in preds:
+            if p.get("ai_metin") or parse_time(p["baslama_utc"]) <= NOW:
+                continue
+            try:
+                text = ai_analysis(p, cfg, history, record)
+            except Exception as e:
+                log(f"AI hatası {p['mac_id']}: {redact(str(e))}")
+                text = None
+            if not text:
+                failed += 1
+                continue
+            p["ai_metin"] = text
+            p["ai_model"] = cfg["openrouter"]["model"]
+            changed = True
+            filled += 1
+        if changed:
+            write_json(path, preds)
+    log(f"{filled} tahminin eksik AI metni tamamlandı")
+    if failed:
+        warn(f"{failed} tahminin eksik AI metni tamamlanamadı (OpenRouter hatası, anahtar ya da yasak kelime)")
+
+
 # ---------------------------------------------------------- sonuç eşleştirme
 
 def load_final_scores() -> dict[str, dict]:
@@ -799,7 +832,9 @@ def main() -> int:
     ok = True
 
     client = None
-    if ODDS_API_KEY:
+    if AI_ONLY:
+        log("Sadece eksik AI yorumları tamamlanıyor; veri çekilmiyor")
+    elif ODDS_API_KEY:
         client = OddsClient(cfg["odds"]["min_remaining_credits"])
         active = []
         try:
@@ -833,16 +868,30 @@ def main() -> int:
         log(traceback.format_exc())
         error(f"'OLASILIK' adımı çöktü: {traceback.format_exc(limit=1).strip().splitlines()[-1]}")
 
-    ok &= step("TAHMİN KAYDET", save_new_predictions, computed, cfg)
-    ok &= step("SONUÇ EŞLEŞTİR", update_track_record)
+    # Önceki günlerden eksik kalanlar önce; yeni tahminler kendi AI denemesini yapıyor.
+    ok &= step("EKSİK AI TAMAMLA", fill_missing_ai, cfg)
+    if not AI_ONLY:
+        ok &= step("TAHMİN KAYDET", save_new_predictions, computed, cfg)
+        ok &= step("SONUÇ EŞLEŞTİR", update_track_record)
     ok &= step("UYGULAMA ÇIKTISI", write_public, computed, cfg)
 
     ok = ok and not HEALTH["hatalar"]
     if client is not None:
         HEALTH["sayilar"].update(kalan_kredi=client.remaining, harcanan_kredi=client.spent)
+    if AI_ONLY:
+        merge_todays_health()
     write_health()
     log("Bitti" + ("" if ok else " (bazı adımlarda hata var, yukarıya bakın)"))
     return 0 if ok else 1
+
+
+def merge_todays_health() -> None:
+    """Sadece-AI çalışması günün asıl durum dosyasını ezmesin: sayıları ve diğer uyarıları koru,
+    eksik AI uyarısını bu çalışmanın sonucuyla değiştir."""
+    old = read_json(HEALTH_DIR / f"{TODAY_STR}.json", {}) or {}
+    HEALTH["hatalar"] = old.get("hatalar", []) + HEALTH["hatalar"]
+    HEALTH["uyarilar"] = [w for w in old.get("uyarilar", []) if "AI metni" not in w] + HEALTH["uyarilar"]
+    HEALTH["sayilar"] = {**old.get("sayilar", {}), **HEALTH["sayilar"]}
 
 
 def write_health() -> None:
