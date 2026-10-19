@@ -1,0 +1,23 @@
+name: api-football-test
+
+# Elle çalıştırılır: API-Football planını, güncel sezon erişimini ve veri türlerini kontrol eder.
+# Hiçbir dosyayı değiştirmez, The Odds API kredisi harcamaz (~8 API-Football isteği).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Erişim testi
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python scripts/api_football_test.py
