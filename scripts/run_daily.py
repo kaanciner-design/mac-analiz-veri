@@ -8,6 +8,7 @@ API anahtarları ortam değişkenlerinden okunur ve hiçbir yere yazılmaz.
 from __future__ import annotations
 
 import csv
+import functools
 import json
 import os
 import re
@@ -395,7 +396,7 @@ def favourite_label(m: dict) -> str:
 
 def ai_context(m: dict, history: list[dict], record: dict | None) -> list[str]:
     """Yapay zekaya verilecek, sadece kendi verimizden hesaplanmış bağlam cümleleri."""
-    facts: list[str] = []
+    facts: list[str] = form_facts(m, current_forms())
     league = LEAGUE_NAMES.get(m["lig"], m["lig"])
 
     same = [h for h in history if h.get("lig") == m["lig"] and h.get("mac_id") != m["mac_id"] and h.get("olasiliklar")]
@@ -469,7 +470,7 @@ def ai_prompt(m: dict, facts: list[str]) -> str:
         "- Sadece yukarıdaki bilgileri kullan. Sakatlık, ceza, kadro, form, puan durumu, geçmiş maçlar, hava durumu, "
         "taraftar gibi verilmeyen hiçbir bilgiyi uydurma veya varsayma.\n"
         "- Takımlar hakkında 'güçlü kadro', 'tecrübe', 'motivasyon', 'ev sahibi avantajı', 'hücum gücü', 'oyun tarzı', "
-        "'geçmiş karşılaşmalar' gibi genel kanılar ya da gerekçeler yazma; sadece olasılıkların ne anlattığını yorumla.\n"
+        "'geçmiş karşılaşmalar' gibi genel kanılar ya da gerekçeler yazma; sadece olasılıkları ve verilen bağlamı yorumla.\n"
         "- Kesinlik ya da kazanç vaadi verme; 'kesin', 'garanti' gibi ifadeler kullanma.\n"
         "- Bahis dili kullanma; 'kupon', 'banko', 'iddaa', 'oran' kelimelerini ve türevlerini asla kullanma "
         "('oran' yerine 'olasılık' de).\n"
@@ -537,6 +538,12 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
             continue
         return text
     return None
+
+
+@functools.lru_cache(maxsize=1)
+def current_forms() -> dict[str, dict]:
+    """Bu çalışmanın takım formları; skorlar çekildikten sonra ilk kullanımda bir kez hesaplanır."""
+    return team_forms(load_finished_matches())
 
 
 # --------------------------------------------------------------- tahminler
@@ -626,9 +633,9 @@ def fill_missing_ai(cfg: dict) -> None:
 
 # ---------------------------------------------------------- sonuç eşleştirme
 
-def load_final_scores() -> dict[str, dict]:
-    """mac_id -> {"sonuc": '1'/'X'/'2', "skor": "2-1", "toplam_gol": 3} (sadece biten maçlar)."""
-    results = {}
+def load_finished_matches() -> dict[str, dict]:
+    """Arşivdeki bütün biten maçlar (tahmin edilmemiş olanlar dahil): mac_id -> maç bilgisi ve skor."""
+    matches = {}
     for f in sorted(RAW_SCORES.glob("*/*.json")):
         raw = read_json(f, {})
         for ev in raw.get("response") or []:
@@ -639,9 +646,88 @@ def load_final_scores() -> dict[str, dict]:
                 h, a = int(goals[ev["home_team"]]), int(goals[ev["away_team"]])
             except (KeyError, TypeError, ValueError):
                 continue
-            results[ev["id"]] = {"sonuc": "1" if h > a else "2" if a > h else "X", "skor": f"{h}-{a}",
-                                 "toplam_gol": h + a}
-    return results
+            matches[ev["id"]] = {"lig": f.stem, "baslama_utc": ev["commence_time"], "ev_sahibi": ev["home_team"],
+                                 "deplasman": ev["away_team"], "ev_gol": h, "dep_gol": a}
+    return matches
+
+
+def load_final_scores() -> dict[str, dict]:
+    """mac_id -> {"sonuc": '1'/'X'/'2', "skor": "2-1", "toplam_gol": 3} (sadece biten maçlar)."""
+    return {
+        mid: {"sonuc": "1" if h > a else "2" if a > h else "X", "skor": f"{h}-{a}", "toplam_gol": h + a}
+        for mid, m in load_finished_matches().items()
+        for h, a in [(m["ev_gol"], m["dep_gol"])]
+    }
+
+
+# ----------------------------------------------------------------- takım formu
+
+FORM_LAST = 5        # formda gösterilen son maç sayısı
+FORM_MIN_AI = 3      # AI yorumunda formdan bahsetmek için gereken en az maç
+
+
+def _form_summary(games: list[dict]) -> dict:
+    return {
+        "mac": len(games),
+        "galibiyet": sum(g["sonuc"] == "G" for g in games),
+        "beraberlik": sum(g["sonuc"] == "B" for g in games),
+        "maglubiyet": sum(g["sonuc"] == "M" for g in games),
+        "atilan": sum(g["atilan"] for g in games),
+        "yenilen": sum(g["yenilen"] for g in games),
+        "ust25": sum(g["atilan"] + g["yenilen"] > 2.5 for g in games),
+    }
+
+
+def team_forms(finished: dict[str, dict]) -> dict[str, dict]:
+    """Takım adı -> son maçları ve özetleri (tüm organizasyonlar; en yeni önce).
+
+    Takım adları oran ve skor verisinde aynı kaynaktan (The Odds API) geldiği için doğrudan eşleşir.
+    Arşiv 2026-10-10'da başladı; sezonun önceki maçları yok, bu yüzden puan durumu hesaplanmaz.
+    """
+    games: dict[str, list[dict]] = {}
+    for m in finished.values():
+        for team, rival, home, scored, conceded in (
+            (m["ev_sahibi"], m["deplasman"], True, m["ev_gol"], m["dep_gol"]),
+            (m["deplasman"], m["ev_sahibi"], False, m["dep_gol"], m["ev_gol"]),
+        ):
+            games.setdefault(team, []).append({
+                "tarih": m["baslama_utc"][:10], "lig": m["lig"], "rakip": rival, "ic_saha": home,
+                "atilan": scored, "yenilen": conceded,
+                "sonuc": "G" if scored > conceded else "M" if scored < conceded else "B",
+            })
+    forms = {}
+    for team, gs in games.items():
+        gs.sort(key=lambda g: g["tarih"], reverse=True)
+        last = gs[:FORM_LAST]
+        forms[team] = {
+            "son_maclar": last,
+            "son": _form_summary(last),
+            "ic_saha": _form_summary([g for g in gs if g["ic_saha"]][:FORM_LAST]),
+            "deplasman": _form_summary([g for g in gs if not g["ic_saha"]][:FORM_LAST]),
+        }
+    return forms
+
+
+def form_facts(m: dict, forms: dict[str, dict]) -> list[str]:
+    """AI bağlamı: yeterli maçı olan takımların son form cümleleri."""
+    facts = []
+    for team, venue, venue_name in ((m["ev_sahibi"], "ic_saha", "iç sahada"), (m["deplasman"], "deplasman", "deplasmanda")):
+        f = forms.get(team)
+        if not f or f["son"]["mac"] < FORM_MIN_AI:
+            continue
+        s = f["son"]
+        facts.append(
+            f"{team} son {s['mac']} maçında {s['galibiyet']} galibiyet, {s['beraberlik']} beraberlik, "
+            f"{s['maglubiyet']} mağlubiyet aldı; {s['atilan']} gol attı, {s['yenilen']} gol yedi; "
+            f"bu maçların {s['ust25']} tanesinde 3 veya daha fazla gol oldu."
+        )
+        v = f[venue]
+        if v["mac"] >= FORM_MIN_AI:
+            facts.append(
+                f"{team} {venue_name} son {v['mac']} maçında {v['galibiyet']} galibiyet, {v['beraberlik']} beraberlik, "
+                f"{v['maglubiyet']} mağlubiyet aldı ({v['atilan']} attı, {v['yenilen']} yedi)."
+            )
+    return facts
 
 
 def bucket_of(conf: float) -> str:
@@ -792,6 +878,9 @@ def write_public(computed: list[dict], cfg: dict) -> None:
         else:
             item.update(durum="yetersiz_veri", olasiliklar=None, tahmin=None, guven=None, alt_ust=None,
                         ai_metin=None)
+        # Arşivden hesaplanan son maçlar; takımın kaydı yoksa null. Uygulama 1.1'de gösterecek.
+        forms = current_forms()
+        item["form"] = {"ev_sahibi": forms.get(m["ev_sahibi"]), "deplasman": forms.get(m["deplasman"])}
         matches.append(item)
     matches.sort(key=lambda x: x["baslama_utc"])
 
