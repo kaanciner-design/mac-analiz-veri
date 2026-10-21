@@ -47,7 +47,7 @@ AI_ONLY = os.environ.get("SADECE_AI") == "1"
 
 OUTCOMES = ("1", "X", "2")
 CONFIDENCE_BUCKETS = (("0-0.15", 0.0, 0.15), ("0.15-0.30", 0.15, 0.30), ("0.30+", 0.30, float("inf")))
-BANNED_WORDS = re.compile(r"\b(kupon|banko|iddaa|oran)", re.IGNORECASE)
+BANNED_WORDS = re.compile(r"\b(kupon|banko|iddaa|iddia|bahis|oran)", re.IGNORECASE)
 
 LEAGUE_NAMES = {
     "soccer_turkey_super_league": "Süper Lig",
@@ -472,7 +472,7 @@ def ai_prompt(m: dict, facts: list[str]) -> str:
         "- Takımlar hakkında 'güçlü kadro', 'tecrübe', 'motivasyon', 'ev sahibi avantajı', 'hücum gücü', 'oyun tarzı', "
         "'geçmiş karşılaşmalar' gibi genel kanılar ya da gerekçeler yazma; sadece olasılıkları ve verilen bağlamı yorumla.\n"
         "- Kesinlik ya da kazanç vaadi verme; 'kesin', 'garanti' gibi ifadeler kullanma.\n"
-        "- Bahis dili kullanma; 'kupon', 'banko', 'iddaa', 'oran' kelimelerini ve türevlerini asla kullanma "
+        "- Bahis dili kullanma; 'kupon', 'banko', 'iddaa', 'bahis', 'oran' kelimelerini ve türevlerini asla kullanma "
         "('oran' yerine 'olasılık' de).\n"
         "- Sadece değerlendirme metnini yaz; başlık, madde işareti veya emoji ekleme."
     )
