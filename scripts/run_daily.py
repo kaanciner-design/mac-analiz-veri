@@ -1006,7 +1006,8 @@ def main() -> int:
     ok &= step("EKSİK AI TAMAMLA", fill_missing_ai, cfg)
     if not AI_ONLY:
         ok &= step("TAHMİN KAYDET", save_new_predictions, computed, cfg)
-        ok &= step("SONUÇ EŞLEŞTİR", update_track_record)
+    # API'ye istek atmaz (arşivdeki skorlarla çalışır); sadece-AI çalışmasında da geçmiş metinleri tazelenir.
+    ok &= step("SONUÇ EŞLEŞTİR", update_track_record)
     ok &= step("UYGULAMA ÇIKTISI", write_public, computed, cfg)
 
     ok = ok and not HEALTH["hatalar"]
@@ -1024,7 +1025,8 @@ def merge_todays_health() -> None:
     eksik AI uyarısını bu çalışmanın sonucuyla değiştir."""
     old = read_json(HEALTH_DIR / f"{TODAY_STR}.json", {}) or {}
     HEALTH["hatalar"] = old.get("hatalar", []) + HEALTH["hatalar"]
-    HEALTH["uyarilar"] = [w for w in old.get("uyarilar", []) if "AI metni" not in w] + HEALTH["uyarilar"]
+    kept = [w for w in old.get("uyarilar", []) if "AI metni" not in w]
+    HEALTH["uyarilar"] = list(dict.fromkeys(kept + HEALTH["uyarilar"]))
     HEALTH["sayilar"] = {**old.get("sayilar", {}), **HEALTH["sayilar"]}
 
 
