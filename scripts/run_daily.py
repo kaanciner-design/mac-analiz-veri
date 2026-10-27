@@ -49,6 +49,36 @@ OUTCOMES = ("1", "X", "2")
 CONFIDENCE_BUCKETS = (("0-0.15", 0.0, 0.15), ("0.15-0.30", 0.15, 0.30), ("0.30+", 0.30, float("inf")))
 BANNED_WORDS = re.compile(r"\b(kupon|banko|iddaa|iddia|bahis|oran)", re.IGNORECASE)
 
+# Uygulama toplam golü "3 veya daha fazla gol / en fazla 2 gol" diye anlatır; bülten dili ("2.5 üst/alt") kullanılmaz.
+# Eski AI metinleri ve modelin arada kaçırdıkları yayınlanırken bu dile çevrilir (tahminin kendisi değişmez).
+GOALS_OVER, GOALS_UNDER = "3 veya daha fazla gol", "en fazla 2 gol"
+
+
+def _goal_side(word: str) -> str:
+    return GOALS_OVER if word.lower().startswith("ü") else GOALS_UNDER
+
+
+GOAL_LINE_PHRASES = (
+    (re.compile(r"2[.,]5\s+(?:gol\s+)?(üst|alt)[üuı]?\s+(?:gol(?:le)?\s+)?(bit|sonuçlan)", re.IGNORECASE),
+     lambda m: f"{_goal_side(m.group(1))}le {m.group(2)}"),
+    (re.compile(r"2[.,]5\s+golden\s+(fazla|az)(?:\s+gol)?", re.IGNORECASE),
+     lambda m: GOALS_OVER if m.group(1).lower() == "fazla" else GOALS_UNDER),
+    (re.compile(r"2[.,]5\s*(?:gol\s+)?(üst|alt)[üuı]?(?:\s+gol)?", re.IGNORECASE), lambda m: _goal_side(m.group(1))),
+    (re.compile(r"(üst|alt)\s*2[.,]5(?:\s+gol)?", re.IGNORECASE), lambda m: _goal_side(m.group(1))),
+    (re.compile(r"(%\d+(?:[.,]\d+)?)\s+(üst|alt)\b", re.IGNORECASE),
+     lambda m: f"{m.group(1)} ihtimalle {_goal_side(m.group(2))}"),
+)
+
+
+def plain_goals(text: str | None) -> str | None:
+    """AI metnindeki "2.5 üst/alt" ifadelerini uygulamanın diline çevirir."""
+    if not text:
+        return text
+    for pattern, repl in GOAL_LINE_PHRASES:
+        text = pattern.sub(repl, text)
+    return text
+
+
 LEAGUE_NAMES = {
     "soccer_turkey_super_league": "Süper Lig",
     "soccer_epl": "Premier Lig",
@@ -409,7 +439,7 @@ def ai_context(m: dict, history: list[dict], record: dict | None) -> list[str]:
         )
         totals = [h["alt_ust"]["olasiliklar"]["ust"] for h in same if h.get("alt_ust")]
         if len(totals) >= CONTEXT_MIN_LEAGUE_SAMPLES:
-            facts.append(f"{league} maçlarında 2.5 üst ortalama olasılığı {_pct(sum(totals) / len(totals))}.")
+            facts.append(f"{league} maçlarında 3 veya daha fazla gol ortalama olasılığı {_pct(sum(totals) / len(totals))}.")
 
     spread = m.get("kaynak_sapma")
     if spread is not None and m.get("gecerli_kaynak_sayisi", 0) >= 5:
@@ -448,7 +478,7 @@ def ai_prompt(m: dict, facts: list[str]) -> str:
     ]
     if m.get("alt_ust"):
         au = m["alt_ust"]["olasiliklar"]
-        lines.append(f"Toplam gol: 2.5 üst (3+ gol) {_pct(au['ust'])}, 2.5 alt (en fazla 2 gol) {_pct(au['alt'])}")
+        lines.append(f"Toplam gol: 3 veya daha fazla gol {_pct(au['ust'])}, en fazla 2 gol {_pct(au['alt'])}")
     if facts:
         lines.append("Bağlam (kendi verilerimizden):")
         lines += [f"- {f}" for f in facts]
@@ -473,7 +503,8 @@ def ai_prompt(m: dict, facts: list[str]) -> str:
         "'geçmiş karşılaşmalar' gibi genel kanılar ya da gerekçeler yazma; sadece olasılıkları ve verilen bağlamı yorumla.\n"
         "- Kesinlik ya da kazanç vaadi verme; 'kesin', 'garanti' gibi ifadeler kullanma.\n"
         "- Bahis dili kullanma; 'kupon', 'banko', 'iddaa', 'bahis', 'oran' kelimelerini ve türevlerini asla kullanma "
-        "('oran' yerine 'olasılık' de).\n"
+        "('oran' yerine 'olasılık' de). Toplam golü '3 veya daha fazla gol' ya da 'en fazla 2 gol' diye anlat; "
+        "'2.5', 'alt', 'üst' ifadelerini kullanma.\n"
         "- Sadece değerlendirme metnini yaz; başlık, madde işareti veya emoji ekleme."
     )
 
@@ -823,7 +854,7 @@ def update_track_record() -> None:
                 "tahmin": p["tahmin"],
                 "guven": p["guven"],
                 "alt_ust": au,
-                "ai_metin": p["ai_metin"],
+                "ai_metin": plain_goals(p["ai_metin"]),
                 "gercek_sonuc": res["sonuc"] if res else None,
                 "skor": res["skor"] if res else None,
                 "toplam_gol": res["toplam_gol"] if res else None,
@@ -874,7 +905,7 @@ def write_public(computed: list[dict], cfg: dict) -> None:
         }
         if p:  # kayıtlı tahmin varsa onu göster (sonradan değişmez)
             item.update(durum="ok", olasiliklar=p["olasiliklar"], tahmin=p["tahmin"],
-                        guven=p["guven"], alt_ust=p.get("alt_ust"), ai_metin=p["ai_metin"])
+                        guven=p["guven"], alt_ust=p.get("alt_ust"), ai_metin=plain_goals(p["ai_metin"]))
         else:
             item.update(durum="yetersiz_veri", olasiliklar=None, tahmin=None, guven=None, alt_ust=None,
                         ai_metin=None)
