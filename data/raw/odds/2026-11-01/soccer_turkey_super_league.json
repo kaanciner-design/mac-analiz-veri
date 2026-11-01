@@ -1,0 +1,6651 @@
+{
+  "fetched_at_utc": "2026-11-01T05:37:29Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "/v4/sports/soccer_turkey_super_league/odds",
+  "params": {
+    "regions": "eu",
+    "markets": "h2h,totals",
+    "oddsFormat": "decimal"
+  },
+  "response": [
+    {
+      "id": "5706f8b2f4d8a94519bbea0efc91e36b",
+      "sport_key": "soccer_turkey_super_league",
+      "sport_title": "Turkey Super League",
+      "commence_time": "2026-11-01T10:30:00Z",
+      "home_team": "Amed SK",
+      "away_team": "Eyüpspor",
+      "bookmakers": [
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.18
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 9.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-11-01T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.23
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 8.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.1
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.48,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.17,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.28
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 9.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.55,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.28,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.28
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 9.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.55,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.28,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.23
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 9.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.23
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 11.13
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.74
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.29,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.26
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 9.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.25
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.55,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.28,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.22
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 8.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-01T05:37:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.23
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 11.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.8
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.29,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.24
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 12.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.72
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.62,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.42,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-11-01T05:36:50Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:50Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.21
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 9.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.27
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 12.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.75
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.98,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-01T05:37:25Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:25Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.26
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 11.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.44
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:25Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.06,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.84,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-01T05:36:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.22
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 11.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.95
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.56,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.33,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.22
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 10.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.2
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 12.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.35,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.3
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 11.06
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.76
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.63,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.31,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.26
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 10.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.21,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.25
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 11.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.25
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.27
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 13.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.6
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.28
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 15.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "matchbook",
+          "title": "Matchbook",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.28
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 13.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.4
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 1.3
+                },
+                {
+                  "name": "Eyüpspor",
+                  "price": 15.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.65,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.4,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4e049de3ce6858d46dd45ab5cfa0e8c",
+      "sport_key": "soccer_turkey_super_league",
+      "sport_title": "Turkey Super League",
+      "commence_time": "2026-11-01T13:00:00Z",
+      "home_team": "Basaksehir",
+      "away_team": "Samsunspor",
+      "bookmakers": [
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.72
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.19
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.29,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.66
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-11-01T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.73
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 3.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.49,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.16,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-01T05:37:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.72
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.29,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.82
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.55,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.25,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.76
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.55,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.25,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.82
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.55,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.25,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.82
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.56,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.22,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-11-01T05:36:50Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:50Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.73
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.8
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.98,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.76
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 3.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.7
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 3.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.85
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.07
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.07
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.65,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.35,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-01T05:36:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.78
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 3.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.59,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.27,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.72
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.35,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.83
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.11
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.91
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.65,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.24,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.75
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 3.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-01T05:37:25Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:25Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.79
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.33
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:25Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.0,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.79
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.14
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.99
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.84
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.86
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "matchbook",
+          "title": "Matchbook",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.83
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 1.84
+                },
+                {
+                  "name": "Samsunspor",
+                  "price": 4.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.66,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.4,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd2960ff2b4d605144a83562b0085400",
+      "sport_key": "soccer_turkey_super_league",
+      "sport_title": "Turkey Super League",
+      "commence_time": "2026-11-01T13:00:00Z",
+      "home_team": "Trabzonspor",
+      "away_team": "Gazişehir Gaziantep",
+      "bookmakers": [
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 9.0
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.27
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.0,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.71,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 7.9
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.19
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 8.5
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.0,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.71,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 9.0
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.27
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.0,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.71,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-11-01T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 8.0
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.22
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.64,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 9.02
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.24
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.26
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.33,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 3.11,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-11-01T05:36:50Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:50Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 7.75
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.23
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-01T05:37:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 9.1
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.24
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.33,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 3.11,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 10.0
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.28
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.25
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.96,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.82,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 7.5
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.24
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 7.25
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.23
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 9.6
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.41
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.02,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-01T05:36:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 8.7
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.27
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.8
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.94,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 9.0
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.22
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.9,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 8.33
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.32
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.91
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.94,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.84,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 8.0
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 8.8
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.27
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.78,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-01T05:37:25Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:25Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 10.19
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.26
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.93
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:25Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.99,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 9.25
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.27
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.96,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.81,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 10.0
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.29
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.4
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 11.0
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "matchbook",
+          "title": "Matchbook",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 10.0
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.29
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.0
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 11.0
+                },
+                {
+                  "name": "Trabzonspor",
+                  "price": 1.31
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.8
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.96,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.95,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf609ced8c6472e7d11428e42a2e468e",
+      "sport_key": "soccer_turkey_super_league",
+      "sport_title": "Turkey Super League",
+      "commence_time": "2026-11-01T16:00:00Z",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Besiktas JK",
+      "bookmakers": [
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.53
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.2,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.48
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 4.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.52
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 4.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.46
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 4.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.56
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.2,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-11-01T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.5
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 4.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.51,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.1,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.51
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.59
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.15
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.64,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.15,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.56
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.2,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-11-01T05:36:50Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:50Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.51
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 4.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.58
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.63,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.1,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.57
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.68,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.15,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-01T05:37:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.52
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.64,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.15,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.66
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.16
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.28
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.22,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-01T05:36:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.59
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 4.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.66,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.14,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.52
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 6.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.62,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.25,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.6
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.09
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.29
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.66,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.23,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.57
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-01T05:37:25Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:25Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.58
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.72
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.37
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:25Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 2.75
+                },
+                {
+                  "name": "Under",
+                  "price": 2.02,
+                  "point": 2.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.58
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.35
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.06,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.71,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.59
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.61
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 6.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "matchbook",
+          "title": "Matchbook",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.61
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 5.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Besiktas JK",
+                  "price": 1.65
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 6.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.7
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.68,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.24,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10a70d197a090f08183739878151539d",
+      "sport_key": "soccer_turkey_super_league",
+      "sport_title": "Turkey Super League",
+      "commence_time": "2026-11-02T17:00:00Z",
+      "home_team": "Genclerbirligi SK",
+      "away_team": "Alanyaspor",
+      "bookmakers": [
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-11-01T05:36:50Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:50Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.37
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.62
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.62
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.17
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.96,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.77,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.35
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.05
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.45
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.25
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-01T05:37:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.62
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.62
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.96,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.77,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.64
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.78
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.42
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.12,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.79,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-01T05:36:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.53
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.67
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.28
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.04,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.73,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.5
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.62
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.75
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.97,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-01T05:37:25Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:25Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.7
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.68
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.31
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:25Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.04,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.6
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.01,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.78,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.8
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.15
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.12,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.63,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.7
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.05
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.12,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.63,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.8
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.15
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.12,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.63,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-11-01T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.65
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.02,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.55,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.6
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.0,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.69,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.56
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.74
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.07,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.74,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-11-01T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.7
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 2.82
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.58
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Alanyaspor",
+                  "price": 3.1
+                },
+                {
+                  "name": "Genclerbirligi SK",
+                  "price": 2.84
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51baab3ec98943f452377895491bfd6a",
+      "sport_key": "soccer_turkey_super_league",
+      "sport_title": "Turkey Super League",
+      "commence_time": "2026-11-06T17:00:00Z",
+      "home_team": "Gazişehir Gaziantep",
+      "away_team": "Kasimpasa SK",
+      "bookmakers": [
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.6
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.48
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.15
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.95,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.74,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.45
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-11-01T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.55
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.43
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.66,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.7
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.95,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.74,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.7
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.95,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.74,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.6
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-01T05:37:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.72
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.86,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.86,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.71
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.43
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.34
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.86,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.86,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.55
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-11-01T05:36:50Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:50Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.6
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.7
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.91
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.48
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.52
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.98,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.9,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-01T05:36:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.79
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.38
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.38
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 2.81
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.42
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.44
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 1.1
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 1.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 1.1
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Gazişehir Gaziantep",
+                  "price": 3.15
+                },
+                {
+                  "name": "Kasimpasa SK",
+                  "price": 2.76
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3dad1ddaa98a6ff741be7f63250f2ee",
+      "sport_key": "soccer_turkey_super_league",
+      "sport_title": "Turkey Super League",
+      "commence_time": "2026-11-07T10:30:00Z",
+      "home_team": "Eyüpspor",
+      "away_team": "Kocaelispor",
+      "bookmakers": [
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-11-01T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 3.6
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.64,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-01T05:37:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 4.25
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.01,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.73,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 3.75
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.91
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.97,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.72,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 3.75
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.91
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.97,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.72,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 4.23
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.48
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.01,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.73,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 3.65
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.88
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.97,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.72,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 3.45
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 3.6
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.74
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 3.65
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.66
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-11-01T05:36:50Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:50Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 3.73
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.73
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 4.2
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.87
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.07,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.73,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 4.26
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.91
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.67
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.16,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.76,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-01T05:36:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 4.1
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.83
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.52
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.08,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.7,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Eyüpspor",
+                  "price": 4.1
+                },
+                {
+                  "name": "Kocaelispor",
+                  "price": 1.86
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.58
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.09,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.72,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "605767f0e7114a23442d92831c12c767",
+      "sport_key": "soccer_turkey_super_league",
+      "sport_title": "Turkey Super League",
+      "commence_time": "2026-11-07T13:00:00Z",
+      "home_team": "Samsunspor",
+      "away_team": "Torku Konyaspor",
+      "bookmakers": [
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.38
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.78,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-11-01T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.33
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.63
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.7,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.1
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.48
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.78,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.39
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.76
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.81,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.48
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.78,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-01T05:37:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.4
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.78
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.81,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-11-01T05:36:50Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:50Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.2
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.58
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.1
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.2
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.4
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.53
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.81
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.56
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.96,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-01T05:36:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.43
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.42
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Samsunspor",
+                  "price": 2.44
+                },
+                {
+                  "name": "Torku Konyaspor",
+                  "price": 2.74
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.51
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.86,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e300554369b00b495db88afb743c95ab",
+      "sport_key": "soccer_turkey_super_league",
+      "sport_title": "Turkey Super League",
+      "commence_time": "2026-11-07T16:00:00Z",
+      "home_team": "Galatasaray",
+      "away_team": "Amed SK",
+      "bookmakers": [
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-01T05:37:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 6.0
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.49,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.47,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 5.99
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.44
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.56
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.49,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.47,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 6.0
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.47
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.07,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.65,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 5.6
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.43
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.07,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.65,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 5.1
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 6.0
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.47
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.07,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.65,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-11-01T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 5.5
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.97,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.57,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-11-01T05:36:50Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:50Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 5.25
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 6.5
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.75
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.98,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 6.04
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.52
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.79
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.31,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.67,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 5.0
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.41
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 4.7
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.37
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-01T05:36:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 5.8
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.46
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.23,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.61,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Amed SK",
+                  "price": 5.87
+                },
+                {
+                  "name": "Galatasaray",
+                  "price": 1.48
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.65
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.25,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.62,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7ad58db2278db2259846b11c28ae1c2",
+      "sport_key": "soccer_turkey_super_league",
+      "sport_title": "Turkey Super League",
+      "commence_time": "2026-11-07T16:00:00Z",
+      "home_team": "Goztepe",
+      "away_team": "Basaksehir",
+      "bookmakers": [
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-01T05:37:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.75
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.28
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:24Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.29,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.6
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.48
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.5,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.38,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-11-01T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.5
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.05
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-11-01T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.45
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.43,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.28,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.5
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.5,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.38,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-11-01T05:37:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.6
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.48
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:37:01Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.5,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.38,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.73
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.27
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.66
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.29,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-11-01T05:36:50Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:50Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.57
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.13
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.7
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.96,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.82,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-01T05:36:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.67
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.52
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.83
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:39Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.61,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.44,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.5
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-11-01T05:37:02Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:37:02Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.4
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.05
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-01T05:36:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.56
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.42
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.68
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.55,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.35,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-11-01T05:36:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Basaksehir",
+                  "price": 2.72
+                },
+                {
+                  "name": "Goztepe",
+                  "price": 2.34
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.78
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-01T05:36:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.64,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.31,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
