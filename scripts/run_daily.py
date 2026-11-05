@@ -33,6 +33,8 @@ PUBLIC_RECORD = ROOT / "public" / "basari.json"
 PUBLIC_HISTORY = ROOT / "public" / "gecmis.json"
 HEALTH_DIR = DATA / "health"
 FREE_PICKS = DATA / "ucretsiz_tahminler.json"
+TOP_PICKS = DATA / "gunun_en_guclu_3.json"
+TOP_PICKS_SIZE = 3
 LOCAL_TZ = ZoneInfo("Europe/Istanbul")  # "gün" kavramı (günün ücretsiz tahmini, aylık kırılım) Türkiye saatine göre
 HIGH_CONFIDENCE = 0.30
 HISTORY_LIMIT = 300
@@ -918,7 +920,9 @@ def write_public(computed: list[dict], cfg: dict) -> None:
     free = choose_free_picks(matches, cfg["premium"]["gunluk_ucretsiz_guclu"], NOW + window)
     for item in matches:
         item["ucretsiz"] = item["mac_id"] in free
-    write_json(PUBLIC_TODAY, {"guncelleme_utc": iso(NOW), "mac_sayisi": len(matches), "maclar": matches})
+    top = top_picks_public(choose_top_picks(matches, NOW + window), saved, load_final_scores())
+    write_json(PUBLIC_TODAY, {"guncelleme_utc": iso(NOW), "mac_sayisi": len(matches), "maclar": matches,
+                              "en_guclu_3": top})
     log(f"public/bugun.json: {len(matches)} maç")
     HEALTH["sayilar"]["bugun_mac"] = len(matches)
 
@@ -945,6 +949,59 @@ def choose_free_picks(matches: list[dict], per_day: int, visible_until: datetime
                 chosen.append(m["mac_id"])
     write_json(FREE_PICKS, dict(sorted(picks.items())))
     return {mid for ids in picks.values() for mid in ids}
+
+
+def local_day(utc_iso: str) -> str:
+    return parse_time(utc_iso).astimezone(LOCAL_TZ).date().isoformat()
+
+
+def choose_top_picks(matches: list[dict], visible_until: datetime) -> dict[str, list[str]]:
+    """Her gün (TR saati) güveni en yüksek 3 tahmini "Günün En Güçlü 3'ü" olarak seçer.
+    Seçim, günün bütün maçları tahmin penceresine girince bir kez yapılır ve sonradan değişmez."""
+    picks: dict[str, list[str]] = read_json(TOP_PICKS, {})
+    by_day: dict[str, list[dict]] = {}
+    for m in matches:
+        if m["durum"] == "ok":
+            by_day.setdefault(local_day(m["baslama_utc"]), []).append(m)
+    for day, candidates in by_day.items():
+        day_end = datetime.combine(date.fromisoformat(day) + timedelta(days=1), datetime.min.time(), LOCAL_TZ)
+        if day in picks or day_end > visible_until or len(candidates) < TOP_PICKS_SIZE:
+            continue
+        best = sorted(candidates, key=lambda x: x["guven"], reverse=True)[:TOP_PICKS_SIZE]
+        picks[day] = [m["mac_id"] for m in best]
+    write_json(TOP_PICKS, dict(sorted(picks.items())))
+    return picks
+
+
+def top_picks_public(picks: dict[str, list[str]], saved: dict[str, dict], results: dict[str, dict]) -> dict:
+    """Uygulamaya: bugünden itibaren seçilen günler, dünün sonucu ve tüm günlerin toplamı.
+    Maç bilgisi karta gömülür; maç başlayınca bugun.json'dan düşse de kart eksiksiz kalır."""
+    today = NOW.astimezone(LOCAL_TZ).date()
+
+    def item(mid: str) -> dict | None:
+        p = saved.get(mid)
+        if not p:
+            return None
+        res = results.get(mid)
+        return {"mac_id": mid, "lig": p["lig"], "ev_sahibi": p["ev_sahibi"], "deplasman": p["deplasman"],
+                "baslama_utc": p["baslama_utc"], "tahmin": p["tahmin"], "olasilik": p["olasiliklar"][p["tahmin"]],
+                "guven": p["guven"], "skor": res["skor"] if res else None,
+                "tuttu": p["tahmin"] == res["sonuc"] if res else None}
+
+    def day(d: str) -> dict:
+        items = [x for x in (item(mid) for mid in picks[d]) if x]
+        return {"tarih": d, "maclar": items, "tutan": sum(x["tuttu"] is True for x in items),
+                "sonuclanan": sum(x["tuttu"] is not None for x in items)}
+
+    days = [day(d) for d in sorted(picks)]
+    done = [d for d in days if d["tarih"] < today.isoformat() and d["sonuclanan"] == len(d["maclar"]) > 0]
+    yesterday = (today - timedelta(days=1)).isoformat()
+    return {
+        "gunler": [d for d in days if d["tarih"] >= today.isoformat()],
+        "dun": next((d for d in days if d["tarih"] == yesterday), None),
+        "genel": {"gun": len(done), "tam_isabet_gun": sum(d["tutan"] == len(d["maclar"]) for d in done),
+                  "tahmin": sum(len(d["maclar"]) for d in done), "tutan": sum(d["tutan"] for d in done)},
+    }
 
 
 # ---------------------------------------------------------------------- main
