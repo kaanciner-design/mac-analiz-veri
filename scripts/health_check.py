@@ -223,9 +223,18 @@ def report_alerts(errors: list[str], warnings: list[str]) -> None:
         if warnings:
             body += ["**Uyarılar**", *[f"- {w}" for w in warnings], ""]
         text = "\n".join(body)
+        # Gün içinde birden çok çalışma olabilir: sorunlar bir öncekiyle aynıysa tekrar yazma (her yorum e-posta).
+        problems = "\n".join(body[2:]).strip()
         if open_issues:
-            gh("POST", f"/issues/{open_issues[0]['number']}/comments", body=f"@{OWNER}\n\n{text}")
-            print(f"Açık uyarıya yorum eklendi: #{open_issues[0]['number']}")
+            issue = open_issues[0]
+            last_page = max(1, -(-issue.get("comments", 0) // 100))
+            comments = gh("GET", f"/issues/{issue['number']}/comments?per_page=100&page={last_page}") or []
+            last_body = comments[-1]["body"] if comments else issue.get("body", "")
+            if problems and problems in last_body:
+                print(f"Aynı uyarı zaten bildirildi, tekrar yazılmadı: #{issue['number']}")
+                return
+            gh("POST", f"/issues/{issue['number']}/comments", body=f"@{OWNER}\n\n{text}")
+            print(f"Açık uyarıya yorum eklendi: #{issue['number']}")
         else:
             title = "⚠️ Sistem uyarısı" + (" (hata)" if errors else "")
             issue = gh("POST", "/issues", title=title, labels=[ALERT_LABEL],

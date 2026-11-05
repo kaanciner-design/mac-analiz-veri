@@ -19,12 +19,16 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import difflib
+import unicodedata
+
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 RAW_ODDS = DATA / "raw" / "odds"
 RAW_SCORES = DATA / "raw" / "scores"
+RAW_SCORES_ESPN = DATA / "raw" / "scores_espn"  # ESPN skorları, The Odds API kimlik ve adlarına eşlenmiş
 PREDICTIONS = DATA / "predictions"
 CREDIT_LOG = DATA / "kredi_log.csv"
 TRACK_RECORD = DATA / "track_record.json"
@@ -290,6 +294,134 @@ def leagues_needing_scores(leagues: list[str], cfg: dict) -> list[str]:
             warn(f"{p['ev_sahibi']} - {p['deplasman']} ({p['baslama_utc']}) skoru "
                 f"{oc['scores_days_from']} günden eski, artık alınamaz")
     return [lg for lg in leagues if lg in needed]
+
+
+# ESPN (resmi olmayan, ücretsiz) skor servisi: asıl skor kaynağı. Bulunamayan maçlar için
+# The Odds API skorları yedek olarak çekilir (leagues_needing_scores, ESPN'den sonra hesaplanır).
+# 10 Ekim - 5 Kasım arşivinde 241 maçın 241'inde The Odds API ile aynı skoru verdi.
+ESPN_URL = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard"
+ESPN_LEAGUES = {
+    "soccer_turkey_super_league": "tur.1",
+    "soccer_epl": "eng.1",
+    "soccer_spain_la_liga": "esp.1",
+    "soccer_italy_serie_a": "ita.1",
+    "soccer_germany_bundesliga": "ger.1",
+    "soccer_france_ligue_one": "fra.1",
+    "soccer_uefa_champs_league": "uefa.champions",
+}
+ESPN_KICKOFF_TOLERANCE = timedelta(minutes=20)
+ESPN_LOOKBACK_DAYS = 7  # The Odds API en fazla 3 gün geriye skor verir; ESPN'de birkaç günlük kesinti de telafi edilir
+ESPN_MIN_SIMILARITY = 0.45
+
+
+def _fold_team(name: str) -> str:
+    """Takım adını karşılaştırma için sadeleştirir (aksan, kulüp kısaltmaları, noktalama)."""
+    s = unicodedata.normalize("NFKD", name.replace("ı", "i").replace("İ", "I")).encode("ascii", "ignore").decode()
+    s = re.sub(r"[^a-z0-9 ]", " ", s.lower())
+    drop = {"fc", "sk", "fk", "ac", "as", "sc", "cf", "afc", "ssc", "us", "rc", "club", "de", "calcio", "the"}
+    return " ".join(w for w in s.split() if w not in drop)
+
+
+def _team_similarity(a: str, b: str) -> float:
+    fa, fb = _fold_team(a), _fold_team(b)
+    if fa and fb and (fa in fb or fb in fa):
+        return 1.0
+    return difflib.SequenceMatcher(None, fa, fb).ratio()
+
+
+def _espn_finished(slug: str, day: date) -> list[dict] | None:
+    """ESPN'de o günün biten maçları; iki denemede de cevap yoksa None."""
+    for attempt in range(2):
+        try:
+            resp = requests.get(ESPN_URL.format(slug=slug), params={"dates": day.strftime("%Y%m%d")}, timeout=20)
+            if resp.status_code != 200:
+                log(f"ESPN {slug} {day}: HTTP {resp.status_code} (deneme {attempt + 1})")
+                continue
+            events = resp.json().get("events") or []
+            break
+        except (requests.RequestException, ValueError) as e:
+            log(f"ESPN {slug} {day}: {type(e).__name__} (deneme {attempt + 1})")
+    else:
+        return None
+    games = []
+    for ev in events:
+        comp = (ev.get("competitions") or [{}])[0]
+        teams = {c.get("homeAway"): c for c in comp.get("competitors") or []}
+        if not ((ev.get("status") or {}).get("type") or {}).get("completed") or not {"home", "away"} <= teams.keys():
+            continue
+        try:
+            games.append({"id": ev["id"], "start": parse_time(ev["date"]),
+                          "home": teams["home"]["team"]["displayName"], "away": teams["away"]["team"]["displayName"],
+                          "h": int(teams["home"]["score"]), "a": int(teams["away"]["score"])})
+        except (KeyError, TypeError, ValueError):
+            continue
+    return games
+
+
+def fetch_espn_scores(leagues: list[str], cfg: dict) -> None:
+    """Skoru beklenen maçları ESPN'den bulur ve The Odds API /scores biçiminde RAW_SCORES_ESPN'e yazar.
+    Eşleştirme, oran arşivimizdeki maçlar (kimlik ve takım adları) üzerinden başlama saati ve isim benzerliğiyle."""
+    oc = cfg["odds"]
+    oldest = NOW - timedelta(days=ESPN_LOOKBACK_DAYS)
+    newest = NOW - timedelta(hours=oc["scores_after_kickoff_hours"])
+    known = load_final_scores()
+    found = 0
+    for lg in leagues:
+        slug = ESPN_LEAGUES.get(lg)
+        if not slug:
+            continue
+        events: dict[str, dict] = {}
+        for folder in sorted(p for p in RAW_ODDS.glob("*") if p.is_dir()):
+            if folder.name < (TODAY - timedelta(days=ESPN_LOOKBACK_DAYS + 4)).isoformat():
+                continue
+            for ev in (read_json(folder / f"{lg}.json", {}) or {}).get("response") or []:
+                if oldest < parse_time(ev["commence_time"]) <= newest:
+                    events[ev["id"]] = ev  # en yeni dosyadaki hâli kalır (saat değişmiş olabilir)
+        pending = [ev for ev in events.values() if ev["id"] not in known]
+        if not pending:
+            continue
+        # ESPN günleri ABD saatine göre olabilir; maç gününü ve bir önceki günü sorgula.
+        days = sorted({(parse_time(ev["commence_time"]) - delta).date()
+                       for ev in pending for delta in (timedelta(0), timedelta(hours=8))})
+        games, unreachable = [], 0
+        for d in days:
+            got = _espn_finished(slug, d)
+            if got is None:
+                unreachable += 1
+            else:
+                games += got
+        records = []
+        for ev in pending:
+            start = parse_time(ev["commence_time"])
+            best, best_sim = None, 0.0
+            for g in games:
+                if abs(g["start"] - start) > ESPN_KICKOFF_TOLERANCE:
+                    continue
+                sim = (_team_similarity(ev["home_team"], g["home"]) + _team_similarity(ev["away_team"], g["away"])) / 2
+                if sim > best_sim:
+                    best, best_sim = g, sim
+            if best is None or best_sim < ESPN_MIN_SIMILARITY:
+                continue
+            records.append({
+                "id": ev["id"], "sport_key": lg, "commence_time": ev["commence_time"], "completed": True,
+                "home_team": ev["home_team"], "away_team": ev["away_team"],
+                "scores": [{"name": ev["home_team"], "score": str(best["h"])},
+                           {"name": ev["away_team"], "score": str(best["a"])}],
+                "kaynak": "espn", "espn_id": best["id"], "espn_mac": f"{best['home']} - {best['away']}",
+                "espn_benzerlik": round(best_sim, 2),
+            })
+        if records:
+            # Aynı gün ikinci çalışmada önceki kayıtlar korunur.
+            old = (read_json(RAW_SCORES_ESPN / TODAY_STR / f"{lg}.json", {}) or {}).get("response") or []
+            merged = {r["id"]: r for r in old + records}
+            save_raw(RAW_SCORES_ESPN, lg, f"espn/{slug}/scoreboard", {"dates": [d.isoformat() for d in days]},
+                     list(merged.values()))
+        found += len(records)
+        log(f"{lg}: ESPN {len(records)}/{len(pending)} maç sonucu buldu"
+            + (f", {unreachable} gün sorgusu cevapsız" if unreachable else ""))
+        if unreachable:
+            warn(f"ESPN {lg} için {unreachable} gün sorgusu cevap vermedi; eksikler The Odds API'den çekilecek")
+    HEALTH["sayilar"]["espn_sonuc"] = found
 
 
 def fetch_scores(client: OddsClient, leagues: list[str], cfg: dict) -> None:
@@ -669,7 +801,9 @@ def fill_missing_ai(cfg: dict) -> None:
 def load_finished_matches() -> dict[str, dict]:
     """Arşivdeki bütün biten maçlar (tahmin edilmemiş olanlar dahil): mac_id -> maç bilgisi ve skor."""
     matches = {}
-    for f in sorted(RAW_SCORES.glob("*/*.json")):
+    # Önce ESPN, sonra The Odds API: ikisi de varsa The Odds API skoru geçerli olur.
+    files = sorted(RAW_SCORES_ESPN.glob("*/*.json")) + sorted(RAW_SCORES.glob("*/*.json"))
+    for f in files:
         raw = read_json(f, {})
         for ev in raw.get("response") or []:
             if not ev.get("completed") or not ev.get("scores"):
@@ -881,7 +1015,7 @@ def update_track_record() -> None:
     # (ertelendi ya da takım adı farklı) haber ver.
     for p in preds:
         start = parse_time(p["baslama_utc"])
-        fetched_today = (RAW_SCORES / TODAY_STR / f"{p['lig']}.json").exists()
+        fetched_today = any((base / TODAY_STR / f"{p['lig']}.json").exists() for base in (RAW_SCORES, RAW_SCORES_ESPN))
         if fetched_today and p["mac_id"] not in results and NOW - timedelta(days=3) < start <= NOW - timedelta(hours=6):
             warn(f"{p['ev_sahibi']} - {p['deplasman']} ({p['baslama_utc']}) için skor gelmedi; "
                  "maç ertelenmiş ya da API'de bitmemiş görünüyor olabilir")
@@ -1024,7 +1158,9 @@ def main() -> int:
 
     client = None
     if AI_ONLY:
-        log("Sadece eksik AI yorumları tamamlanıyor; veri çekilmiyor")
+        log("Kredisiz güncelleme: The Odds API'ye istek yok; ESPN skorları ve eksik AI yorumları")
+        # ESPN ücretsiz: gün içinde biten maçların sonucu sabahı beklemeden işlenir.
+        ok &= step("ESPN SONUÇ", fetch_espn_scores, leagues, cfg)
     elif ODDS_API_KEY:
         client = OddsClient(cfg["odds"]["min_remaining_credits"])
         active = []
@@ -1037,7 +1173,9 @@ def main() -> int:
             odds_leagues = leagues_needing_odds(active, cfg)
             HEALTH["sayilar"]["oran_ligleri"] = odds_leagues
             ok &= step("ORAN ÇEK", fetch_odds, client, odds_leagues, cfg)
+        # Skorlar önce ESPN'den (ücretsiz); bulunamayanların ligleri için The Odds API yedek.
         # Sezonu biten ligin bekleyen tahminleri olabilir; skor için aktiflik şartı yok.
+        ok &= step("ESPN SONUÇ", fetch_espn_scores, leagues, cfg)
         score_leagues = leagues_needing_scores(leagues, cfg)
         HEALTH["sayilar"]["skor_ligleri"] = score_leagues
         if score_leagues:
