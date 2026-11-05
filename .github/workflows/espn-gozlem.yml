@@ -1,0 +1,65 @@
+name: espn-gozlem
+
+# ESPN skor gözlemi: günlük iş bittikten sonra ayrı çalışır. Sadece data/raw/espn ve data/espn_gozlem.json
+# dosyalarını yazar; tahmin ve yayın dosyalarına dokunmaz, başarısız olsa da günlük işi etkilemez.
+on:
+  workflow_run:
+    workflows: [daily]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: espn-gozlem
+  cancel-in-progress: false
+
+jobs:
+  gozlem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+
+      - name: ESPN skorlarını karşılaştır
+        run: python scripts/espn_gozlem.py
+
+      - name: Kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw/espn data/espn_gozlem.json
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok"
+            exit 0
+          fi
+          git commit -m "espn gözlem: $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done
+
+      # Skorlar uyuşmazsa ya da ESPN'e hiç erişilemezse e-posta gelsin diye issue açar.
+      - name: Uyuşmazlık bildirimi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'EOF' > sorun.txt
+          import json
+          r = json.load(open("data/espn_gozlem.json"))
+          o = r["ozet"]
+          lines = [f"- {m['durum']}: {m['mac']} | The Odds API {m['odds_api']} · ESPN {m['espn']}"
+                   for m in r["maclar"] if m["durum"] in ("UYUSMAZ", "espn_bulamadi")]
+          if o["UYUSMAZ"] or o["espn_bulamadi"] or len(r["erisilemeyen"]) >= 10:
+              print(f"Özet: {o}, erişilemeyen istek: {len(r['erisilemeyen'])}\n")
+              print("\n".join(lines))
+          EOF
+          if [ -s sorun.txt ]; then
+            gh issue create --title "ESPN gözlem: skor uyuşmazlığı ($(date -u +%F))" \
+              --body-file sorun.txt --assignee kaanciner-design
+          fi
