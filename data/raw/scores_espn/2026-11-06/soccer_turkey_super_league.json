@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-06T19:30:44Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-06"
+    ]
+  },
+  "response": [
+    {
+      "id": "51baab3ec98943f452377895491bfd6a",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-06T17:00:00Z",
+      "completed": true,
+      "home_team": "Gazişehir Gaziantep",
+      "away_team": "Kasimpasa SK",
+      "scores": [
+        {
+          "name": "Gazişehir Gaziantep",
+          "score": "0"
+        },
+        {
+          "name": "Kasimpasa SK",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888256",
+      "espn_mac": "Gaziantep FK - Kasimpasa",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
