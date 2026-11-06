@@ -1,0 +1,35 @@
+{
+  "fetched_at_utc": "2026-11-06T22:30:48Z",
+  "league": "soccer_france_ligue_one",
+  "endpoint": "espn/fra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-10-31",
+      "2026-11-06"
+    ]
+  },
+  "response": [
+    {
+      "id": "5e7d141f719835de18877ed95bedcb32",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-06T19:45:00Z",
+      "completed": true,
+      "home_team": "Toulouse",
+      "away_team": "Strasbourg",
+      "scores": [
+        {
+          "name": "Toulouse",
+          "score": "3"
+        },
+        {
+          "name": "Strasbourg",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876405",
+      "espn_mac": "Toulouse - Strasbourg",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

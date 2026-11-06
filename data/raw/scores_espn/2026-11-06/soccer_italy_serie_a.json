@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-06T22:30:48Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-06"
+    ]
+  },
+  "response": [
+    {
+      "id": "fa069801a5c9b49143447a1a1d173fd1",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-06T19:45:00Z",
+      "completed": true,
+      "home_team": "Venezia",
+      "away_team": "Udinese",
+      "scores": [
+        {
+          "name": "Venezia",
+          "score": "2"
+        },
+        {
+          "name": "Udinese",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874815",
+      "espn_mac": "Venezia - Udinese",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

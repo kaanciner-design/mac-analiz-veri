@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-06T22:30:48Z",
+  "league": "soccer_epl",
+  "endpoint": "espn/eng.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-06"
+    ]
+  },
+  "response": [
+    {
+      "id": "586bec023ee8ac2f0645d963bd2c9d25",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-11-06T20:00:00Z",
+      "completed": true,
+      "home_team": "Everton",
+      "away_team": "Coventry City",
+      "scores": [
+        {
+          "name": "Everton",
+          "score": "3"
+        },
+        {
+          "name": "Coventry City",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879242",
+      "espn_mac": "Everton - Coventry City",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
