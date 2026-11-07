@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-07T17:30:46Z",
+  "fetched_at_utc": "2026-11-07T19:30:41Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -28,6 +28,28 @@
       "kaynak": "espn",
       "espn_id": "401882812",
       "espn_mac": "Málaga - Racing Santander",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "262c2c99c38456b8a70cb9daa32f2f6d",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-07T15:15:00Z",
+      "completed": true,
+      "home_team": "Espanyol",
+      "away_team": "Deportivo La Coruña",
+      "scores": [
+        {
+          "name": "Espanyol",
+          "score": "0"
+        },
+        {
+          "name": "Deportivo La Coruña",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882813",
+      "espn_mac": "Espanyol - Deportivo",
       "espn_benzerlik": 1.0
     }
   ]

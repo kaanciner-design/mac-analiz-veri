@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-07T17:30:47Z",
+  "fetched_at_utc": "2026-11-07T19:30:42Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401874811",
       "espn_mac": "Torino - Lecce",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "813cc4970b2dcab8457490a332fb5a6c",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-07T17:00:00Z",
+      "completed": true,
+      "home_team": "Parma",
+      "away_team": "Bologna",
+      "scores": [
+        {
+          "name": "Parma",
+          "score": "1"
+        },
+        {
+          "name": "Bologna",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874974",
+      "espn_mac": "Parma - Bologna",
       "espn_benzerlik": 1.0
     }
   ]
