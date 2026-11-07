@@ -1,0 +1,100 @@
+{
+  "fetched_at_utc": "2026-11-07T17:30:47Z",
+  "league": "soccer_germany_bundesliga",
+  "endpoint": "espn/ger.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-07"
+    ]
+  },
+  "response": [
+    {
+      "id": "cdb5f9dd39e79db69659c76cd96d0bbe",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-07T14:30:00Z",
+      "completed": true,
+      "home_team": "RB Leipzig",
+      "away_team": "Augsburg",
+      "scores": [
+        {
+          "name": "RB Leipzig",
+          "score": "5"
+        },
+        {
+          "name": "Augsburg",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884744",
+      "espn_mac": "RB Leipzig - FC Augsburg",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "fe97f5adf397dd6b0a8a9e0a5272f307",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-07T14:30:00Z",
+      "completed": true,
+      "home_team": "FSV Mainz 05",
+      "away_team": "Bayern Munich",
+      "scores": [
+        {
+          "name": "FSV Mainz 05",
+          "score": "1"
+        },
+        {
+          "name": "Bayern Munich",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884740",
+      "espn_mac": "Mainz - Bayern Munich",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "3ef62ef56758041178c5280225fe5db7",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-07T14:30:00Z",
+      "completed": true,
+      "home_team": "Borussia Dortmund",
+      "away_team": "Elversberg",
+      "scores": [
+        {
+          "name": "Borussia Dortmund",
+          "score": "2"
+        },
+        {
+          "name": "Elversberg",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884745",
+      "espn_mac": "Borussia Dortmund - SV Elversberg",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "4ca4c7a2a1c15e9121f9a7eaa7f42ddb",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-07T14:30:00Z",
+      "completed": true,
+      "home_team": "SC Paderborn",
+      "away_team": "Eintracht Frankfurt",
+      "scores": [
+        {
+          "name": "SC Paderborn",
+          "score": "2"
+        },
+        {
+          "name": "Eintracht Frankfurt",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884737",
+      "espn_mac": "SC Paderborn 07 - Eintracht Frankfurt",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-07T17:30:47Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-07"
+    ]
+  },
+  "response": [
+    {
+      "id": "52b256088d29b4abb82e0c63ea9852fe",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-07T14:00:00Z",
+      "completed": true,
+      "home_team": "Cagliari",
+      "away_team": "Frosinone",
+      "scores": [
+        {
+          "name": "Cagliari",
+          "score": "1"
+        },
+        {
+          "name": "Frosinone",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874791",
+      "espn_mac": "Cagliari - Frosinone",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "0d53a5dbd9d4f4716e923b97e92dfb0d",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-07T14:00:00Z",
+      "completed": true,
+      "home_team": "Torino",
+      "away_team": "Lecce",
+      "scores": [
+        {
+          "name": "Torino",
+          "score": "1"
+        },
+        {
+          "name": "Lecce",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874811",
+      "espn_mac": "Torino - Lecce",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
