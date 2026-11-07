@@ -1,16 +1,13 @@
 {
- "guncelleme_utc": "2026-11-07T05:39:16+00:00",
+ "guncelleme_utc": "2026-11-07T11:53:30+00:00",
  "ozet": {
   "uyumlu": 9,
   "UYUSMAZ": 0,
-  "sadece_espn": 5,
+  "sadece_espn": 6,
   "espn_bulamadi": 0,
-  "ikisinde_de_yok": 1
+  "ikisinde_de_yok": 0
  },
- "erisilemeyen": [
-  "tur.1 2026-11-06",
-  "esp.1 2026-11-07"
- ],
+ "erisilemeyen": [],
  "maclar": [
   {
    "mac_id": "f43ef699c987e112e115f7035114854e",
@@ -107,10 +104,10 @@
    "mac": "Gazişehir Gaziantep - Kasimpasa SK",
    "baslama_utc": "2026-11-06T17:00:00Z",
    "odds_api": null,
-   "espn": null,
-   "espn_mac": null,
-   "benzerlik": 0.0,
-   "durum": "ikisinde_de_yok"
+   "espn": "0-2",
+   "espn_mac": "Gaziantep FK - Kasimpasa",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
   },
   {
    "mac_id": "586bec023ee8ac2f0645d963bd2c9d25",
@@ -186,10 +183,10 @@
    "tarih": "2026-11-07",
    "uyumlu": 9,
    "UYUSMAZ": 0,
-   "sadece_espn": 5,
+   "sadece_espn": 6,
    "espn_bulamadi": 0,
-   "ikisinde_de_yok": 1,
-   "erisilemeyen": 2
+   "ikisinde_de_yok": 0,
+   "erisilemeyen": 0
   }
  ]
 }
