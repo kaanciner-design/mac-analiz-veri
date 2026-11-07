@@ -209,7 +209,15 @@ class OddsClient:
 
 
 def save_raw(base: Path, league: str, endpoint: str, params: dict, data) -> None:
-    write_json(base / TODAY_STR / f"{league}.json", {
+    path = base / TODAY_STR / f"{league}.json"
+    if path.exists():
+        # Aynı gün ikinci çalışma: eski anlık görüntü kaybolmasın (analiz arşivi için). Okuyucular bu klasöre bakmaz.
+        prev = read_json(path, {}) or {}
+        stamp = (prev.get("fetched_at_utc") or "").replace(":", "").replace("-", "") or "bilinmiyor"
+        keep = DATA / "raw" / "_onceki" / base.name / TODAY_STR / f"{league}@{stamp}.json"
+        keep.parent.mkdir(parents=True, exist_ok=True)
+        path.replace(keep)
+    write_json(path, {
         "fetched_at_utc": iso(datetime.now(timezone.utc)),
         "league": league,
         "endpoint": endpoint,
@@ -257,22 +265,87 @@ def latest_odds_file(league: str) -> tuple[date, dict] | None:
     return None
 
 
-def leagues_needing_odds(leagues: list[str], cfg: dict) -> list[str]:
-    """Krediyi korumak için sadece yakında maçı olan ligleri çek.
-    Bilinen fikstür yoksa ya da veri eskiyse (yeni maçları görmek için) yine çek."""
+def credits_spent_today() -> int:
+    """Bugün (UTC) The Odds API'ye harcanan kredi; elle tetiklenen ek çalışmalar dahil."""
+    total = 0
+    try:
+        with CREDIT_LOG.open(encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if (r.get("zaman_utc") or "").startswith(TODAY_STR):
+                    try:
+                        total += int(float(r.get("son_istek_maliyeti") or 0))
+                    except ValueError:
+                        pass
+    except FileNotFoundError:
+        pass
+    return total
+
+
+def days_until_credit_reset(reset_day: int) -> int:
+    """Bugün dahil, kredinin yenileneceği güne kadar kalan gün (en az 1)."""
+    if TODAY.day < reset_day:
+        reset = TODAY.replace(day=reset_day)
+    else:
+        y, m = (TODAY.year + 1, 1) if TODAY.month == 12 else (TODAY.year, TODAY.month + 1)
+        reset = date(y, m, reset_day)
+    return max(1, (reset - TODAY).days)
+
+
+def plan_odds(leagues: list[str], cfg: dict, remaining: int | None) -> list[str]:
+    """Hangi liglerin oranı çekilecek; aylık krediyi ay sonuna kadar yetecek şekilde böler.
+
+    Zorunlu: 48 saat içinde tahmini henüz kaydedilmemiş maçı olan lig ya da fikstür bilgisi eski olan lig.
+    Tazeleme: maçları yaklaşan ama tahmini zaten kayıtlı lig. Tahmini değiştirmez, analiz arşivine maça daha
+    yakın bir oran görüntüsü ekler. Sadece günlük pay izin verirse, en yakın maç önce olacak şekilde çekilir.
+    """
     oc = cfg["odds"]
     horizon = NOW + timedelta(hours=oc["odds_lookahead_hours"])
-    needed = []
+    cost = len(oc["regions"].split(",")) * len(oc["markets"].split(","))
+    predicted = {p["mac_id"] for p in load_all_predictions()}
+    mandatory: list[str] = []
+    optional: list[tuple[datetime, str]] = []
     for lg in leagues:
         latest = latest_odds_file(lg)
         if latest is None or (TODAY - latest[0]).days >= oc["odds_refresh_days"]:
-            needed.append(lg)
+            mandatory.append(lg)
             continue
-        if any(NOW < parse_time(ev["commence_time"]) <= horizon for ev in latest[1].get("response") or []):
-            needed.append(lg)
-        else:
+        upcoming = [ev for ev in latest[1].get("response") or [] if NOW < parse_time(ev["commence_time"]) <= horizon]
+        if not upcoming:
             log(f"{lg}: önümüzdeki {oc['odds_lookahead_hours']} saatte maç yok, oran çekilmiyor")
-    return needed
+        elif latest[0] == TODAY:
+            log(f"{lg}: bugün zaten çekildi, tekrar çekilmiyor")
+        elif any(ev["id"] not in predicted for ev in upcoming):
+            mandatory.append(lg)
+        else:
+            optional.append((min(parse_time(ev["commence_time"]) for ev in upcoming), lg))
+
+    spent_today = credits_spent_today()
+    days_left = days_until_credit_reset(oc["kredi_yenilenme_gunu"])
+    plan = {"zorunlu": mandatory, "tazeleme": [], "atlanan_tazeleme": [], "kalan_kredi": remaining,
+            "ay_sonuna_gun": days_left, "bugun_harcanan_onceden": spent_today}
+    if remaining is None:
+        warn("kalan kredi bilinmiyor; sadece zorunlu oranlar çekiliyor")
+        plan["atlanan_tazeleme"] = [lg for _, lg in sorted(optional)]
+    else:
+        # Günün başındaki krediden (bugün harcanan geri eklenir) rezerv ve taban düşülür, kalan günlere bölünür.
+        usable = remaining + spent_today - oc["kredi_rezerv"] - oc["min_remaining_credits"]
+        daily = max(0.0, usable / days_left)
+        left = daily - spent_today - cost * len(mandatory)
+        plan["gunluk_pay"] = round(daily, 1)
+        for _, lg in sorted(optional):
+            if left >= cost:
+                plan["tazeleme"].append(lg)
+                left -= cost
+            else:
+                plan["atlanan_tazeleme"].append(lg)
+        need = cost * len(mandatory)
+        if remaining - need < oc["min_remaining_credits"]:
+            warn(f"kredi sınırda: zorunlu oranlar için {need} kredi gerekiyor, {remaining} kalan; "
+                 "bazı ligler çekilemeyebilir")
+    HEALTH["sayilar"]["kredi_plani"] = plan
+    log(f"kredi planı: kalan={remaining}, ay sonuna {days_left} gün, günlük pay={plan.get('gunluk_pay')}, "
+        f"zorunlu={mandatory}, tazeleme={plan['tazeleme']}, atlanan={plan['atlanan_tazeleme']}")
+    return mandatory + plan["tazeleme"]
 
 
 def leagues_needing_scores(leagues: list[str], cfg: dict) -> list[str]:
@@ -1170,7 +1243,7 @@ def main() -> int:
             ok = False
             error(f"aktif lig kontrolü: {e}")
         if active:
-            odds_leagues = leagues_needing_odds(active, cfg)
+            odds_leagues = plan_odds(active, cfg, client.remaining)
             HEALTH["sayilar"]["oran_ligleri"] = odds_leagues
             ok &= step("ORAN ÇEK", fetch_odds, client, odds_leagues, cfg)
         # Skorlar önce ESPN'den (ücretsiz); bulunamayanların ligleri için The Odds API yedek.

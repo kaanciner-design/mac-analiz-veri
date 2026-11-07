@@ -13,6 +13,8 @@
     "markets": "h2h,totals",
     "odds_format": "decimal",
     "min_remaining_credits": 30,
+    "kredi_rezerv": 60,
+    "kredi_yenilenme_gunu": 1,
     "odds_lookahead_hours": 48,
     "odds_refresh_days": 3,
     "scores_days_from": 3,
@@ -40,7 +42,7 @@
   "izleme": {
     "tetikleyici_token_bitis": "2027-10-11",
     "token_uyari_gun": 30,
-    "kredi_uyari_kalan": 100,
+    "kredi_uyari_kalan": 75,
     "aylik_kredi_limiti": 500,
     "haftalik_ozet_gunu": 0
   },
