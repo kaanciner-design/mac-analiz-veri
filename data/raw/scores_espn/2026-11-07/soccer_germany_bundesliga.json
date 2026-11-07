@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-07T17:30:47Z",
+  "fetched_at_utc": "2026-11-07T20:30:42Z",
   "league": "soccer_germany_bundesliga",
   "endpoint": "espn/ger.1/scoreboard",
   "params": {
@@ -94,6 +94,28 @@
       "kaynak": "espn",
       "espn_id": "401884737",
       "espn_mac": "SC Paderborn 07 - Eintracht Frankfurt",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "716d6e3f3e91c47a6efaa2e93d570533",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-07T17:30:00Z",
+      "completed": true,
+      "home_team": "VfB Stuttgart",
+      "away_team": "Werder Bremen",
+      "scores": [
+        {
+          "name": "VfB Stuttgart",
+          "score": "1"
+        },
+        {
+          "name": "Werder Bremen",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884743",
+      "espn_mac": "VfB Stuttgart - Werder Bremen",
       "espn_benzerlik": 1.0
     }
   ]
