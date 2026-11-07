@@ -70,6 +70,14 @@ jobs:
           SADECE_AI: ${{ inputs.sadece_ai && '1' || '' }}
         run: python scripts/run_daily.py
 
+      # Analiz arşivi ve kalibrasyon raporu: ham veriden yeniden üretilir, kredi harcamaz.
+      - name: Arşiv ve rapor
+        if: ${{ !inputs.sadece_yayinla && steps.guard.outputs.skip != 'true' }}
+        continue-on-error: true
+        run: |
+          python scripts/arsiv.py
+          python scripts/rapor.py
+
       - name: Commit ve push
         id: commit
         if: ${{ !inputs.sadece_yayinla && steps.guard.outputs.skip != 'true' }}
