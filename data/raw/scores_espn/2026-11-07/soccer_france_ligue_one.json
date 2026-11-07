@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-07T20:30:43Z",
+  "fetched_at_utc": "2026-11-07T22:30:43Z",
   "league": "soccer_france_ligue_one",
   "endpoint": "espn/fra.1/scoreboard",
   "params": {
@@ -28,6 +28,28 @@
       "kaynak": "espn",
       "espn_id": "401876411",
       "espn_mac": "AJ Auxerre - Paris FC",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "f7b240389fa5ec055c58a48ab153dcdd",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-07T19:45:00Z",
+      "completed": true,
+      "home_team": "Paris Saint Germain",
+      "away_team": "Troyes",
+      "scores": [
+        {
+          "name": "Paris Saint Germain",
+          "score": "1"
+        },
+        {
+          "name": "Troyes",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876407",
+      "espn_mac": "Paris Saint-Germain - Troyes",
       "espn_benzerlik": 1.0
     }
   ]
