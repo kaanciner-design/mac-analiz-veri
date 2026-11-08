@@ -93,6 +93,7 @@ LEAGUE_NAMES = {
     "soccer_germany_bundesliga": "Bundesliga",
     "soccer_france_ligue_one": "Ligue 1",
     "soccer_uefa_champs_league": "UEFA Şampiyonlar Ligi",
+    "soccer_uefa_nations_league": "UEFA Uluslar Ligi",
 }
 
 # AI bağlamı: lig ortalaması ve kendi başarı kaydımız ancak bu kadar örnekle anlamlı sayılır.
@@ -381,6 +382,7 @@ ESPN_LEAGUES = {
     "soccer_germany_bundesliga": "ger.1",
     "soccer_france_ligue_one": "fra.1",
     "soccer_uefa_champs_league": "uefa.champions",
+    "soccer_uefa_nations_league": "uefa.nations",
 }
 ESPN_KICKOFF_TOLERANCE = timedelta(minutes=20)
 ESPN_LOOKBACK_DAYS = 7  # The Odds API en fazla 3 gün geriye skor verir; ESPN'de birkaç günlük kesinti de telafi edilir
@@ -793,11 +795,24 @@ def load_all_predictions() -> list[dict]:
     return preds
 
 
+def window_end(computed: list[dict], cfg: dict) -> datetime:
+    """Tahmin/yayın penceresinin sonu. Normalde NOW + window_hours; o aralıkta hiç maç yoksa (milli ara gibi)
+    pencere en yakın maçın gününe kadar uzar (en fazla bos_donem_max_gun), uygulama boş kalmasın."""
+    pc = cfg["prediction"]
+    base = NOW + timedelta(hours=pc["window_hours"])
+    starts = sorted(t for t in (parse_time(m["baslama_utc"]) for m in computed) if t > NOW)
+    if not starts or starts[0] <= base or starts[0] > NOW + timedelta(days=pc.get("bos_donem_max_gun", 7)):
+        return base
+    end = starts[0] + timedelta(hours=24)
+    log(f"önümüzdeki {pc['window_hours']} saatte maç yok; pencere en yakın maç gününe uzatıldı: {iso(end)}")
+    return end
+
+
 def save_new_predictions(computed: list[dict], cfg: dict) -> None:
     history = load_all_predictions()
     existing_ids = {p["mac_id"] for p in history}
     record = read_json(PUBLIC_RECORD)  # önceki çalışmanın başarı kaydı; AI bağlamı için
-    window = timedelta(hours=cfg["prediction"]["window_hours"])
+    end = window_end(computed, cfg)
     path = PREDICTIONS / f"{TODAY_STR}.json"
     todays = read_json(path, [])
     added = no_ai = 0
@@ -805,7 +820,7 @@ def save_new_predictions(computed: list[dict], cfg: dict) -> None:
         if m["durum"] != "ok" or m["mac_id"] in existing_ids:
             continue
         start = parse_time(m["baslama_utc"])
-        if not (NOW < start <= NOW + window):
+        if not (NOW < start <= end):
             continue
         try:
             text = ai_analysis(m, cfg, history, record)
@@ -1097,12 +1112,12 @@ def update_track_record() -> None:
 # ---------------------------------------------------------- uygulama çıktısı
 
 def write_public(computed: list[dict], cfg: dict) -> None:
-    window = timedelta(hours=cfg["prediction"]["window_hours"])
+    end = window_end(computed, cfg)
     saved = {p["mac_id"]: p for p in load_all_predictions()}
     matches = []
     for m in computed:
         start = parse_time(m["baslama_utc"])
-        if not (NOW < start <= NOW + window):
+        if not (NOW < start <= end):
             continue
         p = saved.get(m["mac_id"])
         item = {
@@ -1124,10 +1139,10 @@ def write_public(computed: list[dict], cfg: dict) -> None:
         matches.append(item)
     matches.sort(key=lambda x: x["baslama_utc"])
 
-    free = choose_free_picks(matches, cfg["premium"]["gunluk_ucretsiz_guclu"], NOW + window)
+    free = choose_free_picks(matches, cfg["premium"]["gunluk_ucretsiz_guclu"], end)
     for item in matches:
         item["ucretsiz"] = item["mac_id"] in free
-    top = top_picks_public(choose_top_picks(matches, NOW + window), saved, load_final_scores())
+    top = top_picks_public(choose_top_picks(matches, end), saved, load_final_scores())
     write_json(PUBLIC_TODAY, {"guncelleme_utc": iso(NOW), "mac_sayisi": len(matches), "maclar": matches,
                               "en_guclu_3": top})
     log(f"public/bugun.json: {len(matches)} maç")

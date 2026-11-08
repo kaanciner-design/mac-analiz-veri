@@ -6,7 +6,8 @@
     "soccer_italy_serie_a",
     "soccer_germany_bundesliga",
     "soccer_france_ligue_one",
-    "soccer_uefa_champs_league"
+    "soccer_uefa_champs_league",
+    "soccer_uefa_nations_league"
   ],
   "odds": {
     "regions": "eu",
@@ -28,7 +29,8 @@
     "totals_line": 2.5
   },
   "prediction": {
-    "window_hours": 48
+    "window_hours": 48,
+    "bos_donem_max_gun": 7
   },
   "openrouter": {
     "model": "anthropic/claude-sonnet-5.5",
