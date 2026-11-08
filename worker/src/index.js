@@ -14,6 +14,10 @@ const LEAGUES = {
   soccer_germany_bundesliga: "ger.1",
   soccer_france_ligue_one: "fra.1",
   soccer_uefa_champs_league: "uefa.champions",
+  soccer_uefa_nations_league: "uefa.nations",
+  soccer_uefa_euro_qualification: "uefa.euroq",
+  soccer_fifa_world_cup_qualifiers_europe: "fifa.worldq.uefa",
+  soccer_fifa_world_cup_qualifiers_south_america: "fifa.worldq.conmebol",
 };
 const LIVE_TTL = 30; // saniye
 const OUR_TTL = 300; // bizim maç listemiz daha seyrek değişir
