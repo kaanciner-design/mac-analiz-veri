@@ -34,6 +34,9 @@ ESPN_LEAGUES = {
     "soccer_france_ligue_one": "fra.1",
     "soccer_uefa_champs_league": "uefa.champions",
     "soccer_uefa_nations_league": "uefa.nations",
+    "soccer_uefa_euro_qualification": "uefa.euroq",
+    "soccer_fifa_world_cup_qualifiers_europe": "fifa.worldq.uefa",
+    "soccer_fifa_world_cup_qualifiers_south_america": "fifa.worldq.conmebol",
 }
 DAYS_BACK = 3                     # The Odds API de en fazla 3 gün geriye skor verir
 KICKOFF_TOLERANCE = timedelta(minutes=20)

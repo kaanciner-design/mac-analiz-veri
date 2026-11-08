@@ -94,6 +94,9 @@ LEAGUE_NAMES = {
     "soccer_france_ligue_one": "Ligue 1",
     "soccer_uefa_champs_league": "UEFA Şampiyonlar Ligi",
     "soccer_uefa_nations_league": "UEFA Uluslar Ligi",
+    "soccer_uefa_euro_qualification": "Avrupa Şampiyonası Elemeleri",
+    "soccer_fifa_world_cup_qualifiers_europe": "Dünya Kupası Elemeleri (Avrupa)",
+    "soccer_fifa_world_cup_qualifiers_south_america": "Dünya Kupası Elemeleri (G. Amerika)",
 }
 
 # AI bağlamı: lig ortalaması ve kendi başarı kaydımız ancak bu kadar örnekle anlamlı sayılır.
@@ -292,6 +295,17 @@ def days_until_credit_reset(reset_day: int) -> int:
     return max(1, (reset - TODAY).days)
 
 
+def has_upcoming(leagues: list[str], cfg: dict) -> bool:
+    """Bu liglerin en yeni oran dosyalarında önümüzdeki odds_lookahead_hours içinde maç var mı (kredi harcamaz)."""
+    horizon = NOW + timedelta(hours=cfg["odds"]["odds_lookahead_hours"])
+    for lg in leagues:
+        latest = latest_odds_file(lg)
+        if latest and any(NOW < parse_time(ev["commence_time"]) <= horizon
+                          for ev in latest[1].get("response") or []):
+            return True
+    return False
+
+
 def plan_odds(leagues: list[str], cfg: dict, remaining: int | None) -> list[str]:
     """Hangi liglerin oranı çekilecek; aylık krediyi ay sonuna kadar yetecek şekilde böler.
 
@@ -383,6 +397,9 @@ ESPN_LEAGUES = {
     "soccer_france_ligue_one": "fra.1",
     "soccer_uefa_champs_league": "uefa.champions",
     "soccer_uefa_nations_league": "uefa.nations",
+    "soccer_uefa_euro_qualification": "uefa.euroq",
+    "soccer_fifa_world_cup_qualifiers_europe": "fifa.worldq.uefa",
+    "soccer_fifa_world_cup_qualifiers_south_america": "fifa.worldq.conmebol",
 }
 ESPN_KICKOFF_TOLERANCE = timedelta(minutes=20)
 ESPN_LOOKBACK_DAYS = 7  # The Odds API en fazla 3 gün geriye skor verir; ESPN'de birkaç günlük kesinti de telafi edilir
@@ -1241,7 +1258,10 @@ def step(name: str, fn, *args) -> bool:
 
 def main() -> int:
     cfg = load_config()
-    leagues = cfg["leagues"]
+    main_leagues = cfg["leagues"]
+    # Milli takım turnuvaları yalnız ana liglerde maç yokken (milli ara) sorgulanır; kredi korunur.
+    fallback = [lg for lg in cfg.get("yedek_ligler", []) if lg not in main_leagues]
+    leagues = main_leagues + fallback  # skor, olasılık ve yayın tüm listeyle çalışır (kredi harcamaz)
     ok = True
 
     client = None
@@ -1257,10 +1277,18 @@ def main() -> int:
         except Exception as e:
             ok = False
             error(f"aktif lig kontrolü: {e}")
-        if active:
-            odds_leagues = plan_odds(active, cfg, client.remaining)
-            HEALTH["sayilar"]["oran_ligleri"] = odds_leagues
+        active_main = [lg for lg in active if lg in main_leagues]
+        active_fallback = [lg for lg in active if lg in fallback]
+        odds_leagues = []
+        if active_main:
+            odds_leagues = plan_odds(active_main, cfg, client.remaining)
             ok &= step("ORAN ÇEK", fetch_odds, client, odds_leagues, cfg)
+        if active_fallback and not has_upcoming(active_main, cfg):
+            log(f"ana liglerde {cfg['odds']['odds_lookahead_hours']} saatte maç yok; milli takım turnuvalarına bakılıyor")
+            extra = plan_odds(active_fallback, cfg, client.remaining)
+            odds_leagues = odds_leagues + extra
+            ok &= step("MİLLİ MAÇ ORAN ÇEK", fetch_odds, client, extra, cfg)
+        HEALTH["sayilar"]["oran_ligleri"] = odds_leagues
         # Skorlar önce ESPN'den (ücretsiz); bulunamayanların ligleri için The Odds API yedek.
         # Sezonu biten ligin bekleyen tahminleri olabilir; skor için aktiflik şartı yok.
         ok &= step("ESPN SONUÇ", fetch_espn_scores, leagues, cfg)

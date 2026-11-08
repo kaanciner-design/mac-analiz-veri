@@ -28,7 +28,9 @@ LIG = {
     "soccer_turkey_super_league": "Süper Lig", "soccer_epl": "Premier Lig", "soccer_spain_la_liga": "La Liga",
     "soccer_italy_serie_a": "Serie A", "soccer_germany_bundesliga": "Bundesliga",
     "soccer_france_ligue_one": "Ligue 1", "soccer_uefa_champs_league": "Şampiyonlar Ligi",
-    "soccer_uefa_nations_league": "Uluslar Ligi",
+    "soccer_uefa_nations_league": "Uluslar Ligi", "soccer_uefa_euro_qualification": "EURO Elemeleri",
+    "soccer_fifa_world_cup_qualifiers_europe": "DK Elemeleri (Avrupa)",
+    "soccer_fifa_world_cup_qualifiers_south_america": "DK Elemeleri (G. Amerika)",
 }
 SONUC = {"1": "Ev sahibi", "X": "Beraberlik", "2": "Deplasman"}
 ROL = ("Favori", "İkinci", "En zayıf ihtimal")
