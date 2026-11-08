@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-08T19:30:43Z",
+  "fetched_at_utc": "2026-11-08T20:30:43Z",
   "league": "soccer_turkey_super_league",
   "endpoint": "espn/tur.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401888254",
       "espn_mac": "Alanyaspor - Trabzonspor",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "1fa78d1150755a8ec1d24cc1e19eeb0a",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-08T18:00:00Z",
+      "completed": true,
+      "home_team": "Besiktas JK",
+      "away_team": "Genclerbirligi SK",
+      "scores": [
+        {
+          "name": "Besiktas JK",
+          "score": "3"
+        },
+        {
+          "name": "Genclerbirligi SK",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888251",
+      "espn_mac": "Besiktas - Genclerbirligi",
       "espn_benzerlik": 1.0
     }
   ]

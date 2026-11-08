@@ -1,0 +1,78 @@
+{
+  "fetched_at_utc": "2026-11-08T19:30:43Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-08"
+    ]
+  },
+  "response": [
+    {
+      "id": "cf2febfddf729564889172cf83e8fbab",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-08T10:30:00Z",
+      "completed": true,
+      "home_team": "Çaykur Rizespor",
+      "away_team": "Erzurum BB",
+      "scores": [
+        {
+          "name": "Çaykur Rizespor",
+          "score": "2"
+        },
+        {
+          "name": "Erzurum BB",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888253",
+      "espn_mac": "Caykur Rizespor - Erzurum BB",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "6692a3ca274d09ffbfabd943320d62f5",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-08T13:00:00Z",
+      "completed": true,
+      "home_team": "Çorum FK",
+      "away_team": "Fenerbahce",
+      "scores": [
+        {
+          "name": "Çorum FK",
+          "score": "0"
+        },
+        {
+          "name": "Fenerbahce",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888372",
+      "espn_mac": "Çorum FK - Fenerbahce",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "a85eafd97e49ac329956fa1022be891d",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-08T15:30:00Z",
+      "completed": true,
+      "home_team": "Alanyaspor",
+      "away_team": "Trabzonspor",
+      "scores": [
+        {
+          "name": "Alanyaspor",
+          "score": "0"
+        },
+        {
+          "name": "Trabzonspor",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888254",
+      "espn_mac": "Alanyaspor - Trabzonspor",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
