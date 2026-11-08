@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-08T20:30:44Z",
+  "fetched_at_utc": "2026-11-08T22:30:41Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -94,6 +94,28 @@
       "kaynak": "espn",
       "espn_id": "401882807",
       "espn_mac": "Villarreal - Getafe",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "dd247b356d8fc53e4b4f9bfcfe09c924",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-08T20:00:00Z",
+      "completed": true,
+      "home_team": "Atlético Madrid",
+      "away_team": "Barcelona",
+      "scores": [
+        {
+          "name": "Atlético Madrid",
+          "score": "1"
+        },
+        {
+          "name": "Barcelona",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882816",
+      "espn_mac": "Atlético Madrid - Barcelona",
       "espn_benzerlik": 1.0
     }
   ]

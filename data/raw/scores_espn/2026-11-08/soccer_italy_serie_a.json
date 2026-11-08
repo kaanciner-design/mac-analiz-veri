@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-08T19:30:43Z",
+  "fetched_at_utc": "2026-11-08T22:30:41Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -95,6 +95,28 @@
       "espn_id": "401874808",
       "espn_mac": "Internazionale - Como",
       "espn_benzerlik": 0.78
+    },
+    {
+      "id": "7f50eb7deaebfbcd45c3f4e7cd3724e4",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-08T19:45:00Z",
+      "completed": true,
+      "home_team": "Fiorentina",
+      "away_team": "Juventus",
+      "scores": [
+        {
+          "name": "Fiorentina",
+          "score": "2"
+        },
+        {
+          "name": "Juventus",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875003",
+      "espn_mac": "Fiorentina - Juventus",
+      "espn_benzerlik": 1.0
     }
   ]
 }

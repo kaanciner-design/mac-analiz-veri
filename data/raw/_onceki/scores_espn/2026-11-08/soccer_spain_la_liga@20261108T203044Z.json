@@ -1,0 +1,100 @@
+{
+  "fetched_at_utc": "2026-11-08T20:30:44Z",
+  "league": "soccer_spain_la_liga",
+  "endpoint": "espn/esp.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-08"
+    ]
+  },
+  "response": [
+    {
+      "id": "c35673eb1e889309d6985c091a43a3f5",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-08T13:00:00Z",
+      "completed": true,
+      "home_team": "Elche CF",
+      "away_team": "Real Betis",
+      "scores": [
+        {
+          "name": "Elche CF",
+          "score": "0"
+        },
+        {
+          "name": "Real Betis",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882814",
+      "espn_mac": "Elche - Real Betis",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "339a6465fa5153fd8f31e487cf557cf0",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-08T15:15:00Z",
+      "completed": true,
+      "home_team": "Real Sociedad",
+      "away_team": "Rayo Vallecano",
+      "scores": [
+        {
+          "name": "Real Sociedad",
+          "score": "1"
+        },
+        {
+          "name": "Rayo Vallecano",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882810",
+      "espn_mac": "Real Sociedad - Rayo Vallecano",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "0d2e199bfba0db42871696c10037bad3",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-08T17:30:00Z",
+      "completed": true,
+      "home_team": "Celta Vigo",
+      "away_team": "Levante",
+      "scores": [
+        {
+          "name": "Celta Vigo",
+          "score": "0"
+        },
+        {
+          "name": "Levante",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882815",
+      "espn_mac": "Celta Vigo - Levante",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "81ad04996f63fb60b494d243b13ac586",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-08T17:30:00Z",
+      "completed": true,
+      "home_team": "Villarreal",
+      "away_team": "Getafe",
+      "scores": [
+        {
+          "name": "Villarreal",
+          "score": "2"
+        },
+        {
+          "name": "Getafe",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882807",
+      "espn_mac": "Villarreal - Getafe",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
