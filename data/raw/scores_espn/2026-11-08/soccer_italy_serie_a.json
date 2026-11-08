@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-08T14:30:43Z",
+  "fetched_at_utc": "2026-11-08T17:30:43Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -28,6 +28,50 @@
       "kaynak": "espn",
       "espn_id": "401874810",
       "espn_mac": "Napoli - Lazio",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "7a68b099b47ed7724062b661cd9af464",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-08T14:00:00Z",
+      "completed": true,
+      "home_team": "Genoa",
+      "away_team": "AC Milan",
+      "scores": [
+        {
+          "name": "Genoa",
+          "score": "1"
+        },
+        {
+          "name": "AC Milan",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875018",
+      "espn_mac": "Genoa - AC Milan",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "5ea6b7050b00fcc1832f7938794dd755",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-08T14:00:00Z",
+      "completed": true,
+      "home_team": "Monza",
+      "away_team": "Atalanta BC",
+      "scores": [
+        {
+          "name": "Monza",
+          "score": "0"
+        },
+        {
+          "name": "Atalanta BC",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874800",
+      "espn_mac": "Monza - Atalanta",
       "espn_benzerlik": 1.0
     }
   ]

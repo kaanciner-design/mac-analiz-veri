@@ -1,0 +1,100 @@
+{
+  "fetched_at_utc": "2026-11-08T17:30:43Z",
+  "league": "soccer_epl",
+  "endpoint": "espn/eng.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-08"
+    ]
+  },
+  "response": [
+    {
+      "id": "79ed3df594d7b352ef027128b1ba5d0a",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-11-08T14:00:00Z",
+      "completed": true,
+      "home_team": "Ipswich Town",
+      "away_team": "Bournemouth",
+      "scores": [
+        {
+          "name": "Ipswich Town",
+          "score": "1"
+        },
+        {
+          "name": "Bournemouth",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878759",
+      "espn_mac": "Ipswich Town - AFC Bournemouth",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "8e3ca98e29be84dd4a882ed05f50fa79",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-11-08T14:00:00Z",
+      "completed": true,
+      "home_team": "Brighton and Hove Albion",
+      "away_team": "Brentford",
+      "scores": [
+        {
+          "name": "Brighton and Hove Albion",
+          "score": "2"
+        },
+        {
+          "name": "Brentford",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879244",
+      "espn_mac": "Brighton & Hove Albion - Brentford",
+      "espn_benzerlik": 0.95
+    },
+    {
+      "id": "3a4608abdf257d2a0024b944757d9dc9",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-11-08T14:00:00Z",
+      "completed": true,
+      "home_team": "Sunderland",
+      "away_team": "Chelsea",
+      "scores": [
+        {
+          "name": "Sunderland",
+          "score": "1"
+        },
+        {
+          "name": "Chelsea",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879239",
+      "espn_mac": "Sunderland - Chelsea",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "0cfbab01e152f81e34f9014e02c7eb79",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-11-08T14:00:00Z",
+      "completed": true,
+      "home_team": "Crystal Palace",
+      "away_team": "Liverpool",
+      "scores": [
+        {
+          "name": "Crystal Palace",
+          "score": "1"
+        },
+        {
+          "name": "Liverpool",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879243",
+      "espn_mac": "Crystal Palace - Liverpool",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
