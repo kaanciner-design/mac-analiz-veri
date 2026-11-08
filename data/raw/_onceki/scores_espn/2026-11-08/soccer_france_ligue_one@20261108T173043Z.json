@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-08T17:30:43Z",
+  "league": "soccer_france_ligue_one",
+  "endpoint": "espn/fra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-08"
+    ]
+  },
+  "response": [
+    {
+      "id": "4288fbe018e6e6fb223e389bcf3e57dd",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-08T14:00:00Z",
+      "completed": true,
+      "home_team": "Rennes",
+      "away_team": "Lille",
+      "scores": [
+        {
+          "name": "Rennes",
+          "score": "1"
+        },
+        {
+          "name": "Lille",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876406",
+      "espn_mac": "Stade Rennais - Lille",
+      "espn_benzerlik": 0.76
+    }
+  ]
+}

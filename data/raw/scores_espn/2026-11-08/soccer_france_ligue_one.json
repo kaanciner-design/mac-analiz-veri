@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-08T17:30:43Z",
+  "fetched_at_utc": "2026-11-08T19:30:43Z",
   "league": "soccer_france_ligue_one",
   "endpoint": "espn/fra.1/scoreboard",
   "params": {
@@ -29,6 +29,94 @@
       "espn_id": "401876406",
       "espn_mac": "Stade Rennais - Lille",
       "espn_benzerlik": 0.76
+    },
+    {
+      "id": "a529e5762f18d97981194ec3668dc3d3",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-08T16:15:00Z",
+      "completed": true,
+      "home_team": "Le Mans FC",
+      "away_team": "AS Monaco",
+      "scores": [
+        {
+          "name": "Le Mans FC",
+          "score": "1"
+        },
+        {
+          "name": "AS Monaco",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876408",
+      "espn_mac": "Le Mans - AS Monaco",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "54fae64b1421d836e07a17cad0536c73",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-08T16:15:00Z",
+      "completed": true,
+      "home_team": "Angers",
+      "away_team": "Nice",
+      "scores": [
+        {
+          "name": "Angers",
+          "score": "0"
+        },
+        {
+          "name": "Nice",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876412",
+      "espn_mac": "Angers - Nice",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "cc9731ee7796fe0d532f11ca2aa522c9",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-08T16:15:00Z",
+      "completed": true,
+      "home_team": "Brest",
+      "away_team": "Lyon",
+      "scores": [
+        {
+          "name": "Brest",
+          "score": "2"
+        },
+        {
+          "name": "Lyon",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876410",
+      "espn_mac": "Brest - Lyon",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "3e9954446f26494c04c4967db523d375",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-08T16:15:00Z",
+      "completed": true,
+      "home_team": "Le Havre",
+      "away_team": "Lorient",
+      "scores": [
+        {
+          "name": "Le Havre",
+          "score": "0"
+        },
+        {
+          "name": "Lorient",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876409",
+      "espn_mac": "Le Havre AC - Lorient",
+      "espn_benzerlik": 1.0
     }
   ]
 }

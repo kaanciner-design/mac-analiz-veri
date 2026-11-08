@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-08T17:30:43Z",
+  "fetched_at_utc": "2026-11-08T19:30:43Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -73,6 +73,28 @@
       "espn_id": "401874800",
       "espn_mac": "Monza - Atalanta",
       "espn_benzerlik": 1.0
+    },
+    {
+      "id": "657fd1ac35832f65fcc6feba93970e10",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-08T17:00:00Z",
+      "completed": true,
+      "home_team": "Inter Milan",
+      "away_team": "Como",
+      "scores": [
+        {
+          "name": "Inter Milan",
+          "score": "2"
+        },
+        {
+          "name": "Como",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874808",
+      "espn_mac": "Internazionale - Como",
+      "espn_benzerlik": 0.78
     }
   ]
 }

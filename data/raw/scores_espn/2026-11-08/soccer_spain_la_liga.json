@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-08T17:30:43Z",
+  "fetched_at_utc": "2026-11-08T19:30:43Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -28,6 +28,28 @@
       "kaynak": "espn",
       "espn_id": "401882814",
       "espn_mac": "Elche - Real Betis",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "339a6465fa5153fd8f31e487cf557cf0",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-08T15:15:00Z",
+      "completed": true,
+      "home_team": "Real Sociedad",
+      "away_team": "Rayo Vallecano",
+      "scores": [
+        {
+          "name": "Real Sociedad",
+          "score": "1"
+        },
+        {
+          "name": "Rayo Vallecano",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882810",
+      "espn_mac": "Real Sociedad - Rayo Vallecano",
       "espn_benzerlik": 1.0
     }
   ]
