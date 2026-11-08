@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-08T19:30:43Z",
+  "league": "soccer_germany_bundesliga",
+  "endpoint": "espn/ger.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-08"
+    ]
+  },
+  "response": [
+    {
+      "id": "c70f9f21f48464daa93973147502e183",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-08T14:30:00Z",
+      "completed": true,
+      "home_team": "1. FC Köln",
+      "away_team": "Bayer Leverkusen",
+      "scores": [
+        {
+          "name": "1. FC Köln",
+          "score": "1"
+        },
+        {
+          "name": "Bayer Leverkusen",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884738",
+      "espn_mac": "FC Cologne - Bayer Leverkusen",
+      "espn_benzerlik": 0.73
+    },
+    {
+      "id": "c1b9696d88719cb8832d794b986cdd68",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-08T16:30:00Z",
+      "completed": true,
+      "home_team": "SC Freiburg",
+      "away_team": "Union Berlin",
+      "scores": [
+        {
+          "name": "SC Freiburg",
+          "score": "2"
+        },
+        {
+          "name": "Union Berlin",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884741",
+      "espn_mac": "SC Freiburg - 1. FC Union Berlin",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
