@@ -881,6 +881,106 @@ def save_new_predictions(computed: list[dict], cfg: dict) -> None:
         warn(f"{no_ai} tahmin AI metni olmadan kaydedildi (OpenRouter hatası, anahtar ya da yasak kelime)")
 
 
+# ---------------------------------------------------------- AI yorumunun diğer dillere çevirisi
+# Yorum Türkçe üretilir; config openrouter.ceviri_dilleri listesindeki diller için çevrilip "ai_metinler"de saklanır.
+# Liste boşken (varsayılan) hiçbir istek atılmaz. Uygulama yorumu kullanıcının dilinde gösterir, yoksa göstermez.
+TRANSLATION_LANGS = {"en": "English", "es": "Spanish", "de": "German", "fr": "French", "it": "Italian",
+                     "pt": "Brazilian Portuguese"}
+# Her dilde bahis dili yasak (Türkçedeki BANNED_WORDS'ün karşılıkları).
+BANNED_FOREIGN = re.compile(
+    r"\b(bet|bets|betting|odds|tips?|tipster|bookmakers?|apuestas?|cuotas?|momios|wett\w*|quoten|tipps?|"
+    r"paris sportifs?|cotes?|parieurs?|scommess\w*|quote|apostas?|bolão|quiniela)\b",
+    re.IGNORECASE,
+)
+
+
+def _numbers(text: str) -> list[str]:
+    return sorted(re.findall(r"\d+", text))
+
+
+def translate_ai(text: str, lang: str, cfg: dict, mac_id: str = "") -> str | None:
+    """Türkçe AI yorumunu çevirir. Sayılar birebir korunmalı, yasak kelime olmamalı, yanıt tam cümleyle bitmeli."""
+    oc = cfg["openrouter"]
+    name = TRANSLATION_LANGS[lang]
+    pct = "49 %" if lang == "fr" else "49%"
+    prompt = (
+        f"Translate the following football match assessment from Turkish into natural {name} for app users.\n"
+        f"- Keep every number exactly as it is; write percentages like {pct}.\n"
+        "- Keep team names unchanged.\n"
+        "- Describe total goals as '3 or more goals' / 'at most 2 goals' in the target language; never use "
+        "'over/under' or '2.5'.\n"
+        "- Never use betting words (bet, odds, tips, bookmaker or their equivalents); say 'probability' instead.\n"
+        "- Output only the translated text, no title, quotes or notes.\n\n"
+        f"{text}"
+    )
+    for attempt in range(2):
+        try:
+            resp = requests.post(
+                OPENROUTER_URL,
+                headers={"Authorization": f"Bearer {OPENROUTER_API_KEY}", "Content-Type": "application/json"},
+                json={
+                    "model": oc.get("ceviri_model") or oc["model"],
+                    "messages": [{"role": "user", "content": prompt}],
+                    "max_tokens": oc["max_tokens"],
+                    "temperature": 0.2,
+                    "reasoning": oc.get("reasoning", {"enabled": False}),
+                    "usage": {"include": True},
+                },
+                timeout=oc["timeout_seconds"],
+            )
+            if resp.status_code != 200:
+                log(f"HATA çeviri HTTP {resp.status_code}: {redact(resp.text[:200])}")
+                continue
+            body = resp.json()
+            out = (body["choices"][0]["message"]["content"] or "").strip()
+            cost = float((body.get("usage") or {}).get("cost") or 0)
+            HEALTH["sayilar"]["ai_maliyet_usd"] = round(HEALTH["sayilar"].get("ai_maliyet_usd", 0) + cost, 5)
+        except Exception as e:
+            log(f"HATA çeviri: {type(e).__name__}: {redact(str(e))}")
+            continue
+        banned = BANNED_FOREIGN.search(out)
+        complete = body["choices"][0].get("finish_reason") in (None, "stop") and out.endswith((".", "!", "?", "…"))
+        if out and not banned and complete and _numbers(out) == _numbers(text):
+            log(f"{mac_id}: AI çevirisi {lang}, maliyet ${cost:.5f}")
+            return out
+        why = f"yasak kelime '{banned.group(0)}'" if banned else ("yarım" if not complete else "sayılar değişti")
+        log(f"{mac_id}: AI çevirisi {lang} kurallara uymadı: {why} (deneme {attempt + 1})")
+    return None
+
+
+def fill_ai_translations(cfg: dict) -> None:
+    """Başlamamış maçların Türkçe yorumunu açık dillere çevirir (eksik olanları). Liste boşsa hiçbir şey yapmaz."""
+    langs = [l for l in cfg["openrouter"].get("ceviri_dilleri", []) if l in TRANSLATION_LANGS]
+    if not langs:
+        return
+    if not OPENROUTER_API_KEY:
+        log("OPENROUTER_API_KEY yok, çeviri yapılmıyor")
+        return
+    done = failed = 0
+    for path in sorted(PREDICTIONS.glob("*.json")):
+        preds = read_json(path, [])
+        changed = False
+        for p in preds:
+            if not p.get("ai_metin") or parse_time(p["baslama_utc"]) <= NOW:
+                continue
+            have = p.setdefault("ai_metinler", {})
+            for lang in langs:
+                if have.get(lang):
+                    continue
+                out = translate_ai(plain_goals(p["ai_metin"]), lang, cfg, p["mac_id"])
+                if out:
+                    have[lang] = out
+                    changed = True
+                    done += 1
+                else:
+                    failed += 1
+        if changed:
+            write_json(path, preds)
+    log(f"{done} AI çevirisi eklendi ({', '.join(langs)})")
+    if failed:
+        warn(f"{failed} AI çevirisi yapılamadı")
+
+
 def fill_missing_ai(cfg: dict) -> None:
     """Henüz başlamamış maçlardan AI metni eksik kalanları (ör. OpenRouter kesintisi) tamamlar.
     Tahminin kendisi değişmez; yalnızca ai_metin ve ai_model alanları doldurulur."""
@@ -1107,6 +1207,7 @@ def update_track_record() -> None:
                 "guven": p["guven"],
                 "alt_ust": au,
                 "ai_metin": plain_goals(p["ai_metin"]),
+                "ai_metinler": p.get("ai_metinler") or None,
                 "gercek_sonuc": res["sonuc"] if res else None,
                 "skor": res["skor"] if res else None,
                 "toplam_gol": res["toplam_gol"] if res else None,
@@ -1157,10 +1258,11 @@ def write_public(computed: list[dict], cfg: dict) -> None:
         }
         if p:  # kayıtlı tahmin varsa onu göster (sonradan değişmez)
             item.update(durum="ok", olasiliklar=p["olasiliklar"], tahmin=p["tahmin"],
-                        guven=p["guven"], alt_ust=p.get("alt_ust"), ai_metin=plain_goals(p["ai_metin"]))
+                        guven=p["guven"], alt_ust=p.get("alt_ust"), ai_metin=plain_goals(p["ai_metin"]),
+                        ai_metinler=p.get("ai_metinler") or None)
         else:
             item.update(durum="yetersiz_veri", olasiliklar=None, tahmin=None, guven=None, alt_ust=None,
-                        ai_metin=None)
+                        ai_metin=None, ai_metinler=None)
         # Arşivden hesaplanan son maçlar; takımın kaydı yoksa null. Uygulama 1.1'de gösterecek.
         forms = current_forms()
         item["form"] = {"ev_sahibi": forms.get(m["ev_sahibi"]), "deplasman": forms.get(m["deplasman"])}
@@ -1329,6 +1431,7 @@ def main() -> int:
     if not AI_ONLY:
         ok &= step("TAHMİN KAYDET", save_new_predictions, computed, cfg)
     # API'ye istek atmaz (arşivdeki skorlarla çalışır); sadece-AI çalışmasında da geçmiş metinleri tazelenir.
+    ok &= step("AI ÇEVİRİ", fill_ai_translations, cfg)
     ok &= step("SONUÇ EŞLEŞTİR", update_track_record)
     ok &= step("UYGULAMA ÇIKTISI", write_public, computed, cfg)
 
