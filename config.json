@@ -39,7 +39,8 @@
   },
   "prediction": {
     "window_hours": 48,
-    "bos_donem_max_gun": 7
+    "bos_donem_max_gun": 7,
+    "bos_donem_min_mac": 5
   },
   "openrouter": {
     "model": "anthropic/claude-sonnet-5.5",

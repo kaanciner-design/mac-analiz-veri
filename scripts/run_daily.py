@@ -821,17 +821,20 @@ def load_all_predictions() -> list[dict]:
 
 
 def window_end(computed: list[dict], cfg: dict) -> datetime:
-    """Tahmin/yayın penceresinin sonu. Normalde NOW + window_hours; o aralıkta hiç maç yoksa (milli ara gibi)
-    pencere en yakın maçın gününe kadar uzar (en fazla bos_donem_max_gun), uygulama boş kalmasın."""
+    """Tahmin/yayın penceresinin sonu. Normalde NOW + window_hours; o aralıkta bos_donem_min_mac'tan az maç
+    varsa (milli ara gibi) pencere, en az o kadar maç kapsanana kadar uzar (en fazla bos_donem_max_gun)."""
     pc = cfg["prediction"]
     base = NOW + timedelta(hours=pc["window_hours"])
-    starts = sorted(t for t in (parse_time(m["baslama_utc"]) for m in computed) if t > NOW)
-    if not starts or starts[0] <= base or starts[0] > NOW + timedelta(days=pc.get("bos_donem_max_gun", 7)):
+    cap = NOW + timedelta(days=pc.get("bos_donem_max_gun", 7))
+    need = pc.get("bos_donem_min_mac", 5)
+    starts = sorted(t for t in (parse_time(m["baslama_utc"]) for m in computed) if NOW < t <= cap)
+    if not starts or sum(1 for t in starts if t <= base) >= need:
         return base
-    end = starts[0] + timedelta(hours=24)
-    log(f"önümüzdeki {pc['window_hours']} saatte maç yok; pencere en yakın maç gününe uzatıldı: {iso(end)}")
+    kth = starts[min(need, len(starts)) - 1]
+    end = max(base, min(cap, kth + timedelta(hours=24)))
+    if end > base:
+        log(f"önümüzdeki {pc['window_hours']} saatte {need}'ten az maç var; pencere uzatıldı: {iso(end)}")
     return end
-
 
 def save_new_predictions(computed: list[dict], cfg: dict) -> None:
     history = load_all_predictions()
