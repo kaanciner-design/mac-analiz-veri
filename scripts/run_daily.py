@@ -888,7 +888,7 @@ TRANSLATION_LANGS = {"en": "English", "es": "Spanish", "de": "German", "fr": "Fr
                      "pt": "Brazilian Portuguese"}
 # Her dilde bahis dili yasak (Türkçedeki BANNED_WORDS'ün karşılıkları).
 BANNED_FOREIGN = re.compile(
-    r"\b(bet|bets|betting|odds|tips?|tipster|bookmakers?|apuestas?|cuotas?|momios|wetten|wette|\w*wetten|wettanbieter\w*|quoten|tipps?|"
+    r"\b(bet|bets|betting|odds|tips|tipster|bookmakers?|apuestas?|cuotas?|momios|wetten|wette|\w*wetten|wettanbieter\w*|quoten|tipps?|"
     r"paris sportifs?|cotes?|parieurs?|scommess\w*|quote|apostas?|bolão|quiniela)\b",
     re.IGNORECASE,
 )
