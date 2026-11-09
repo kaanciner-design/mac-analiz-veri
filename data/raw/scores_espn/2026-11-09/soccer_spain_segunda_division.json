@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-09T22:30:44Z",
+  "league": "soccer_spain_segunda_division",
+  "endpoint": "espn/esp.2/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-09"
+    ]
+  },
+  "response": [
+    {
+      "id": "f52b83a74c511828f6155889d751d191",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-09T19:30:00Z",
+      "completed": true,
+      "home_team": "Sabadell FC",
+      "away_team": "Real Sociedad B",
+      "scores": [
+        {
+          "name": "Sabadell FC",
+          "score": "0"
+        },
+        {
+          "name": "Real Sociedad B",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883139",
+      "espn_mac": "CD Sabadell - Real Sociedad II",
+      "espn_benzerlik": 0.95
+    }
+  ]
+}
