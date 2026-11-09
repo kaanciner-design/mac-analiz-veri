@@ -31,6 +31,7 @@ LIG = {
     "soccer_uefa_nations_league": "Uluslar Ligi", "soccer_uefa_euro_qualification": "EURO Elemeleri",
     "soccer_fifa_world_cup_qualifiers_europe": "DK Elemeleri (Avrupa)",
     "soccer_fifa_world_cup_qualifiers_south_america": "DK Elemeleri (G. Amerika)",
+    "soccer_england_league1": "League One", "soccer_england_league2": "League Two", "soccer_spain_segunda_division": "İspanya 2. Lig", "soccer_brazil_campeonato": "Brezilya Série A",
 }
 SONUC = {"1": "Ev sahibi", "X": "Beraberlik", "2": "Deplasman"}
 ROL = ("Favori", "İkinci", "En zayıf ihtimal")

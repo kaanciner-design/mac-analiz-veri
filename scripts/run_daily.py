@@ -97,6 +97,10 @@ LEAGUE_NAMES = {
     "soccer_uefa_euro_qualification": "Avrupa Şampiyonası Elemeleri",
     "soccer_fifa_world_cup_qualifiers_europe": "Dünya Kupası Elemeleri (Avrupa)",
     "soccer_fifa_world_cup_qualifiers_south_america": "Dünya Kupası Elemeleri (G. Amerika)",
+    "soccer_england_league1": "İngiltere League One",
+    "soccer_england_league2": "İngiltere League Two",
+    "soccer_spain_segunda_division": "İspanya 2. Lig",
+    "soccer_brazil_campeonato": "Brezilya Série A",
 }
 
 # AI bağlamı: lig ortalaması ve kendi başarı kaydımız ancak bu kadar örnekle anlamlı sayılır.
@@ -400,6 +404,10 @@ ESPN_LEAGUES = {
     "soccer_uefa_euro_qualification": "uefa.euroq",
     "soccer_fifa_world_cup_qualifiers_europe": "fifa.worldq.uefa",
     "soccer_fifa_world_cup_qualifiers_south_america": "fifa.worldq.conmebol",
+    "soccer_england_league1": "eng.3",
+    "soccer_england_league2": "eng.4",
+    "soccer_spain_segunda_division": "esp.2",
+    "soccer_brazil_campeonato": "bra.1",
 }
 ESPN_KICKOFF_TOLERANCE = timedelta(minutes=20)
 ESPN_LOOKBACK_DAYS = 7  # The Odds API en fazla 3 gün geriye skor verir; ESPN'de birkaç günlük kesinti de telafi edilir
