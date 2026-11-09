@@ -1,0 +1,31 @@
+[
+  {
+    "mac_id": "f52b83a74c511828f6155889d751d191",
+    "lig": "soccer_spain_segunda_division",
+    "ev_sahibi": "Sabadell FC",
+    "deplasman": "Real Sociedad B",
+    "baslama_utc": "2026-11-09T19:30:00Z",
+    "olasiliklar": {
+      "1": 0.5475,
+      "X": 0.2593,
+      "2": 0.1932
+    },
+    "tahmin": "1",
+    "guven": 0.2882,
+    "gecerli_kaynak_sayisi": 15,
+    "kaynak_sapma": 0.0098,
+    "alt_ust": {
+      "cizgi": 2.5,
+      "olasiliklar": {
+        "ust": 0.472,
+        "alt": 0.528
+      },
+      "tahmin": "alt",
+      "guven": 0.056,
+      "kaynak_sayisi": 11
+    },
+    "ai_metin": "Sabadell bu maça net bir favori olarak giriyor; galibiyet olasılığı %55 ile rakibinin (%19) epey önünde. Gol beklentisi ise dengeli: en fazla 2 gol (%53) hafif önde olduğundan, Sabadell'in farklı ama kontrollü bir skorla kazanması daha olası görünüyor. Bu güven seviyesindeki geçmiş tahminlerimiz 87 maçta %61 isabet yakalarken olasılıklara göre beklenen %49'du; yani bu tür maçlarda beklentinin üzerinde bir performans gösterdik. En olası ikinci sonuç beraberlik, %26 ile makul bir ihtimal; Real Sociedad B galibiyeti ise %19 ile düşük kalıyor.",
+    "ai_model": "anthropic/claude-sonnet-5.5",
+    "kayit_utc": "2026-11-09T00:31:29Z"
+  }
+]
