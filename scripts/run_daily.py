@@ -894,8 +894,10 @@ BANNED_FOREIGN = re.compile(
 )
 
 
-def _numbers(text: str) -> list[str]:
-    return sorted(re.findall(r"\d+", text))
+def _numbers(text: str) -> set[str]:
+    """Çeviride korunması gereken sayılar. Gol sınırını anlatan 2 ve 3 yazıyla da yazılabildiği için
+    ("üç veya daha fazla gol" -> "3 or more goals") karşılaştırmaya alınmaz; olasılıklar ve maç sayıları alınır."""
+    return set(re.findall(r"\d+", text)) - {"2", "3"}
 
 
 def translate_ai(text: str, lang: str, cfg: dict, mac_id: str = "") -> str | None:
