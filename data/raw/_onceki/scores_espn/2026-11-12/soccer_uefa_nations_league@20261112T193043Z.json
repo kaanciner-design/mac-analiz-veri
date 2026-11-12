@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-12T19:30:43Z",
+  "league": "soccer_uefa_nations_league",
+  "endpoint": "espn/uefa.nations/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-12"
+    ]
+  },
+  "response": [
+    {
+      "id": "c25477408b57267248b491fa5eab2572",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-12T17:00:00Z",
+      "completed": true,
+      "home_team": "Armenia",
+      "away_team": "Cyprus",
+      "scores": [
+        {
+          "name": "Armenia",
+          "score": "1"
+        },
+        {
+          "name": "Cyprus",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861146",
+      "espn_mac": "Armenia - Cyprus",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "d598d5e914a905ef70b01fd1b444aecb",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-12T17:00:00Z",
+      "completed": true,
+      "home_team": "Turkey",
+      "away_team": "Belgium",
+      "scores": [
+        {
+          "name": "Turkey",
+          "score": "1"
+        },
+        {
+          "name": "Belgium",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861145",
+      "espn_mac": "Türkiye - Belgium",
+      "espn_benzerlik": 0.88
+    }
+  ]
+}

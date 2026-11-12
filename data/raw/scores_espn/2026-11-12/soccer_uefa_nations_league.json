@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-12T19:30:43Z",
+  "fetched_at_utc": "2026-11-12T22:30:44Z",
   "league": "soccer_uefa_nations_league",
   "endpoint": "espn/uefa.nations/scoreboard",
   "params": {
@@ -51,6 +51,138 @@
       "espn_id": "401861145",
       "espn_mac": "Türkiye - Belgium",
       "espn_benzerlik": 0.88
+    },
+    {
+      "id": "21f1d732a768ec97ab405050ec9be408",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-12T19:45:00Z",
+      "completed": true,
+      "home_team": "Albania",
+      "away_team": "Finland",
+      "scores": [
+        {
+          "name": "Albania",
+          "score": "2"
+        },
+        {
+          "name": "Finland",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861147",
+      "espn_mac": "Albania - Finland",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "3caa30ea2ac5a1be30724132ba10d82b",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-12T19:45:00Z",
+      "completed": true,
+      "home_team": "San Marino",
+      "away_team": "Belarus",
+      "scores": [
+        {
+          "name": "San Marino",
+          "score": "0"
+        },
+        {
+          "name": "Belarus",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861149",
+      "espn_mac": "San Marino - Belarus",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "8a1174de9079b530bd6612e3fde6e2fa",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-12T19:45:00Z",
+      "completed": true,
+      "home_team": "England",
+      "away_team": "Croatia",
+      "scores": [
+        {
+          "name": "England",
+          "score": "2"
+        },
+        {
+          "name": "Croatia",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861150",
+      "espn_mac": "England - Croatia",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "87441c4ff41ea3d37812826345450408",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-12T19:45:00Z",
+      "completed": true,
+      "home_team": "Czech Republic",
+      "away_team": "Spain",
+      "scores": [
+        {
+          "name": "Czech Republic",
+          "score": "0"
+        },
+        {
+          "name": "Spain",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861148",
+      "espn_mac": "Czechia - Spain",
+      "espn_benzerlik": 0.79
+    },
+    {
+      "id": "c096e9bfabbbb93326413433b7c63511",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-12T19:45:00Z",
+      "completed": true,
+      "home_team": "Italy",
+      "away_team": "France",
+      "scores": [
+        {
+          "name": "Italy",
+          "score": "3"
+        },
+        {
+          "name": "France",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861151",
+      "espn_mac": "Italy - France",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "030f628eb3a7ad16c3bca6884c18c56e",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-12T19:45:00Z",
+      "completed": true,
+      "home_team": "Montenegro",
+      "away_team": "Latvia",
+      "scores": [
+        {
+          "name": "Montenegro",
+          "score": "2"
+        },
+        {
+          "name": "Latvia",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861152",
+      "espn_mac": "Montenegro - Latvia",
+      "espn_benzerlik": 1.0
     }
   ]
 }
