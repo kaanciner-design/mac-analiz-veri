@@ -1,41 +1,41 @@
 {
-  "olusturma_utc": "2026-11-13T17:30:57Z",
-  "mac_sayisi": 307,
+  "olusturma_utc": "2026-11-13T19:30:52Z",
+  "mac_sayisi": 308,
   "donem": [
     "2026-10-12",
-    "2026-11-12"
+    "2026-11-13"
   ],
   "min_orneklem": 30,
   "kaynak_karsilastirma": {
     "piyasa_ortalamasi": {
-      "n": 307,
-      "brier": 0.5111,
-      "log_kayip": 0.8809,
-      "favori_isabet": 0.6384
+      "n": 308,
+      "brier": 0.5115,
+      "log_kayip": 0.8815,
+      "favori_isabet": 0.6396
     },
     "pinnacle": {
-      "n": 306,
-      "brier": 0.5098,
-      "log_kayip": 0.8791,
-      "favori_isabet": 0.6373
-    },
-    "betfair_borsa": {
       "n": 307,
-      "brier": 0.5087,
-      "log_kayip": 0.8777,
+      "brier": 0.5103,
+      "log_kayip": 0.8797,
       "favori_isabet": 0.6384
     },
+    "betfair_borsa": {
+      "n": 308,
+      "brier": 0.5092,
+      "log_kayip": 0.8783,
+      "favori_isabet": 0.6396
+    },
     "ilk_goruntu_piyasa": {
-      "n": 307,
-      "brier": 0.5161,
-      "log_kayip": 0.8884,
-      "favori_isabet": 0.6287
+      "n": 308,
+      "brier": 0.5165,
+      "log_kayip": 0.8888,
+      "favori_isabet": 0.6299
     },
     "yayinlanan_tahminimiz": {
-      "n": 307,
-      "brier": 0.5114,
-      "log_kayip": 0.8813,
-      "favori_isabet": 0.6417
+      "n": 308,
+      "brier": 0.5117,
+      "log_kayip": 0.8818,
+      "favori_isabet": 0.6429
     }
   },
   "olasilik_dilimleri": [
@@ -113,14 +113,14 @@
     },
     {
       "grup": "%30-35",
-      "n": 76,
-      "beklenen": 0.3183,
-      "gerceklesen": 0.2895,
-      "fark": -0.0288,
-      "ga_alt": 0.1996,
-      "ga_ust": 0.3996,
-      "beklenen_sayi": 24.2,
-      "gerceklesen_sayi": 22,
+      "n": 79,
+      "beklenen": 0.3188,
+      "gerceklesen": 0.2911,
+      "fark": -0.0277,
+      "ga_alt": 0.2025,
+      "ga_ust": 0.3991,
+      "beklenen_sayi": 25.2,
+      "gerceklesen_sayi": 23,
       "anlamli": false
     },
     {
@@ -259,37 +259,37 @@
   "sonuc_turu": [
     {
       "grup": "Ev sahibi",
-      "n": 307,
-      "beklenen": 0.4295,
-      "gerceklesen": 0.4853,
-      "fark": 0.0559,
-      "ga_alt": 0.43,
-      "ga_ust": 0.5411,
-      "beklenen_sayi": 131.9,
-      "gerceklesen_sayi": 149,
+      "n": 308,
+      "beklenen": 0.4292,
+      "gerceklesen": 0.487,
+      "fark": 0.0578,
+      "ga_alt": 0.4317,
+      "ga_ust": 0.5427,
+      "beklenen_sayi": 132.2,
+      "gerceklesen_sayi": 150,
       "anlamli": true
     },
     {
       "grup": "Beraberlik",
-      "n": 307,
-      "beklenen": 0.2332,
-      "gerceklesen": 0.1596,
-      "fark": -0.0735,
-      "ga_alt": 0.1229,
-      "ga_ust": 0.2047,
-      "beklenen_sayi": 71.6,
+      "n": 308,
+      "beklenen": 0.2334,
+      "gerceklesen": 0.1591,
+      "fark": -0.0743,
+      "ga_alt": 0.1225,
+      "ga_ust": 0.2041,
+      "beklenen_sayi": 71.9,
       "gerceklesen_sayi": 49,
       "anlamli": true
     },
     {
       "grup": "Deplasman",
-      "n": 307,
-      "beklenen": 0.3374,
-      "gerceklesen": 0.355,
-      "fark": 0.0177,
-      "ga_alt": 0.3036,
-      "ga_ust": 0.4101,
-      "beklenen_sayi": 103.6,
+      "n": 308,
+      "beklenen": 0.3373,
+      "gerceklesen": 0.3539,
+      "fark": 0.0166,
+      "ga_alt": 0.3026,
+      "ga_ust": 0.4088,
+      "beklenen_sayi": 103.9,
       "gerceklesen_sayi": 109,
       "anlamli": false
     }
@@ -297,37 +297,37 @@
   "rol": [
     {
       "grup": "Favori",
-      "n": 307,
-      "beklenen": 0.5357,
-      "gerceklesen": 0.6384,
-      "fark": 0.1028,
-      "ga_alt": 0.5833,
-      "ga_ust": 0.6902,
-      "beklenen_sayi": 164.4,
-      "gerceklesen_sayi": 196,
+      "n": 308,
+      "beklenen": 0.535,
+      "gerceklesen": 0.6396,
+      "fark": 0.1046,
+      "ga_alt": 0.5846,
+      "ga_ust": 0.6912,
+      "beklenen_sayi": 164.8,
+      "gerceklesen_sayi": 197,
       "anlamli": true
     },
     {
       "grup": "İkinci",
-      "n": 307,
-      "beklenen": 0.2532,
-      "gerceklesen": 0.1857,
-      "fark": -0.0675,
-      "ga_alt": 0.1462,
-      "ga_ust": 0.233,
-      "beklenen_sayi": 77.7,
+      "n": 308,
+      "beklenen": 0.2534,
+      "gerceklesen": 0.1851,
+      "fark": -0.0684,
+      "ga_alt": 0.1457,
+      "ga_ust": 0.2322,
+      "beklenen_sayi": 78.1,
       "gerceklesen_sayi": 57,
       "anlamli": true
     },
     {
       "grup": "En zayıf ihtimal",
-      "n": 307,
-      "beklenen": 0.2112,
-      "gerceklesen": 0.1759,
-      "fark": -0.0353,
-      "ga_alt": 0.1374,
-      "ga_ust": 0.2224,
-      "beklenen_sayi": 64.8,
+      "n": 308,
+      "beklenen": 0.2115,
+      "gerceklesen": 0.1753,
+      "fark": -0.0362,
+      "ga_alt": 0.1369,
+      "ga_ust": 0.2217,
+      "beklenen_sayi": 65.2,
       "gerceklesen_sayi": 54,
       "anlamli": false
     }
@@ -395,13 +395,13 @@
     },
     {
       "grup": "Beraberlik %30-35",
-      "n": 9,
-      "beklenen": 0.3107,
-      "gerceklesen": 0.2222,
-      "fark": -0.0885,
-      "ga_alt": 0.0632,
-      "ga_ust": 0.5474,
-      "beklenen_sayi": 2.8,
+      "n": 10,
+      "beklenen": 0.3116,
+      "gerceklesen": 0.2,
+      "fark": -0.1116,
+      "ga_alt": 0.0567,
+      "ga_ust": 0.5098,
+      "beklenen_sayi": 3.1,
       "gerceklesen_sayi": 2,
       "anlamli": false
     },
@@ -479,13 +479,13 @@
     },
     {
       "grup": "Deplasman %30-35",
-      "n": 38,
-      "beklenen": 0.3182,
-      "gerceklesen": 0.3421,
-      "fark": 0.0239,
-      "ga_alt": 0.2121,
-      "ga_ust": 0.5011,
-      "beklenen_sayi": 12.1,
+      "n": 39,
+      "beklenen": 0.3186,
+      "gerceklesen": 0.3333,
+      "fark": 0.0147,
+      "ga_alt": 0.2063,
+      "ga_ust": 0.4902,
+      "beklenen_sayi": 12.4,
       "gerceklesen_sayi": 13,
       "anlamli": false
     },
@@ -695,14 +695,14 @@
     },
     {
       "grup": "Ev sahibi %30-35",
-      "n": 29,
-      "beklenen": 0.3207,
-      "gerceklesen": 0.2414,
-      "fark": -0.0793,
-      "ga_alt": 0.1222,
-      "ga_ust": 0.4211,
-      "beklenen_sayi": 9.3,
-      "gerceklesen_sayi": 7,
+      "n": 30,
+      "beklenen": 0.3216,
+      "gerceklesen": 0.2667,
+      "fark": -0.0549,
+      "ga_alt": 0.1418,
+      "ga_ust": 0.4445,
+      "beklenen_sayi": 9.6,
+      "gerceklesen_sayi": 8,
       "anlamli": false
     },
     {
@@ -913,14 +913,14 @@
     },
     {
       "grup": "Uluslar Ligi",
-      "n": 8,
-      "beklenen": 0.6189,
-      "gerceklesen": 0.75,
-      "fark": 0.1311,
-      "ga_alt": 0.4093,
-      "ga_ust": 0.9285,
-      "beklenen_sayi": 5.0,
-      "gerceklesen_sayi": 6,
+      "n": 9,
+      "beklenen": 0.5887,
+      "gerceklesen": 0.7778,
+      "fark": 0.1891,
+      "ga_alt": 0.4526,
+      "ga_ust": 0.9368,
+      "beklenen_sayi": 5.3,
+      "gerceklesen_sayi": 7,
       "anlamli": false
     },
     {
@@ -951,14 +951,14 @@
   "gol_ust_2_5": [
     {
       "grup": "%35-40",
-      "n": 4,
-      "beklenen": 0.3763,
-      "gerceklesen": 0.5,
-      "fark": 0.1237,
-      "ga_alt": 0.15,
-      "ga_ust": 0.85,
-      "beklenen_sayi": 1.5,
-      "gerceklesen_sayi": 2,
+      "n": 5,
+      "beklenen": 0.3772,
+      "gerceklesen": 0.6,
+      "fark": 0.2228,
+      "ga_alt": 0.2307,
+      "ga_ust": 0.8824,
+      "beklenen_sayi": 1.9,
+      "gerceklesen_sayi": 3,
       "anlamli": false
     },
     {
@@ -1085,14 +1085,14 @@
     },
     {
       "grup": "Sabit",
-      "n": 718,
-      "beklenen": 0.3123,
-      "gerceklesen": 0.2981,
+      "n": 721,
+      "beklenen": 0.3124,
+      "gerceklesen": 0.2982,
       "fark": -0.0142,
-      "ga_alt": 0.2657,
-      "ga_ust": 0.3325,
-      "beklenen_sayi": 224.2,
-      "gerceklesen_sayi": 214,
+      "ga_alt": 0.2659,
+      "ga_ust": 0.3326,
+      "beklenen_sayi": 225.2,
+      "gerceklesen_sayi": 215,
       "anlamli": false
     },
     {
