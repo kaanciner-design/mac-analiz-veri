@@ -43,12 +43,12 @@
     "bos_donem_min_mac": 5
   },
   "openrouter": {
-    "model": "anthropic/claude-sonnet-5.5",
+    "model": "anthropic/claude-haiku-5.5",
     "max_tokens": 600,
     "temperature": 0.4,
     "timeout_seconds": 60,
     "reasoning": {
-      "effort": "low"
+      "enabled": false
     },
     "ceviri_dilleri": [
       "en",
@@ -59,7 +59,7 @@
       "pt"
     ],
     "ceviri_model": "anthropic/claude-haiku-5.5",
-    "calisma_tavani_usd": 1.5
+    "calisma_tavani_usd": 0.3
   },
   "izleme": {
     "tetikleyici_token_bitis": "2027-10-11",
