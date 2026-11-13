@@ -743,10 +743,28 @@ def ai_prompt(m: dict, facts: list[str]) -> str:
     )
 
 
+AI_MAX_ATTEMPTS = 3  # bir maçın yorumu / bir dildeki çevirisi en fazla bu kadar çalışmada denenir, sonra bırakılır
+_AI_CAP_WARNED = False
+
+
+def ai_budget_ok(cfg: dict) -> bool:
+    """Bu çalışmada AI'a harcanan tutar tavanı aştıysa yeni istek atılmaz (kontrolden çıkan harcamaya karşı sigorta)."""
+    global _AI_CAP_WARNED
+    cap = cfg["openrouter"].get("calisma_tavani_usd")
+    if cap is None or HEALTH["sayilar"].get("ai_maliyet_usd", 0) < cap:
+        return True
+    if not _AI_CAP_WARNED:
+        warn(f"AI harcama tavanı aşıldı (${cap}); bu çalışmada başka AI isteği atılmıyor")
+        _AI_CAP_WARNED = True
+    return False
+
+
 def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: dict | None = None,
                 model: str | None = None) -> str | None:
     if not OPENROUTER_API_KEY:
         log("OPENROUTER_API_KEY yok, AI metni boş bırakılıyor")
+        return None
+    if not ai_budget_ok(cfg):
         return None
     oc = cfg["openrouter"]
     messages = [{"role": "user", "content": ai_prompt(m, ai_context(m, history or [], record))}]
@@ -916,6 +934,8 @@ def translate_ai(text: str, lang: str, cfg: dict, mac_id: str = "") -> str | Non
         f"{text}"
     )
     for attempt in range(2):
+        if not ai_budget_ok(cfg):
+            return None
         try:
             resp = requests.post(
                 OPENROUTER_URL,
@@ -925,7 +945,7 @@ def translate_ai(text: str, lang: str, cfg: dict, mac_id: str = "") -> str | Non
                     "messages": [{"role": "user", "content": prompt}],
                     "max_tokens": oc["max_tokens"],
                     "temperature": 0.2,
-                    "reasoning": oc.get("reasoning", {"enabled": False}),
+                    "reasoning": {"enabled": False},  # çeviri için düşünmeye gerek yok, token yakmasın
                     "usage": {"include": True},
                 },
                 timeout=oc["timeout_seconds"],
@@ -966,15 +986,19 @@ def fill_ai_translations(cfg: dict) -> None:
             if not p.get("ai_metin") or parse_time(p["baslama_utc"]) <= NOW:
                 continue
             have = p.setdefault("ai_metinler", {})
+            tries = p.setdefault("ceviri_deneme", {})
             for lang in langs:
-                if have.get(lang):
+                if have.get(lang) or tries.get(lang, 0) >= AI_MAX_ATTEMPTS:
                     continue
+                if not ai_budget_ok(cfg):
+                    break
                 out = translate_ai(plain_goals(p["ai_metin"]), lang, cfg, p["mac_id"])
+                changed = True
                 if out:
                     have[lang] = out
-                    changed = True
                     done += 1
                 else:
+                    tries[lang] = tries.get(lang, 0) + 1
                     failed += 1
         if changed:
             write_json(path, preds)
@@ -993,8 +1017,12 @@ def fill_missing_ai(cfg: dict) -> None:
         preds = read_json(path, [])
         changed = False
         for p in preds:
-            if p.get("ai_metin") or parse_time(p["baslama_utc"]) <= NOW:
+            if p.get("ai_metin") or parse_time(p["baslama_utc"]) <= NOW or p.get("ai_deneme", 0) >= AI_MAX_ATTEMPTS:
                 continue
+            if not ai_budget_ok(cfg):
+                break
+            p["ai_deneme"] = p.get("ai_deneme", 0) + 1
+            changed = True
             try:
                 text = ai_analysis(p, cfg, history, record)
             except Exception as e:

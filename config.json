@@ -50,8 +50,16 @@
     "reasoning": {
       "effort": "low"
     },
-    "ceviri_dilleri": ["en", "es", "de", "fr", "it", "pt"],
-    "ceviri_model": null
+    "ceviri_dilleri": [
+      "en",
+      "es",
+      "de",
+      "fr",
+      "it",
+      "pt"
+    ],
+    "ceviri_model": "anthropic/claude-haiku-5.5",
+    "calisma_tavani_usd": 1.5
   },
   "izleme": {
     "tetikleyici_token_bitis": "2027-10-11",
