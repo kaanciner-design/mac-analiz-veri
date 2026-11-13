@@ -1,0 +1,35 @@
+{
+  "fetched_at_utc": "2026-11-13T19:30:44Z",
+  "league": "soccer_uefa_nations_league",
+  "endpoint": "espn/uefa.nations/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-12",
+      "2026-11-13"
+    ]
+  },
+  "response": [
+    {
+      "id": "cc1ca0aea8a9aa6ad2e1537834fe0d04",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-13T17:00:00Z",
+      "completed": true,
+      "home_team": "Moldova",
+      "away_team": "Kazakhstan",
+      "scores": [
+        {
+          "name": "Moldova",
+          "score": "2"
+        },
+        {
+          "name": "Kazakhstan",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861162",
+      "espn_mac": "Moldova - Kazakhstan",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
