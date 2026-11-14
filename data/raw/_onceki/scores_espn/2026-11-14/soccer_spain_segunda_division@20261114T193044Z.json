@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-14T19:30:44Z",
+  "league": "soccer_spain_segunda_division",
+  "endpoint": "espn/esp.2/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-14"
+    ]
+  },
+  "response": [
+    {
+      "id": "908247d5d5cd714de37956edf865668b",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-14T13:00:00Z",
+      "completed": true,
+      "home_team": "Real Valladolid CF",
+      "away_team": "CD Castellón",
+      "scores": [
+        {
+          "name": "Real Valladolid CF",
+          "score": "0"
+        },
+        {
+          "name": "CD Castellón",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883114",
+      "espn_mac": "Real Valladolid - Castellón",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "d5b0e0c0934f6a58410410bd573a5065",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-14T15:15:00Z",
+      "completed": true,
+      "home_team": "Real Sociedad B",
+      "away_team": "Sporting Gijón",
+      "scores": [
+        {
+          "name": "Real Sociedad B",
+          "score": "2"
+        },
+        {
+          "name": "Sporting Gijón",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883134",
+      "espn_mac": "Real Sociedad II - Sporting Gijón",
+      "espn_benzerlik": 0.95
+    }
+  ]
+}

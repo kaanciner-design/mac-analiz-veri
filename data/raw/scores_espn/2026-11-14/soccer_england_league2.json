@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-14T17:30:50Z",
+  "fetched_at_utc": "2026-11-14T20:30:43Z",
   "league": "soccer_england_league2",
   "endpoint": "espn/eng.4/scoreboard",
   "params": {
@@ -204,6 +204,28 @@
       "kaynak": "espn",
       "espn_id": "401881270",
       "espn_mac": "Rochdale - York City",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "b8c1674ee9357dafd107c231c7d8277e",
+      "sport_key": "soccer_england_league2",
+      "commence_time": "2026-11-14T17:30:00Z",
+      "completed": true,
+      "home_team": "Fleetwood Town",
+      "away_team": "Tranmere Rovers",
+      "scores": [
+        {
+          "name": "Fleetwood Town",
+          "score": "1"
+        },
+        {
+          "name": "Tranmere Rovers",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401881272",
+      "espn_mac": "Fleetwood Town - Tranmere Rovers",
       "espn_benzerlik": 1.0
     }
   ]

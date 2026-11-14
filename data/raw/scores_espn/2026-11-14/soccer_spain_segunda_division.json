@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-14T19:30:44Z",
+  "fetched_at_utc": "2026-11-14T20:30:43Z",
   "league": "soccer_spain_segunda_division",
   "endpoint": "espn/esp.2/scoreboard",
   "params": {
@@ -51,6 +51,50 @@
       "espn_id": "401883134",
       "espn_mac": "Real Sociedad II - Sporting Gijón",
       "espn_benzerlik": 0.95
+    },
+    {
+      "id": "570ec7734e1f7d9e813ab0013291f5f5",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-14T17:30:00Z",
+      "completed": true,
+      "home_team": "Almería",
+      "away_team": "Andorra CF",
+      "scores": [
+        {
+          "name": "Almería",
+          "score": "2"
+        },
+        {
+          "name": "Andorra CF",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883118",
+      "espn_mac": "Almería - FC Andorra",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "6bc4aff371a2a5eaf38c73700a5c14d4",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-14T17:30:00Z",
+      "completed": true,
+      "home_team": "Mallorca",
+      "away_team": "Córdoba",
+      "scores": [
+        {
+          "name": "Mallorca",
+          "score": "3"
+        },
+        {
+          "name": "Córdoba",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883135",
+      "espn_mac": "Mallorca - Córdoba",
+      "espn_benzerlik": 1.0
     }
   ]
 }
