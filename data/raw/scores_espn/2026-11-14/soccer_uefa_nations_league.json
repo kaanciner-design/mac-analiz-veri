@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-14T17:30:49Z",
+  "fetched_at_utc": "2026-11-14T19:30:43Z",
   "league": "soccer_uefa_nations_league",
   "endpoint": "espn/uefa.nations/scoreboard",
   "params": {
@@ -30,6 +30,50 @@
       "kaynak": "espn",
       "espn_id": "401861163",
       "espn_mac": "Kosovo - Israel",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "d548fa34308b91eb158670eb18e1deae",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-14T17:00:00Z",
+      "completed": true,
+      "home_team": "Georgia",
+      "away_team": "Hungary",
+      "scores": [
+        {
+          "name": "Georgia",
+          "score": "0"
+        },
+        {
+          "name": "Hungary",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861164",
+      "espn_mac": "Georgia - Hungary",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "8d67c473dbea0c85b30eefee4bca53d9",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-14T17:00:00Z",
+      "completed": true,
+      "home_team": "Norway",
+      "away_team": "Wales",
+      "scores": [
+        {
+          "name": "Norway",
+          "score": "3"
+        },
+        {
+          "name": "Wales",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861165",
+      "espn_mac": "Norway - Wales",
       "espn_benzerlik": 1.0
     }
   ]
