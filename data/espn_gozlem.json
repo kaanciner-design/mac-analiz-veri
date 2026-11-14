@@ -1,9 +1,9 @@
 {
- "guncelleme_utc": "2026-11-14T17:31:15+00:00",
+ "guncelleme_utc": "2026-11-14T19:31:05+00:00",
  "ozet": {
   "uyumlu": 0,
   "UYUSMAZ": 0,
-  "sadece_espn": 35,
+  "sadece_espn": 38,
   "espn_bulamadi": 0,
   "ikisinde_de_yok": 8
  },
@@ -206,6 +206,26 @@
    "odds_api": null,
    "espn": "0-0",
    "espn_mac": "Kosovo - Israel",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "d548fa34308b91eb158670eb18e1deae",
+   "mac": "Georgia - Hungary",
+   "baslama_utc": "2026-11-14T17:00:00Z",
+   "odds_api": null,
+   "espn": "0-2",
+   "espn_mac": "Georgia - Hungary",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "8d67c473dbea0c85b30eefee4bca53d9",
+   "mac": "Norway - Wales",
+   "baslama_utc": "2026-11-14T17:00:00Z",
+   "odds_api": null,
+   "espn": "3-1",
+   "espn_mac": "Norway - Wales",
    "benzerlik": 1.0,
    "durum": "sadece_espn"
   },
@@ -438,6 +458,16 @@
    "espn_mac": "Real Valladolid - Castellón",
    "benzerlik": 1.0,
    "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "d5b0e0c0934f6a58410410bd573a5065",
+   "mac": "Real Sociedad B - Sporting Gijón",
+   "baslama_utc": "2026-11-14T15:15:00Z",
+   "odds_api": null,
+   "espn": "2-2",
+   "espn_mac": "Real Sociedad II - Sporting Gijón",
+   "benzerlik": 0.95,
+   "durum": "sadece_espn"
   }
  ],
  "gecmis": [
@@ -526,7 +556,7 @@
    "tarih": "2026-11-14",
    "uyumlu": 0,
    "UYUSMAZ": 0,
-   "sadece_espn": 35,
+   "sadece_espn": 38,
    "espn_bulamadi": 0,
    "ikisinde_de_yok": 8,
    "erisilemeyen": 0
