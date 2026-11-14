@@ -1,0 +1,122 @@
+{
+  "fetched_at_utc": "2026-11-14T17:30:49Z",
+  "league": "soccer_england_league1",
+  "endpoint": "espn/eng.3/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-14"
+    ]
+  },
+  "response": [
+    {
+      "id": "3af2458dd9984d806bbf46e7bd2d7872",
+      "sport_key": "soccer_england_league1",
+      "commence_time": "2026-11-14T15:00:00Z",
+      "completed": true,
+      "home_team": "Wigan Athletic",
+      "away_team": "Barnsley",
+      "scores": [
+        {
+          "name": "Wigan Athletic",
+          "score": "2"
+        },
+        {
+          "name": "Barnsley",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401880744",
+      "espn_mac": "Wigan Athletic - Barnsley",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "b35b9bd8cea60f3228039ca3fc77d4ba",
+      "sport_key": "soccer_england_league1",
+      "commence_time": "2026-11-14T15:00:00Z",
+      "completed": true,
+      "home_team": "Wimbledon",
+      "away_team": "Blackpool",
+      "scores": [
+        {
+          "name": "Wimbledon",
+          "score": "1"
+        },
+        {
+          "name": "Blackpool",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401880754",
+      "espn_mac": "AFC Wimbledon - Blackpool",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "56de4f6858f896d0278456d0f2f8988a",
+      "sport_key": "soccer_england_league1",
+      "commence_time": "2026-11-14T15:00:00Z",
+      "completed": true,
+      "home_team": "Milton Keynes Dons",
+      "away_team": "Burton Albion",
+      "scores": [
+        {
+          "name": "Milton Keynes Dons",
+          "score": "6"
+        },
+        {
+          "name": "Burton Albion",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401880749",
+      "espn_mac": "Milton Keynes Dons - Burton Albion",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "77721ceba014237d5ab331aad5bd05ac",
+      "sport_key": "soccer_england_league1",
+      "commence_time": "2026-11-14T15:00:00Z",
+      "completed": true,
+      "home_team": "Sheffield Wednesday",
+      "away_team": "Plymouth Argyle",
+      "scores": [
+        {
+          "name": "Sheffield Wednesday",
+          "score": "3"
+        },
+        {
+          "name": "Plymouth Argyle",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401880747",
+      "espn_mac": "Sheffield Wednesday - Plymouth Argyle",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "371f8125767427c4b599eab458bb5549",
+      "sport_key": "soccer_england_league1",
+      "commence_time": "2026-11-14T15:00:00Z",
+      "completed": true,
+      "home_team": "Stockport County FC",
+      "away_team": "Reading",
+      "scores": [
+        {
+          "name": "Stockport County FC",
+          "score": "3"
+        },
+        {
+          "name": "Reading",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401880745",
+      "espn_mac": "Stockport County - Reading",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
