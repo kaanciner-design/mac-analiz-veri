@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-14T20:30:43Z",
+  "fetched_at_utc": "2026-11-14T22:30:52Z",
   "league": "soccer_spain_segunda_division",
   "endpoint": "espn/esp.2/scoreboard",
   "params": {
@@ -94,6 +94,28 @@
       "kaynak": "espn",
       "espn_id": "401883135",
       "espn_mac": "Mallorca - Córdoba",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "beaf0bb6252d3b1d42a720aa385e9414",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-14T20:00:00Z",
+      "completed": true,
+      "home_team": "Oviedo",
+      "away_team": "Girona FC",
+      "scores": [
+        {
+          "name": "Oviedo",
+          "score": "1"
+        },
+        {
+          "name": "Girona FC",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883115",
+      "espn_mac": "Real Oviedo - Girona",
       "espn_benzerlik": 1.0
     }
   ]
