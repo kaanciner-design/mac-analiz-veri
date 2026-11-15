@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-15T05:37:23Z",
+  "league": "soccer_brazil_campeonato",
+  "endpoint": "espn/bra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-14"
+    ]
+  },
+  "response": [
+    {
+      "id": "60e79364c168ad0ad22c0cffc02be8a9",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-14T21:30:00Z",
+      "completed": true,
+      "home_team": "Mirassol",
+      "away_team": "Atletico Mineiro",
+      "scores": [
+        {
+          "name": "Mirassol",
+          "score": "0"
+        },
+        {
+          "name": "Atletico Mineiro",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841311",
+      "espn_mac": "Mirassol - Atlético-MG",
+      "espn_benzerlik": 0.87
+    },
+    {
+      "id": "8fafa425728aa8e7d2c23956ba4c2553",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-14T23:30:00Z",
+      "completed": true,
+      "home_team": "Chapecoense",
+      "away_team": "Vasco da Gama",
+      "scores": [
+        {
+          "name": "Chapecoense",
+          "score": "0"
+        },
+        {
+          "name": "Vasco da Gama",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841175",
+      "espn_mac": "Chapecoense - Vasco da Gama",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
