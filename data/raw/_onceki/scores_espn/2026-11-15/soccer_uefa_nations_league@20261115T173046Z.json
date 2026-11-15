@@ -1,0 +1,58 @@
+{
+  "fetched_at_utc": "2026-11-15T17:30:46Z",
+  "league": "soccer_uefa_nations_league",
+  "endpoint": "espn/uefa.nations/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-15"
+    ]
+  },
+  "response": [
+    {
+      "id": "beaee55c19760e22fdf6291286debb08",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-15T14:00:00Z",
+      "completed": true,
+      "home_team": "Latvia",
+      "away_team": "Armenia",
+      "scores": [
+        {
+          "name": "Latvia",
+          "score": "0"
+        },
+        {
+          "name": "Armenia",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861171",
+      "espn_mac": "Latvia - Armenia",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "1f7ad9776d6a7ff7e4715bfcc3602e9f",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-15T14:00:00Z",
+      "completed": true,
+      "home_team": "Cyprus",
+      "away_team": "Montenegro",
+      "scores": [
+        {
+          "name": "Cyprus",
+          "score": "1"
+        },
+        {
+          "name": "Montenegro",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861172",
+      "espn_mac": "Cyprus - Montenegro",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

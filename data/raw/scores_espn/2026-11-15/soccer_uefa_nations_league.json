@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-15T17:30:46Z",
+  "fetched_at_utc": "2026-11-15T19:30:43Z",
   "league": "soccer_uefa_nations_league",
   "endpoint": "espn/uefa.nations/scoreboard",
   "params": {
@@ -52,6 +52,50 @@
       "kaynak": "espn",
       "espn_id": "401861172",
       "espn_mac": "Cyprus - Montenegro",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "083c61d3c0c86e7d75ee8ac8f6f66461",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-15T17:00:00Z",
+      "completed": true,
+      "home_team": "Belarus",
+      "away_team": "Albania",
+      "scores": [
+        {
+          "name": "Belarus",
+          "score": "0"
+        },
+        {
+          "name": "Albania",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861173",
+      "espn_mac": "Belarus - Albania",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "b37cfed1f792e0804c4f1e6a1c951f65",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-15T17:00:00Z",
+      "completed": true,
+      "home_team": "Finland",
+      "away_team": "San Marino",
+      "scores": [
+        {
+          "name": "Finland",
+          "score": "7"
+        },
+        {
+          "name": "San Marino",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861174",
+      "espn_mac": "Finland - San Marino",
       "espn_benzerlik": 1.0
     }
   ]
