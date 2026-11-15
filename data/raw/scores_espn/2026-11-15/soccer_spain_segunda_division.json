@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-15T19:30:43Z",
+  "fetched_at_utc": "2026-11-15T20:30:44Z",
   "league": "soccer_spain_segunda_division",
   "endpoint": "espn/esp.2/scoreboard",
   "params": {
@@ -50,6 +50,50 @@
       "kaynak": "espn",
       "espn_id": "401883116",
       "espn_mac": "Granada - Las Palmas",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "976d20d0bdfd5ebae5800d5ec4f8dedf",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-15T17:30:00Z",
+      "completed": true,
+      "home_team": "CD Eldense",
+      "away_team": "Sabadell FC",
+      "scores": [
+        {
+          "name": "CD Eldense",
+          "score": "2"
+        },
+        {
+          "name": "Sabadell FC",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883137",
+      "espn_mac": "Eldense - CD Sabadell",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "12b34c0f22c4208647c5a5472269b735",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-15T17:30:00Z",
+      "completed": true,
+      "home_team": "SD Eibar",
+      "away_team": "Cádiz CF",
+      "scores": [
+        {
+          "name": "SD Eibar",
+          "score": "1"
+        },
+        {
+          "name": "Cádiz CF",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883117",
+      "espn_mac": "Eibar - Cádiz",
       "espn_benzerlik": 1.0
     }
   ]
