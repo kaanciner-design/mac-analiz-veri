@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-15T19:30:43Z",
+  "fetched_at_utc": "2026-11-15T22:30:54Z",
   "league": "soccer_uefa_nations_league",
   "endpoint": "espn/uefa.nations/scoreboard",
   "params": {
@@ -97,6 +97,94 @@
       "espn_id": "401861174",
       "espn_mac": "Finland - San Marino",
       "espn_benzerlik": 1.0
+    },
+    {
+      "id": "bef3dd0d3dad6760e4e531bc9565fb8c",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-15T19:45:00Z",
+      "completed": true,
+      "home_team": "Spain",
+      "away_team": "England",
+      "scores": [
+        {
+          "name": "Spain",
+          "score": "2"
+        },
+        {
+          "name": "England",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861175",
+      "espn_mac": "Spain - England",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "9cb05a2b01f14b556d7c79f7d060f2b9",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-15T19:45:00Z",
+      "completed": true,
+      "home_team": "Belgium",
+      "away_team": "Italy",
+      "scores": [
+        {
+          "name": "Belgium",
+          "score": "4"
+        },
+        {
+          "name": "Italy",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861176",
+      "espn_mac": "Belgium - Italy",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "cc7a8f5fed10407a56df29e87f73d7e3",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-15T19:45:00Z",
+      "completed": true,
+      "home_team": "Croatia",
+      "away_team": "Czech Republic",
+      "scores": [
+        {
+          "name": "Croatia",
+          "score": "2"
+        },
+        {
+          "name": "Czech Republic",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861178",
+      "espn_mac": "Croatia - Czechia",
+      "espn_benzerlik": 0.79
+    },
+    {
+      "id": "c31db8a4f0558632e2b6422676a32efc",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-15T19:45:00Z",
+      "completed": true,
+      "home_team": "France",
+      "away_team": "Turkey",
+      "scores": [
+        {
+          "name": "France",
+          "score": "2"
+        },
+        {
+          "name": "Turkey",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861177",
+      "espn_mac": "France - Türkiye",
+      "espn_benzerlik": 0.88
     }
   ]
 }

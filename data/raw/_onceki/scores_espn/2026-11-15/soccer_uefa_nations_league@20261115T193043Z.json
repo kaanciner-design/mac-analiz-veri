@@ -1,0 +1,102 @@
+{
+  "fetched_at_utc": "2026-11-15T19:30:43Z",
+  "league": "soccer_uefa_nations_league",
+  "endpoint": "espn/uefa.nations/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-15"
+    ]
+  },
+  "response": [
+    {
+      "id": "beaee55c19760e22fdf6291286debb08",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-15T14:00:00Z",
+      "completed": true,
+      "home_team": "Latvia",
+      "away_team": "Armenia",
+      "scores": [
+        {
+          "name": "Latvia",
+          "score": "0"
+        },
+        {
+          "name": "Armenia",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861171",
+      "espn_mac": "Latvia - Armenia",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "1f7ad9776d6a7ff7e4715bfcc3602e9f",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-15T14:00:00Z",
+      "completed": true,
+      "home_team": "Cyprus",
+      "away_team": "Montenegro",
+      "scores": [
+        {
+          "name": "Cyprus",
+          "score": "1"
+        },
+        {
+          "name": "Montenegro",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861172",
+      "espn_mac": "Cyprus - Montenegro",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "083c61d3c0c86e7d75ee8ac8f6f66461",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-15T17:00:00Z",
+      "completed": true,
+      "home_team": "Belarus",
+      "away_team": "Albania",
+      "scores": [
+        {
+          "name": "Belarus",
+          "score": "0"
+        },
+        {
+          "name": "Albania",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861173",
+      "espn_mac": "Belarus - Albania",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "b37cfed1f792e0804c4f1e6a1c951f65",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-15T17:00:00Z",
+      "completed": true,
+      "home_team": "Finland",
+      "away_team": "San Marino",
+      "scores": [
+        {
+          "name": "Finland",
+          "score": "7"
+        },
+        {
+          "name": "San Marino",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861174",
+      "espn_mac": "Finland - San Marino",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
