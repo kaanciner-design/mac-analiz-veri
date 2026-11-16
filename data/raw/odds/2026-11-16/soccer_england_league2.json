@@ -1,0 +1,5292 @@
+{
+  "fetched_at_utc": "2026-11-16T05:37:23Z",
+  "league": "soccer_england_league2",
+  "endpoint": "/v4/sports/soccer_england_league2/odds",
+  "params": {
+    "regions": "eu",
+    "markets": "h2h,totals",
+    "oddsFormat": "decimal"
+  },
+  "response": [
+    {
+      "id": "5eda3cdc5ba1baa4ff196fd8ff66aa11",
+      "sport_key": "soccer_england_league2",
+      "sport_title": "League 2",
+      "commence_time": "2026-11-21T12:30:00Z",
+      "home_team": "Gillingham",
+      "away_team": "Crewe Alexandra",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-16T05:37:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Crewe Alexandra",
+                  "price": 2.6
+                },
+                {
+                  "name": "Gillingham",
+                  "price": 2.73
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.27
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Crewe Alexandra",
+                  "price": 2.5
+                },
+                {
+                  "name": "Gillingham",
+                  "price": 2.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-16T05:36:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Crewe Alexandra",
+                  "price": 2.62
+                },
+                {
+                  "name": "Gillingham",
+                  "price": 2.72
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Crewe Alexandra",
+                  "price": 2.9
+                },
+                {
+                  "name": "Gillingham",
+                  "price": 2.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-16T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Crewe Alexandra",
+                  "price": 2.5
+                },
+                {
+                  "name": "Gillingham",
+                  "price": 2.68
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.86,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Crewe Alexandra",
+                  "price": 2.5
+                },
+                {
+                  "name": "Gillingham",
+                  "price": 2.62
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Crewe Alexandra",
+                  "price": 2.5
+                },
+                {
+                  "name": "Gillingham",
+                  "price": 2.62
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Crewe Alexandra",
+                  "price": 2.5
+                },
+                {
+                  "name": "Gillingham",
+                  "price": 2.68
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.86,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-16T05:36:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Crewe Alexandra",
+                  "price": 2.4
+                },
+                {
+                  "name": "Gillingham",
+                  "price": 2.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-16T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Crewe Alexandra",
+                  "price": 2.55
+                },
+                {
+                  "name": "Gillingham",
+                  "price": 2.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.15
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Crewe Alexandra",
+                  "price": 2.55
+                },
+                {
+                  "name": "Gillingham",
+                  "price": 2.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.15
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "897f4fab3b843d48bd848f4b355f8985",
+      "sport_key": "soccer_england_league2",
+      "sport_title": "League 2",
+      "commence_time": "2026-11-21T12:30:00Z",
+      "home_team": "Newport County",
+      "away_team": "Swindon Town",
+      "bookmakers": [
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Newport County",
+                  "price": 1.92
+                },
+                {
+                  "name": "Swindon Town",
+                  "price": 3.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.78,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.97,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Newport County",
+                  "price": 1.93
+                },
+                {
+                  "name": "Swindon Town",
+                  "price": 3.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.76,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-16T05:37:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Newport County",
+                  "price": 1.91
+                },
+                {
+                  "name": "Swindon Town",
+                  "price": 3.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.59
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.81,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.99,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-16T05:36:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Newport County",
+                  "price": 1.9
+                },
+                {
+                  "name": "Swindon Town",
+                  "price": 3.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.95
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Newport County",
+                  "price": 1.98
+                },
+                {
+                  "name": "Swindon Town",
+                  "price": 4.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-16T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Newport County",
+                  "price": 1.88
+                },
+                {
+                  "name": "Swindon Town",
+                  "price": 3.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.52
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.78,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.95,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Newport County",
+                  "price": 1.95
+                },
+                {
+                  "name": "Swindon Town",
+                  "price": 3.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Newport County",
+                  "price": 1.95
+                },
+                {
+                  "name": "Swindon Town",
+                  "price": 3.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Newport County",
+                  "price": 1.9
+                },
+                {
+                  "name": "Swindon Town",
+                  "price": 3.71
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.52
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.78,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.95,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-16T05:36:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Newport County",
+                  "price": 1.77
+                },
+                {
+                  "name": "Swindon Town",
+                  "price": 3.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.97,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-16T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Newport County",
+                  "price": 1.98
+                },
+                {
+                  "name": "Swindon Town",
+                  "price": 3.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.78,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.98,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Newport County",
+                  "price": 1.98
+                },
+                {
+                  "name": "Swindon Town",
+                  "price": 3.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.78,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.98,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bfc8aeef6b6797f9109caa13fb3ba1e3",
+      "sport_key": "soccer_england_league2",
+      "sport_title": "League 2",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "home_team": "Accrington Stanley",
+      "away_team": "Salford City",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-16T05:37:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Accrington Stanley",
+                  "price": 3.79
+                },
+                {
+                  "name": "Salford City",
+                  "price": 1.93
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.59
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 2.75
+                },
+                {
+                  "name": "Under",
+                  "price": 1.86,
+                  "point": 2.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Accrington Stanley",
+                  "price": 3.75
+                },
+                {
+                  "name": "Salford City",
+                  "price": 1.92
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.08,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-16T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Accrington Stanley",
+                  "price": 3.75
+                },
+                {
+                  "name": "Salford City",
+                  "price": 1.86
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.54
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.71,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.05,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Accrington Stanley",
+                  "price": 3.77
+                },
+                {
+                  "name": "Salford City",
+                  "price": 1.88
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.54
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.71,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.05,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Accrington Stanley",
+                  "price": 3.6
+                },
+                {
+                  "name": "Salford City",
+                  "price": 1.91
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Accrington Stanley",
+                  "price": 3.6
+                },
+                {
+                  "name": "Salford City",
+                  "price": 1.91
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.05,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-16T05:36:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Accrington Stanley",
+                  "price": 3.8
+                },
+                {
+                  "name": "Salford City",
+                  "price": 1.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.65,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.05,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-16T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Accrington Stanley",
+                  "price": 3.7
+                },
+                {
+                  "name": "Salford City",
+                  "price": 1.92
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.02,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Accrington Stanley",
+                  "price": 3.7
+                },
+                {
+                  "name": "Salford City",
+                  "price": 1.92
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.02,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-16T05:36:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Accrington Stanley",
+                  "price": 3.35
+                },
+                {
+                  "name": "Salford City",
+                  "price": 1.93
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Accrington Stanley",
+                  "price": 4.0
+                },
+                {
+                  "name": "Salford City",
+                  "price": 2.12
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Accrington Stanley",
+                  "price": 3.6
+                },
+                {
+                  "name": "Salford City",
+                  "price": 1.88
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.67,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.0,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3fa0f24bc7295cf598f156d7d489407",
+      "sport_key": "soccer_england_league2",
+      "sport_title": "League 2",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "home_team": "Barnet",
+      "away_team": "Port Vale",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-16T05:37:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Barnet",
+                  "price": 1.97
+                },
+                {
+                  "name": "Port Vale",
+                  "price": 3.58
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.61
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.94,
+                  "point": 2.75
+                },
+                {
+                  "name": "Under",
+                  "price": 1.84,
+                  "point": 2.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Barnet",
+                  "price": 2.03
+                },
+                {
+                  "name": "Port Vale",
+                  "price": 3.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.73,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.03,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-16T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Barnet",
+                  "price": 1.95
+                },
+                {
+                  "name": "Port Vale",
+                  "price": 3.48
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.03,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Barnet",
+                  "price": 1.97
+                },
+                {
+                  "name": "Port Vale",
+                  "price": 3.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.03,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Barnet",
+                  "price": 2.0
+                },
+                {
+                  "name": "Port Vale",
+                  "price": 3.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Barnet",
+                  "price": 2.0
+                },
+                {
+                  "name": "Port Vale",
+                  "price": 3.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.75,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.0,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-16T05:36:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Barnet",
+                  "price": 1.9
+                },
+                {
+                  "name": "Port Vale",
+                  "price": 3.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.67,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.0,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-16T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Barnet",
+                  "price": 1.98
+                },
+                {
+                  "name": "Port Vale",
+                  "price": 3.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.02,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Barnet",
+                  "price": 1.98
+                },
+                {
+                  "name": "Port Vale",
+                  "price": 3.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.02,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-16T05:36:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Barnet",
+                  "price": 2.0
+                },
+                {
+                  "name": "Port Vale",
+                  "price": 3.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Barnet",
+                  "price": 2.3
+                },
+                {
+                  "name": "Port Vale",
+                  "price": 4.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Barnet",
+                  "price": 1.99
+                },
+                {
+                  "name": "Port Vale",
+                  "price": 3.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.69,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.97,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f4b862a78fca34eabfd8dcb2b5f5c77",
+      "sport_key": "soccer_england_league2",
+      "sport_title": "League 2",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "home_team": "Cheltenham Town",
+      "away_team": "Bristol Rovers",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-16T05:37:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Bristol Rovers",
+                  "price": 1.98
+                },
+                {
+                  "name": "Cheltenham Town",
+                  "price": 3.48
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.71
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 2.75
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 2.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Bristol Rovers",
+                  "price": 2.0
+                },
+                {
+                  "name": "Cheltenham Town",
+                  "price": 3.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.08,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-16T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Bristol Rovers",
+                  "price": 1.97
+                },
+                {
+                  "name": "Cheltenham Town",
+                  "price": 3.38
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.54
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.06,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Bristol Rovers",
+                  "price": 1.99
+                },
+                {
+                  "name": "Cheltenham Town",
+                  "price": 3.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.54
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.06,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Bristol Rovers",
+                  "price": 2.0
+                },
+                {
+                  "name": "Cheltenham Town",
+                  "price": 3.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Bristol Rovers",
+                  "price": 2.0
+                },
+                {
+                  "name": "Cheltenham Town",
+                  "price": 3.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.05,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-16T05:36:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Bristol Rovers",
+                  "price": 1.97
+                },
+                {
+                  "name": "Cheltenham Town",
+                  "price": 3.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.65,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.05,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Bristol Rovers",
+                  "price": 1.98
+                },
+                {
+                  "name": "Cheltenham Town",
+                  "price": 3.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.08,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-16T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Bristol Rovers",
+                  "price": 1.98
+                },
+                {
+                  "name": "Cheltenham Town",
+                  "price": 3.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.08,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-16T05:36:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Bristol Rovers",
+                  "price": 2.08
+                },
+                {
+                  "name": "Cheltenham Town",
+                  "price": 3.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Bristol Rovers",
+                  "price": 2.28
+                },
+                {
+                  "name": "Cheltenham Town",
+                  "price": 3.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Bristol Rovers",
+                  "price": 1.98
+                },
+                {
+                  "name": "Cheltenham Town",
+                  "price": 3.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.66,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.02,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b417271a895e80add1563e925438076b",
+      "sport_key": "soccer_england_league2",
+      "sport_title": "League 2",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "home_team": "Chesterfield FC",
+      "away_team": "Shrewsbury Town",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-16T05:37:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Chesterfield FC",
+                  "price": 1.59
+                },
+                {
+                  "name": "Shrewsbury Town",
+                  "price": 5.29
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.07
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 2.75
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 2.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Chesterfield FC",
+                  "price": 1.57
+                },
+                {
+                  "name": "Shrewsbury Town",
+                  "price": 5.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.08,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-16T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Chesterfield FC",
+                  "price": 1.56
+                },
+                {
+                  "name": "Shrewsbury Town",
+                  "price": 5.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.69,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.08,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Chesterfield FC",
+                  "price": 1.58
+                },
+                {
+                  "name": "Shrewsbury Town",
+                  "price": 5.11
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.69,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.08,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Chesterfield FC",
+                  "price": 1.6
+                },
+                {
+                  "name": "Shrewsbury Town",
+                  "price": 5.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Chesterfield FC",
+                  "price": 1.6
+                },
+                {
+                  "name": "Shrewsbury Town",
+                  "price": 5.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.67,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.1,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-16T05:36:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Chesterfield FC",
+                  "price": 1.5
+                },
+                {
+                  "name": "Shrewsbury Town",
+                  "price": 5.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.65,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.05,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-16T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Chesterfield FC",
+                  "price": 1.58
+                },
+                {
+                  "name": "Shrewsbury Town",
+                  "price": 5.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.08,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Chesterfield FC",
+                  "price": 1.58
+                },
+                {
+                  "name": "Shrewsbury Town",
+                  "price": 5.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.08,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-16T05:36:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Chesterfield FC",
+                  "price": 1.59
+                },
+                {
+                  "name": "Shrewsbury Town",
+                  "price": 5.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Chesterfield FC",
+                  "price": 1.78
+                },
+                {
+                  "name": "Shrewsbury Town",
+                  "price": 7.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Chesterfield FC",
+                  "price": 1.55
+                },
+                {
+                  "name": "Shrewsbury Town",
+                  "price": 4.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.95
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.66,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.01,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ca3c019f8f2a4433bc49a45fa1f83a7",
+      "sport_key": "soccer_england_league2",
+      "sport_title": "League 2",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "home_team": "Tranmere Rovers",
+      "away_team": "Colchester United",
+      "bookmakers": [
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Colchester United",
+                  "price": 3.1
+                },
+                {
+                  "name": "Tranmere Rovers",
+                  "price": 2.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-16T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Colchester United",
+                  "price": 2.99
+                },
+                {
+                  "name": "Tranmere Rovers",
+                  "price": 2.22
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.32
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-16T05:36:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Colchester United",
+                  "price": 3.0
+                },
+                {
+                  "name": "Tranmere Rovers",
+                  "price": 2.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Colchester United",
+                  "price": 3.75
+                },
+                {
+                  "name": "Tranmere Rovers",
+                  "price": 2.72
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-16T05:37:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Colchester United",
+                  "price": 3.01
+                },
+                {
+                  "name": "Tranmere Rovers",
+                  "price": 2.32
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.37
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Colchester United",
+                  "price": 3.02
+                },
+                {
+                  "name": "Tranmere Rovers",
+                  "price": 2.24
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.32
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-16T05:36:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Colchester United",
+                  "price": 2.75
+                },
+                {
+                  "name": "Tranmere Rovers",
+                  "price": 2.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.77,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Colchester United",
+                  "price": 3.0
+                },
+                {
+                  "name": "Tranmere Rovers",
+                  "price": 2.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Colchester United",
+                  "price": 3.0
+                },
+                {
+                  "name": "Tranmere Rovers",
+                  "price": 2.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Colchester United",
+                  "price": 2.95
+                },
+                {
+                  "name": "Tranmere Rovers",
+                  "price": 2.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-16T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Colchester United",
+                  "price": 2.95
+                },
+                {
+                  "name": "Tranmere Rovers",
+                  "price": 2.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Colchester United",
+                  "price": 3.0
+                },
+                {
+                  "name": "Tranmere Rovers",
+                  "price": 2.16
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.84,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5339921d3854c4fa1250acaeb92ed143",
+      "sport_key": "soccer_england_league2",
+      "sport_title": "League 2",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "home_team": "Crawley Town",
+      "away_team": "Fleetwood Town",
+      "bookmakers": [
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Crawley Town",
+                  "price": 3.2
+                },
+                {
+                  "name": "Fleetwood Town",
+                  "price": 2.08
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.06,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.71,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-16T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Crawley Town",
+                  "price": 3.12
+                },
+                {
+                  "name": "Fleetwood Town",
+                  "price": 2.07
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.54
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.63,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.17,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-16T05:37:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Crawley Town",
+                  "price": 3.13
+                },
+                {
+                  "name": "Fleetwood Town",
+                  "price": 2.18
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.52
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.81,
+                  "point": 2.75
+                },
+                {
+                  "name": "Under",
+                  "price": 1.99,
+                  "point": 2.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Crawley Town",
+                  "price": 3.15
+                },
+                {
+                  "name": "Fleetwood Town",
+                  "price": 2.09
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.54
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.63,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.17,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Crawley Town",
+                  "price": 3.0
+                },
+                {
+                  "name": "Fleetwood Town",
+                  "price": 2.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-16T05:36:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Crawley Town",
+                  "price": 3.1
+                },
+                {
+                  "name": "Fleetwood Town",
+                  "price": 2.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.2,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Crawley Town",
+                  "price": 3.0
+                },
+                {
+                  "name": "Fleetwood Town",
+                  "price": 2.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.62,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.15,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-16T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Crawley Town",
+                  "price": 3.05
+                },
+                {
+                  "name": "Fleetwood Town",
+                  "price": 2.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.62,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.22,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Crawley Town",
+                  "price": 3.05
+                },
+                {
+                  "name": "Fleetwood Town",
+                  "price": 2.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.62,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.22,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-16T05:36:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Crawley Town",
+                  "price": 3.0
+                },
+                {
+                  "name": "Fleetwood Town",
+                  "price": 2.16
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Crawley Town",
+                  "price": 3.85
+                },
+                {
+                  "name": "Fleetwood Town",
+                  "price": 2.68
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Crawley Town",
+                  "price": 3.05
+                },
+                {
+                  "name": "Fleetwood Town",
+                  "price": 2.07
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.6,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.1,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db5354b1f258971c55fdbff9e66be409",
+      "sport_key": "soccer_england_league2",
+      "sport_title": "League 2",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "home_team": "Oldham Athletic",
+      "away_team": "Exeter City",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-16T05:37:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Exeter City",
+                  "price": 3.36
+                },
+                {
+                  "name": "Oldham Athletic",
+                  "price": 1.97
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Exeter City",
+                  "price": 3.6
+                },
+                {
+                  "name": "Oldham Athletic",
+                  "price": 1.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-16T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Exeter City",
+                  "price": 3.2
+                },
+                {
+                  "name": "Oldham Athletic",
+                  "price": 1.97
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Exeter City",
+                  "price": 3.21
+                },
+                {
+                  "name": "Oldham Athletic",
+                  "price": 1.99
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Exeter City",
+                  "price": 3.3
+                },
+                {
+                  "name": "Oldham Athletic",
+                  "price": 1.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Exeter City",
+                  "price": 3.3
+                },
+                {
+                  "name": "Oldham Athletic",
+                  "price": 1.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-16T05:36:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Exeter City",
+                  "price": 3.1
+                },
+                {
+                  "name": "Oldham Athletic",
+                  "price": 2.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.77,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Exeter City",
+                  "price": 3.55
+                },
+                {
+                  "name": "Oldham Athletic",
+                  "price": 1.92
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-16T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Exeter City",
+                  "price": 3.55
+                },
+                {
+                  "name": "Oldham Athletic",
+                  "price": 1.92
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-16T05:36:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Exeter City",
+                  "price": 3.7
+                },
+                {
+                  "name": "Oldham Athletic",
+                  "price": 1.96
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Exeter City",
+                  "price": 4.0
+                },
+                {
+                  "name": "Oldham Athletic",
+                  "price": 2.22
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Exeter City",
+                  "price": 3.4
+                },
+                {
+                  "name": "Oldham Athletic",
+                  "price": 1.94
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.79,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d33f731519d5a31acdc68c540fd09b0c",
+      "sport_key": "soccer_england_league2",
+      "sport_title": "League 2",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "home_team": "Grimsby Town",
+      "away_team": "Rotherham United",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-16T05:37:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Grimsby Town",
+                  "price": 1.58
+                },
+                {
+                  "name": "Rotherham United",
+                  "price": 4.74
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.51
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.95,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.84,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Grimsby Town",
+                  "price": 1.55
+                },
+                {
+                  "name": "Rotherham United",
+                  "price": 5.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-16T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Grimsby Town",
+                  "price": 1.52
+                },
+                {
+                  "name": "Rotherham United",
+                  "price": 5.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.4,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.52,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Grimsby Town",
+                  "price": 1.54
+                },
+                {
+                  "name": "Rotherham United",
+                  "price": 4.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.5,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.28,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Grimsby Town",
+                  "price": 1.57
+                },
+                {
+                  "name": "Rotherham United",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Grimsby Town",
+                  "price": 1.57
+                },
+                {
+                  "name": "Rotherham United",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.55,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.3,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-16T05:36:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Grimsby Town",
+                  "price": 1.5
+                },
+                {
+                  "name": "Rotherham United",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.3,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.52,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Grimsby Town",
+                  "price": 1.55
+                },
+                {
+                  "name": "Rotherham United",
+                  "price": 4.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.55,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.32,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-16T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Grimsby Town",
+                  "price": 1.55
+                },
+                {
+                  "name": "Rotherham United",
+                  "price": 4.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.55,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.32,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-16T05:36:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Grimsby Town",
+                  "price": 1.59
+                },
+                {
+                  "name": "Rotherham United",
+                  "price": 5.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Grimsby Town",
+                  "price": 1.74
+                },
+                {
+                  "name": "Rotherham United",
+                  "price": 6.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Grimsby Town",
+                  "price": 1.54
+                },
+                {
+                  "name": "Rotherham United",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.54,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.23,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8dc06a818c2ebd92bac4885d985fdc77",
+      "sport_key": "soccer_england_league2",
+      "sport_title": "League 2",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "home_team": "Northampton Town",
+      "away_team": "Rochdale",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-16T05:37:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Northampton Town",
+                  "price": 1.88
+                },
+                {
+                  "name": "Rochdale",
+                  "price": 3.87
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.71
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.9,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Northampton Town",
+                  "price": 1.82
+                },
+                {
+                  "name": "Rochdale",
+                  "price": 4.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-16T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Northampton Town",
+                  "price": 1.79
+                },
+                {
+                  "name": "Rochdale",
+                  "price": 3.88
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Northampton Town",
+                  "price": 1.81
+                },
+                {
+                  "name": "Rochdale",
+                  "price": 3.89
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Northampton Town",
+                  "price": 1.85
+                },
+                {
+                  "name": "Rochdale",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Northampton Town",
+                  "price": 1.85
+                },
+                {
+                  "name": "Rochdale",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-16T05:36:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Northampton Town",
+                  "price": 1.75
+                },
+                {
+                  "name": "Rochdale",
+                  "price": 3.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.77,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Northampton Town",
+                  "price": 1.85
+                },
+                {
+                  "name": "Rochdale",
+                  "price": 3.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-16T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Northampton Town",
+                  "price": 1.85
+                },
+                {
+                  "name": "Rochdale",
+                  "price": 3.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-11-16T05:36:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Northampton Town",
+                  "price": 1.86
+                },
+                {
+                  "name": "Rochdale",
+                  "price": 4.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-16T05:36:58Z",
+              "outcomes": [
+                {
+                  "name": "Northampton Town",
+                  "price": 2.14
+                },
+                {
+                  "name": "Rochdale",
+                  "price": 5.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.95
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Northampton Town",
+                  "price": 1.83
+                },
+                {
+                  "name": "Rochdale",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.78,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23954b4e9eb8ea22f15ce67aec779534",
+      "sport_key": "soccer_england_league2",
+      "sport_title": "League 2",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "home_team": "York City",
+      "away_team": "Walsall",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-16T05:37:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Walsall",
+                  "price": 3.67
+                },
+                {
+                  "name": "York City",
+                  "price": 1.78
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.33
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:10Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.97,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Walsall",
+                  "price": 4.0
+                },
+                {
+                  "name": "York City",
+                  "price": 1.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-11-16T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Walsall",
+                  "price": 3.78
+                },
+                {
+                  "name": "York City",
+                  "price": 1.74
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.05
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.27,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.58,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Walsall",
+                  "price": 3.78
+                },
+                {
+                  "name": "York City",
+                  "price": 1.76
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.05
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.27,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.58,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Walsall",
+                  "price": 3.6
+                },
+                {
+                  "name": "York City",
+                  "price": 1.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-11-16T05:36:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Walsall",
+                  "price": 3.6
+                },
+                {
+                  "name": "York City",
+                  "price": 1.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.55,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.38,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-11-16T05:36:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Walsall",
+                  "price": 3.6
+                },
+                {
+                  "name": "York City",
+                  "price": 1.72
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:44Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.2,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.55,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-11-16T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Walsall",
+                  "price": 3.7
+                },
+                {
+                  "name": "York City",
+                  "price": 1.78
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.05
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.52,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.48,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-11-16T05:37:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Walsall",
+                  "price": 3.7
+                },
+                {
+                  "name": "York City",
+                  "price": 1.78
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.05
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:37:00Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.52,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.48,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-16T05:36:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Walsall",
+                  "price": 3.6
+                },
+                {
+                  "name": "York City",
+                  "price": 1.79
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-16T05:36:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.22,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.54,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
