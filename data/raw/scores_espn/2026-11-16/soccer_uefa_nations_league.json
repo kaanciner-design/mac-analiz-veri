@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-16T19:30:47Z",
+  "fetched_at_utc": "2026-11-16T22:30:42Z",
   "league": "soccer_uefa_nations_league",
   "endpoint": "espn/uefa.nations/scoreboard",
   "params": {
@@ -118,6 +118,116 @@
       "kaynak": "espn",
       "espn_id": "401861184",
       "espn_mac": "Lithuania - Liechtenstein",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "55a62e5cc433daeb03502b34db05647e",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-16T19:45:00Z",
+      "completed": true,
+      "home_team": "Germany",
+      "away_team": "Netherlands",
+      "scores": [
+        {
+          "name": "Germany",
+          "score": "5"
+        },
+        {
+          "name": "Netherlands",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861185",
+      "espn_mac": "Germany - Netherlands",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "f0a77086c85d161afcfc2f275e9e29fa",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-16T19:45:00Z",
+      "completed": true,
+      "home_team": "Greece",
+      "away_team": "Serbia",
+      "scores": [
+        {
+          "name": "Greece",
+          "score": "1"
+        },
+        {
+          "name": "Serbia",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861188",
+      "espn_mac": "Greece - Serbia",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "629f5b2cbc2b6986661cb280d37b0ecb",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-16T19:45:00Z",
+      "completed": true,
+      "home_team": "North Macedonia",
+      "away_team": "Slovenia",
+      "scores": [
+        {
+          "name": "North Macedonia",
+          "score": "0"
+        },
+        {
+          "name": "Slovenia",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861187",
+      "espn_mac": "North Macedonia - Slovenia",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "2b656115b7829be9f778b0c011f7d722",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-16T19:45:00Z",
+      "completed": true,
+      "home_team": "Switzerland",
+      "away_team": "Scotland",
+      "scores": [
+        {
+          "name": "Switzerland",
+          "score": "4"
+        },
+        {
+          "name": "Scotland",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861186",
+      "espn_mac": "Switzerland - Scotland",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "f0a93cd3f73adad3a27da716b533a3e3",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-16T19:45:00Z",
+      "completed": true,
+      "home_team": "Gibraltar",
+      "away_team": "Malta",
+      "scores": [
+        {
+          "name": "Gibraltar",
+          "score": "1"
+        },
+        {
+          "name": "Malta",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861179",
+      "espn_mac": "Gibraltar - Malta",
       "espn_benzerlik": 1.0
     }
   ]
