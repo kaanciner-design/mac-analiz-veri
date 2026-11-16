@@ -1,0 +1,58 @@
+{
+  "fetched_at_utc": "2026-11-16T17:30:45Z",
+  "league": "soccer_uefa_nations_league",
+  "endpoint": "espn/uefa.nations/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16"
+    ]
+  },
+  "response": [
+    {
+      "id": "5ae7a0b002778fc547ce96abf6bf8547",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-16T15:00:00Z",
+      "completed": true,
+      "home_team": "Faroe Islands",
+      "away_team": "Moldova",
+      "scores": [
+        {
+          "name": "Faroe Islands",
+          "score": "1"
+        },
+        {
+          "name": "Moldova",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861180",
+      "espn_mac": "Faroe Islands - Moldova",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "624805725e5cd075b0c5d77eb755bded",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-16T15:00:00Z",
+      "completed": true,
+      "home_team": "Kazakhstan",
+      "away_team": "Slovakia",
+      "scores": [
+        {
+          "name": "Kazakhstan",
+          "score": "2"
+        },
+        {
+          "name": "Slovakia",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861181",
+      "espn_mac": "Kazakhstan - Slovakia",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

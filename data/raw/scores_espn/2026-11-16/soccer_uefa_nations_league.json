@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-16T17:30:45Z",
+  "fetched_at_utc": "2026-11-16T19:30:47Z",
   "league": "soccer_uefa_nations_league",
   "endpoint": "espn/uefa.nations/scoreboard",
   "params": {
@@ -52,6 +52,72 @@
       "kaynak": "espn",
       "espn_id": "401861181",
       "espn_mac": "Kazakhstan - Slovakia",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "916289ed44f8362ac93035147b7c7fce",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-16T17:00:00Z",
+      "completed": true,
+      "home_team": "Estonia",
+      "away_team": "Bulgaria",
+      "scores": [
+        {
+          "name": "Estonia",
+          "score": "2"
+        },
+        {
+          "name": "Bulgaria",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861183",
+      "espn_mac": "Estonia - Bulgaria",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "ac7d106a75439c4ad8a33b2668bd68df",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-16T17:00:00Z",
+      "completed": true,
+      "home_team": "Iceland",
+      "away_team": "Luxembourg",
+      "scores": [
+        {
+          "name": "Iceland",
+          "score": "3"
+        },
+        {
+          "name": "Luxembourg",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861182",
+      "espn_mac": "Iceland - Luxembourg",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "13eb6e805b513e9d1fbad120c68cd1a0",
+      "sport_key": "soccer_uefa_nations_league",
+      "commence_time": "2026-11-16T17:00:00Z",
+      "completed": true,
+      "home_team": "Lithuania",
+      "away_team": "Liechtenstein",
+      "scores": [
+        {
+          "name": "Lithuania",
+          "score": "2"
+        },
+        {
+          "name": "Liechtenstein",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401861184",
+      "espn_mac": "Lithuania - Liechtenstein",
       "espn_benzerlik": 1.0
     }
   ]
