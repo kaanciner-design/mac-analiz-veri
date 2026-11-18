@@ -1270,6 +1270,36 @@ def update_track_record() -> None:
 
 # ---------------------------------------------------------- uygulama çıktısı
 
+MOVEMENT_LOOKBACK_DAYS = 7
+
+
+def odds_movement(ids: set[str], pc: dict) -> dict[str, dict]:
+    """Maç başlamadan önceki ilk ve son oran görüntüsündeki piyasa olasılıkları (uygulamadaki "olasılık değişimi").
+    Tek görüntüsü olan maç listede yer almaz. Aynı gün üzerine yazılmış eski görüntüler de kullanılır."""
+    oldest = (TODAY - timedelta(days=MOVEMENT_LOOKBACK_DAYS)).isoformat()
+    files = [f for base in (RAW_ODDS, DATA / "raw" / "_onceki" / "odds") if base.exists()
+             for f in base.glob("*/*.json") if f.parent.name >= oldest]
+    seen: dict[str, dict[str, dict]] = {}
+    for f in files:
+        raw = read_json(f, {}) or {}
+        fetched = raw.get("fetched_at_utc")
+        if not fetched:
+            continue
+        for ev in raw.get("response") or []:
+            if ev.get("id") not in ids or parse_time(fetched) >= parse_time(ev["commence_time"]):
+                continue
+            c = compute_event({**ev, "_league": raw.get("league") or f.stem.split("@")[0]}, pc)
+            if c["durum"] == "ok":
+                seen.setdefault(ev["id"], {})[fetched] = c["olasiliklar"]
+    out = {}
+    for mid, snaps in seen.items():
+        if len(snaps) < 2:
+            continue
+        first, last = min(snaps), max(snaps)
+        out[mid] = {"ilk_utc": first, "son_utc": last, "ilk": snaps[first], "son": snaps[last]}
+    return out
+
+
 def write_public(computed: list[dict], cfg: dict) -> None:
     end = window_end(computed, cfg)
     saved = {p["mac_id"]: p for p in load_all_predictions()}
@@ -1298,6 +1328,13 @@ def write_public(computed: list[dict], cfg: dict) -> None:
         item["form"] = {"ev_sahibi": forms.get(m["ev_sahibi"]), "deplasman": forms.get(m["deplasman"])}
         matches.append(item)
     matches.sort(key=lambda x: x["baslama_utc"])
+    try:
+        movement = odds_movement({m["mac_id"] for m in matches}, cfg["probability"])
+    except Exception as e:  # olasılık değişimi ek bilgi; hesaplanamazsa yayın yine çıkar
+        warn(f"olasılık değişimi hesaplanamadı: {e}")
+        movement = {}
+    for item in matches:
+        item["hareket"] = movement.get(item["mac_id"])
 
     free = choose_free_picks(matches, cfg["premium"]["gunluk_ucretsiz_guclu"], end)
     for item in matches:
