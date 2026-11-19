@@ -1,0 +1,145 @@
+{
+  "fetched_at_utc": "2026-11-19T05:37:21Z",
+  "league": "soccer_brazil_campeonato",
+  "endpoint": "espn/bra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-18",
+      "2026-11-19"
+    ]
+  },
+  "response": [
+    {
+      "id": "34b8d9b2a641392b592e1dc5470e7622",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-18T22:30:00Z",
+      "completed": true,
+      "home_team": "Coritiba",
+      "away_team": "Santos",
+      "scores": [
+        {
+          "name": "Coritiba",
+          "score": "0"
+        },
+        {
+          "name": "Santos",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841315",
+      "espn_mac": "Coritiba - Santos",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "a96fe59de916f1d378f3dcce6733dd20",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-18T23:00:00Z",
+      "completed": true,
+      "home_team": "Remo",
+      "away_team": "Chapecoense",
+      "scores": [
+        {
+          "name": "Remo",
+          "score": "2"
+        },
+        {
+          "name": "Chapecoense",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841310",
+      "espn_mac": "Remo - Chapecoense",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "4ffeab0ae6c6a76e96262104d3a1d6e7",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-18T23:30:00Z",
+      "completed": true,
+      "home_team": "Flamengo",
+      "away_team": "Atletico Paranaense",
+      "scores": [
+        {
+          "name": "Flamengo",
+          "score": "2"
+        },
+        {
+          "name": "Atletico Paranaense",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841313",
+      "espn_mac": "Flamengo - Athletico-PR",
+      "espn_benzerlik": 0.85
+    },
+    {
+      "id": "8c090da10644d01073571175eb7a7426",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-18T23:30:00Z",
+      "completed": true,
+      "home_team": "Cruzeiro",
+      "away_team": "Palmeiras",
+      "scores": [
+        {
+          "name": "Cruzeiro",
+          "score": "2"
+        },
+        {
+          "name": "Palmeiras",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841314",
+      "espn_mac": "Cruzeiro - Palmeiras",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "4a0ed971930ed1355d19497b2aa72744",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-19T00:30:00Z",
+      "completed": true,
+      "home_team": "Grêmio",
+      "away_team": "Bahia",
+      "scores": [
+        {
+          "name": "Grêmio",
+          "score": "0"
+        },
+        {
+          "name": "Bahia",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841312",
+      "espn_mac": "Grêmio - Bahia",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "1c0decf6a961edaef153ea4223ec22ce",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-19T00:30:00Z",
+      "completed": true,
+      "home_team": "Corinthians",
+      "away_team": "Botafogo",
+      "scores": [
+        {
+          "name": "Corinthians",
+          "score": "4"
+        },
+        {
+          "name": "Botafogo",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841316",
+      "espn_mac": "Corinthians - Botafogo",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
