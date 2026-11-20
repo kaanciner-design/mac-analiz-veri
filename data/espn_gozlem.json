@@ -1,9 +1,9 @@
 {
- "guncelleme_utc": "2026-11-20T21:31:14+00:00",
+ "guncelleme_utc": "2026-11-20T22:31:11+00:00",
  "ozet": {
   "uyumlu": 0,
   "UYUSMAZ": 0,
-  "sadece_espn": 9,
+  "sadece_espn": 14,
   "espn_bulamadi": 0,
   "ikisinde_de_yok": 0
  },
@@ -96,6 +96,56 @@
    "odds_api": null,
    "espn": "0-1",
    "espn_mac": "São Paulo - Fluminense",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "dcee36f9b8a9989972b6d4ddde76c4c7",
+   "mac": "Athletic Bilbao - Espanyol",
+   "baslama_utc": "2026-11-20T20:00:00Z",
+   "odds_api": null,
+   "espn": "0-1",
+   "espn_mac": "Athletic Club - Espanyol",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "cae480fb1195f0032554a268cb80eb44",
+   "mac": "Bayern Munich - 1. FC Köln",
+   "baslama_utc": "2026-11-20T19:30:00Z",
+   "odds_api": null,
+   "espn": "1-1",
+   "espn_mac": "Bayern Munich - FC Cologne",
+   "benzerlik": 0.73,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "5dcc9d2b0da87770a4f49e924275be39",
+   "mac": "Troyes - Le Havre",
+   "baslama_utc": "2026-11-20T19:45:00Z",
+   "odds_api": null,
+   "espn": "3-1",
+   "espn_mac": "Troyes - Le Havre AC",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "deb5feb11ba6d2e87bcf2f4183b255f3",
+   "mac": "Barnsley - Sheffield Wednesday",
+   "baslama_utc": "2026-11-20T20:00:00Z",
+   "odds_api": null,
+   "espn": "1-2",
+   "espn_mac": "Barnsley - Sheffield Wednesday",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "fabb494cc1ebe6de14b1d38f9a34b091",
+   "mac": "Andorra CF - Leganés",
+   "baslama_utc": "2026-11-20T19:30:00Z",
+   "odds_api": null,
+   "espn": "1-3",
+   "espn_mac": "FC Andorra - Leganés",
    "benzerlik": 1.0,
    "durum": "sadece_espn"
   }
@@ -240,7 +290,7 @@
    "tarih": "2026-11-20",
    "uyumlu": 0,
    "UYUSMAZ": 0,
-   "sadece_espn": 9,
+   "sadece_espn": 14,
    "espn_bulamadi": 0,
    "ikisinde_de_yok": 0,
    "erisilemeyen": 0
