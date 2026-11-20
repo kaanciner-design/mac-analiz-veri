@@ -1,0 +1,79 @@
+{
+  "fetched_at_utc": "2026-11-20T05:37:20Z",
+  "league": "soccer_brazil_campeonato",
+  "endpoint": "espn/bra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-19",
+      "2026-11-20"
+    ]
+  },
+  "response": [
+    {
+      "id": "fa3ad7ccd23c6fe47c3062a2b69d3ddd",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-19T22:30:00Z",
+      "completed": true,
+      "home_team": "Vitoria",
+      "away_team": "Bragantino-SP",
+      "scores": [
+        {
+          "name": "Vitoria",
+          "score": "2"
+        },
+        {
+          "name": "Bragantino-SP",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841317",
+      "espn_mac": "Vitória - Red Bull Bragantino",
+      "espn_benzerlik": 0.81
+    },
+    {
+      "id": "2a054ad1a9985edb5db37136cf40a382",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-19T22:30:00Z",
+      "completed": true,
+      "home_team": "Vasco da Gama",
+      "away_team": "Internacional",
+      "scores": [
+        {
+          "name": "Vasco da Gama",
+          "score": "2"
+        },
+        {
+          "name": "Internacional",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841308",
+      "espn_mac": "Vasco da Gama - Internacional",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "659d55886f2f0170609b4f02bec960c5",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-20T00:30:00Z",
+      "completed": true,
+      "home_team": "Sao Paulo",
+      "away_team": "Fluminense",
+      "scores": [
+        {
+          "name": "Sao Paulo",
+          "score": "0"
+        },
+        {
+          "name": "Fluminense",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841309",
+      "espn_mac": "São Paulo - Fluminense",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
