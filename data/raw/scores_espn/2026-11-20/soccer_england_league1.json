@@ -1,0 +1,35 @@
+{
+  "fetched_at_utc": "2026-11-20T22:30:46Z",
+  "league": "soccer_england_league1",
+  "endpoint": "espn/eng.3/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-14",
+      "2026-11-20"
+    ]
+  },
+  "response": [
+    {
+      "id": "deb5feb11ba6d2e87bcf2f4183b255f3",
+      "sport_key": "soccer_england_league1",
+      "commence_time": "2026-11-20T20:00:00Z",
+      "completed": true,
+      "home_team": "Barnsley",
+      "away_team": "Sheffield Wednesday",
+      "scores": [
+        {
+          "name": "Barnsley",
+          "score": "1"
+        },
+        {
+          "name": "Sheffield Wednesday",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401880742",
+      "espn_mac": "Barnsley - Sheffield Wednesday",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
