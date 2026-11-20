@@ -39,6 +39,9 @@ HEALTH_DIR = DATA / "health"
 FREE_PICKS = DATA / "ucretsiz_tahminler.json"
 TOP_PICKS = DATA / "gunun_en_guclu_3.json"
 TOP_PICKS_SIZE = 3
+# Bir tahmin "En Güçlü 3"e ancak bu olasılıkla girer. Yeterli aday yoksa o gün liste yayınlanmaz
+# (az maçlı günlerde %37-%40'lık tahminlerin listeye girip kaybetmesini önler).
+TOP_PICKS_MIN_PROB = 0.50
 LOCAL_TZ = ZoneInfo("Europe/Istanbul")  # "gün" kavramı (günün ücretsiz tahmini, aylık kırılım) Türkiye saatine göre
 HIGH_CONFIDENCE = 0.30
 HISTORY_LIMIT = 300
@@ -1375,13 +1378,14 @@ def local_day(utc_iso: str) -> str:
 
 
 def choose_top_picks(matches: list[dict], visible_until: datetime) -> dict[str, list[str]]:
-    """Her gün (TR saati) güveni en yüksek 3 tahmini "Günün En Güçlü 3'ü" olarak seçer.
+    """Her gün (TR saati) olasılığı en az %50 olan tahminlerden güveni en yüksek 3'ünü "Günün En Güçlü 3'ü" olarak seçer.
     Seçim, günün bütün maçları tahmin penceresine girince bir kez yapılır ve sonradan değişmez."""
     picks: dict[str, list[str]] = read_json(TOP_PICKS, {})
     by_day: dict[str, list[dict]] = {}
     for m in matches:
         if m["durum"] == "ok":
-            by_day.setdefault(local_day(m["baslama_utc"]), []).append(m)
+            if m["olasiliklar"][m["tahmin"]] >= TOP_PICKS_MIN_PROB:
+                by_day.setdefault(local_day(m["baslama_utc"]), []).append(m)
     for day, candidates in by_day.items():
         day_end = datetime.combine(date.fromisoformat(day) + timedelta(days=1), datetime.min.time(), LOCAL_TZ)
         if day in picks or day_end > visible_until or len(candidates) < TOP_PICKS_SIZE:
