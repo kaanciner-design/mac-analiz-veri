@@ -1,0 +1,144 @@
+{
+  "fetched_at_utc": "2026-11-21T17:30:51Z",
+  "league": "soccer_epl",
+  "endpoint": "espn/eng.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-21"
+    ]
+  },
+  "response": [
+    {
+      "id": "6ef39b0fd8839f6e93a3de32523e9807",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-11-21T12:30:00Z",
+      "completed": true,
+      "home_team": "Manchester City",
+      "away_team": "Fulham",
+      "scores": [
+        {
+          "name": "Manchester City",
+          "score": "1"
+        },
+        {
+          "name": "Fulham",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879233",
+      "espn_mac": "Manchester City - Fulham",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "b8d6ab6ecc8bb356c6335d3f417d0ecf",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "completed": true,
+      "home_team": "Aston Villa",
+      "away_team": "Sunderland",
+      "scores": [
+        {
+          "name": "Aston Villa",
+          "score": "0"
+        },
+        {
+          "name": "Sunderland",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878756",
+      "espn_mac": "Aston Villa - Sunderland",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "cf68da11fa604c13fc9ef3219fad0314",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "completed": true,
+      "home_team": "Bournemouth",
+      "away_team": "Nottingham Forest",
+      "scores": [
+        {
+          "name": "Bournemouth",
+          "score": "2"
+        },
+        {
+          "name": "Nottingham Forest",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879238",
+      "espn_mac": "AFC Bournemouth - Nottingham Forest",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "ac6cf70520a83c0949b4003bde53c709",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "completed": true,
+      "home_team": "Chelsea",
+      "away_team": "Leeds United",
+      "scores": [
+        {
+          "name": "Chelsea",
+          "score": "1"
+        },
+        {
+          "name": "Leeds United",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879236",
+      "espn_mac": "Chelsea - Leeds United",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "9f38413bdad666e2d2dfcc574dd12e66",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "completed": true,
+      "home_team": "Coventry City",
+      "away_team": "Crystal Palace",
+      "scores": [
+        {
+          "name": "Coventry City",
+          "score": "3"
+        },
+        {
+          "name": "Crystal Palace",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879235",
+      "espn_mac": "Coventry City - Crystal Palace",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "e67ee3a6f93bb90b8aefcf3dd204477c",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-11-21T15:00:00Z",
+      "completed": true,
+      "home_team": "Tottenham Hotspur",
+      "away_team": "Ipswich Town",
+      "scores": [
+        {
+          "name": "Tottenham Hotspur",
+          "score": "2"
+        },
+        {
+          "name": "Ipswich Town",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878754",
+      "espn_mac": "Tottenham Hotspur - Ipswich Town",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
