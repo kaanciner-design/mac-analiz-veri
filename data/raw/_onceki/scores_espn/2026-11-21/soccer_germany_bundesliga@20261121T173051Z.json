@@ -1,0 +1,122 @@
+{
+  "fetched_at_utc": "2026-11-21T17:30:51Z",
+  "league": "soccer_germany_bundesliga",
+  "endpoint": "espn/ger.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-21"
+    ]
+  },
+  "response": [
+    {
+      "id": "c24cf629b4eaf0ebc4ca2c5beb73747c",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-21T14:30:00Z",
+      "completed": true,
+      "home_team": "Bayer Leverkusen",
+      "away_team": "SC Paderborn",
+      "scores": [
+        {
+          "name": "Bayer Leverkusen",
+          "score": "4"
+        },
+        {
+          "name": "SC Paderborn",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884735",
+      "espn_mac": "Bayer Leverkusen - SC Paderborn 07",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "577976c4b042018534e14db9ce579cf6",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-21T14:30:00Z",
+      "completed": true,
+      "home_team": "Borussia Monchengladbach",
+      "away_team": "Borussia Dortmund",
+      "scores": [
+        {
+          "name": "Borussia Monchengladbach",
+          "score": "0"
+        },
+        {
+          "name": "Borussia Dortmund",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884731",
+      "espn_mac": "Borussia Mönchengladbach - Borussia Dortmund",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "d0128b7d64e40ca3f1ae1b288b47117a",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-21T14:30:00Z",
+      "completed": true,
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "TSG Hoffenheim",
+      "scores": [
+        {
+          "name": "Eintracht Frankfurt",
+          "score": "1"
+        },
+        {
+          "name": "TSG Hoffenheim",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884734",
+      "espn_mac": "Eintracht Frankfurt - TSG Hoffenheim",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "c8bcd407a7b987234c72c62ec37246ef",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-21T14:30:00Z",
+      "completed": true,
+      "home_team": "Elversberg",
+      "away_team": "SC Freiburg",
+      "scores": [
+        {
+          "name": "Elversberg",
+          "score": "0"
+        },
+        {
+          "name": "SC Freiburg",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884728",
+      "espn_mac": "SV Elversberg - SC Freiburg",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "ca93df81e976fbe345a6175bb24e3f19",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-21T14:30:00Z",
+      "completed": true,
+      "home_team": "Union Berlin",
+      "away_team": "RB Leipzig",
+      "scores": [
+        {
+          "name": "Union Berlin",
+          "score": "1"
+        },
+        {
+          "name": "RB Leipzig",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884732",
+      "espn_mac": "1. FC Union Berlin - RB Leipzig",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
