@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-21T17:30:51Z",
+  "fetched_at_utc": "2026-11-21T19:30:48Z",
   "league": "soccer_spain_segunda_division",
   "endpoint": "espn/esp.2/scoreboard",
   "params": {
@@ -29,6 +29,28 @@
       "espn_id": "401882299",
       "espn_mac": "CD Sabadell - Granada",
       "espn_benzerlik": 1.0
+    },
+    {
+      "id": "c69ef5cf8bce018e5b2bcea9872e54b3",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-21T15:15:00Z",
+      "completed": true,
+      "home_team": "Real Sociedad B",
+      "away_team": "Cádiz CF",
+      "scores": [
+        {
+          "name": "Real Sociedad B",
+          "score": "0"
+        },
+        {
+          "name": "Cádiz CF",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883108",
+      "espn_mac": "Real Sociedad II - Cádiz",
+      "espn_benzerlik": 0.95
     }
   ]
 }

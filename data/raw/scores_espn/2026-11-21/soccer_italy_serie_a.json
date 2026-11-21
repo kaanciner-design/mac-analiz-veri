@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-21T17:30:51Z",
+  "fetched_at_utc": "2026-11-21T19:30:48Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401874981",
       "espn_mac": "Lazio - Lecce",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "cb513fd9869c9aa6ce506bb499bcd48b",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-21T17:00:00Z",
+      "completed": true,
+      "home_team": "Parma",
+      "away_team": "AS Roma",
+      "scores": [
+        {
+          "name": "Parma",
+          "score": "1"
+        },
+        {
+          "name": "AS Roma",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874967",
+      "espn_mac": "Parma - AS Roma",
       "espn_benzerlik": 1.0
     }
   ]

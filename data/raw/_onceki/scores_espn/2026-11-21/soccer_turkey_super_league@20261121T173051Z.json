@@ -1,0 +1,78 @@
+{
+  "fetched_at_utc": "2026-11-21T17:30:51Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-21"
+    ]
+  },
+  "response": [
+    {
+      "id": "bc405017f004bace7b944216134e1660",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-21T10:30:00Z",
+      "completed": true,
+      "home_team": "Genclerbirligi SK",
+      "away_team": "Gazişehir Gaziantep",
+      "scores": [
+        {
+          "name": "Genclerbirligi SK",
+          "score": "1"
+        },
+        {
+          "name": "Gazişehir Gaziantep",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888247",
+      "espn_mac": "Genclerbirligi - Gaziantep FK",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "2b342de9e162348410f74cd7a2c970cd",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-21T13:00:00Z",
+      "completed": true,
+      "home_team": "Amed SK",
+      "away_team": "Çaykur Rizespor",
+      "scores": [
+        {
+          "name": "Amed SK",
+          "score": "0"
+        },
+        {
+          "name": "Çaykur Rizespor",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888369",
+      "espn_mac": "Amed SFK - Caykur Rizespor",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "acdf116ff7e38fd5643038ad39e76964",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-21T13:00:00Z",
+      "completed": true,
+      "home_team": "Galatasaray",
+      "away_team": "Samsunspor",
+      "scores": [
+        {
+          "name": "Galatasaray",
+          "score": "2"
+        },
+        {
+          "name": "Samsunspor",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888245",
+      "espn_mac": "Galatasaray - Samsunspor",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

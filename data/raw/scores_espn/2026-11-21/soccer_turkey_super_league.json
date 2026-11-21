@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-21T17:30:51Z",
+  "fetched_at_utc": "2026-11-21T19:30:48Z",
   "league": "soccer_turkey_super_league",
   "endpoint": "espn/tur.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401888245",
       "espn_mac": "Galatasaray - Samsunspor",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "49cb48a9c205920205e9b82f6dd672c6",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-21T16:00:00Z",
+      "completed": true,
+      "home_team": "Kocaelispor",
+      "away_team": "Fenerbahce",
+      "scores": [
+        {
+          "name": "Kocaelispor",
+          "score": "2"
+        },
+        {
+          "name": "Fenerbahce",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888244",
+      "espn_mac": "Kocaelispor - Fenerbahce",
       "espn_benzerlik": 1.0
     }
   ]

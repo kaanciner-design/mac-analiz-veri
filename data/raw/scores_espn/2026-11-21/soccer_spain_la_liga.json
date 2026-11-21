@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-21T17:30:51Z",
+  "fetched_at_utc": "2026-11-21T19:30:48Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -28,6 +28,28 @@
       "kaynak": "espn",
       "espn_id": "401882806",
       "espn_mac": "Alavés - Deportivo",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "ebe638278f4d70eaf211ad5be9795fa0",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-21T15:15:00Z",
+      "completed": true,
+      "home_team": "Rayo Vallecano",
+      "away_team": "Valencia",
+      "scores": [
+        {
+          "name": "Rayo Vallecano",
+          "score": "0"
+        },
+        {
+          "name": "Valencia",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882799",
+      "espn_mac": "Rayo Vallecano - Valencia",
       "espn_benzerlik": 1.0
     }
   ]
