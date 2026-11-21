@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-21T19:30:48Z",
+  "fetched_at_utc": "2026-11-21T22:30:44Z",
   "league": "soccer_france_ligue_one",
   "endpoint": "espn/fra.1/scoreboard",
   "params": {
@@ -28,6 +28,94 @@
       "kaynak": "espn",
       "espn_id": "401876398",
       "espn_mac": "Nice - Paris Saint-Germain",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "9130b46991ab991f808daf307f004469",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-21T19:45:00Z",
+      "completed": true,
+      "home_team": "AS Monaco",
+      "away_team": "Auxerre",
+      "scores": [
+        {
+          "name": "AS Monaco",
+          "score": "1"
+        },
+        {
+          "name": "Auxerre",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876399",
+      "espn_mac": "AS Monaco - AJ Auxerre",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "4d6dd3defbbe20fa24b719f9fcdbf280",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-21T19:45:00Z",
+      "completed": true,
+      "home_team": "Strasbourg",
+      "away_team": "Brest",
+      "scores": [
+        {
+          "name": "Strasbourg",
+          "score": "0"
+        },
+        {
+          "name": "Brest",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876396",
+      "espn_mac": "Strasbourg - Brest",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "d2113ca19873218496f8b2fe6c7e7c41",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-21T19:45:00Z",
+      "completed": true,
+      "home_team": "Lille",
+      "away_team": "Lyon",
+      "scores": [
+        {
+          "name": "Lille",
+          "score": "0"
+        },
+        {
+          "name": "Lyon",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876402",
+      "espn_mac": "Lille - Lyon",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "13ac2151b9f6893cedb7f509e64eb070",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-21T19:45:00Z",
+      "completed": true,
+      "home_team": "RC Lens",
+      "away_team": "Toulouse",
+      "scores": [
+        {
+          "name": "RC Lens",
+          "score": "1"
+        },
+        {
+          "name": "Toulouse",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876403",
+      "espn_mac": "Lens - Toulouse",
       "espn_benzerlik": 1.0
     }
   ]

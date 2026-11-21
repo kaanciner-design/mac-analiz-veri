@@ -1,0 +1,78 @@
+{
+  "fetched_at_utc": "2026-11-21T19:30:48Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-21"
+    ]
+  },
+  "response": [
+    {
+      "id": "9e8d72c6c27c1667be7b88416a36ca80",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-21T14:00:00Z",
+      "completed": true,
+      "home_team": "Como",
+      "away_team": "Cagliari",
+      "scores": [
+        {
+          "name": "Como",
+          "score": "2"
+        },
+        {
+          "name": "Cagliari",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875056",
+      "espn_mac": "Como - Cagliari",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "bf921a2780e2a25201da8a3bfece84c4",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-21T14:00:00Z",
+      "completed": true,
+      "home_team": "Lazio",
+      "away_team": "Lecce",
+      "scores": [
+        {
+          "name": "Lazio",
+          "score": "3"
+        },
+        {
+          "name": "Lecce",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874981",
+      "espn_mac": "Lazio - Lecce",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "cb513fd9869c9aa6ce506bb499bcd48b",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-21T17:00:00Z",
+      "completed": true,
+      "home_team": "Parma",
+      "away_team": "AS Roma",
+      "scores": [
+        {
+          "name": "Parma",
+          "score": "1"
+        },
+        {
+          "name": "AS Roma",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874967",
+      "espn_mac": "Parma - AS Roma",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

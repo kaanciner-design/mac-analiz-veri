@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-21T20:30:44Z",
+  "fetched_at_utc": "2026-11-21T22:30:43Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401882797",
       "espn_mac": "Sevilla - Real Betis",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "90af957b2f622a5cf805e60b151c54b9",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-21T20:00:00Z",
+      "completed": true,
+      "home_team": "Real Madrid",
+      "away_team": "Celta Vigo",
+      "scores": [
+        {
+          "name": "Real Madrid",
+          "score": "2"
+        },
+        {
+          "name": "Celta Vigo",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882798",
+      "espn_mac": "Real Madrid - Celta Vigo",
       "espn_benzerlik": 1.0
     }
   ]
