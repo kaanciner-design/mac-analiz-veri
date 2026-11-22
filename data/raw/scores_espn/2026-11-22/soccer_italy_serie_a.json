@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-22T17:30:48Z",
+  "fetched_at_utc": "2026-11-22T19:30:47Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401874960",
       "espn_mac": "Sassuolo - Genoa",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "5faf836ce6c0fd72af5d1fe258c63bc6",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-22T17:00:00Z",
+      "completed": true,
+      "home_team": "AC Milan",
+      "away_team": "Frosinone",
+      "scores": [
+        {
+          "name": "AC Milan",
+          "score": "5"
+        },
+        {
+          "name": "Frosinone",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874989",
+      "espn_mac": "AC Milan - Frosinone",
       "espn_benzerlik": 1.0
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-22T17:30:49Z",
+  "fetched_at_utc": "2026-11-22T19:30:47Z",
   "league": "soccer_germany_bundesliga",
   "endpoint": "espn/ger.1/scoreboard",
   "params": {
@@ -29,6 +29,28 @@
       "espn_id": "401884733",
       "espn_mac": "FC Augsburg - Mainz",
       "espn_benzerlik": 1.0
+    },
+    {
+      "id": "9a214142c9b31ad8233dccad53f75d6d",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-22T16:30:00Z",
+      "completed": true,
+      "home_team": "Werder Bremen",
+      "away_team": "Hamburger SV",
+      "scores": [
+        {
+          "name": "Werder Bremen",
+          "score": "4"
+        },
+        {
+          "name": "Hamburger SV",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884730",
+      "espn_mac": "Werder Bremen - Hamburg SV",
+      "espn_benzerlik": 0.95
     }
   ]
 }

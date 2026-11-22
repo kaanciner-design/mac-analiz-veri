@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-22T17:30:48Z",
+  "fetched_at_utc": "2026-11-22T19:30:46Z",
   "league": "soccer_epl",
   "endpoint": "espn/eng.1/scoreboard",
   "params": {
@@ -29,6 +29,28 @@
       "espn_id": "401879234",
       "espn_mac": "Hull City - Brighton & Hove Albion",
       "espn_benzerlik": 0.95
+    },
+    {
+      "id": "4c08b213ed416e8f41e038f42a42b962",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-11-22T16:30:00Z",
+      "completed": true,
+      "home_team": "Liverpool",
+      "away_team": "Manchester United",
+      "scores": [
+        {
+          "name": "Liverpool",
+          "score": "4"
+        },
+        {
+          "name": "Manchester United",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878755",
+      "espn_mac": "Liverpool - Manchester United",
+      "espn_benzerlik": 1.0
     }
   ]
 }

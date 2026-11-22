@@ -1,0 +1,78 @@
+{
+  "fetched_at_utc": "2026-11-22T17:30:48Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-22"
+    ]
+  },
+  "response": [
+    {
+      "id": "f687dcdffc83e8d365c3c00e857a5846",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-22T10:30:00Z",
+      "completed": true,
+      "home_team": "Erzurum BB",
+      "away_team": "Goztepe",
+      "scores": [
+        {
+          "name": "Erzurum BB",
+          "score": "0"
+        },
+        {
+          "name": "Goztepe",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888243",
+      "espn_mac": "Erzurum BB - Goztepe",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "a968e1c9f7f2e05bace52a2dd77ea90a",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-22T13:00:00Z",
+      "completed": true,
+      "home_team": "Kasimpasa SK",
+      "away_team": "Alanyaspor",
+      "scores": [
+        {
+          "name": "Kasimpasa SK",
+          "score": "2"
+        },
+        {
+          "name": "Alanyaspor",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888248",
+      "espn_mac": "Kasimpasa - Alanyaspor",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "1ed6ce5484f2a65ed50be17f8e06f425",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-22T13:00:00Z",
+      "completed": true,
+      "home_team": "Torku Konyaspor",
+      "away_team": "Besiktas JK",
+      "scores": [
+        {
+          "name": "Torku Konyaspor",
+          "score": "2"
+        },
+        {
+          "name": "Besiktas JK",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888246",
+      "espn_mac": "Konyaspor - Besiktas",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

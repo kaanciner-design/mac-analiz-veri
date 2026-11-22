@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-22T17:30:48Z",
+  "fetched_at_utc": "2026-11-22T19:30:46Z",
   "league": "soccer_turkey_super_league",
   "endpoint": "espn/tur.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401888246",
       "espn_mac": "Konyaspor - Besiktas",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "2f3dfa781742b66f1412e15c132ff871",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-22T16:00:00Z",
+      "completed": true,
+      "home_team": "Trabzonspor",
+      "away_team": "Eyüpspor",
+      "scores": [
+        {
+          "name": "Trabzonspor",
+          "score": "1"
+        },
+        {
+          "name": "Eyüpspor",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888249",
+      "espn_mac": "Trabzonspor - Eyupspor",
       "espn_benzerlik": 1.0
     }
   ]

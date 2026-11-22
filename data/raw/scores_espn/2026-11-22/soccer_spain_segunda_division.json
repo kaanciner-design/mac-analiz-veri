@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-22T17:30:49Z",
+  "fetched_at_utc": "2026-11-22T19:30:47Z",
   "league": "soccer_spain_segunda_division",
   "endpoint": "espn/esp.2/scoreboard",
   "params": {
@@ -28,6 +28,28 @@
       "kaynak": "espn",
       "espn_id": "401882300",
       "espn_mac": "Córdoba - Real Oviedo",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "ee7af5aaba39b23210e98e1cb8faadf1",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-22T15:15:00Z",
+      "completed": true,
+      "home_team": "Sporting Gijón",
+      "away_team": "Las Palmas",
+      "scores": [
+        {
+          "name": "Sporting Gijón",
+          "score": "0"
+        },
+        {
+          "name": "Las Palmas",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882298",
+      "espn_mac": "Sporting Gijón - Las Palmas",
       "espn_benzerlik": 1.0
     }
   ]
