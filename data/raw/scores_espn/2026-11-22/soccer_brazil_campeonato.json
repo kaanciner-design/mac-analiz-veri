@@ -1,0 +1,57 @@
+{
+  "fetched_at_utc": "2026-11-22T05:37:28Z",
+  "league": "soccer_brazil_campeonato",
+  "endpoint": "espn/bra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-21",
+      "2026-11-22"
+    ]
+  },
+  "response": [
+    {
+      "id": "f538ac619132a25fd0c065cacfa5c05f",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-21T20:30:00Z",
+      "completed": true,
+      "home_team": "Bahia",
+      "away_team": "Coritiba",
+      "scores": [
+        {
+          "name": "Bahia",
+          "score": "0"
+        },
+        {
+          "name": "Coritiba",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841327",
+      "espn_mac": "Bahia - Coritiba",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "5f2cf96318bd595404b995c80d5f14a5",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-22T00:00:00Z",
+      "completed": true,
+      "home_team": "Chapecoense",
+      "away_team": "Cruzeiro",
+      "scores": [
+        {
+          "name": "Chapecoense",
+          "score": "1"
+        },
+        {
+          "name": "Cruzeiro",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841325",
+      "espn_mac": "Chapecoense - Cruzeiro",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
