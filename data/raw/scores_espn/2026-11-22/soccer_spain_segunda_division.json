@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-22T19:30:47Z",
+  "fetched_at_utc": "2026-11-22T20:30:44Z",
   "league": "soccer_spain_segunda_division",
   "endpoint": "espn/esp.2/scoreboard",
   "params": {
@@ -50,6 +50,50 @@
       "kaynak": "espn",
       "espn_id": "401882298",
       "espn_mac": "Sporting Gijón - Las Palmas",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "d1a26f1644faa09a236a5037423f976a",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-22T17:30:00Z",
+      "completed": true,
+      "home_team": "Celta Fortuna",
+      "away_team": "Real Valladolid CF",
+      "scores": [
+        {
+          "name": "Celta Fortuna",
+          "score": "1"
+        },
+        {
+          "name": "Real Valladolid CF",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883304",
+      "espn_mac": "RC Celta Fortuna - Real Valladolid",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "b05eb76c85a149aae6c592e1cacc348c",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-22T17:30:00Z",
+      "completed": true,
+      "home_team": "Girona FC",
+      "away_team": "SD Eibar",
+      "scores": [
+        {
+          "name": "Girona FC",
+          "score": "2"
+        },
+        {
+          "name": "SD Eibar",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883109",
+      "espn_mac": "Girona - Eibar",
       "espn_benzerlik": 1.0
     }
   ]

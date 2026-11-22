@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-22T19:30:46Z",
+  "fetched_at_utc": "2026-11-22T20:30:44Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401882800",
       "espn_mac": "Racing Santander - Real Sociedad",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "893268e5503c4e58fbf137e4b5db7e93",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-22T17:30:00Z",
+      "completed": true,
+      "home_team": "CA Osasuna",
+      "away_team": "Málaga",
+      "scores": [
+        {
+          "name": "CA Osasuna",
+          "score": "1"
+        },
+        {
+          "name": "Málaga",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882801",
+      "espn_mac": "Osasuna - Málaga",
       "espn_benzerlik": 1.0
     }
   ]
