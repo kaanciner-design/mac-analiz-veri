@@ -1,10 +1,9 @@
 {
-  "fetched_at_utc": "2026-11-22T05:37:28Z",
+  "fetched_at_utc": "2026-11-22T21:30:46Z",
   "league": "soccer_brazil_campeonato",
   "endpoint": "espn/bra.1/scoreboard",
   "params": {
     "dates": [
-      "2026-11-21",
       "2026-11-22"
     ]
   },
@@ -52,6 +51,28 @@
       "espn_id": "401841325",
       "espn_mac": "Chapecoense - Cruzeiro",
       "espn_benzerlik": 1.0
+    },
+    {
+      "id": "dddc911eddfe6a3943d037b9494921be",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-22T19:00:00Z",
+      "completed": true,
+      "home_team": "Atletico Paranaense",
+      "away_team": "Remo",
+      "scores": [
+        {
+          "name": "Atletico Paranaense",
+          "score": "4"
+        },
+        {
+          "name": "Remo",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841318",
+      "espn_mac": "Athletico-PR - Remo",
+      "espn_benzerlik": 0.85
     }
   ]
 }
