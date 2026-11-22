@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-22T19:30:47Z",
+  "fetched_at_utc": "2026-11-22T22:30:42Z",
   "league": "soccer_france_ligue_one",
   "endpoint": "espn/fra.1/scoreboard",
   "params": {
@@ -51,6 +51,28 @@
       "espn_id": "401876401",
       "espn_mac": "Lorient - Stade Rennais",
       "espn_benzerlik": 0.76
+    },
+    {
+      "id": "98fae24771271c96d5dd364e535405d2",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-22T19:45:00Z",
+      "completed": true,
+      "home_team": "Marseille",
+      "away_team": "Le Mans FC",
+      "scores": [
+        {
+          "name": "Marseille",
+          "score": "2"
+        },
+        {
+          "name": "Le Mans FC",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876400",
+      "espn_mac": "Marseille - Le Mans",
+      "espn_benzerlik": 1.0
     }
   ]
 }

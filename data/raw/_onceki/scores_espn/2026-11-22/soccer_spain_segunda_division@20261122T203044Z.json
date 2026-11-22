@@ -1,0 +1,100 @@
+{
+  "fetched_at_utc": "2026-11-22T20:30:44Z",
+  "league": "soccer_spain_segunda_division",
+  "endpoint": "espn/esp.2/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-22"
+    ]
+  },
+  "response": [
+    {
+      "id": "a71098c545fa2df8b0c32df17d8a7458",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-22T13:00:00Z",
+      "completed": true,
+      "home_team": "Córdoba",
+      "away_team": "Oviedo",
+      "scores": [
+        {
+          "name": "Córdoba",
+          "score": "3"
+        },
+        {
+          "name": "Oviedo",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882300",
+      "espn_mac": "Córdoba - Real Oviedo",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "ee7af5aaba39b23210e98e1cb8faadf1",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-22T15:15:00Z",
+      "completed": true,
+      "home_team": "Sporting Gijón",
+      "away_team": "Las Palmas",
+      "scores": [
+        {
+          "name": "Sporting Gijón",
+          "score": "0"
+        },
+        {
+          "name": "Las Palmas",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882298",
+      "espn_mac": "Sporting Gijón - Las Palmas",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "d1a26f1644faa09a236a5037423f976a",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-22T17:30:00Z",
+      "completed": true,
+      "home_team": "Celta Fortuna",
+      "away_team": "Real Valladolid CF",
+      "scores": [
+        {
+          "name": "Celta Fortuna",
+          "score": "1"
+        },
+        {
+          "name": "Real Valladolid CF",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883304",
+      "espn_mac": "RC Celta Fortuna - Real Valladolid",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "b05eb76c85a149aae6c592e1cacc348c",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-22T17:30:00Z",
+      "completed": true,
+      "home_team": "Girona FC",
+      "away_team": "SD Eibar",
+      "scores": [
+        {
+          "name": "Girona FC",
+          "score": "2"
+        },
+        {
+          "name": "SD Eibar",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883109",
+      "espn_mac": "Girona - Eibar",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

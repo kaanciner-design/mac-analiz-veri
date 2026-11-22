@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-22T19:30:47Z",
+  "league": "soccer_france_ligue_one",
+  "endpoint": "espn/fra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-22"
+    ]
+  },
+  "response": [
+    {
+      "id": "9e5d4a91e379ddffa179b02bf9e09530",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-22T14:00:00Z",
+      "completed": true,
+      "home_team": "Paris FC",
+      "away_team": "Angers",
+      "scores": [
+        {
+          "name": "Paris FC",
+          "score": "4"
+        },
+        {
+          "name": "Angers",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876397",
+      "espn_mac": "Paris FC - Angers",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "8e6ee05b6ac28dc2357f72b9f5a0643e",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-22T16:15:00Z",
+      "completed": true,
+      "home_team": "Lorient",
+      "away_team": "Rennes",
+      "scores": [
+        {
+          "name": "Lorient",
+          "score": "1"
+        },
+        {
+          "name": "Rennes",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876401",
+      "espn_mac": "Lorient - Stade Rennais",
+      "espn_benzerlik": 0.76
+    }
+  ]
+}

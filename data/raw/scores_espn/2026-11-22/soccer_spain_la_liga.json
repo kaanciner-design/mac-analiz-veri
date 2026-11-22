@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-22T20:30:44Z",
+  "fetched_at_utc": "2026-11-22T22:30:42Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401882801",
       "espn_mac": "Osasuna - Málaga",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "7a62fe738bd20cfff6027c52fec05d51",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-22T20:00:00Z",
+      "completed": true,
+      "home_team": "Getafe",
+      "away_team": "Atlético Madrid",
+      "scores": [
+        {
+          "name": "Getafe",
+          "score": "0"
+        },
+        {
+          "name": "Atlético Madrid",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882803",
+      "espn_mac": "Getafe - Atlético Madrid",
       "espn_benzerlik": 1.0
     }
   ]

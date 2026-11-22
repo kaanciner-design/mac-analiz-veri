@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-22T19:30:47Z",
+  "fetched_at_utc": "2026-11-22T22:30:42Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -95,6 +95,28 @@
       "espn_id": "401874989",
       "espn_mac": "AC Milan - Frosinone",
       "espn_benzerlik": 1.0
+    },
+    {
+      "id": "e22f82b10fe71d230248b88fef87e58f",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-22T19:45:00Z",
+      "completed": true,
+      "home_team": "Atalanta BC",
+      "away_team": "Inter Milan",
+      "scores": [
+        {
+          "name": "Atalanta BC",
+          "score": "4"
+        },
+        {
+          "name": "Inter Milan",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875001",
+      "espn_mac": "Atalanta - Internazionale",
+      "espn_benzerlik": 0.78
     }
   ]
 }

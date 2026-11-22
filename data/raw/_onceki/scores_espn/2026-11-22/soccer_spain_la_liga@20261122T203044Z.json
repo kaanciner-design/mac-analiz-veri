@@ -1,0 +1,78 @@
+{
+  "fetched_at_utc": "2026-11-22T20:30:44Z",
+  "league": "soccer_spain_la_liga",
+  "endpoint": "espn/esp.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-22"
+    ]
+  },
+  "response": [
+    {
+      "id": "214a79b6e08dbe3f508844936158c038",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-22T13:00:00Z",
+      "completed": true,
+      "home_team": "Barcelona",
+      "away_team": "Villarreal",
+      "scores": [
+        {
+          "name": "Barcelona",
+          "score": "3"
+        },
+        {
+          "name": "Villarreal",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882804",
+      "espn_mac": "Barcelona - Villarreal",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "9718f9ea901236855faf57f77a0bd5b3",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-22T15:15:00Z",
+      "completed": true,
+      "home_team": "Real Racing Club de Santander",
+      "away_team": "Real Sociedad",
+      "scores": [
+        {
+          "name": "Real Racing Club de Santander",
+          "score": "3"
+        },
+        {
+          "name": "Real Sociedad",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882800",
+      "espn_mac": "Racing Santander - Real Sociedad",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "893268e5503c4e58fbf137e4b5db7e93",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-22T17:30:00Z",
+      "completed": true,
+      "home_team": "CA Osasuna",
+      "away_team": "Málaga",
+      "scores": [
+        {
+          "name": "CA Osasuna",
+          "score": "1"
+        },
+        {
+          "name": "Málaga",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882801",
+      "espn_mac": "Osasuna - Málaga",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
