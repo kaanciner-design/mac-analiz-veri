@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-22T14:30:53Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-22"
+    ]
+  },
+  "response": [
+    {
+      "id": "f687dcdffc83e8d365c3c00e857a5846",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-22T10:30:00Z",
+      "completed": true,
+      "home_team": "Erzurum BB",
+      "away_team": "Goztepe",
+      "scores": [
+        {
+          "name": "Erzurum BB",
+          "score": "0"
+        },
+        {
+          "name": "Goztepe",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888243",
+      "espn_mac": "Erzurum BB - Goztepe",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-22T14:30:53Z",
+  "fetched_at_utc": "2026-11-22T17:30:48Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -28,6 +28,50 @@
       "kaynak": "espn",
       "espn_id": "401875008",
       "espn_mac": "Juventus - Venezia",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "5bc13c44b33981f3185400163388267e",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-22T14:00:00Z",
+      "completed": true,
+      "home_team": "Bologna",
+      "away_team": "Udinese",
+      "scores": [
+        {
+          "name": "Bologna",
+          "score": "1"
+        },
+        {
+          "name": "Udinese",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875047",
+      "espn_mac": "Bologna - Udinese",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "76d4698a8417f32cb059f14a469939f3",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-22T14:00:00Z",
+      "completed": true,
+      "home_team": "Sassuolo",
+      "away_team": "Genoa",
+      "scores": [
+        {
+          "name": "Sassuolo",
+          "score": "0"
+        },
+        {
+          "name": "Genoa",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874960",
+      "espn_mac": "Sassuolo - Genoa",
       "espn_benzerlik": 1.0
     }
   ]
