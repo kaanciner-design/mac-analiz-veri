@@ -1,24 +1,14 @@
 {
- "guncelleme_utc": "2026-11-22T22:31:02+00:00",
+ "guncelleme_utc": "2026-11-23T05:39:33+00:00",
  "ozet": {
   "uyumlu": 0,
   "UYUSMAZ": 0,
-  "sadece_espn": 60,
+  "sadece_espn": 61,
   "espn_bulamadi": 0,
   "ikisinde_de_yok": 0
  },
  "erisilemeyen": [],
  "maclar": [
-  {
-   "mac_id": "659d55886f2f0170609b4f02bec960c5",
-   "mac": "Sao Paulo - Fluminense",
-   "baslama_utc": "2026-11-20T00:30:00Z",
-   "odds_api": null,
-   "espn": "0-1",
-   "espn_mac": "São Paulo - Fluminense",
-   "benzerlik": 1.0,
-   "durum": "sadece_espn"
-  },
   {
    "mac_id": "dcee36f9b8a9989972b6d4ddde76c4c7",
    "mac": "Athletic Bilbao - Espanyol",
@@ -608,6 +598,26 @@
    "espn_mac": "Athletico-PR - Remo",
    "benzerlik": 0.85,
    "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "fe93738d5c6aca8b60e7f18e1d685e98",
+   "mac": "Fluminense - Mirassol",
+   "baslama_utc": "2026-11-22T21:30:00Z",
+   "odds_api": null,
+   "espn": "1-0",
+   "espn_mac": "Fluminense - Mirassol",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "08f1d5a366e711c1e29845352bb8137d",
+   "mac": "Bragantino-SP - Vasco da Gama",
+   "baslama_utc": "2026-11-22T22:30:00Z",
+   "odds_api": null,
+   "espn": "1-0",
+   "espn_mac": "Red Bull Bragantino - Vasco da Gama",
+   "benzerlik": 0.81,
+   "durum": "sadece_espn"
   }
  ],
  "gecmis": [
@@ -769,6 +779,15 @@
    "uyumlu": 0,
    "UYUSMAZ": 0,
    "sadece_espn": 60,
+   "espn_bulamadi": 0,
+   "ikisinde_de_yok": 0,
+   "erisilemeyen": 0
+  },
+  {
+   "tarih": "2026-11-23",
+   "uyumlu": 0,
+   "UYUSMAZ": 0,
+   "sadece_espn": 61,
    "espn_bulamadi": 0,
    "ikisinde_de_yok": 0,
    "erisilemeyen": 0
