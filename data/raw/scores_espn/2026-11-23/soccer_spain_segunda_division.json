@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-23T22:30:47Z",
+  "league": "soccer_spain_segunda_division",
+  "endpoint": "espn/esp.2/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-23"
+    ]
+  },
+  "response": [
+    {
+      "id": "f024fef3ca959505d2bc7e75154dbedf",
+      "sport_key": "soccer_spain_segunda_division",
+      "commence_time": "2026-11-23T19:30:00Z",
+      "completed": true,
+      "home_team": "AD Ceuta FC",
+      "away_team": "Almería",
+      "scores": [
+        {
+          "name": "AD Ceuta FC",
+          "score": "2"
+        },
+        {
+          "name": "Almería",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401883110",
+      "espn_mac": "Ceuta - Almería",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
