@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-23T05:37:22Z",
+  "league": "soccer_brazil_campeonato",
+  "endpoint": "espn/bra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-22"
+    ]
+  },
+  "response": [
+    {
+      "id": "fe93738d5c6aca8b60e7f18e1d685e98",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-22T21:30:00Z",
+      "completed": true,
+      "home_team": "Fluminense",
+      "away_team": "Mirassol",
+      "scores": [
+        {
+          "name": "Fluminense",
+          "score": "1"
+        },
+        {
+          "name": "Mirassol",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841324",
+      "espn_mac": "Fluminense - Mirassol",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "08f1d5a366e711c1e29845352bb8137d",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-22T22:30:00Z",
+      "completed": true,
+      "home_team": "Bragantino-SP",
+      "away_team": "Vasco da Gama",
+      "scores": [
+        {
+          "name": "Bragantino-SP",
+          "score": "1"
+        },
+        {
+          "name": "Vasco da Gama",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841321",
+      "espn_mac": "Red Bull Bragantino - Vasco da Gama",
+      "espn_benzerlik": 0.81
+    }
+  ]
+}
