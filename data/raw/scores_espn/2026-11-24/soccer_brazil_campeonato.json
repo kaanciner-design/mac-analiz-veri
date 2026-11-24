@@ -1,0 +1,79 @@
+{
+  "fetched_at_utc": "2026-11-24T05:37:20Z",
+  "league": "soccer_brazil_campeonato",
+  "endpoint": "espn/bra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-23",
+      "2026-11-24"
+    ]
+  },
+  "response": [
+    {
+      "id": "c1339bf6458b24fdfaa62305a6947a8c",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-23T22:30:00Z",
+      "completed": true,
+      "home_team": "Internacional",
+      "away_team": "Vitoria",
+      "scores": [
+        {
+          "name": "Internacional",
+          "score": "2"
+        },
+        {
+          "name": "Vitoria",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841323",
+      "espn_mac": "Internacional - Vitória",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "d0352a1171c0a09774d5854eef621421",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-23T23:00:00Z",
+      "completed": true,
+      "home_team": "Botafogo",
+      "away_team": "Sao Paulo",
+      "scores": [
+        {
+          "name": "Botafogo",
+          "score": "1"
+        },
+        {
+          "name": "Sao Paulo",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841326",
+      "espn_mac": "Botafogo - São Paulo",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "c70e8cc8f8aedeee2ed518993aaced38",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-24T00:00:00Z",
+      "completed": true,
+      "home_team": "Santos",
+      "away_team": "Grêmio",
+      "scores": [
+        {
+          "name": "Santos",
+          "score": "0"
+        },
+        {
+          "name": "Grêmio",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841320",
+      "espn_mac": "Santos - Grêmio",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
