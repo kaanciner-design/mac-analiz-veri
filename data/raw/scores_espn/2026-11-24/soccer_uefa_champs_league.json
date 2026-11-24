@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-24T20:30:44Z",
+  "fetched_at_utc": "2026-11-24T22:30:45Z",
   "league": "soccer_uefa_champs_league",
   "endpoint": "espn/uefa.champions/scoreboard",
   "params": {
@@ -51,6 +51,160 @@
       "espn_id": "401915380",
       "espn_mac": "Bodo/Glimt - LASK Linz",
       "espn_benzerlik": 0.97
+    },
+    {
+      "id": "ba719e378ac366262013bdb51a06aa6f",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-24T20:00:00Z",
+      "completed": true,
+      "home_team": "Como",
+      "away_team": "AEK Athens",
+      "scores": [
+        {
+          "name": "Como",
+          "score": "1"
+        },
+        {
+          "name": "AEK Athens",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915296",
+      "espn_mac": "Como - AEK Athens",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "aee4e3c225603397ab52de3d066b566b",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-24T20:00:00Z",
+      "completed": true,
+      "home_team": "Arsenal",
+      "away_team": "Borussia Dortmund",
+      "scores": [
+        {
+          "name": "Arsenal",
+          "score": "1"
+        },
+        {
+          "name": "Borussia Dortmund",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915295",
+      "espn_mac": "Arsenal - Borussia Dortmund",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "9a2ebad454db4ab3d53b89e96c79847a",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-24T20:00:00Z",
+      "completed": true,
+      "home_team": "Feyenoord",
+      "away_team": "Porto",
+      "scores": [
+        {
+          "name": "Feyenoord",
+          "score": "0"
+        },
+        {
+          "name": "Porto",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915294",
+      "espn_mac": "Feyenoord Rotterdam - FC Porto",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "b9f00a4d399ec661e733857c9d5fb2dc",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-24T20:00:00Z",
+      "completed": true,
+      "home_team": "Manchester City",
+      "away_team": "Napoli",
+      "scores": [
+        {
+          "name": "Manchester City",
+          "score": "2"
+        },
+        {
+          "name": "Napoli",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915379",
+      "espn_mac": "Manchester City - Napoli",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "3fb5e4a792cf34a0459efcb79a11a785",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-24T20:00:00Z",
+      "completed": true,
+      "home_team": "Real Madrid",
+      "away_team": "PSV Eindhoven",
+      "scores": [
+        {
+          "name": "Real Madrid",
+          "score": "5"
+        },
+        {
+          "name": "PSV Eindhoven",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915298",
+      "espn_mac": "Real Madrid - PSV Eindhoven",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "aea973c122c91837c15e066c757c747f",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-24T20:00:00Z",
+      "completed": true,
+      "home_team": "RB Leipzig",
+      "away_team": "RC Lens",
+      "scores": [
+        {
+          "name": "RB Leipzig",
+          "score": "3"
+        },
+        {
+          "name": "RC Lens",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915299",
+      "espn_mac": "RB Leipzig - Lens",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "8e93849b4c1ccbf1c207836d5c470150",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-24T20:00:00Z",
+      "completed": true,
+      "home_team": "ŠK Slovan Bratislava",
+      "away_team": "Real Betis",
+      "scores": [
+        {
+          "name": "ŠK Slovan Bratislava",
+          "score": "0"
+        },
+        {
+          "name": "Real Betis",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915297",
+      "espn_mac": "Slovan Bratislava - Real Betis",
+      "espn_benzerlik": 1.0
     }
   ]
 }

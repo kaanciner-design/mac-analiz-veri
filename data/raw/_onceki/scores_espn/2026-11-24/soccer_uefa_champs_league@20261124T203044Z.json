@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-24T20:30:44Z",
+  "league": "soccer_uefa_champs_league",
+  "endpoint": "espn/uefa.champions/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-24"
+    ]
+  },
+  "response": [
+    {
+      "id": "e422af92d1fc06c0a330838c1c2f2e08",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-24T17:45:00Z",
+      "completed": true,
+      "home_team": "Galatasaray",
+      "away_team": "Aston Villa",
+      "scores": [
+        {
+          "name": "Galatasaray",
+          "score": "1"
+        },
+        {
+          "name": "Aston Villa",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915300",
+      "espn_mac": "Galatasaray - Aston Villa",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "50b80f3ebd38bf63663b11ae0afc575b",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-24T17:45:00Z",
+      "completed": true,
+      "home_team": "Bodø/Glimt",
+      "away_team": "LASK",
+      "scores": [
+        {
+          "name": "Bodø/Glimt",
+          "score": "1"
+        },
+        {
+          "name": "LASK",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915380",
+      "espn_mac": "Bodo/Glimt - LASK Linz",
+      "espn_benzerlik": 0.97
+    }
+  ]
+}
