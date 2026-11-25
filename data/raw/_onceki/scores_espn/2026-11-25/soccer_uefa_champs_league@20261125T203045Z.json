@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-25T20:30:45Z",
+  "league": "soccer_uefa_champs_league",
+  "endpoint": "espn/uefa.champions/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-25"
+    ]
+  },
+  "response": [
+    {
+      "id": "e6fa007f93e0cef004be920f96ee95ba",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-25T17:45:00Z",
+      "completed": true,
+      "home_team": "Sabah FK",
+      "away_team": "Barcelona",
+      "scores": [
+        {
+          "name": "Sabah FK",
+          "score": "1"
+        },
+        {
+          "name": "Barcelona",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915378",
+      "espn_mac": "Sabah FK - Barcelona",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "a7c87fac9e9cbcfc02ad0e0b29ca89e2",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-25T17:45:00Z",
+      "completed": true,
+      "home_team": "Slavia Praha",
+      "away_team": "Villarreal",
+      "scores": [
+        {
+          "name": "Slavia Praha",
+          "score": "0"
+        },
+        {
+          "name": "Villarreal",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915293",
+      "espn_mac": "Slavia Prague - Villarreal",
+      "espn_benzerlik": 0.9
+    }
+  ]
+}

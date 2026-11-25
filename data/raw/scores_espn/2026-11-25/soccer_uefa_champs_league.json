@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-25T20:30:45Z",
+  "fetched_at_utc": "2026-11-25T22:30:45Z",
   "league": "soccer_uefa_champs_league",
   "endpoint": "espn/uefa.champions/scoreboard",
   "params": {
@@ -51,6 +51,160 @@
       "espn_id": "401915293",
       "espn_mac": "Slavia Prague - Villarreal",
       "espn_benzerlik": 0.9
+    },
+    {
+      "id": "14007bc0605bce3bd164b132254ba24c",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_team": "Paris Saint Germain",
+      "away_team": "AS Roma",
+      "scores": [
+        {
+          "name": "Paris Saint Germain",
+          "score": "2"
+        },
+        {
+          "name": "AS Roma",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915374",
+      "espn_mac": "Paris Saint-Germain - AS Roma",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "b1af6789fe6db7aab18a2945ce56f035",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_team": "Atlético Madrid",
+      "away_team": "Viking FK",
+      "scores": [
+        {
+          "name": "Atlético Madrid",
+          "score": "2"
+        },
+        {
+          "name": "Viking FK",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915291",
+      "espn_mac": "Atlético Madrid - Viking FK",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "0ee2cfddf20153779cd2cc3e1f1f879f",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_team": "Lille",
+      "away_team": "Bayern Munich",
+      "scores": [
+        {
+          "name": "Lille",
+          "score": "2"
+        },
+        {
+          "name": "Bayern Munich",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915377",
+      "espn_mac": "Lille - Bayern Munich",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "99459b90f3e732106e09585bf94b36b4",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_team": "Club Brugge",
+      "away_team": "Liverpool",
+      "scores": [
+        {
+          "name": "Club Brugge",
+          "score": "0"
+        },
+        {
+          "name": "Liverpool",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915292",
+      "espn_mac": "Club Brugge - Liverpool",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "49c66d76bc4085e63a181179cc47ef4d",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_team": "Shakhtar Donetsk",
+      "away_team": "Fenerbahce",
+      "scores": [
+        {
+          "name": "Shakhtar Donetsk",
+          "score": "0"
+        },
+        {
+          "name": "Fenerbahce",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915375",
+      "espn_mac": "Shakhtar Donetsk - Fenerbahce",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "e7e64568f6af00d395a3fdfc27de8ae3",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_team": "Inter Milan",
+      "away_team": "VfB Stuttgart",
+      "scores": [
+        {
+          "name": "Inter Milan",
+          "score": "2"
+        },
+        {
+          "name": "VfB Stuttgart",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915376",
+      "espn_mac": "Internazionale - VfB Stuttgart",
+      "espn_benzerlik": 0.78
+    },
+    {
+      "id": "01a61442fe04f8751b62eb251f234079",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_team": "Sporting Lisbon",
+      "away_team": "Manchester United",
+      "scores": [
+        {
+          "name": "Sporting Lisbon",
+          "score": "2"
+        },
+        {
+          "name": "Manchester United",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915373",
+      "espn_mac": "Sporting CP - Manchester United",
+      "espn_benzerlik": 0.85
     }
   ]
 }
