@@ -1,6 +1,6 @@
 # Kalibrasyon raporu
 
-Oluşturma: 2026-11-26T19:30:46Z · Maç: 511 · Dönem: 2026-10-12 – 2026-11-25
+Oluşturma: 2026-11-26T19:38:19Z · Maç: 511 · Dönem: 2026-10-12 – 2026-11-25
 
 **Nasıl okunur:** "Beklenen", piyasanın o gruba verdiği ortalama olasılık. "Gerçekleşen", o grubun gerçekte tutma oranı. Fark artıysa piyasa o grubu hafife almış, eksiyse abartmış demektir. Bir satır ancak en az 30 gözlem varsa ve beklenen değer %95 aralığın dışında kalıyorsa **anlamlı** sayılır. Diğer farklar şans olabilir.
 
@@ -142,6 +142,10 @@ Oluşturma: 2026-11-26T19:30:46Z · Maç: 511 · Dönem: 2026-10-12 – 2026-11-
 | Düşen (-3 puan ve altı) | 128 | %35.0 | %39.1 | +4.0 | %31.1–%47.7 |  |
 | Sabit | 1162 | %31.2 | %29.8 | -1.4 | %27.2–%32.5 |  |
 | Yükselen (+3 puan ve üstü) | 147 | %49.0 | %56.5 | +7.5 | %48.4–%64.2 |  |
+
+## Bağlam katmanı: seçilen / elenen maçlarda favori tuttu mu
+
+Henüz sonuçlanmış veri yok.
 
 ## Takımlar: beklenenden fazla / az kazananlar (en az 3 maç)
 
