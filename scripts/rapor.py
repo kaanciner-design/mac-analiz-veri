@@ -21,6 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ARSIV = ROOT / "data" / "arsiv" / "maclar.jsonl"
 OUT = ROOT / "data" / "rapor"
+SECIM = ROOT / "data" / "baglam" / "secim_kaydi.json"
 OUTCOMES = ("1", "X", "2")
 BUCKET = 0.05
 MIN_N = 30
@@ -170,6 +171,40 @@ def build(rows: list[dict]) -> dict:
     }
 
 
+ELENME_AD = {"rotasyon_riski": "Elendi: rotasyon riski", "motivasyon_farki": "Elendi: motivasyon farkı",
+             "onemli_eksikler": "Elendi: önemli eksikler"}
+
+
+def selection_report(rows: list[dict]) -> list[dict]:
+    """Bağlam katmanının ölçümü: seçilebilir (aday) / elenen / net favori gruplarında favori ne kadar tuttu."""
+    try:
+        log = json.loads(SECIM.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    result = {m["mac_id"]: m["sonuc"]["sonuc"] for m in rows if m.get("sonuc", {}).get("sonuc") in OUTCOMES}
+    groups: dict[str, list[tuple[float, bool]]] = defaultdict(list)
+    for mid, e in log.items():
+        if mid not in result or not e.get("tahmin") or e.get("olasilik") is None:
+            continue
+        obs = (e["olasilik"], result[mid] == e["tahmin"])
+        if e.get("net_favori"):
+            groups["Net favori (%80+)"].append(obs)
+        if e.get("aday"):
+            groups["Seçilebilir (bant içi, eleme yok)"].append(obs)
+        for code in e.get("elenme_kodlari") or []:
+            groups[ELENME_AD.get(code, code)].append(obs)
+        if e.get("surpriz"):
+            groups["Sürpriz ihtimali etiketli"].append(obs)
+    out = []
+    for name, obs in groups.items():
+        n = len(obs); hits = sum(h for _, h in obs); exp = sum(p for p, _ in obs) / n
+        lo, hi = wilson(hits, n)
+        out.append({"grup": name, "n": n, "beklenen": round(exp, 4), "gerceklesen": round(hits / n, 4),
+                    "fark": round(hits / n - exp, 4), "ci": [round(lo, 4), round(hi, 4)],
+                    "anlamli": n >= MIN_N and not (lo <= exp <= hi)})
+    return sorted(out, key=lambda r: r["grup"])
+
+
 def pct(x: float) -> str:
     return f"%{x * 100:.1f}"
 
@@ -211,9 +246,10 @@ def markdown(rep: dict) -> str:
         ("Ligde favoriler", "lig_favori", "Lig"),
         ("2.5 üst (3+ gol)", "gol_ust_2_5", "Dilim"),
         ("Piyasa hareketi (ilk → son görüntü)", "piyasa_hareketi", "Hareket"),
+        ("Bağlam katmanı: seçilen / elenen maçlarda favori tuttu mu", "baglam_secim", "Grup"),
     ]
     for title, key, label in sections:
-        L += ["", f"## {title}", ""] + md_table(rep[key], label)
+        L += ["", f"## {title}", ""] + (md_table(rep[key], label) if rep.get(key) else ["Henüz sonuçlanmış veri yok."])
     teams = rep["takim_galibiyet"]
     if teams:
         L += ["", "## Takımlar: beklenenden fazla / az kazananlar (en az 3 maç)", "",
@@ -230,6 +266,7 @@ def markdown(rep: dict) -> str:
 def main() -> None:
     rows = load()
     rep = build(rows)
+    rep["baglam_secim"] = selection_report(rows)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "kalibrasyon.json").write_text(json.dumps(rep, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (OUT / "RAPOR.md").write_text(markdown(rep), encoding="utf-8")

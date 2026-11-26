@@ -24,6 +24,8 @@ import unicodedata
 
 import requests
 
+import baglam
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 RAW_ODDS = DATA / "raw" / "odds"
@@ -39,9 +41,11 @@ HEALTH_DIR = DATA / "health"
 FREE_PICKS = DATA / "ucretsiz_tahminler.json"
 TOP_PICKS = DATA / "gunun_en_guclu_3.json"
 TOP_PICKS_SIZE = 3
-# Bir tahmin "En Güçlü 3"e ancak bu olasılıkla girer. Yeterli aday yoksa o gün liste yayınlanmaz
-# (az maçlı günlerde %37-%40'lık tahminlerin listeye girip kaybetmesini önler).
-TOP_PICKS_MIN_PROB = 0.50
+# Yeterli güçlü aday yoksa o gün üçlü yayınlanmaz (az maçlı günlerde zayıf tahminler listeye girmesin).
+# Günün Üçlüsü ve "güçlü" etiketi için olasılık aralığı. Üstü çok bariz (oran karşılığı ~1.30 altı): kullanıcıya
+# bir şey katmıyor; arşivde de piyasanın favorileri en çok hafife aldığı aralık %60-80.
+PICK_BAND = (0.50, 0.75)
+NET_FAVORITE = 0.80  # bu olasılığın üstü "Net favori": listede görünür, güçlü/üçlü sayılmaz
 LOCAL_TZ = ZoneInfo("Europe/Istanbul")  # "gün" kavramı (günün ücretsiz tahmini, aylık kırılım) Türkiye saatine göre
 HIGH_CONFIDENCE = 0.30
 HISTORY_LIMIT = 300
@@ -655,7 +659,7 @@ def favourite_label(m: dict) -> str:
         return "beraberlik en olası sonuç"
     side = "ev sahibi" if m["tahmin"] == "1" else "deplasman"
     if g >= HIGH_CONFIDENCE:
-        return f"{side} net favori"
+        return f"{side} belirgin favori"
     if g >= 0.15:
         return f"{side} favori"
     return f"dengeli maç, {side} çok hafif önde"
@@ -717,33 +721,68 @@ def ai_prompt(m: dict, facts: list[str]) -> str:
         au = m["alt_ust"]["olasiliklar"]
         lines.append(f"Toplam gol: 3 veya daha fazla gol {_pct(au['ust'])}, en fazla 2 gol {_pct(au['alt'])}")
     if facts:
-        lines.append("Bağlam (kendi verilerimizden):")
+        lines.append("Bağlam (hesaplanmış olgular):")
         lines += [f"- {f}" for f in facts]
     return "\n".join(lines) + (
-        "\n\nSen deneyimli bir futbol veri analistisin. Bu maç için uygulama kullanıcısına Türkçe, 3-4 cümlelik "
-        "(toplam en fazla 70 kelime), akıcı ve içgörü veren bir değerlendirme yaz. Aynı bilgiyi tekrar etme.\n"
+        "\n\nSen deneyimli bir futbol veri analistisin. Bu maç için uygulama kullanıcısına Türkçe, 2-3 cümlelik "
+        "(toplam en fazla 60 kelime), akıcı ve içgörü veren bir değerlendirme yaz. Aynı bilgiyi tekrar etme.\n"
         "Nasıl yazmalısın:\n"
-        "- İlk cümlede maçın genel resmini net söyle (kim önde, ne kadar belirgin).\n"
-        "- Maç sonucu ve toplam gol olasılıklarını birlikte yorumlayıp maçın nasıl bir senaryoya işaret ettiğini anlat "
-        "(ör. favorinin gollü galibiyeti, kontrollü ve az gollü bir maç, iki tarafın da gol bulabileceği açık bir maç).\n"
-        + ("- Verilen bağlam bilgilerinden en az birini kullanarak bu maçı ortalamayla ya da geçmişimizle kıyasla.\n"
-           if facts else "")
-        + 
-        "- Son cümlede en olası ikinci sonucu değerlendir ve ihtimalini olduğu gibi yansıt: %15'in altındaysa düşük "
-        "bir ihtimal olduğunu söyle, abartma.\n"
-        "- Kullanıcı tüm olasılıkları ekranda zaten görüyor: hepsini tek tek sıralama, en fazla 3-4 sayı kullan; "
-        "yüzdeleri tam sayıya yuvarlayıp %49 biçiminde yaz.\n"
+        "- Maçın genel resmini net söyle (kim önde, ne kadar belirgin).\n"
+        "- Bağlamda puan durumu, eksik oyuncu, Avrupa maçı ya da motivasyon bilgisi varsa bunları olasılıklarla "
+        "birleştirip maçın asıl hikâyesini anlat; bunlar sayılardan daha önemlidir.\n"
+        "- Bağlamda maçın güçlü tahmin listesine neden alındığı ya da neden alınmadığı yazıyorsa bunu son cümlede "
+        "açıkça ve sade bir dille belirt.\n"
+        "- Kullanıcı tüm olasılıkları ekranda zaten görüyor: en fazla 2-3 sayı kullan; yüzdeleri tam sayı ve %49 "
+        "biçiminde yaz.\n"
         "Kurallar:\n"
-        "- Sadece yukarıdaki bilgileri kullan. Sakatlık, ceza, kadro, form, puan durumu, geçmiş maçlar, hava durumu, "
-        "taraftar gibi verilmeyen hiçbir bilgiyi uydurma veya varsayma.\n"
-        "- Takımlar hakkında 'güçlü kadro', 'tecrübe', 'motivasyon', 'ev sahibi avantajı', 'hücum gücü', 'oyun tarzı', "
-        "'geçmiş karşılaşmalar' gibi genel kanılar ya da gerekçeler yazma; sadece olasılıkları ve verilen bağlamı yorumla.\n"
+        "- Sadece yukarıdaki bilgileri kullan. Sakatlık, ceza, kadro, puan durumu, Avrupa maçı, form gibi bilgileri "
+        "YALNIZ bağlamda yazıyorsa kullan; bağlamda olmayan hiçbir oyuncu adı, sakatlık, istatistik, geçmiş maç, hava "
+        "durumu ya da taraftar bilgisi uydurma.\n"
+        "- 'güçlü kadro', 'tecrübe', 'ev sahibi avantajı', 'oyun tarzı' gibi bağlamda dayanağı olmayan genel kanılar yazma.\n"
         "- Kesinlik ya da kazanç vaadi verme; 'kesin', 'garanti' gibi ifadeler kullanma.\n"
         "- Bahis dili kullanma; 'kupon', 'banko', 'iddaa', 'bahis', 'oran' kelimelerini ve türevlerini asla kullanma "
         "('oran' yerine 'olasılık' de). Toplam golü '3 veya daha fazla gol' ya da 'en fazla 2 gol' diye anlat; "
         "'2.5', 'alt', 'üst' ifadelerini kullanma.\n"
         "- Sadece değerlendirme metnini yaz; başlık, madde işareti veya emoji ekleme."
     )
+
+
+# Bu konular yalnız olgu listesinde varsa yorumda geçebilir (uydurma sakatlık/kadro/puan durumu engeli).
+CLAIM_TOPICS = (
+    (re.compile(r"sakat|cezal|eksik|kadro|forma giyem", re.I), ("eksik",)),
+    (re.compile(r"rotasyon|avrupa|şampiyonlar ligi|uefa|konferans ligi|avrupa ligi", re.I), ("gün sonra",)),
+    (re.compile(r"puan durum|sırada|\bsıra\b|küme|lider|şampiyonluk|ligde kal", re.I), ("sırada",)),
+)
+
+
+INJURY_WORDS = re.compile(r"sakat|cezal|eksik|forma giyem|oynayam", re.I)
+NAME_TOKEN = re.compile(r"\b[A-ZÇĞİÖŞÜÁÉÍÓÚÑÃÕÂÊÔÄËÏÜČĆŠŽ][\wçğıöşüáéíóúñãõâêôäëïüčćšž\-]+")
+NAME_STOP = {"ancak", "bu", "ayrıca", "öte", "ev", "deplasman", "maç", "maçta", "her", "iki", "üstelik", "bununla",
+             "dolayısıyla", "yine", "buna", "özellikle", "rakip", "favori", "beraberlik", "toplam", "kadroda",
+             "kadrosunda", "ligde", "olasılık", "sonuç", "üç", "eksik", "eksikler", "önemli"}
+
+
+def _fold_tr(x: str) -> str:
+    return x.replace("İ", "i").replace("I", "ı").lower()
+
+
+def unsupported_claim(text: str, facts_text: str) -> str | None:
+    for pattern, needles in CLAIM_TOPICS:
+        hit = pattern.search(text)
+        if hit and not any(n in facts_text for n in needles):
+            return hit.group(0)
+    # Sakatlık/ceza geçen cümlede adı geçen her özel isim olgularda (oyuncu ya da takım adı) bulunmalı.
+    ft = _fold_tr(facts_text)
+    for sentence in re.split(r"(?<=[.!?])\s+", text):
+        if not INJURY_WORDS.search(sentence):
+            continue
+        for tok in NAME_TOKEN.findall(sentence):
+            base = _fold_tr(re.split(r"['’]", tok)[0])
+            if len(base) < 3 or base in NAME_STOP:
+                continue
+            if base not in ft:
+                return tok
+    return None
 
 
 AI_MAX_ATTEMPTS = 3  # bir maçın yorumu / bir dildeki çevirisi en fazla bu kadar çalışmada denenir, sonra bırakılır
@@ -763,14 +802,16 @@ def ai_budget_ok(cfg: dict) -> bool:
 
 
 def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: dict | None = None,
-                model: str | None = None) -> str | None:
+                model: str | None = None, extra_facts: list[str] | None = None) -> str | None:
     if not OPENROUTER_API_KEY:
         log("OPENROUTER_API_KEY yok, AI metni boş bırakılıyor")
         return None
     if not ai_budget_ok(cfg):
         return None
     oc = cfg["openrouter"]
-    messages = [{"role": "user", "content": ai_prompt(m, ai_context(m, history or [], record))}]
+    facts = (extra_facts or []) + ai_context(m, history or [], record)
+    messages = [{"role": "user", "content": ai_prompt(m, facts)}]
+    facts_text = " ".join(facts + [LEAGUE_NAMES.get(m["lig"], m["lig"]), m["ev_sahibi"], m["deplasman"]]).lower()
     for attempt in range(3):
         try:
             resp = requests.post(
@@ -807,6 +848,16 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
         finish = body["choices"][0].get("finish_reason")
         # Yarıda kesilen yanıt (token sınırı ya da sağlayıcı hatası) kullanıcıya yarım cümle olarak gitmesin.
         truncated = finish not in (None, "stop") or not text.rstrip().endswith((".", "!", "?", "…"))
+        invented = unsupported_claim(text, facts_text)
+        if invented and not banned and text and not truncated:
+            log(f"{m['mac_id']}: AI metni verilmeyen bilgi içeriyor ('{invented}'), deneme {attempt + 1}")
+            messages = messages[:1] + [
+                {"role": "assistant", "content": text},
+                {"role": "user", "content": (
+                    f"Yanıtında verilmeyen bir bilgi var ('{invented}'). Sadece yukarıdaki bilgileri kullanarak "
+                    "aynı değerlendirmeyi yeniden yaz. Sadece yeni metni yaz.")},
+            ]
+            continue
         if not text or banned or truncated:
             reason = f"yasak kelime '{banned.group(0)}'" if banned else ("boş yanıt" if not text else "yarım yanıt")
             shown = text[max(0, banned.start() - 80):banned.end() + 80] if banned else text[:160]
@@ -824,6 +875,27 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
             continue
         return text
     return None
+
+
+@functools.lru_cache(maxsize=1)
+def match_context() -> "baglam.Context":
+    return baglam.Context(NOW)
+
+
+_CTX_CACHE: dict[str, tuple[dict, dict]] = {}
+
+
+def context_and_decision(m: dict) -> tuple[dict, dict]:
+    """Maçın olgu katmanı + kural tabanlı kararı (bir çalışmada maç başına bir kez). Hata olursa boş bağlam."""
+    mid = m["mac_id"]
+    if mid not in _CTX_CACHE:
+        try:
+            ctx = match_context().match(m)
+        except Exception as e:
+            warn(f"bağlam hesaplanamadı {mid}: {type(e).__name__}: {e}")
+            ctx = {}
+        _CTX_CACHE[mid] = (ctx, baglam.decide(m, ctx, PICK_BAND, NET_FAVORITE))
+    return _CTX_CACHE[mid]
 
 
 @functools.lru_cache(maxsize=1)
@@ -872,7 +944,8 @@ def save_new_predictions(computed: list[dict], cfg: dict) -> None:
         if not (NOW < start <= end):
             continue
         try:
-            text = ai_analysis(m, cfg, history, record)
+            ctx, dec = context_and_decision(m)
+            text = ai_analysis(m, cfg, history, record, extra_facts=baglam.facts_for_ai(m, ctx, dec))
         except Exception as e:
             log(f"AI hatası {m['mac_id']}: {redact(str(e))}")
             text = None
@@ -1027,7 +1100,11 @@ def fill_missing_ai(cfg: dict) -> None:
             p["ai_deneme"] = p.get("ai_deneme", 0) + 1
             changed = True
             try:
-                text = ai_analysis(p, cfg, history, record)
+                extra = None
+                if parse_time(p["baslama_utc"]) > NOW and p.get("olasiliklar"):
+                    ctx, dec = context_and_decision({**p, "durum": "ok"})
+                    extra = baglam.facts_for_ai(p, ctx, dec)
+                text = ai_analysis(p, cfg, history, record, extra_facts=extra)
             except Exception as e:
                 log(f"AI hatası {p['mac_id']}: {redact(str(e))}")
                 text = None
@@ -1339,10 +1416,39 @@ def write_public(computed: list[dict], cfg: dict) -> None:
     for item in matches:
         item["hareket"] = movement.get(item["mac_id"])
 
+    # Olgu + karar katmanı (baglam.py): seçim bandı, eleme nedenleri. Olasılık değişmez.
+    sel_log = read_json(baglam.SELECTION_LOG, {})
+    counts = {"guclu": 0, "net_favori": 0, "elenen": 0, "surpriz": 0}
+    for item in matches:
+        if item["durum"] != "ok":
+            item["baglam"] = item["secim"] = None
+            continue
+        ctx, dec = context_and_decision(item)
+        item["baglam"] = baglam.public_context(ctx)
+        item["secim"] = {"guclu": dec["aday"], "net_favori": dec["net_favori"], "secildi": False,
+                         "elenme": dec["elenme"] or None, "elenme_nedeni": dec["elenme_nedeni"],
+                         "surpriz_ihtimali": dec["surpriz_ihtimali"]}
+        baglam.record_selection(item, ctx, dec, NOW, sel_log)
+        counts["guclu"] += dec["aday"]
+        counts["net_favori"] += dec["net_favori"]
+        counts["elenen"] += bool(dec["elenme"])
+        counts["surpriz"] += bool(dec["surpriz_ihtimali"])
+    HEALTH["sayilar"]["baglam"] = counts
+    write_json(baglam.SELECTION_LOG, dict(sorted(sel_log.items())))
+    try:
+        match_context().save()
+    except Exception as e:
+        warn(f"bağlam önbelleği yazılamadı: {e}")
+
     free = choose_free_picks(matches, cfg["premium"]["gunluk_ucretsiz_guclu"], end)
     for item in matches:
         item["ucretsiz"] = item["mac_id"] in free
-    top = top_picks_public(choose_top_picks(matches, end), saved, load_final_scores())
+    picks = choose_top_picks(matches, end)
+    chosen = {mid for ids in picks.values() for mid in ids}
+    for item in matches:
+        if item.get("secim"):
+            item["secim"]["secildi"] = item["mac_id"] in chosen
+    top = top_picks_public(picks, saved, load_final_scores())
     write_json(PUBLIC_TODAY, {"guncelleme_utc": iso(NOW), "mac_sayisi": len(matches), "maclar": matches,
                               "en_guclu_3": top})
     log(f"public/bugun.json: {len(matches)} maç")
@@ -1355,7 +1461,7 @@ def choose_free_picks(matches: list[dict], per_day: int, visible_until: datetime
     picks: dict[str, list[str]] = read_json(FREE_PICKS, {})
     by_day: dict[str, list[dict]] = {}
     for m in matches:
-        if m["durum"] == "ok" and m["guven"] >= HIGH_CONFIDENCE:
+        if m["durum"] == "ok" and (m.get("secim") or {}).get("guclu"):
             day = parse_time(m["baslama_utc"]).astimezone(LOCAL_TZ).date().isoformat()
             by_day.setdefault(day, []).append(m)
     for day, candidates in by_day.items():
@@ -1378,14 +1484,14 @@ def local_day(utc_iso: str) -> str:
 
 
 def choose_top_picks(matches: list[dict], visible_until: datetime) -> dict[str, list[str]]:
-    """Her gün (TR saati) olasılığı en az %50 olan tahminlerden güveni en yüksek 3'ünü "Günün En Güçlü 3'ü" olarak seçer.
+    """Her gün (TR saati) güçlü adaylardan (olasılık %50-75, eleme yok) güveni en yüksek 3'ünü "Günün En Güçlü 3'ü" seçer.
     Seçim, günün bütün maçları tahmin penceresine girince bir kez yapılır ve sonradan değişmez."""
     picks: dict[str, list[str]] = read_json(TOP_PICKS, {})
     by_day: dict[str, list[dict]] = {}
     for m in matches:
-        if m["durum"] == "ok":
-            if m["olasiliklar"][m["tahmin"]] >= TOP_PICKS_MIN_PROB:
-                by_day.setdefault(local_day(m["baslama_utc"]), []).append(m)
+        # Aday: olasılık PICK_BAND içinde (çok bariz favoriler değil) ve hiçbir eleme kuralı tetiklenmemiş.
+        if m["durum"] == "ok" and (m.get("secim") or {}).get("guclu"):
+            by_day.setdefault(local_day(m["baslama_utc"]), []).append(m)
     for day, candidates in by_day.items():
         day_end = datetime.combine(date.fromisoformat(day) + timedelta(days=1), datetime.min.time(), LOCAL_TZ)
         if day in picks or day_end > visible_until or len(candidates) < TOP_PICKS_SIZE:
