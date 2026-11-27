@@ -1,0 +1,28 @@
+name: Web arama testi (elle)
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dene
+        env:
+          KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          def go(body, label):
+              req = urllib.request.Request("https://openrouter.ai/api/v1/chat/completions", data=json.dumps(body).encode(),
+                  headers={"Authorization": "Bearer " + os.environ["KEY"], "Content-Type": "application/json"})
+              try:
+                  r = urllib.request.urlopen(req, timeout=120); b = json.load(r)
+                  print(label, "OK", json.dumps(b.get("usage")), (b["choices"][0]["message"]["content"] or "")[:400].replace("\n", " "))
+              except urllib.error.HTTPError as e:
+                  print(label, "HTTP", e.code, e.read()[:400])
+          msg = [{"role": "user", "content": "Bugün 27 Kasım 2026. Werder Bremen - Borussia Mönchengladbach maçı için güncel sakat oyuncuları internetten araştır, 60 kelime."}]
+          m = "google/gemini-2.5-flash-lite"
+          go({"model": m, "messages": msg, "plugins": [{"id": "web", "engine": "native"}], "usage": {"include": True}}, "native")
+          go({"model": m, "messages": msg, "plugins": [{"id": "web"}], "usage": {"include": True}}, "web-default")
+          go({"model": m + ":online", "messages": msg, "usage": {"include": True}}, "online-suffix")
+          go({"model": m, "messages": msg, "web_search_options": {"search_context_size": "low"}, "usage": {"include": True}}, "wso")
+          PY
