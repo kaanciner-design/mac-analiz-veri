@@ -1,0 +1,191 @@
+{
+ "skorlar": {
+  "P": {
+   "log_kayip": 0.98514,
+   "brier": 0.58767
+  },
+  "K": {
+   "log_kayip": 0.98395,
+   "brier": 0.58711
+  },
+  "B": {
+   "log_kayip": 0.98405,
+   "brier": 0.5872
+  }
+ },
+ "etkiler": {
+  "Ev sahibi küme baskısında → ev kazanır": {
+   "egitim": {
+    "n": 2260,
+    "beklenen": 0.3102,
+    "gerceklesen": 0.3137,
+    "fark": 0.0036
+   },
+   "test": {
+    "n": 1545,
+    "beklenen": 0.3095,
+    "gerceklesen": 0.3094,
+    "fark": -0.0001
+   }
+  },
+  "Deplasman küme baskısında → deplasman kazanır": {
+   "egitim": {
+    "n": 2198,
+    "beklenen": 0.1903,
+    "gerceklesen": 0.1788,
+    "fark": -0.0115
+   },
+   "test": {
+    "n": 1450,
+    "beklenen": 0.1894,
+    "gerceklesen": 0.1828,
+    "fark": -0.0067
+   }
+  },
+  "Hedefsiz favori, rakip küme baskısında → favori kazanır": {
+   "egitim": {
+    "n": 85,
+    "beklenen": 0.473,
+    "gerceklesen": 0.4471,
+    "fark": -0.026
+   },
+   "test": {
+    "n": 51,
+    "beklenen": 0.4881,
+    "gerceklesen": 0.4902,
+    "fark": 0.0021
+   }
+  },
+  "Hedefsiz takım (her durum) → o takım kazanır": {
+   "egitim": {
+    "n": 506,
+    "beklenen": 0.2662,
+    "gerceklesen": 0.2609,
+    "fark": -0.0053
+   },
+   "test": {
+    "n": 357,
+    "beklenen": 0.2497,
+    "gerceklesen": 0.2437,
+    "fark": -0.006
+   }
+  },
+  "Şampiyonluk yarışındaki takım → kazanır": {
+   "egitim": {
+    "n": 1272,
+    "beklenen": 0.5472,
+    "gerceklesen": 0.5597,
+    "fark": 0.0125
+   },
+   "test": {
+    "n": 719,
+    "beklenen": 0.5671,
+    "gerceklesen": 0.6175,
+    "fark": 0.0504
+   }
+  },
+  "Favori 3 gün veya daha az dinlendi, rakip daha fazla → favori kazanır": {
+   "egitim": {
+    "n": 863,
+    "beklenen": 0.4993,
+    "gerceklesen": 0.5029,
+    "fark": 0.0036
+   },
+   "test": {
+    "n": 319,
+    "beklenen": 0.5335,
+    "gerceklesen": 0.5643,
+    "fark": 0.0307
+   }
+  },
+  "İki takım küme baskısında → beraberlik": {
+   "egitim": {
+    "n": 1130,
+    "beklenen": 0.2823,
+    "gerceklesen": 0.2912,
+    "fark": 0.0089
+   },
+   "test": {
+    "n": 827,
+    "beklenen": 0.2789,
+    "gerceklesen": 0.3047,
+    "fark": 0.0258
+   }
+  }
+ },
+ "katsayilar": {
+  "a": 1.0720345787944674,
+  "b": [
+   -0.01099062003008457,
+   0.023014904341319968,
+   0.0
+  ],
+  "W": {
+   "ev_kume": [
+    0.0653756886040197,
+    0.024425051993703487,
+    0.0
+   ],
+   "dep_kume": [
+    0.008767729086551795,
+    0.03718119439397379,
+    0.0
+   ],
+   "ev_hedefsiz": [
+    0.032281628135287364,
+    0.05738522891081683,
+    0.0
+   ],
+   "dep_hedefsiz": [
+    -0.128302990129244,
+    -0.08073718908719144,
+    0.0
+   ],
+   "ev_kume_x_dep_hedefsiz": [
+    -0.33701570995074753,
+    -0.061418132731700735,
+    0.0
+   ],
+   "dep_kume_x_ev_hedefsiz": [
+    -0.22365068559290663,
+    0.2739238703319507,
+    0.0
+   ],
+   "ev_sampiyonluk": [
+    0.04261973941664881,
+    0.14583995654340692,
+    0.0
+   ],
+   "dep_sampiyonluk": [
+    -0.07386064815847151,
+    0.011717698477543313,
+    0.0
+   ],
+   "dinlenme_farki": [
+    0.056071188558397565,
+    -0.006591779544993514,
+    0.0
+   ],
+   "ev_kisa_dinlenme": [
+    0.10602380999161522,
+    0.019828754722107735,
+    0.0
+   ],
+   "dep_kisa_dinlenme": [
+    -0.11169527286672319,
+    -0.021282109027362658,
+    0.0
+   ]
+  },
+  "kalibrasyon": {
+   "a": 1.065869441290721,
+   "b": [
+    -0.001973910377398529,
+    0.04125382524885912,
+    0.0
+   ]
+  }
+ },
+ "egitim_mac": 15801,
+ "test_mac": 9502
+}
