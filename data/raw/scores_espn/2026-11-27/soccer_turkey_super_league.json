@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-27T19:30:46Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-27"
+    ]
+  },
+  "response": [
+    {
+      "id": "ffcd87d9e41dbce42bd91952669b2e47",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-27T17:00:00Z",
+      "completed": true,
+      "home_team": "Alanyaspor",
+      "away_team": "Torku Konyaspor",
+      "scores": [
+        {
+          "name": "Alanyaspor",
+          "score": "1"
+        },
+        {
+          "name": "Torku Konyaspor",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888241",
+      "espn_mac": "Alanyaspor - Konyaspor",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "b50ce64bf9ca7a1a03eb6b9d534e93ce",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-27T17:00:00Z",
+      "completed": true,
+      "home_team": "Çaykur Rizespor",
+      "away_team": "Kasimpasa SK",
+      "scores": [
+        {
+          "name": "Çaykur Rizespor",
+          "score": "3"
+        },
+        {
+          "name": "Kasimpasa SK",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888240",
+      "espn_mac": "Caykur Rizespor - Kasimpasa",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
