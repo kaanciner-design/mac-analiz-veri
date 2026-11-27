@@ -168,7 +168,7 @@ def research(m: dict, today: str, model: str, key: str) -> tuple[str | None, flo
         try:
             r = requests.post(OPENROUTER_URL, headers={"Authorization": f"Bearer {key}"},
                               json={"model": model, "messages": [{"role": "user", "content": q}], "temperature": 0.1,
-                                    "max_tokens": 500, "plugins": [{"id": "web", "engine": "native"}],
+                                    "max_tokens": 500, "plugins": [{"id": "web"}],
                                     "usage": {"include": True}}, timeout=120)
             if r.status_code != 200:
                 continue
