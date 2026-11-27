@@ -1,0 +1,130 @@
+{
+  "2026-11-27": {
+    "secimler": [
+      {
+        "mac_id": "698f4a7967ead89e10205a68ceb4bda4",
+        "lig": "soccer_germany_bundesliga",
+        "ev_sahibi": "Werder Bremen",
+        "deplasman": "Borussia Monchengladbach",
+        "baslama_utc": "2026-11-27T19:30:00Z",
+        "kod": "1X",
+        "olasilik": 0.777,
+        "gerekce": "Werder Bremen'in ev sahibi avantajı ve Borussia Mönchengladbach'ın ligdeki kötü durumu göz önüne alındığında, Werder Bremen'in kaybetmeme olasılığı yüksek."
+      },
+      {
+        "mac_id": "80c92a163a81b69fef76530221e2edd0",
+        "lig": "soccer_spain_la_liga",
+        "ev_sahibi": "Levante",
+        "deplasman": "Real Racing Club de Santander",
+        "baslama_utc": "2026-11-27T20:00:00Z",
+        "kod": "1X",
+        "olasilik": 0.7022,
+        "gerekce": "Levante'nin küme hattında olmasına rağmen evinde oynayacak olması ve Real Racing Club de Santander'in ligdeki konumu, Levante'nin kaybetmeme olasılığını artırıyor."
+      },
+      {
+        "mac_id": "e9a663f13e7503c0ac20a54804338b60",
+        "lig": "soccer_italy_serie_a",
+        "ev_sahibi": "Venezia",
+        "deplasman": "Bologna",
+        "baslama_utc": "2026-11-27T19:45:00Z",
+        "kod": "X2",
+        "olasilik": 0.7214,
+        "gerekce": "Bologna'nın ligdeki konumu ve Venezia'nın küme hattında olması, Bologna'nın kaybetmeme olasılığını destekliyor."
+      }
+    ],
+    "elenenler": [
+      {
+        "mac_id": "b50ce64bf9ca7a1a03eb6b9d534e93ce",
+        "lig": "soccer_turkey_super_league",
+        "ev_sahibi": "Çaykur Rizespor",
+        "deplasman": "Kasimpasa SK",
+        "baslama_utc": "2026-11-27T17:00:00Z",
+        "neden": "Kasimpasa SK'nin ligdeki üst sıralarda yer alması ve Çaykur Rizespor'un orta sıralarda olması, Kasimpasa'nın kaybetmeme olasılığını düşürüyor."
+      },
+      {
+        "mac_id": "ffcd87d9e41dbce42bd91952669b2e47",
+        "lig": "soccer_turkey_super_league",
+        "ev_sahibi": "Alanyaspor",
+        "deplasman": "Torku Konyaspor",
+        "baslama_utc": "2026-11-27T17:00:00Z",
+        "neden": "Alanyaspor ve Torku Konyaspor'un ligdeki konumları ve son maç performansları, iki takımın da kaybetmeme olasılığını düşürüyor."
+      },
+      {
+        "mac_id": "40d95e660c301c2d8a5a7a6317017b65",
+        "lig": "soccer_epl",
+        "ev_sahibi": "Nottingham Forest",
+        "deplasman": "Chelsea",
+        "baslama_utc": "2026-11-27T20:00:00Z",
+        "neden": "Nottingham Forest'ın küme hattında olması ve Chelsea'nin ligdeki konumu, Nottingham Forest'ın kaybetmeme olasılığını düşürüyor."
+      }
+    ],
+    "aday_sayisi": 7,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.00041,
+    "kayit_utc": "2026-11-27T08:30:45Z"
+  },
+  "2026-11-28": {
+    "secimler": [
+      {
+        "mac_id": "c99772cba1418e72f2eded26e4afeb59",
+        "lig": "soccer_spain_la_liga",
+        "ev_sahibi": "Real Madrid",
+        "deplasman": "Alavés",
+        "baslama_utc": "2026-11-28T20:00:00Z",
+        "kod": "ust",
+        "olasilik": 0.727,
+        "gerekce": "Real Madrid'in yüksek beklenen gol ortalaması (3.1) ve son maçlardaki skorları, bu maçta 3 veya daha fazla gol olma olasılığını artırıyor."
+      },
+      {
+        "mac_id": "3b025a029f51fbeb9580a178d0612f50",
+        "lig": "soccer_germany_bundesliga",
+        "ev_sahibi": "Hamburger SV",
+        "deplasman": "Bayern Munich",
+        "baslama_utc": "2026-11-28T14:30:00Z",
+        "kod": "2",
+        "olasilik": 0.7571,
+        "gerekce": "Bayern Münih'in ligdeki konumu (2.), şampiyonluk yarışı ve yüksek beklenen gol ortalaması (2.8), galibiyet olasılığını yükseltiyor."
+      },
+      {
+        "mac_id": "5d838190a8f5932d7fcfbcc26bacdd9c",
+        "lig": "soccer_germany_bundesliga",
+        "ev_sahibi": "VfB Stuttgart",
+        "deplasman": "Eintracht Frankfurt",
+        "baslama_utc": "2026-11-28T17:30:00Z",
+        "kod": "ust",
+        "olasilik": 0.7497,
+        "gerekce": "VfB Stuttgart ve Eintracht Frankfurt'un beklenen gol ortalamaları (2.34-1.56) ve son maçlardaki skorları, 3 veya daha fazla gol olma olasılığını destekliyor."
+      }
+    ],
+    "elenenler": [
+      {
+        "mac_id": "c81520b9a9794749cfdab57f89bdeb16",
+        "lig": "soccer_spain_la_liga",
+        "ev_sahibi": "Real Betis",
+        "deplasman": "Rayo Vallecano",
+        "baslama_utc": "2026-11-28T13:00:00Z",
+        "neden": "Real Betis'in ligdeki konumu iyi olsa da, Rayo Vallecano'nun küme hattında olması ve önemli eksikleri maçın gidişatını etkileyebilir."
+      },
+      {
+        "mac_id": "9d23f6ad21946dd258869ebc22236cf0",
+        "lig": "soccer_epl",
+        "ev_sahibi": "Ipswich Town",
+        "deplasman": "Aston Villa",
+        "baslama_utc": "2026-11-28T17:30:00Z",
+        "neden": "Ipswich Town'ın küme hattında olması ve Aston Villa'nın ligdeki konumu, maçın sonucunu belirsiz kılabilir."
+      },
+      {
+        "mac_id": "ab87184803a63f7b679f1d12b01c3271",
+        "lig": "soccer_epl",
+        "ev_sahibi": "Manchester United",
+        "deplasman": "Brentford",
+        "baslama_utc": "2026-11-28T15:00:00Z",
+        "neden": "Manchester United'ın küme hattında olması ve önemli eksikleri, Brentford karşısında galibiyet olasılığını düşürebilir."
+      }
+    ],
+    "aday_sayisi": 14,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.0007,
+    "kayit_utc": "2026-11-27T08:30:47Z"
+  }
+}
