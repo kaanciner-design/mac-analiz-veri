@@ -1519,6 +1519,24 @@ def analysis_trio(matches: list[dict], visible_until: datetime, cfg: dict) -> di
                 HEALTH["sayilar"]["ai_maliyet_usd"] = round(HEALTH["sayilar"].get("ai_maliyet_usd", 0)
                                                             + rec["maliyet_usd"], 5)
                 write_json(analiz_uclu.STORE, dict(sorted(store.items())))
+        # Gerekçe çevirileri (uygulama kullanıcının dilinde gösterir; yoksa Türkçe yerine hiç göstermez)
+        langs = [l for l in cfg["openrouter"].get("ceviri_dilleri", []) if l in TRANSLATION_LANGS]
+        changed = False
+        for day, rec in store.items():
+            if day < NOW.astimezone(LOCAL_TZ).date().isoformat():
+                continue
+            for item in rec["secimler"] + rec.get("elenenler", []):
+                field = "gerekce" if "gerekce" in item else "neden"
+                tr = item.setdefault(field + "_ceviri", {})
+                for lang in langs:
+                    if lang in tr or not ai_budget_ok(cfg):
+                        continue
+                    t = translate_ai(item[field], lang, cfg, item["mac_id"])
+                    if t:
+                        tr[lang] = t
+                        changed = True
+        if changed:
+            write_json(analiz_uclu.STORE, dict(sorted(store.items())))
         try:
             match_context().save()
         except Exception:
