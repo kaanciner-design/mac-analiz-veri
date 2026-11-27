@@ -27,7 +27,8 @@ ROOT = Path(__file__).resolve().parent.parent
 STORE = ROOT / "data" / "analiz_uclu.json"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
-TERCIH_BANDI = (0.58, 0.82)
+# Üst sınır ~1.32 oran karşılığı: daha yükseği "suni banko" (kazanç değeri yok); alt sınır yazı-tura bölgesi dışı.
+TERCIH_BANDI = (0.58, 0.76)
 RESEARCH_N = 6        # internetten güncel araştırma yapılan (en popüler) maç sayısı
 EXTRA_N = 4           # araştırmasız ek adaylar (model listede olmayan maçı da seçebilsin)
 PICKS = 3
@@ -205,6 +206,10 @@ def prompt(cands: list[dict], contexts: dict[str, list[str]], research_notes: di
           "durumuna göre karar ver.",
           "- Önce tuzakları ele: olasılığı yüksek görünse de güncel durumu aleyhine olan seçenekleri (kilit eksikler, "
           "rotasyon, motivasyonsuzluk, kötü form) seçme ve nedenini yaz.",
+          "- Değer tuzaklarına dikkat et: olasılığı cazip görünen ama sahadaki gerçekle örtüşmeyen seçenekler tuzaktır "
+          "(ünlü/favori takım ama kilit eksikleri var, yorgun ya da rotasyonda, zor deplasmanda; ya da rakip motivasyonlu "
+          "ve formda). Bu durumda o maçı ele ve nedenini yaz.",
+          "- Çok yüksek olasılıklı seçenekler listede zaten yok; kalanlar arasında da sırf favori olduğu için seçme.",
           "- Toplam bir hedef gözetme; sadece gerçekleşme ihtimali en yüksek 3 seçeneği seç.",
           "- Yalnız yukarıda verilen seçenek kodlarını kullan; yeni seçenek ya da olasılık uydurma.",
           "- Gerekçede yalnız verilen bilgileri kullan; verilmeyen oyuncu, sakatlık ya da istatistik yazma.",
