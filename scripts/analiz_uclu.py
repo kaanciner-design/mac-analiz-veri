@@ -213,6 +213,8 @@ def prompt(cands: list[dict], contexts: dict[str, list[str]], research_notes: di
           "- Toplam bir hedef gözetme; sadece gerçekleşme ihtimali en yüksek 3 seçeneği seç.",
           "- Yalnız yukarıda verilen seçenek kodlarını kullan; yeni seçenek ya da olasılık uydurma.",
           "- Gerekçede yalnız verilen bilgileri kullan; verilmeyen oyuncu, sakatlık ya da istatistik yazma.",
+          "- Gerekçede seçenek kodlarını (1X, X2, ust, kg_var gibi) ASLA yazma; tercihi kelimelerle anlat "
+          "(ör. 'ev sahibinin kaybetmemesi', 'iki takımın da gol atması').",
           "- 'kupon', 'banko', 'iddaa', 'bahis', 'oran' kelimelerini kullanma; 'olasılık' de.",
           "Yalnız şu JSON'u döndür:",
           '{"secimler": [{"kod": "M3:ust", "gerekce": "en fazla 35 kelime"}, ...3 adet],'
@@ -237,6 +239,17 @@ def ask_model(text: str, model: str, key: str) -> tuple[dict | None, float]:
     return None, 0.0
 
 
+CODE_WORDS = {"1X": "ev sahibinin kaybetmemesi", "X2": "deplasmanın kaybetmemesi", "kg_var": "iki takımın da gol atması",
+              "kg_yok": "en az bir takımın gol atamaması"}  # "alt"/"ust" Türkçede kelime olarak da geçer; dönüştürülmez
+
+
+def plain(text: str) -> str:
+    """Modelin kaçırdığı seçenek kodlarını düz metne çevirir ('1X seçeneği' -> 'ev sahibinin kaybetmemesi')."""
+    for code, words in CODE_WORDS.items():
+        text = re.sub(rf"['\"]?\b{code}\b['\"]?(\s+(seçeneği|seçeneğini|seçeneğinin|tercihi|tercihini))?", words, text)
+    return text
+
+
 def validate(j: dict, cands: list[dict]) -> tuple[list[dict], list[dict]] | None:
     picks, used = [], set()
     for s in (j.get("secimler") or []):
@@ -246,7 +259,7 @@ def validate(j: dict, cands: list[dict]) -> tuple[list[dict], list[dict]] | None
         i, code = int(mt.group(1)) - 1, mt.group(2)
         if not (0 <= i < len(cands)) or code not in cands[i]["good"] or i in used:
             continue
-        why = str(s.get("gerekce", "")).strip()
+        why = plain(str(s.get("gerekce", "")).strip())
         if not why or BANNED.search(why.replace("İ", "i").lower()):
             continue
         used.add(i)
@@ -256,7 +269,7 @@ def validate(j: dict, cands: list[dict]) -> tuple[list[dict], list[dict]] | None
     elim = []
     for e in (j.get("elenenler") or [])[:3]:
         mt = re.fullmatch(r"M(\d+)", str(e.get("mac", "")).strip())
-        why = str(e.get("neden", "")).strip()
+        why = plain(str(e.get("neden", "")).strip())
         if mt and 0 <= int(mt.group(1)) - 1 < len(cands) and why and not BANNED.search(why.lower()):
             elim.append({"i": int(mt.group(1)) - 1, "neden": why})
     return picks[:PICKS], elim
