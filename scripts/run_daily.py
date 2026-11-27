@@ -24,7 +24,9 @@ import unicodedata
 
 import requests
 
+import analiz_uclu
 import baglam
+import xg_model
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -1463,10 +1465,68 @@ def write_public(computed: list[dict], cfg: dict) -> None:
         if item.get("secim"):
             item["secim"]["secildi"] = item["mac_id"] in chosen
     top = top_picks_public(picks, saved, load_final_scores())
+    try:
+        uclu = analysis_trio(matches, end, cfg)
+    except Exception as e:  # ek özellik; çökerse yayın yine çıkar
+        warn(f"analiz üçlüsü hazırlanamadı: {type(e).__name__}: {e}")
+        uclu = None
     write_json(PUBLIC_TODAY, {"guncelleme_utc": iso(NOW), "mac_sayisi": len(matches), "maclar": matches,
-                              "en_guclu_3": top})
+                              "en_guclu_3": top, "analiz_uclu": uclu})
     log(f"public/bugun.json: {len(matches)} maç")
     HEALTH["sayilar"]["bugun_mac"] = len(matches)
+
+
+def recent_games(m: dict) -> dict:
+    """Takımların son 5 resmi maçı (kendi skoru önce, xG ile); FotMob önbelleğinden, eksikse çekilir."""
+    out = {}
+    ctx = match_context()
+    kickoff = parse_time(m["baslama_utc"])
+    for key in ("ev_sahibi", "deplasman"):
+        tid = baglam.fotmob_team_id(m[key], ctx.tmap, NOW)
+        if not tid:
+            continue
+        games = xg_model.collect({tid}, NOW)
+        rows = []
+        for g in games.values():
+            if not g.get("utc") or g.get("ev_gol") is None or parse_time(g["utc"]) >= kickoff:
+                continue
+            xg = (lambda a, b: f" (xG {a}-{b})" if a is not None and b is not None else "")
+            if g["ev"] == tid:
+                rows.append((g["utc"], f"ev {g['ev_gol']}-{g['dep_gol']}" + xg(g["ev_xg"], g["dep_xg"])))
+            elif g["dep"] == tid:
+                rows.append((g["utc"], f"deplasman {g['dep_gol']}-{g['ev_gol']}" + xg(g["dep_xg"], g["ev_xg"])))
+        out[key] = [txt for _, txt in sorted(rows, reverse=True)[:5]]
+    return out
+
+
+def analysis_trio(matches: list[dict], visible_until: datetime, cfg: dict) -> dict | None:
+    """Günün Analiz Üçlüsü: gün tamamen yayın penceresine girince bir kez seçilir, sonra değişmez."""
+    ac = cfg.get("analiz_uclu") or {}
+    store = read_json(analiz_uclu.STORE, {})
+    if ac.get("acik") and OPENROUTER_API_KEY:
+        by_day: dict[str, list[dict]] = {}
+        for m in matches:
+            if m["durum"] == "ok" and parse_time(m["baslama_utc"]) > NOW:
+                by_day.setdefault(local_day(m["baslama_utc"]), []).append(m)
+        for day, ms in sorted(by_day.items()):
+            day_end = datetime.combine(date.fromisoformat(day) + timedelta(days=1), datetime.min.time(), LOCAL_TZ)
+            if day in store or day_end > visible_until or not ai_budget_ok(cfg):
+                continue
+            rec = analiz_uclu.choose_day(day, ms, context_and_decision, recent_games, ac["model"],
+                                         OPENROUTER_API_KEY, log)
+            if rec:
+                store[day] = rec
+                HEALTH["sayilar"]["ai_maliyet_usd"] = round(HEALTH["sayilar"].get("ai_maliyet_usd", 0)
+                                                            + rec["maliyet_usd"], 5)
+                write_json(analiz_uclu.STORE, dict(sorted(store.items())))
+        try:
+            match_context().save()
+        except Exception:
+            pass
+    if not store:
+        return None
+    today = NOW.astimezone(LOCAL_TZ).date()
+    return analiz_uclu.public(store, load_final_scores(), today.isoformat(), (today - timedelta(days=1)).isoformat())
 
 
 def choose_free_picks(matches: list[dict], per_day: int, visible_until: datetime) -> set[str]:
