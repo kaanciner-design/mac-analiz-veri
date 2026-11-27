@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-27T05:37:18Z",
+  "league": "soccer_brazil_campeonato",
+  "endpoint": "espn/bra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-26"
+    ]
+  },
+  "response": [
+    {
+      "id": "908ac2d3341c0dd5d86e300affa06f15",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-26T23:00:00Z",
+      "completed": true,
+      "home_team": "Sao Paulo",
+      "away_team": "Remo",
+      "scores": [
+        {
+          "name": "Sao Paulo",
+          "score": "3"
+        },
+        {
+          "name": "Remo",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841329",
+      "espn_mac": "São Paulo - Remo",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
