@@ -1,0 +1,32 @@
+name: Yapay zeka tahmin testi (elle)
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "OpenRouter model kimliği"
+        default: "google/gemini-2.5-flash-lite"
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt numpy
+      - name: Arşivi üret
+        run: python scripts/arsiv.py
+      - name: Test
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python scripts/llm_test.py "${{ inputs.model }}"
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add data/rapor/LLM_TEST.md data/baglam/llm_test_sonuc.json
+          git commit -m "yapay zeka tahmin testi: ${{ inputs.model }}" || true
+          git pull --rebase -q && git push
