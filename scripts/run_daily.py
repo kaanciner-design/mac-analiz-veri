@@ -1513,7 +1513,7 @@ def analysis_trio(matches: list[dict], visible_until: datetime, cfg: dict) -> di
             if day in store or day_end > visible_until or not ai_budget_ok(cfg):
                 continue
             rec = analiz_uclu.choose_day(day, ms, context_and_decision, recent_games, ac["model"],
-                                         OPENROUTER_API_KEY, log)
+                                         OPENROUTER_API_KEY, log, today=NOW.astimezone(LOCAL_TZ).date().isoformat())
             if rec:
                 store[day] = rec
                 HEALTH["sayilar"]["ai_maliyet_usd"] = round(HEALTH["sayilar"].get("ai_maliyet_usd", 0)

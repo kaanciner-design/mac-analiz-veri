@@ -28,6 +28,8 @@ STORE = ROOT / "data" / "analiz_uclu.json"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 TERCIH_BANDI = (0.58, 0.82)
+RESEARCH_N = 6        # internetten güncel araştırma yapılan (en popüler) maç sayısı
+EXTRA_N = 4           # araştırmasız ek adaylar (model listede olmayan maçı da seçebilsin)
 PICKS = 3
 MAX_CANDIDATES = 14
 # Takip önceliği (popülerlik vekili): büyük ligler ve Avrupa önce.
@@ -155,8 +157,34 @@ def _ctx_lines(m: dict, ctx: dict, recent: dict) -> list[str]:
     return lines
 
 
-def prompt(cands: list[dict], contexts: dict[str, list[str]]) -> str:
-    L = ["Bugünün en çok takip edilen maçları ve her maç için hesapladığımız tercih olasılıkları aşağıda.", ""]
+def research(m: dict, today: str, model: str, key: str) -> tuple[str | None, float]:
+    """Maç için internetten güncel durum (Gemini'nin Google araması). Tarih açıkça verilir; eski bilgi istenmez."""
+    q = (f"Bugünün tarihi {today}. {m['baslama_utc'][:10]} tarihinde oynanacak {m['ev_sahibi']} - {m['deplasman']} "
+         "futbol maçı için internette GÜNCEL bilgileri araştır (son 7 güne ait kaynaklar). Şunları kısa maddelerle yaz: "
+         "1) sakat/cezalı/şüpheli oyuncular, 2) muhtemel ilk 11 veya rotasyon beklentisi, 3) iki takımın son 5 maç formu, "
+         "4) motivasyon (puan durumu, hedef, derbi), 5) yorgunluk (son maçtan bu yana gün, yaklaşan Avrupa/kupa maçı), "
+         "6) hava durumu veya saha. Bulamadığın maddeye 'bulunamadı' yaz; tahmin yürütme, uydurma. En fazla 150 kelime, Türkçe.")
+    for _ in range(2):
+        try:
+            r = requests.post(OPENROUTER_URL, headers={"Authorization": f"Bearer {key}"},
+                              json={"model": model, "messages": [{"role": "user", "content": q}], "temperature": 0.1,
+                                    "max_tokens": 500, "plugins": [{"id": "web", "engine": "native"}],
+                                    "usage": {"include": True}}, timeout=120)
+            if r.status_code != 200:
+                continue
+            b = r.json()
+            text = (b["choices"][0]["message"]["content"] or "").strip()
+            if text:
+                return text, float((b.get("usage") or {}).get("cost") or 0)
+        except Exception:
+            continue
+    return None, 0.0
+
+
+def prompt(cands: list[dict], contexts: dict[str, list[str]], research_notes: dict[str, str] | None = None) -> str:
+    research_notes = research_notes or {}
+    L = ["Bugünün en çok takip edilen maçları ve her maç için hesapladığımız tercih olasılıkları aşağıda. "
+         "İlk maçlar için internetten güncel araştırma da var.", ""]
     for i, c in enumerate(cands, 1):
         m = c["m"]
         L.append(f"[M{i}] {m['ev_sahibi']} - {m['deplasman']} ({m['lig']}, {m['baslama_utc'][11:16]} UTC), "
@@ -165,11 +193,19 @@ def prompt(cands: list[dict], contexts: dict[str, list[str]]) -> str:
             L.append(f"   seçenek M{i}:{code} = {label(code, m)} (olasılık %{pv * 100:.0f})")
         for line in contexts.get(m["mac_id"], []):
             L.append(f"   - {line}")
+        note = research_notes.get(m["mac_id"])
+        if note:
+            L.append("   Güncel araştırma (internet):")
+            L += [f"     {ln.strip()}" for ln in note.splitlines() if ln.strip()]
     L += ["",
           "Sen deneyimli bir futbol analistisin. Görevin bu seçeneklerden gerçekleşme ihtimali EN YÜKSEK 3 tanesini, "
           "FARKLI maçlardan seçmek.",
-          "- Önce tuzakları ele: olasılığı yüksek görünse de bağlamı (eksik oyuncu, Avrupa maçı yorgunluğu, motivasyon, "
-          "kötü form, xG) aleyhine olan seçenekleri seçme.",
+          "- Her maçı tek tek değerlendir: güncel araştırmadaki eksikler, muhtemel kadro/rotasyon, form, motivasyon, "
+          "yorgunluk ve hava ile bizim olasılıklarımızı birleştir. Takımın adına ya da ününe göre değil, bugünkü "
+          "durumuna göre karar ver.",
+          "- Önce tuzakları ele: olasılığı yüksek görünse de güncel durumu aleyhine olan seçenekleri (kilit eksikler, "
+          "rotasyon, motivasyonsuzluk, kötü form) seçme ve nedenini yaz.",
+          "- Toplam bir hedef gözetme; sadece gerçekleşme ihtimali en yüksek 3 seçeneği seç.",
           "- Yalnız yukarıda verilen seçenek kodlarını kullan; yeni seçenek ya da olasılık uydurma.",
           "- Gerekçede yalnız verilen bilgileri kullan; verilmeyen oyuncu, sakatlık ya da istatistik yazma.",
           "- 'kupon', 'banko', 'iddaa', 'bahis', 'oran' kelimelerini kullanma; 'olasılık' de.",
@@ -221,8 +257,9 @@ def validate(j: dict, cands: list[dict]) -> tuple[list[dict], list[dict]] | None
     return picks[:PICKS], elim
 
 
-def choose_day(day: str, day_matches: list[dict], context_fn, recent_fn, model: str, key: str, log) -> dict | None:
-    cands = candidates(day_matches)
+def choose_day(day: str, day_matches: list[dict], context_fn, recent_fn, model: str, key: str, log,
+               today: str | None = None) -> dict | None:
+    cands = candidates(day_matches)[:RESEARCH_N + EXTRA_N]
     if len(cands) < PICKS:
         log(f"analiz üçlüsü {day}: yeterli aday yok ({len(cands)})")
         return None
@@ -234,7 +271,14 @@ def choose_day(day: str, day_matches: list[dict], context_fn, recent_fn, model: 
         except Exception:
             ctx = {}
         contexts[m["mac_id"]] = _ctx_lines(m, ctx, recent_fn(m))
-    j, cost = ask_model(prompt(cands, contexts), model, key)
+    from concurrent.futures import ThreadPoolExecutor
+    today = today or datetime.utcnow().strftime("%Y-%m-%d")
+    with ThreadPoolExecutor(RESEARCH_N) as ex:
+        found = list(ex.map(lambda c: research(c["m"], today, model, key), cands[:RESEARCH_N]))
+    notes = {c["m"]["mac_id"]: t for c, (t, _) in zip(cands, found) if t}
+    research_cost = sum(c_ for _, c_ in found)
+    j, cost = ask_model(prompt(cands, contexts, notes), model, key)
+    cost += research_cost
     res = validate(j or {}, cands)
     if not res:
         log(f"analiz üçlüsü {day}: model yanıtı geçersiz, sonraki çalışmada tekrar denenecek")
@@ -250,7 +294,8 @@ def choose_day(day: str, day_matches: list[dict], context_fn, recent_fn, model: 
         "secimler": [item(cands[p["i"]], {"kod": p["kod"], "olasilik": round(cands[p["i"]]["good"][p["kod"]], 4),
                                           "gerekce": p["gerekce"]}) for p in picks],
         "elenenler": [item(cands[e["i"]], {"neden": e["neden"]}) for e in elim],
-        "aday_sayisi": len(cands), "model": model, "maliyet_usd": round(cost, 5),
+        "aday_sayisi": len(cands), "arastirilan": len(notes), "model": model, "maliyet_usd": round(cost, 5),
+        "arastirma": notes,
         "kayit_utc": datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
     log(f"analiz üçlüsü {day}: " + ", ".join(f"{s['ev_sahibi']}-{s['deplasman']} {s['kod']}" for s in rec["secimler"])
