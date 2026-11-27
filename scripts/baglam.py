@@ -326,22 +326,23 @@ def decide(m: dict, ctx: dict, band: tuple[float, float], net_favorite: float) -
             reasons.append(("rotasyon_riski",
                             f"Rotasyon riski: {fav['takim']} {rot['gun']} gün sonra {rot['turnuva']} maçına çıkıyor",
                             {"takim": fav_key, "gun": rot["gun"], "turnuva": rot["turnuva"]}))
-        opp_st = opp.get("puan_durumu") or {}
-        if fav_st.get("hedefi_kalmadi") and opp_st.get("kume_baskisi"):
-            reasons.append(("motivasyon_farki",
-                            f"Motivasyon farkı: {fav['takim']} için ligde hedef kalmadı, {opp['takim']} küme baskısında",
-                            {"takim": fav_key, "rakip": opp_key}))
-        if (fav.get("onemli_eksik_sayisi") or 0) >= KEY_ABSENCE_LIMIT:
-            names = [a["ad"] for a in fav.get("eksikler", []) if a["onemli"]][:3]
-            reasons.append(("onemli_eksikler",
-                            f"Önemli eksikler: {fav['takim']} kadrosunda {_absence_text(fav)} yok ya da şüpheli",
-                            {"takim": fav_key, "oyuncular": names, "sayi": fav["onemli_eksik_sayisi"]}))
+        # Motivasyon farkı ve önemli eksikler ELEME değil: 25.303 tarihsel + 459 güncel maçta piyasanın bunları zaten
+        # fiyatladığı ölçüldü (data/rapor/BAGLAM_ANALIZ.md). Ekranda ve yorumda bilgi olarak kalır.
+        # Rotasyon riski ölçülemedi (geçmiş Avrupa fikstürü yok); canlı kayıtla ölçülene kadar eleme olarak kalır.
     if reasons:
         out["elenme_kodlari"] = [c for c, _, _ in reasons]
         out["elenme"] = [{"kod": c, **d} for c, _, d in reasons]
         out["elenme_nedeni"] = "; ".join(t for _, t, _ in reasons)
-        if len(reasons) >= 2:
-            out["surpriz_ihtimali"] = out["elenme_nedeni"]
+        # Sürpriz notu: rotasyon riskine ek olarak önemli eksik ya da motivasyon farkı da varsa (bilgi amaçlı).
+        opp_st = opp.get("puan_durumu") or {}
+        fav_st = fav.get("puan_durumu") or {}
+        extra = []
+        if (fav.get("onemli_eksik_sayisi") or 0) >= KEY_ABSENCE_LIMIT:
+            extra.append(f"{fav['takim']} kadrosunda {_absence_text(fav)} yok ya da şüpheli")
+        if fav_st.get("hedefi_kalmadi") and opp_st.get("kume_baskisi"):
+            extra.append(f"{fav['takim']} için ligde hedef kalmadı, {opp['takim']} küme baskısında")
+        if extra:
+            out["surpriz_ihtimali"] = "; ".join([out["elenme_nedeni"]] + extra)
     out["aday"] = in_band and not reasons
     return out
 

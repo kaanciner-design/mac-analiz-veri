@@ -35,7 +35,16 @@
     "min_overround": 1.0,
     "max_overround": 1.15,
     "min_bookmakers": 3,
-    "totals_line": 2.5
+    "totals_line": 2.5,
+    "kalibrasyon": {
+      "a": 1.0659,
+      "b": [
+        -0.002,
+        0.0413,
+        0.0
+      ],
+      "_not": "25.303 tarihsel maçta öğrenildi, 9.502 görülmemiş maçta test edildi (scripts/baglam_analiz.py). Kaldırmak için bu anahtarı sil."
+    }
   },
   "prediction": {
     "window_hours": 48,

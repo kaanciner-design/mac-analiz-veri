@@ -616,6 +616,19 @@ def compute_totals(ev: dict, pc: dict) -> dict | None:
             "guven": round(abs(probs["ust"] - probs["alt"]), 4), "kaynak_sayisi": len(valid)}
 
 
+def calibrate(probs: dict, cal: dict | None) -> dict:
+    """Piyasa ortalamasının sistematik hatasını düzeltir: skor = a·log p + b (softmax). Favoriler biraz yükselir,
+    beraberlik biraz düşer. Katsayılar tarihsel veride ölçüldü ve görülmemiş sezonlarda test edildi."""
+    if not cal:
+        return probs
+    import math
+    s = {k: cal["a"] * math.log(max(probs[k], 1e-6)) + cal["b"][i] for i, k in enumerate(OUTCOMES)}
+    mx = max(s.values())
+    e = {k: math.exp(v - mx) for k, v in s.items()}
+    t = sum(e.values())
+    return {k: v / t for k, v in e.items()}
+
+
 def compute_event(ev: dict, pc: dict) -> dict:
     home, away = ev["home_team"], ev["away_team"]
     valid = []
@@ -633,7 +646,8 @@ def compute_event(ev: dict, pc: dict) -> dict:
     }
     if len(valid) < pc["min_bookmakers"]:
         return {**base, "durum": "yetersiz_veri"}
-    probs = {k: round(sum(p[k] for p in valid) / len(valid), 4) for k in OUTCOMES}
+    probs = {k: sum(p[k] for p in valid) / len(valid) for k in OUTCOMES}
+    probs = {k: round(v, 4) for k, v in calibrate(probs, pc.get("kalibrasyon")).items()}
     ranked = sorted(OUTCOMES, key=lambda k: probs[k], reverse=True)
     return {
         **base,
