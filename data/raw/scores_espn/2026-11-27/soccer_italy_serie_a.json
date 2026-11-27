@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-27T22:30:47Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-27"
+    ]
+  },
+  "response": [
+    {
+      "id": "e9a663f13e7503c0ac20a54804338b60",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-27T19:45:00Z",
+      "completed": true,
+      "home_team": "Venezia",
+      "away_team": "Bologna",
+      "scores": [
+        {
+          "name": "Venezia",
+          "score": "0"
+        },
+        {
+          "name": "Bologna",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875004",
+      "espn_mac": "Venezia - Bologna",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
