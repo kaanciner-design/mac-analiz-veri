@@ -1,0 +1,100 @@
+{
+  "fetched_at_utc": "2026-11-28T17:30:48Z",
+  "league": "soccer_germany_bundesliga",
+  "endpoint": "espn/ger.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-28"
+    ]
+  },
+  "response": [
+    {
+      "id": "2c30e2ebaf6c30aaa4e3fb56cffa6a29",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-28T14:30:00Z",
+      "completed": true,
+      "home_team": "1. FC Köln",
+      "away_team": "Elversberg",
+      "scores": [
+        {
+          "name": "1. FC Köln",
+          "score": "5"
+        },
+        {
+          "name": "Elversberg",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884721",
+      "espn_mac": "FC Cologne - SV Elversberg",
+      "espn_benzerlik": 0.73
+    },
+    {
+      "id": "3b025a029f51fbeb9580a178d0612f50",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-28T14:30:00Z",
+      "completed": true,
+      "home_team": "Hamburger SV",
+      "away_team": "Bayern Munich",
+      "scores": [
+        {
+          "name": "Hamburger SV",
+          "score": "0"
+        },
+        {
+          "name": "Bayern Munich",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884722",
+      "espn_mac": "Hamburg SV - Bayern Munich",
+      "espn_benzerlik": 0.95
+    },
+    {
+      "id": "f84a9da7eedd0ca11a28a1a7a8edddc7",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-28T14:30:00Z",
+      "completed": true,
+      "home_team": "SC Paderborn",
+      "away_team": "FC Schalke 04",
+      "scores": [
+        {
+          "name": "SC Paderborn",
+          "score": "8"
+        },
+        {
+          "name": "FC Schalke 04",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884719",
+      "espn_mac": "SC Paderborn 07 - Schalke 04",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "365e1a00908ab1cd5a51a53ede2b86b2",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-28T14:30:00Z",
+      "completed": true,
+      "home_team": "FSV Mainz 05",
+      "away_team": "Union Berlin",
+      "scores": [
+        {
+          "name": "FSV Mainz 05",
+          "score": "2"
+        },
+        {
+          "name": "Union Berlin",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884723",
+      "espn_mac": "Mainz - 1. FC Union Berlin",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
