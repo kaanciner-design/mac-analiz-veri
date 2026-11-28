@@ -29,6 +29,7 @@ OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 # Üst sınır ~1.32 oran karşılığı: daha yükseği "suni banko" (kazanç değeri yok); alt sınır yazı-tura bölgesi dışı.
 TERCIH_BANDI = (0.58, 0.76)
+TWO_WAY = {"1X", "X2"}   # kullanıcı kararı: iki sonuçlu "kaybetmez" tercihi verilmez
 RESEARCH_N = 6        # internetten güncel araştırma yapılan (en popüler) maç sayısı
 EXTRA_N = 4           # araştırmasız ek adaylar (model listede olmayan maçı da seçebilsin)
 PICKS = 3
@@ -125,7 +126,9 @@ def candidates(day_matches: list[dict]) -> list[dict]:
         opts = market_options(m)
         if not opts:
             continue
-        good = {k: v for k, v in opts.items() if not k.startswith("_") and TERCIH_BANDI[0] <= v <= TERCIH_BANDI[1]}
+        # Yalnız tek sonuçlu tercihler: "kaybetmez" (iki sonucu birden kapsayan 1X/X2) sunulmaz.
+        good = {k: v for k, v in opts.items()
+                if not k.startswith("_") and k not in TWO_WAY and TERCIH_BANDI[0] <= v <= TERCIH_BANDI[1]}
         if not good:
             continue
         out.append({"m": m, "opts": opts, "good": good, "prio": LEAGUE_PRIORITY.get(m["lig"], 1)})
