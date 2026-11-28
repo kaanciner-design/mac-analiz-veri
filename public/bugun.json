@@ -1,6 +1,6 @@
 {
-  "guncelleme_utc": "2026-11-28T17:30:47Z",
-  "mac_sayisi": 31,
+  "guncelleme_utc": "2026-11-28T19:30:46Z",
+  "mac_sayisi": 32,
   "maclar": [
     {
       "mac_id": "f128c19fa7af43e30dbe3c373e7bc27e",
@@ -919,7 +919,7 @@
           ]
         },
         "deplasman": {
-          "sira": 10,
+          "sira": 11,
           "puan": 16,
           "kalan_mac": 23,
           "durum": null,
@@ -1145,7 +1145,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 7,
+          "sira": 8,
           "puan": 17,
           "kalan_mac": 23,
           "durum": null,
@@ -1384,7 +1384,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 2,
+          "sira": 3,
           "puan": 33,
           "kalan_mac": 25,
           "durum": "sampiyonluk_yarisi"
@@ -3273,7 +3273,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 16,
+          "sira": 17,
           "puan": 11,
           "kalan_mac": 27,
           "durum": "kume_baskisi"
@@ -3735,7 +3735,7 @@
           ]
         },
         "deplasman": {
-          "sira": 11,
+          "sira": 12,
           "puan": 14,
           "kalan_mac": 27,
           "durum": null
@@ -4903,9 +4903,9 @@
           "durum": null
         },
         "deplasman": {
-          "sira": 11,
-          "puan": 14,
-          "kalan_mac": 23,
+          "sira": 7,
+          "puan": 17,
+          "kalan_mac": 22,
           "durum": null,
           "onemli_eksikler": [
             {
@@ -5613,7 +5613,7 @@
           "sira": 2,
           "puan": 30,
           "kalan_mac": 26,
-          "durum": "sampiyonluk_yarisi"
+          "durum": null
         },
         "deplasman": {
           "sira": 14,
@@ -6583,7 +6583,7 @@
           ]
         },
         "deplasman": {
-          "sira": 8,
+          "sira": 9,
           "puan": 17,
           "kalan_mac": 23,
           "durum": null,
@@ -7202,6 +7202,191 @@
           "1": 0.2321,
           "X": 0.249,
           "2": 0.519
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "4106cffbfdc215fb99e5a2e60a1f9f80",
+      "lig": "soccer_turkey_super_league",
+      "ev_sahibi": "Besiktas JK",
+      "deplasman": "Galatasaray",
+      "baslama_utc": "2026-11-30T18:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-22",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Torku Konyaspor",
+              "ic_saha": false,
+              "atilan": 4,
+              "yenilen": 2,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-08",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Genclerbirligi SK",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-01",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Kasimpasa SK",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-10-26",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Basaksehir",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-10-19",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Trabzonspor",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 11,
+            "yenilen": 6,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 3,
+            "galibiyet": 3,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 7,
+            "yenilen": 1,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 3,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 6,
+            "yenilen": 6,
+            "ust25": 2
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-24",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Aston Villa",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Samsunspor",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-07",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Amed SK",
+              "ic_saha": true,
+              "atilan": 4,
+              "yenilen": 3,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-03",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "VfB Stuttgart",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-10-30",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Torku Konyaspor",
+              "ic_saha": false,
+              "atilan": 4,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 5,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 13,
+            "yenilen": 4,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 5,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 11,
+            "yenilen": 5,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 3,
+            "galibiyet": 3,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 9,
+            "yenilen": 2,
+            "ust25": 2
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-11-28T05:37:19Z",
+        "ilk": {
+          "1": 0.4761,
+          "X": 0.2494,
+          "2": 0.2745
+        },
+        "son": {
+          "1": 0.4512,
+          "X": 0.2548,
+          "2": 0.294
         }
       },
       "baglam": null,

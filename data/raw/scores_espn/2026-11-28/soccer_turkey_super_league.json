@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-28T17:30:47Z",
+  "fetched_at_utc": "2026-11-28T19:30:46Z",
   "league": "soccer_turkey_super_league",
   "endpoint": "espn/tur.1/scoreboard",
   "params": {
@@ -28,6 +28,28 @@
       "kaynak": "espn",
       "espn_id": "401888236",
       "espn_mac": "Samsunspor - Genclerbirligi",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "4001fed3da6baa90d8b6278f43a77af1",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-28T16:00:00Z",
+      "completed": true,
+      "home_team": "Gazişehir Gaziantep",
+      "away_team": "Amed SK",
+      "scores": [
+        {
+          "name": "Gazişehir Gaziantep",
+          "score": "1"
+        },
+        {
+          "name": "Amed SK",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888368",
+      "espn_mac": "Gaziantep FK - Amed SFK",
       "espn_benzerlik": 1.0
     }
   ]
