@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-28T19:30:46Z",
+  "league": "soccer_spain_la_liga",
+  "endpoint": "espn/esp.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-28"
+    ]
+  },
+  "response": [
+    {
+      "id": "c81520b9a9794749cfdab57f89bdeb16",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-28T13:00:00Z",
+      "completed": true,
+      "home_team": "Real Betis",
+      "away_team": "Rayo Vallecano",
+      "scores": [
+        {
+          "name": "Real Betis",
+          "score": "0"
+        },
+        {
+          "name": "Rayo Vallecano",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882796",
+      "espn_mac": "Real Betis - Rayo Vallecano",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "33d92dabbd2606dfe9d31058f7b20cc8",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-28T15:15:00Z",
+      "completed": true,
+      "home_team": "Málaga",
+      "away_team": "Athletic Bilbao",
+      "scores": [
+        {
+          "name": "Málaga",
+          "score": "3"
+        },
+        {
+          "name": "Athletic Bilbao",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882790",
+      "espn_mac": "Málaga - Athletic Club",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

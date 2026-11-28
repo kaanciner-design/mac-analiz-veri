@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-28T17:30:48Z",
+  "fetched_at_utc": "2026-11-28T20:30:47Z",
   "league": "soccer_germany_bundesliga",
   "endpoint": "espn/ger.1/scoreboard",
   "params": {
@@ -94,6 +94,28 @@
       "kaynak": "espn",
       "espn_id": "401884723",
       "espn_mac": "Mainz - 1. FC Union Berlin",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "5d838190a8f5932d7fcfbcc26bacdd9c",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-28T17:30:00Z",
+      "completed": true,
+      "home_team": "VfB Stuttgart",
+      "away_team": "Eintracht Frankfurt",
+      "scores": [
+        {
+          "name": "VfB Stuttgart",
+          "score": "2"
+        },
+        {
+          "name": "Eintracht Frankfurt",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884726",
+      "espn_mac": "VfB Stuttgart - Eintracht Frankfurt",
       "espn_benzerlik": 1.0
     }
   ]
