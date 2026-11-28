@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-11-28T21:30:43Z",
+  "guncelleme_utc": "2026-11-28T22:30:46Z",
   "mac_sayisi": 28,
   "maclar": [
     {
@@ -1644,7 +1644,7 @@
           ]
         },
         "deplasman": {
-          "sira": 6,
+          "sira": 7,
           "puan": 18,
           "kalan_mac": 23,
           "durum": null,
@@ -3496,10 +3496,10 @@
           "sira": 12,
           "puan": 14,
           "kalan_mac": 23,
-          "durum": null
+          "durum": "kume_baskisi"
         },
         "deplasman": {
-          "sira": 7,
+          "sira": 8,
           "puan": 17,
           "kalan_mac": 22,
           "durum": null,
@@ -4206,7 +4206,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 2,
+          "sira": 3,
           "puan": 30,
           "kalan_mac": 26,
           "durum": null
@@ -5411,7 +5411,7 @@
           "durum": null
         },
         "deplasman": {
-          "sira": 8,
+          "sira": 9,
           "puan": 19,
           "kalan_mac": 25,
           "durum": null,
@@ -6418,8 +6418,8 @@
           "tahmin": "1",
           "olasilik": 0.7247,
           "guven": 0.5533,
-          "skor": null,
-          "tuttu": null
+          "skor": "4-0",
+          "tuttu": true
         },
         {
           "mac_id": "af3432ca724da03d38f0ff4e62045e4c",
@@ -6446,14 +6446,14 @@
           "tuttu": true
         }
       ],
-      "tutan": 2,
-      "sonuclanan": 2
+      "tutan": 3,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 15,
-      "tam_isabet_gun": 10,
-      "tahmin": 45,
-      "tutan": 39
+      "gun": 16,
+      "tam_isabet_gun": 11,
+      "tahmin": 48,
+      "tutan": 42
     }
   },
   "analiz_uclu": {
@@ -6616,8 +6616,8 @@
             "it": "L'vantaggio di giocare in casa dell'Inter Milan, unito a una forma migliore rispetto all'avversario e alla sua posizione in classifica, aumenta la probabilità di vittoria.",
             "pt": "A vantagem de jogar em casa do Inter Milan e sua melhor fase de forma em comparação com o adversário, além da posição na liga, aumentam a probabilidade de vitória."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "4-0",
+          "tuttu": true
         },
         {
           "mac_id": "5d838190a8f5932d7fcfbcc26bacdd9c",
@@ -6690,14 +6690,14 @@
           }
         }
       ],
-      "tutan": 1,
-      "sonuclanan": 2
+      "tutan": 2,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 1,
+      "gun": 2,
       "tam_isabet_gun": 0,
-      "tahmin": 3,
-      "tutan": 2
+      "tahmin": 6,
+      "tutan": 4
     }
   }
 }

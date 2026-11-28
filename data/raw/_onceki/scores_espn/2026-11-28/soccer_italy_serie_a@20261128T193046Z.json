@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-28T19:30:46Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-28"
+    ]
+  },
+  "response": [
+    {
+      "id": "af3432ca724da03d38f0ff4e62045e4c",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-28T14:00:00Z",
+      "completed": true,
+      "home_team": "Frosinone",
+      "away_team": "Parma",
+      "scores": [
+        {
+          "name": "Frosinone",
+          "score": "3"
+        },
+        {
+          "name": "Parma",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875081",
+      "espn_mac": "Frosinone - Parma",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "aec86b479e922f437ba228b9a9d74da1",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-28T17:00:00Z",
+      "completed": true,
+      "home_team": "Torino",
+      "away_team": "Lazio",
+      "scores": [
+        {
+          "name": "Torino",
+          "score": "1"
+        },
+        {
+          "name": "Lazio",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874826",
+      "espn_mac": "Torino - Lazio",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

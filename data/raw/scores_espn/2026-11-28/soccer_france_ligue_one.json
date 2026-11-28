@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-28T19:30:47Z",
+  "fetched_at_utc": "2026-11-28T22:30:46Z",
   "league": "soccer_france_ligue_one",
   "endpoint": "espn/fra.1/scoreboard",
   "params": {
@@ -28,6 +28,94 @@
       "kaynak": "espn",
       "espn_id": "401876394",
       "espn_mac": "Angers - Lens",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "f96c1137c9d3f7e2e691275a2988fa1d",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-28T19:45:00Z",
+      "completed": true,
+      "home_team": "Le Havre",
+      "away_team": "Strasbourg",
+      "scores": [
+        {
+          "name": "Le Havre",
+          "score": "1"
+        },
+        {
+          "name": "Strasbourg",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876391",
+      "espn_mac": "Le Havre AC - Strasbourg",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "aaa86a483888836242da663a46957894",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-28T19:45:00Z",
+      "completed": true,
+      "home_team": "Le Mans FC",
+      "away_team": "Lille",
+      "scores": [
+        {
+          "name": "Le Mans FC",
+          "score": "2"
+        },
+        {
+          "name": "Lille",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876390",
+      "espn_mac": "Le Mans - Lille",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "12002f6f804a122db48271ff05be03c0",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-28T19:45:00Z",
+      "completed": true,
+      "home_team": "Paris Saint Germain",
+      "away_team": "Lorient",
+      "scores": [
+        {
+          "name": "Paris Saint Germain",
+          "score": "2"
+        },
+        {
+          "name": "Lorient",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876387",
+      "espn_mac": "Paris Saint-Germain - Lorient",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "e9a1243fbfbc6f58d0e0522eb07ea9a1",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-28T19:45:00Z",
+      "completed": true,
+      "home_team": "Nice",
+      "away_team": "Troyes",
+      "scores": [
+        {
+          "name": "Nice",
+          "score": "4"
+        },
+        {
+          "name": "Troyes",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876388",
+      "espn_mac": "Nice - Troyes",
       "espn_benzerlik": 1.0
     }
   ]
