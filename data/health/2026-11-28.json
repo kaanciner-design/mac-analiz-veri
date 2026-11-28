@@ -1,22 +1,54 @@
 {
   "tarih": "2026-11-28",
-  "zaman_utc": "2026-11-28T00:16:20Z",
+  "zaman_utc": "2026-11-28T05:37:19Z",
   "hatalar": [],
-  "uyarilar": [],
+  "uyarilar": [
+    "10 AI çevirisi yapılamadı"
+  ],
   "sayilar": {
-    "espn_sonuc": 0,
+    "kredi_plani": {
+      "zorunlu": [
+        "soccer_turkey_super_league",
+        "soccer_epl",
+        "soccer_spain_la_liga",
+        "soccer_italy_serie_a",
+        "soccer_germany_bundesliga",
+        "soccer_france_ligue_one",
+        "soccer_uefa_champs_league"
+      ],
+      "tazeleme": [],
+      "atlanan_tazeleme": [],
+      "kalan_kredi": 162,
+      "ay_sonuna_gun": 3,
+      "bugun_harcanan_onceden": 0,
+      "gunluk_pay": 24.0
+    },
+    "oran_ligleri": [
+      "soccer_turkey_super_league",
+      "soccer_epl",
+      "soccer_spain_la_liga",
+      "soccer_italy_serie_a",
+      "soccer_germany_bundesliga",
+      "soccer_france_ligue_one",
+      "soccer_uefa_champs_league"
+    ],
+    "espn_sonuc": 1,
+    "skor_ligleri": [],
+    "ai_maliyet_usd": 0.08083,
+    "yeni_tahmin": 23,
     "sonuclanan": 479,
     "tutan": 305,
-    "bekleyen": 30,
+    "bekleyen": 53,
     "alt_ust_sonuclanan": 452,
     "alt_ust_tutan": 264,
     "baglam": {
-      "guclu": 11,
-      "net_favori": 1,
+      "guclu": 18,
+      "net_favori": 2,
       "elenen": 0,
       "surpriz": 0
     },
-    "ai_maliyet_usd": 0.04785,
-    "bugun_mac": 45
+    "bugun_mac": 45,
+    "kalan_kredi": 148,
+    "harcanan_kredi": 14
   }
 }

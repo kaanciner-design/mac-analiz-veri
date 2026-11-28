@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-28T05:37:20Z",
+  "league": "soccer_brazil_campeonato",
+  "endpoint": "espn/bra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-27"
+    ]
+  },
+  "response": [
+    {
+      "id": "a9f55fe81307fd9832365915351e9175",
+      "sport_key": "soccer_brazil_campeonato",
+      "commence_time": "2026-11-27T23:00:00Z",
+      "completed": true,
+      "home_team": "Fluminense",
+      "away_team": "Cruzeiro",
+      "scores": [
+        {
+          "name": "Fluminense",
+          "score": "0"
+        },
+        {
+          "name": "Cruzeiro",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401841337",
+      "espn_mac": "Fluminense - Cruzeiro",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
