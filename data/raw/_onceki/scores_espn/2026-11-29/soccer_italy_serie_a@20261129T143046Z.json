@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-29T14:30:46Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-29"
+    ]
+  },
+  "response": [
+    {
+      "id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "completed": true,
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "scores": [
+        {
+          "name": "Udinese",
+          "score": "1"
+        },
+        {
+          "name": "Fiorentina",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875031",
+      "espn_mac": "Udinese - Fiorentina",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

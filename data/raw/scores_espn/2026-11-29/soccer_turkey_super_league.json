@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-29T14:30:46Z",
+  "fetched_at_utc": "2026-11-29T17:30:46Z",
   "league": "soccer_turkey_super_league",
   "endpoint": "espn/tur.1/scoreboard",
   "params": {
@@ -28,6 +28,28 @@
       "kaynak": "espn",
       "espn_id": "401888367",
       "espn_mac": "Çorum FK - Kocaelispor",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "c93dfa2135f55e761dc577ae61eca31f",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-29T13:00:00Z",
+      "completed": true,
+      "home_team": "Eyüpspor",
+      "away_team": "Basaksehir",
+      "scores": [
+        {
+          "name": "Eyüpspor",
+          "score": "1"
+        },
+        {
+          "name": "Basaksehir",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888242",
+      "espn_mac": "Eyupspor - Istanbul Basaksehir",
       "espn_benzerlik": 1.0
     }
   ]
