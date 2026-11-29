@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-29T19:30:46Z",
+  "league": "soccer_spain_la_liga",
+  "endpoint": "espn/esp.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-29"
+    ]
+  },
+  "response": [
+    {
+      "id": "1ab9541320cecbe9f043565fd4a141e0",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-29T13:00:00Z",
+      "completed": true,
+      "home_team": "Valencia",
+      "away_team": "CA Osasuna",
+      "scores": [
+        {
+          "name": "Valencia",
+          "score": "1"
+        },
+        {
+          "name": "CA Osasuna",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882787",
+      "espn_mac": "Valencia - Osasuna",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "69fc06d019491be2aa1bf69b8f8041e3",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-11-29T15:15:00Z",
+      "completed": true,
+      "home_team": "Deportivo La Coruña",
+      "away_team": "Barcelona",
+      "scores": [
+        {
+          "name": "Deportivo La Coruña",
+          "score": "1"
+        },
+        {
+          "name": "Barcelona",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882794",
+      "espn_mac": "Deportivo - Barcelona",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
