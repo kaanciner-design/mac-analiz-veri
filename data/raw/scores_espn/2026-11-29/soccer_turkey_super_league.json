@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-29T14:30:46Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-29"
+    ]
+  },
+  "response": [
+    {
+      "id": "3e9a89fc7f5bd95d70e6fd3faaccf5d2",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-29T10:30:00Z",
+      "completed": true,
+      "home_team": "Çorum FK",
+      "away_team": "Kocaelispor",
+      "scores": [
+        {
+          "name": "Çorum FK",
+          "score": "0"
+        },
+        {
+          "name": "Kocaelispor",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888367",
+      "espn_mac": "Çorum FK - Kocaelispor",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
