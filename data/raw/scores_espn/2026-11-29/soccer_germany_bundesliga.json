@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-29T19:30:46Z",
+  "fetched_at_utc": "2026-11-29T21:30:47Z",
   "league": "soccer_germany_bundesliga",
   "endpoint": "espn/ger.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401884725",
       "espn_mac": "TSG Hoffenheim - FC Augsburg",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "98415e21c147d701bd81e70b1af0f3a7",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-29T18:30:00Z",
+      "completed": true,
+      "home_team": "Borussia Dortmund",
+      "away_team": "Bayer Leverkusen",
+      "scores": [
+        {
+          "name": "Borussia Dortmund",
+          "score": "1"
+        },
+        {
+          "name": "Bayer Leverkusen",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884727",
+      "espn_mac": "Borussia Dortmund - Bayer Leverkusen",
       "espn_benzerlik": 1.0
     }
   ]

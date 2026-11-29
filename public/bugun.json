@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-11-29T20:30:48Z",
+  "guncelleme_utc": "2026-11-29T21:30:46Z",
   "mac_sayisi": 6,
   "maclar": [
     {
@@ -1366,220 +1366,59 @@
     }
   ],
   "en_guclu_3": {
-    "gunler": [
-      {
-        "tarih": "2026-11-29",
-        "maclar": [
-          {
-            "mac_id": "c93dfa2135f55e761dc577ae61eca31f",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Eyüpspor",
-            "deplasman": "Basaksehir",
-            "baslama_utc": "2026-11-29T13:00:00Z",
-            "tahmin": "2",
-            "olasilik": 0.6787,
-            "guven": 0.4845,
-            "skor": "1-5",
-            "tuttu": true
-          },
-          {
-            "mac_id": "e9c2b74ecaafd494e3b2d8521b52216a",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Brighton and Hove Albion",
-            "deplasman": "Newcastle United",
-            "baslama_utc": "2026-11-29T14:05:00Z",
-            "tahmin": "1",
-            "olasilik": 0.6238,
-            "guven": 0.414,
-            "skor": "0-1",
-            "tuttu": false
-          },
-          {
-            "mac_id": "dc63586a1b1d938a461d71bf5b36d982",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Sassuolo",
-            "deplasman": "Napoli",
-            "baslama_utc": "2026-11-29T14:00:00Z",
-            "tahmin": "2",
-            "olasilik": 0.5837,
-            "guven": 0.3595,
-            "skor": "0-0",
-            "tuttu": false
-          }
-        ],
-        "tutan": 1,
-        "sonuclanan": 3
-      }
-    ],
+    "gunler": [],
     "dun": {
-      "tarih": "2026-11-28",
+      "tarih": "2026-11-29",
       "maclar": [
         {
-          "mac_id": "f128c19fa7af43e30dbe3c373e7bc27e",
-          "lig": "soccer_italy_serie_a",
-          "ev_sahibi": "Inter Milan",
-          "deplasman": "Genoa",
-          "baslama_utc": "2026-11-28T19:45:00Z",
-          "tahmin": "1",
-          "olasilik": 0.7247,
-          "guven": 0.5533,
-          "skor": "4-0",
+          "mac_id": "c93dfa2135f55e761dc577ae61eca31f",
+          "lig": "soccer_turkey_super_league",
+          "ev_sahibi": "Eyüpspor",
+          "deplasman": "Basaksehir",
+          "baslama_utc": "2026-11-29T13:00:00Z",
+          "tahmin": "2",
+          "olasilik": 0.6787,
+          "guven": 0.4845,
+          "skor": "1-5",
           "tuttu": true
         },
         {
-          "mac_id": "af3432ca724da03d38f0ff4e62045e4c",
-          "lig": "soccer_italy_serie_a",
-          "ev_sahibi": "Frosinone",
-          "deplasman": "Parma",
-          "baslama_utc": "2026-11-28T14:00:00Z",
-          "tahmin": "1",
-          "olasilik": 0.6387,
-          "guven": 0.4464,
-          "skor": "3-0",
-          "tuttu": true
-        },
-        {
-          "mac_id": "0bc17a3c7d8153e72b94688960cc603a",
+          "mac_id": "e9c2b74ecaafd494e3b2d8521b52216a",
           "lig": "soccer_epl",
-          "ev_sahibi": "Leeds United",
-          "deplasman": "Coventry City",
-          "baslama_utc": "2026-11-28T15:00:00Z",
+          "ev_sahibi": "Brighton and Hove Albion",
+          "deplasman": "Newcastle United",
+          "baslama_utc": "2026-11-29T14:05:00Z",
           "tahmin": "1",
-          "olasilik": 0.6433,
-          "guven": 0.4347,
-          "skor": "3-0",
-          "tuttu": true
+          "olasilik": 0.6238,
+          "guven": 0.414,
+          "skor": "0-1",
+          "tuttu": false
+        },
+        {
+          "mac_id": "dc63586a1b1d938a461d71bf5b36d982",
+          "lig": "soccer_italy_serie_a",
+          "ev_sahibi": "Sassuolo",
+          "deplasman": "Napoli",
+          "baslama_utc": "2026-11-29T14:00:00Z",
+          "tahmin": "2",
+          "olasilik": 0.5837,
+          "guven": 0.3595,
+          "skor": "0-0",
+          "tuttu": false
         }
       ],
-      "tutan": 3,
+      "tutan": 1,
       "sonuclanan": 3
     },
     "genel": {
-      "gun": 16,
+      "gun": 17,
       "tam_isabet_gun": 11,
-      "tahmin": 48,
-      "tutan": 42
+      "tahmin": 51,
+      "tutan": 43
     }
   },
   "analiz_uclu": {
     "gunler": [
-      {
-        "tarih": "2026-11-29",
-        "secimler": [
-          {
-            "mac_id": "c979bd4559d2d81a8e2fe8f2d4aec376",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "AS Roma",
-            "deplasman": "Monza",
-            "baslama_utc": "2026-11-29T17:00:00Z",
-            "kod": "ust",
-            "olasilik": 0.7237,
-            "gerekce": "Roma'nın son 19 lig maçında yenilgi yüzü görmemesi ve yüksek gol ortalaması, Monza'nın ise son maçında aldığı galibiyetle moral bulması, bol gollü bir maç beklentisini artırıyor.",
-            "gerekce_ceviri": {
-              "en": "Roma's failure to suffer a defeat in their last 19 league matches, combined with their high goal average, and Monza's boost in confidence from their most recent win, raise the expectation of a high-scoring match.",
-              "es": "Que la Roma no haya conocido la derrota en sus últimos 19 partidos de liga y su alta media de goles, junto con la victoria del Monza en su último encuentro, que le ha devuelto la moral, aumentan la expectativa de un partido con muchos goles.",
-              "de": "Die Tatsache, dass Roma in den letzten 19 Ligaspielen keine Niederlage hinnehmen musste und eine hohe Torquote aufweist, sowie Monza, das mit dem Sieg im letzten Spiel neues Selbstvertrauen gewonnen hat, erhöht die Erwartung eines torreichen Spiels.",
-              "fr": "Le fait que la Roma n'ait pas connu la défaite lors de ses 19 derniers matchs de championnat et sa moyenne de buts élevée, ainsi que la victoire obtenue par le Monza lors de son dernier match qui lui a redonné du moral, renforcent l'attente d'une rencontre riche en buts.",
-              "it": "Il fatto che la Roma non perda da 19 partite di campionato e la sua elevata media gol, insieme al morale che il Monza ha tratto dalla vittoria nell'ultimo turno, rafforzano l'aspettativa di una partita ricca di gol.",
-              "pt": "A Roma não sofre uma derrota há 19 jogos no campeonato, e a média alta de gols da equipe, somada à vitória recente do Monza que deu moral ao time, aumenta a expectativa de uma partida com muitos gols."
-            },
-            "skor": "4-0",
-            "tuttu": true
-          },
-          {
-            "mac_id": "98dc79e39433bb4c59bf9753e35a5cdf",
-            "lig": "soccer_germany_bundesliga",
-            "ev_sahibi": "TSG Hoffenheim",
-            "deplasman": "Augsburg",
-            "baslama_utc": "2026-11-29T16:30:00Z",
-            "kod": "ust",
-            "olasilik": 0.7315,
-            "gerekce": "Hoffenheim'ın savunma eksiklikleri ve Augsburg'un son maçında aldığı galibiyetle formunu yükseltmesi, iki takımın da gol bulma potansiyelini ve maçın gollü geçme ihtimalini yükseltiyor.",
-            "gerekce_ceviri": {
-              "en": "Hoffenheim's defensive shortcomings and Augsburg's rise in form following their win in their last match raise the potential of both teams to find the net and the probability of a high-scoring game.",
-              "es": "Las carencias defensivas del Hoffenheim y la victoria del Augsburg en su último partido, que ha impulsado su forma, elevan el potencial goleador de ambos equipos y la probabilidad de que el partido sea goleado.",
-              "de": "Die Abwehrschwächen der TSG Hoffenheim und der Sieg des FC Augsburg in seinem letzten Spiel, mit dem die Form gestiegen ist, erhöhen das Torpotenzial beider Mannschaften und die Wahrscheinlichkeit, dass die Partie torreich verläuft.",
-              "fr": "Les lacunes défensives de Hoffenheim et la victoire d'Augsbourg lors de son dernier match, qui a permis à l'équipe de retrouver la forme, augmentent le potentiel offensif des deux formations et la probabilité d'un match riche en buts, à savoir 3 buts ou plus.",
-              "it": "Le lacune difensive dell'Hoffenheim e la vittoria nell'ultima partita con cui l'Augsburg ha migliorato la sua forma aumentano il potenziale offensivo di entrambe le squadre e la probabilità che la partita sia ricca di gol.",
-              "pt": "As deficiências defensivas do Hoffenheim e a vitória do Augsburg em seu último jogo, que elevou sua forma, aumentam o potencial de gols das duas equipes e a probabilidade de a partida ter muitos gols."
-            },
-            "skor": "0-4",
-            "tuttu": true
-          },
-          {
-            "mac_id": "2aa9aa95157eb36fed45135c995cdd80",
-            "lig": "soccer_germany_bundesliga",
-            "ev_sahibi": "SC Freiburg",
-            "deplasman": "RB Leipzig",
-            "baslama_utc": "2026-11-29T14:30:00Z",
-            "kod": "kg_var",
-            "olasilik": 0.6577,
-            "gerekce": "Freiburg ve Leipzig'in şampiyonluk yarışı içindeki motivasyonları, iki takımın da gol atma eğilimi ve son maçlardaki gollü skorları, karşılıklı gol beklentisini güçlendiriyor.",
-            "gerekce_ceviri": {
-              "en": "Freiburg and Leipzig's motivation in the title race, together with both teams' tendency to score and their recent high-scoring matches, strengthens the probability of both teams scoring.",
-              "es": "Las motivaciones de Freiburg y Leipzig en la carrera por el título, la tendencia goleadora de ambos equipos y los marcadores con goles en sus últimos partidos refuerzan la expectativa de que ambos anotarán.",
-              "de": "Die Motivation von Freiburg und Leipzig im Kampf um die Meisterschaft sowie die Torgefahr beider Teams und die torreichen Ergebnisse der letzten Spiele stärken die Erwartung, dass beide Mannschaften treffen.",
-              "fr": "Les motivations des équipes de Fribourg et de Leipzig dans la course au titre, ainsi que la tendance des deux formations à marquer et les scores riches en buts de leurs derniers matchs, renforcent la probabilité que les deux équipes marquent.",
-              "it": "Le motivazioni di Friburgo e Lipsia nella corsa al titolo, la tendenza di entrambe le squadre a segnare e i risultati ricchi di gol nelle ultime partite rafforzano l'aspettativa di gol da entrambe le parti.",
-              "pt": "Freiburg e Leipzig, na disputa pelo título, têm motivação elevada, e a tendência de ambas as equipes marcarem gols, somada aos placares com muitos gols nas últimas partidas, reforça a probabilidade de ambas marcarem."
-            },
-            "skor": "2-2",
-            "tuttu": true
-          }
-        ],
-        "elenenler": [
-          {
-            "mac_id": "c93dfa2135f55e761dc577ae61eca31f",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Eyüpspor",
-            "deplasman": "Basaksehir",
-            "baslama_utc": "2026-11-29T13:00:00Z",
-            "neden": "Eyüpspor'un ligdeki kötü durumu, önemli eksikleri ve son maçlardaki kötü performansı, Başakşehir'in favori olmasına rağmen riskli bir tercih.",
-            "neden_ceviri": {
-              "en": "Eyüpspor's poor league form, key absences and weak recent performances make Başakşehir the favourite, though a risky choice.",
-              "es": "El mal momento de Eyüpspor en la liga, sus importantes bajas y su pobre rendimiento en los últimos partidos hacen que, pese a que el Başakşehir sea el favorito, sea una elección arriesgada.",
-              "de": "Eyüpspor befindet sich in der Liga in einer schlechten Lage, hat wichtige Ausfälle zu verkraften und zeigte in den letzten Spielen schwache Leistungen. Dass Başakşehir der Favorit ist, macht die Partie dennoch zu einer riskanten Wahl.",
-              "fr": "La situation difficile d'Eyüpspor en championnat, ses absences importantes et ses mauvaises performances lors des derniers matchs en font un choix risqué, malgré le statut de favori de Başakşehir.",
-              "it": "La difficile situazione di classifica dell'Eyüpspor, le importanti assenze e la scarsa prestazione nelle ultime partite rendono il Başakşehir il favorito, ma si tratta di una scelta rischiosa.",
-              "pt": "O momento ruim do Eyüpspor na liga, as ausências importantes e o desempenho fraco nas últimas partidas tornam o Başakşehir a escolha arriscada, apesar de ser o favorito."
-            }
-          },
-          {
-            "mac_id": "e9c2b74ecaafd494e3b2d8521b52216a",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Brighton and Hove Albion",
-            "deplasman": "Newcastle United",
-            "baslama_utc": "2026-11-29T14:05:00Z",
-            "neden": "Brighton'ın Avrupa maçından dolayı yorgunluğu ve önemli eksikleri, Newcastle'ın ise formsuzluğu ve deplasman dezavantajı, yüksek olasılıklı bir tercih için belirsizlik yaratıyor.",
-            "neden_ceviri": {
-              "en": "Brighton's fatigue from their European match and key absences, combined with Newcastle's loss of form and away-game disadvantage, create uncertainty that makes a high-probability pick difficult to call.",
-              "es": "Brighton, por su partido europeo, llega cansado y con ausencias importantes, mientras que Newcastle atraviesa un bache de forma y juega como visitante, lo que genera incertidumbre para una opción de alta probabilidad.",
-              "de": "Brightons Müdigkeit nach dem Europapokalspiel und seine wichtigen Ausfälle sowie die schwache Form von Newcastle und der Nachteil als Auswärtsteam schaffen Unsicherheit für eine Wahl mit hoher Wahrscheinlichkeit.",
-              "fr": "La fatigue de Brighton liée à son match européen et ses absences importantes, ainsi que la méforme de Newcastle et son désavantage à l'extérieur, créent une incertitude pour un choix à forte probabilité.",
-              "it": "Il logorio di Brighton per la partita europea e le sue assenze importanti, insieme alla mancanza di forma e allo svantaggio di giocare in trasferta del Newcastle, creano incertezza per una scelta con una probabilità elevata.",
-              "pt": "O cansaço do Brighton após o jogo europeu e as ausências importantes, somados à má fase do Newcastle e à desvantagem de jogar fora de casa, criam incerteza para uma escolha de alta probabilidade."
-            }
-          },
-          {
-            "mac_id": "69fc06d019491be2aa1bf69b8f8041e3",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Deportivo La Coruña",
-            "deplasman": "Barcelona",
-            "baslama_utc": "2026-11-29T15:15:00Z",
-            "neden": "Barcelona'nın şampiyonluk yarışı içindeki motivasyonu yüksek olsa da, önemli eksikleri ve Deportivo'nun evindeki direnci, yüksek olasılıklı bir tercih için risk taşıyor.",
-            "neden_ceviri": {
-              "en": "Although Barcelona's motivation in the title race is high, their notable shortcomings and Deportivo's resilience at home carry risk for what would otherwise be a high-probability pick.",
-              "es": "Aunque la motivación del Barcelona en la lucha por el título es alta, sus importantes ausencias y la resistencia del Deportivo en su campo suponen un riesgo para una opción de alta probabilidad.",
-              "de": "Obwohl Barcelonas Motivation im Titelrennen hoch ist, bergen die wichtigen Ausfälle und der Widerstandswille von Deportivo auf heimischem Platz ein Risiko für eine Option mit hoher Wahrscheinlichkeit.",
-              "fr": "Bien que la motivation du Barcelone dans la course au titre soit élevée, ses lacunes importantes et la résistance de Deportivo à domicile comportent un risque pour un choix à forte probabilité.",
-              "it": "Sebbene la motivazione del Barcellona nella corsa al titolo sia alta, le sue importanti assenze e la resistenza del Deportivo in casa comportano un rischio per una scelta con una probabilità elevata.",
-              "pt": "Embora a motivação do Barcelona na disputa pelo título seja alta, suas importantes ausências e a resistência do Deportivo em casa representam um risco para uma escolha de alta probabilidade."
-            }
-          }
-        ],
-        "tutan": 3,
-        "sonuclanan": 3
-      },
       {
         "tarih": "2026-11-30",
         "secimler": [
@@ -1682,64 +1521,64 @@
       }
     ],
     "dun": {
-      "tarih": "2026-11-28",
+      "tarih": "2026-11-29",
       "secimler": [
         {
-          "mac_id": "3b025a029f51fbeb9580a178d0612f50",
-          "lig": "soccer_germany_bundesliga",
-          "ev_sahibi": "Hamburger SV",
-          "deplasman": "Bayern Munich",
-          "baslama_utc": "2026-11-28T14:30:00Z",
-          "kod": "2",
-          "olasilik": 0.7571,
-          "gerekce": "Bayern Münih'in hem ligdeki konumu hem de rakibine göre daha güçlü kadrosu ve form durumu, galibiyet olasılığını yükseltiyor.",
-          "gerekce_ceviri": {
-            "en": "Bayern Munich's stronger squad and current form, both in the league standings and relative to their opponent, raise their probability of winning.",
-            "es": "El Bayern Múnich tiene una probabilidad mayor de victoria gracias a su posición en la liga, a su plantilla más fuerte frente a su rival y a su buen momento de forma.",
-            "de": "Bayerns Position in der Liga sowie sein im Vergleich zum Gegner stärkerer Kader und seine aktuelle Form erhöhen die Wahrscheinlichkeit eines Sieges.",
-            "fr": "La position de Bayern Munich en championnat, ainsi que son effectif plus fort que celui de son adversaire et sa forme actuelle, augmentent sa probabilité de victoire.",
-            "it": "Il Bayern Monaco è favorito: sia la sua posizione in classifica sia la forza della rosa rispetto all'avversario, insieme alla forma attuale, aumentano la probabilità di vittoria.",
-            "pt": "O Bayern Munique tem probabilidade maior de vitória, graças à sua posição no campeonato, a um elenco mais forte em comparação ao adversário e ao seu bom momento de forma."
-          },
-          "skor": "0-0",
-          "tuttu": false
-        },
-        {
-          "mac_id": "f128c19fa7af43e30dbe3c373e7bc27e",
+          "mac_id": "c979bd4559d2d81a8e2fe8f2d4aec376",
           "lig": "soccer_italy_serie_a",
-          "ev_sahibi": "Inter Milan",
-          "deplasman": "Genoa",
-          "baslama_utc": "2026-11-28T19:45:00Z",
-          "kod": "1",
-          "olasilik": 0.7247,
-          "gerekce": "Inter Milan'ın ev sahibi avantajı, rakibine göre daha iyi form durumu ve ligdeki konumu galibiyet olasılığını artırıyor.",
+          "ev_sahibi": "AS Roma",
+          "deplasman": "Monza",
+          "baslama_utc": "2026-11-29T17:00:00Z",
+          "kod": "ust",
+          "olasilik": 0.7237,
+          "gerekce": "Roma'nın son 19 lig maçında yenilgi yüzü görmemesi ve yüksek gol ortalaması, Monza'nın ise son maçında aldığı galibiyetle moral bulması, bol gollü bir maç beklentisini artırıyor.",
           "gerekce_ceviri": {
-            "en": "Inter Milan's home advantage and better current form compared with its opponent, along with its position in the league, increase its probability of winning.",
-            "es": "El principal factor de Inter Milan es la ventaja de jugar en casa, junto con su mejor forma reciente y su posición en la liga, lo que aumenta la probabilidad de victoria.",
-            "de": "Der Heimvorteil von Inter Mailand sowie seine im Vergleich zum Gegner bessere Form und Tabellensituation in der Liga erhöhen die Wahrscheinlichkeit eines Sieges.",
-            "fr": "L'avantage du terrain de l'Inter Milan, sa meilleure forme par rapport à son adversaire et sa position en championnat augmentent la probabilité d'une victoire.",
-            "it": "L'vantaggio di giocare in casa dell'Inter Milan, unito a una forma migliore rispetto all'avversario e alla sua posizione in classifica, aumenta la probabilità di vittoria.",
-            "pt": "A vantagem de jogar em casa do Inter Milan e sua melhor fase de forma em comparação com o adversário, além da posição na liga, aumentam a probabilidade de vitória."
+            "en": "Roma's failure to suffer a defeat in their last 19 league matches, combined with their high goal average, and Monza's boost in confidence from their most recent win, raise the expectation of a high-scoring match.",
+            "es": "Que la Roma no haya conocido la derrota en sus últimos 19 partidos de liga y su alta media de goles, junto con la victoria del Monza en su último encuentro, que le ha devuelto la moral, aumentan la expectativa de un partido con muchos goles.",
+            "de": "Die Tatsache, dass Roma in den letzten 19 Ligaspielen keine Niederlage hinnehmen musste und eine hohe Torquote aufweist, sowie Monza, das mit dem Sieg im letzten Spiel neues Selbstvertrauen gewonnen hat, erhöht die Erwartung eines torreichen Spiels.",
+            "fr": "Le fait que la Roma n'ait pas connu la défaite lors de ses 19 derniers matchs de championnat et sa moyenne de buts élevée, ainsi que la victoire obtenue par le Monza lors de son dernier match qui lui a redonné du moral, renforcent l'attente d'une rencontre riche en buts.",
+            "it": "Il fatto che la Roma non perda da 19 partite di campionato e la sua elevata media gol, insieme al morale che il Monza ha tratto dalla vittoria nell'ultimo turno, rafforzano l'aspettativa di una partita ricca di gol.",
+            "pt": "A Roma não sofre uma derrota há 19 jogos no campeonato, e a média alta de gols da equipe, somada à vitória recente do Monza que deu moral ao time, aumenta a expectativa de uma partida com muitos gols."
           },
           "skor": "4-0",
           "tuttu": true
         },
         {
-          "mac_id": "5d838190a8f5932d7fcfbcc26bacdd9c",
+          "mac_id": "98dc79e39433bb4c59bf9753e35a5cdf",
           "lig": "soccer_germany_bundesliga",
-          "ev_sahibi": "VfB Stuttgart",
-          "deplasman": "Eintracht Frankfurt",
-          "baslama_utc": "2026-11-28T17:30:00Z",
+          "ev_sahibi": "TSG Hoffenheim",
+          "deplasman": "Augsburg",
+          "baslama_utc": "2026-11-29T16:30:00Z",
           "kod": "ust",
-          "olasilik": 0.7497,
-          "gerekce": "Her iki takımın da son maçlarındaki gol ortalamaları ve hücum potansiyelleri, maçta 3 veya daha fazla gol olma olasılığını destekliyor.",
+          "olasilik": 0.7315,
+          "gerekce": "Hoffenheim'ın savunma eksiklikleri ve Augsburg'un son maçında aldığı galibiyetle formunu yükseltmesi, iki takımın da gol bulma potansiyelini ve maçın gollü geçme ihtimalini yükseltiyor.",
           "gerekce_ceviri": {
-            "en": "Both teams' goal averages and attacking potential in their recent matches support the probability of 3 or more goals in the match.",
-            "es": "Las estadísticas de goles y el potencial ofensivo de los últimos partidos de ambos equipos respaldan la probabilidad de que se marquen 3 goles o más en el encuentro.",
-            "de": "Die Tore-Durchschnittswerte und das Offensivpotenzial beider Teams in ihren letzten Spielen sprechen für eine Wahrscheinlichkeit von 3 oder mehr Toren in diesem Spiel.",
-            "fr": "Les moyennes de buts et le potentiel offensif des deux équipes lors de leurs derniers matchs soutiennent la probabilité de voir 3 buts ou plus dans cette rencontre.",
-            "it": "Entrambe le squadre, nelle loro ultime partite, presentano medie gol e potenziale offensivo che sostengono la probabilità di 3 o più gol nella partita.",
-            "pt": "A média de gols e o potencial ofensivo das duas equipes nas partidas mais recentes sustentam a probabilidade de haver 3 ou mais gols na partida."
+            "en": "Hoffenheim's defensive shortcomings and Augsburg's rise in form following their win in their last match raise the potential of both teams to find the net and the probability of a high-scoring game.",
+            "es": "Las carencias defensivas del Hoffenheim y la victoria del Augsburg en su último partido, que ha impulsado su forma, elevan el potencial goleador de ambos equipos y la probabilidad de que el partido sea goleado.",
+            "de": "Die Abwehrschwächen der TSG Hoffenheim und der Sieg des FC Augsburg in seinem letzten Spiel, mit dem die Form gestiegen ist, erhöhen das Torpotenzial beider Mannschaften und die Wahrscheinlichkeit, dass die Partie torreich verläuft.",
+            "fr": "Les lacunes défensives de Hoffenheim et la victoire d'Augsbourg lors de son dernier match, qui a permis à l'équipe de retrouver la forme, augmentent le potentiel offensif des deux formations et la probabilité d'un match riche en buts, à savoir 3 buts ou plus.",
+            "it": "Le lacune difensive dell'Hoffenheim e la vittoria nell'ultima partita con cui l'Augsburg ha migliorato la sua forma aumentano il potenziale offensivo di entrambe le squadre e la probabilità che la partita sia ricca di gol.",
+            "pt": "As deficiências defensivas do Hoffenheim e a vitória do Augsburg em seu último jogo, que elevou sua forma, aumentam o potencial de gols das duas equipes e a probabilidade de a partida ter muitos gols."
+          },
+          "skor": "0-4",
+          "tuttu": true
+        },
+        {
+          "mac_id": "2aa9aa95157eb36fed45135c995cdd80",
+          "lig": "soccer_germany_bundesliga",
+          "ev_sahibi": "SC Freiburg",
+          "deplasman": "RB Leipzig",
+          "baslama_utc": "2026-11-29T14:30:00Z",
+          "kod": "kg_var",
+          "olasilik": 0.6577,
+          "gerekce": "Freiburg ve Leipzig'in şampiyonluk yarışı içindeki motivasyonları, iki takımın da gol atma eğilimi ve son maçlardaki gollü skorları, karşılıklı gol beklentisini güçlendiriyor.",
+          "gerekce_ceviri": {
+            "en": "Freiburg and Leipzig's motivation in the title race, together with both teams' tendency to score and their recent high-scoring matches, strengthens the probability of both teams scoring.",
+            "es": "Las motivaciones de Freiburg y Leipzig en la carrera por el título, la tendencia goleadora de ambos equipos y los marcadores con goles en sus últimos partidos refuerzan la expectativa de que ambos anotarán.",
+            "de": "Die Motivation von Freiburg und Leipzig im Kampf um die Meisterschaft sowie die Torgefahr beider Teams und die torreichen Ergebnisse der letzten Spiele stärken die Erwartung, dass beide Mannschaften treffen.",
+            "fr": "Les motivations des équipes de Fribourg et de Leipzig dans la course au titre, ainsi que la tendance des deux formations à marquer et les scores riches en buts de leurs derniers matchs, renforcent la probabilité que les deux équipes marquent.",
+            "it": "Le motivazioni di Friburgo e Lipsia nella corsa al titolo, la tendenza di entrambe le squadre a segnare e i risultati ricchi di gol nelle ultime partite rafforzano l'aspettativa di gol da entrambe le parti.",
+            "pt": "Freiburg e Leipzig, na disputa pelo título, têm motivação elevada, e a tendência de ambas as equipes marcarem gols, somada aos placares com muitos gols nas últimas partidas, reforça a probabilidade de ambas marcarem."
           },
           "skor": "2-2",
           "tuttu": true
@@ -1747,62 +1586,62 @@
       ],
       "elenenler": [
         {
-          "mac_id": "c99772cba1418e72f2eded26e4afeb59",
-          "lig": "soccer_spain_la_liga",
-          "ev_sahibi": "Real Madrid",
-          "deplasman": "Alavés",
-          "baslama_utc": "2026-11-28T20:00:00Z",
-          "neden": "Real Madrid'in Şampiyonlar Ligi maçı sonrası yorgunluğu ve Alavés'in son haftalardaki toparlanması, yüksek olasılığa rağmen risk taşıyor.",
+          "mac_id": "c93dfa2135f55e761dc577ae61eca31f",
+          "lig": "soccer_turkey_super_league",
+          "ev_sahibi": "Eyüpspor",
+          "deplasman": "Basaksehir",
+          "baslama_utc": "2026-11-29T13:00:00Z",
+          "neden": "Eyüpspor'un ligdeki kötü durumu, önemli eksikleri ve son maçlardaki kötü performansı, Başakşehir'in favori olmasına rağmen riskli bir tercih.",
           "neden_ceviri": {
-            "en": "Real Madrid's fatigue after their Champions League match and Alavés's recovery over recent weeks carry risk, despite a high probability.",
-            "es": "El cansancio del Real Madrid tras su partido de Champions League y la recuperación del Alavés en las últimas semanas conllevan riesgo, a pesar de la alta probabilidad.",
-            "de": "Die Müdigkeit von Real Madrid nach dem Champions-League-Spiel und die Erholung von Alavés in den letzten Wochen bergen trotz der hohen Wahrscheinlichkeit ein Risiko.",
-            "fr": "La fatigue du Real Madrid après son match de Ligue des champions et le redressement de l'Alavés ces dernières semaines comportent un risque, malgré une probabilité élevée.",
-            "it": "La stanchezza del Real Madrid dopo la partita di Champions League e la ripresa dell'Alavés nelle ultime settimane comportano dei rischi, nonostante l'elevata probabilità.",
-            "pt": "O cansaço do Real Madrid após o jogo da Liga dos Campeões e a recuperação do Alavés nas últimas semanas, apesar da alta probabilidade, carregam risco."
+            "en": "Eyüpspor's poor league form, key absences and weak recent performances make Başakşehir the favourite, though a risky choice.",
+            "es": "El mal momento de Eyüpspor en la liga, sus importantes bajas y su pobre rendimiento en los últimos partidos hacen que, pese a que el Başakşehir sea el favorito, sea una elección arriesgada.",
+            "de": "Eyüpspor befindet sich in der Liga in einer schlechten Lage, hat wichtige Ausfälle zu verkraften und zeigte in den letzten Spielen schwache Leistungen. Dass Başakşehir der Favorit ist, macht die Partie dennoch zu einer riskanten Wahl.",
+            "fr": "La situation difficile d'Eyüpspor en championnat, ses absences importantes et ses mauvaises performances lors des derniers matchs en font un choix risqué, malgré le statut de favori de Başakşehir.",
+            "it": "La difficile situazione di classifica dell'Eyüpspor, le importanti assenze e la scarsa prestazione nelle ultime partite rendono il Başakşehir il favorito, ma si tratta di una scelta rischiosa.",
+            "pt": "O momento ruim do Eyüpspor na liga, as ausências importantes e o desempenho fraco nas últimas partidas tornam o Başakşehir a escolha arriscada, apesar de ser o favorito."
           }
         },
         {
-          "mac_id": "40236ab976955345ebd1edb72abf6b22",
-          "lig": "soccer_spain_la_liga",
-          "ev_sahibi": "Elche CF",
-          "deplasman": "Atlético Madrid",
-          "baslama_utc": "2026-11-28T17:30:00Z",
-          "neden": "Atlético Madrid'in hem yorgunluğu hem de yaklaşan Barcelona maçı öncesi rotasyon ihtimali, galibiyet olasılığını düşürüyor.",
-          "neden_ceviri": {
-            "en": "Atlético Madrid's fatigue, along with the possibility of rotation ahead of the upcoming Barcelona match, is lowering their probability of winning.",
-            "es": "El cansancio del Atlético de Madrid y la posibilidad de rotaciones antes del próximo partido contra el Barcelona reducen su probabilidad de victoria.",
-            "de": "Atléticos Müdigkeit sowie die mögliche Rotation vor dem bevorstehenden Spiel gegen Barcelona verringern die Wahrscheinlichkeit eines Sieges.",
-            "fr": "L'état de fatigue de l'Atlético Madrid, combiné à la possibilité d'une rotation avant le match à venir contre le Barcelone, fait baisser sa probabilité de victoire.",
-            "it": "L'affaticamento dell'Atlético Madrid e la possibilità di rotazioni in vista della prossima partita contro il Barcellona stanno riducendo la probabilità di vittoria.",
-            "pt": "O cansaço do Atlético de Madrid e a possibilidade de rodízio antes do próximo jogo contra o Barcelona reduzem a probabilidade de vitória."
-          }
-        },
-        {
-          "mac_id": "ab87184803a63f7b679f1d12b01c3271",
+          "mac_id": "e9c2b74ecaafd494e3b2d8521b52216a",
           "lig": "soccer_epl",
-          "ev_sahibi": "Manchester United",
-          "deplasman": "Brentford",
-          "baslama_utc": "2026-11-28T15:00:00Z",
-          "neden": "Manchester United'ın kötü formu ve önemli eksikleri, Brentford'un ise Avrupa kupaları hedefiyle formda olması, yüksek olasılığa rağmen riskli.",
+          "ev_sahibi": "Brighton and Hove Albion",
+          "deplasman": "Newcastle United",
+          "baslama_utc": "2026-11-29T14:05:00Z",
+          "neden": "Brighton'ın Avrupa maçından dolayı yorgunluğu ve önemli eksikleri, Newcastle'ın ise formsuzluğu ve deplasman dezavantajı, yüksek olasılıklı bir tercih için belirsizlik yaratıyor.",
           "neden_ceviri": {
-            "en": "Manchester United's poor form and key absences, while Brentford are in good form with their European qualification target, make this a risky pick despite its high probability.",
-            "es": "El mal momento de forma de Manchester United y sus importantes bajas, frente a un Brentford en buena forma con la meta de las competiciones europeas, hacen que, pese a la alta probabilidad, sea un escenario arriesgado.",
-            "de": "Manchester Uniteds schwache Form und wichtige Ausfälle sowie die gute Form von Brentford mit dem Ziel eines Europapokalplatzes machen das Spiel trotz der hohen Wahrscheinlichkeit riskant.",
-            "fr": "La mauvaise forme de Manchester United et ses absences importantes, face à un Brentford en bonne condition dans la perspective d'une qualification pour les coupes européennes, rendent ce match risqué malgré une probabilité élevée.",
-            "it": "Il cattivo momento di forma e le importanti assenze del Manchester United, unite alla buona forma del Brentford con l'obiettivo delle coppe europee, rendono lo scenario rischioso nonostante l'elevata probabilità.",
-            "pt": "A forma ruim do Manchester United e suas importantes ausências, enquanto o Brentford está em boa fase com a meta de disputar competições europeias, tornam a previsão arriscada, apesar da alta probabilidade."
+            "en": "Brighton's fatigue from their European match and key absences, combined with Newcastle's loss of form and away-game disadvantage, create uncertainty that makes a high-probability pick difficult to call.",
+            "es": "Brighton, por su partido europeo, llega cansado y con ausencias importantes, mientras que Newcastle atraviesa un bache de forma y juega como visitante, lo que genera incertidumbre para una opción de alta probabilidad.",
+            "de": "Brightons Müdigkeit nach dem Europapokalspiel und seine wichtigen Ausfälle sowie die schwache Form von Newcastle und der Nachteil als Auswärtsteam schaffen Unsicherheit für eine Wahl mit hoher Wahrscheinlichkeit.",
+            "fr": "La fatigue de Brighton liée à son match européen et ses absences importantes, ainsi que la méforme de Newcastle et son désavantage à l'extérieur, créent une incertitude pour un choix à forte probabilité.",
+            "it": "Il logorio di Brighton per la partita europea e le sue assenze importanti, insieme alla mancanza di forma e allo svantaggio di giocare in trasferta del Newcastle, creano incertezza per una scelta con una probabilità elevata.",
+            "pt": "O cansaço do Brighton após o jogo europeu e as ausências importantes, somados à má fase do Newcastle e à desvantagem de jogar fora de casa, criam incerteza para uma escolha de alta probabilidade."
+          }
+        },
+        {
+          "mac_id": "69fc06d019491be2aa1bf69b8f8041e3",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Deportivo La Coruña",
+          "deplasman": "Barcelona",
+          "baslama_utc": "2026-11-29T15:15:00Z",
+          "neden": "Barcelona'nın şampiyonluk yarışı içindeki motivasyonu yüksek olsa da, önemli eksikleri ve Deportivo'nun evindeki direnci, yüksek olasılıklı bir tercih için risk taşıyor.",
+          "neden_ceviri": {
+            "en": "Although Barcelona's motivation in the title race is high, their notable shortcomings and Deportivo's resilience at home carry risk for what would otherwise be a high-probability pick.",
+            "es": "Aunque la motivación del Barcelona en la lucha por el título es alta, sus importantes ausencias y la resistencia del Deportivo en su campo suponen un riesgo para una opción de alta probabilidad.",
+            "de": "Obwohl Barcelonas Motivation im Titelrennen hoch ist, bergen die wichtigen Ausfälle und der Widerstandswille von Deportivo auf heimischem Platz ein Risiko für eine Option mit hoher Wahrscheinlichkeit.",
+            "fr": "Bien que la motivation du Barcelone dans la course au titre soit élevée, ses lacunes importantes et la résistance de Deportivo à domicile comportent un risque pour un choix à forte probabilité.",
+            "it": "Sebbene la motivazione del Barcellona nella corsa al titolo sia alta, le sue importanti assenze e la resistenza del Deportivo in casa comportano un rischio per una scelta con una probabilità elevata.",
+            "pt": "Embora a motivação do Barcelona na disputa pelo título seja alta, suas importantes ausências e a resistência do Deportivo em casa representam um risco para uma escolha de alta probabilidade."
           }
         }
       ],
-      "tutan": 2,
+      "tutan": 3,
       "sonuclanan": 3
     },
     "genel": {
-      "gun": 2,
-      "tam_isabet_gun": 0,
-      "tahmin": 6,
-      "tutan": 4
+      "gun": 3,
+      "tam_isabet_gun": 1,
+      "tahmin": 9,
+      "tutan": 7
     }
   }
 }
