@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-29T17:30:46Z",
+  "fetched_at_utc": "2026-11-29T19:30:46Z",
   "league": "soccer_turkey_super_league",
   "endpoint": "espn/tur.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401888242",
       "espn_mac": "Eyupspor - Istanbul Basaksehir",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "84823d7f9d7deb307b17327b31aefa51",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-29T16:00:00Z",
+      "completed": true,
+      "home_team": "Fenerbahce",
+      "away_team": "Erzurum BB",
+      "scores": [
+        {
+          "name": "Fenerbahce",
+          "score": "3"
+        },
+        {
+          "name": "Erzurum BB",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888238",
+      "espn_mac": "Fenerbahce - Erzurum BB",
       "espn_benzerlik": 1.0
     }
   ]

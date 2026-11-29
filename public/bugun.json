@@ -1,239 +1,7 @@
 {
-  "guncelleme_utc": "2026-11-29T17:30:46Z",
-  "mac_sayisi": 9,
+  "guncelleme_utc": "2026-11-29T19:30:46Z",
+  "mac_sayisi": 8,
   "maclar": [
-    {
-      "mac_id": "98415e21c147d701bd81e70b1af0f3a7",
-      "lig": "soccer_germany_bundesliga",
-      "ev_sahibi": "Borussia Dortmund",
-      "deplasman": "Bayer Leverkusen",
-      "baslama_utc": "2026-11-29T18:30:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.4541,
-        "X": 0.2452,
-        "2": 0.3007
-      },
-      "tahmin": "1",
-      "guven": 0.1534,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.6473,
-          "alt": 0.3527
-        },
-        "tahmin": "ust",
-        "guven": 0.2946,
-        "kaynak_sayisi": 3
-      },
-      "ai_metin": "Dortmund, ligin lideri olarak ve iç sahada üst üste üç galibiyetle ev sahibi avantajını taşıyor; Leverkusen ise lidere 5 puan geride ve son 5 maçta iki mağlubiyet aldı, bu da maçı açık biçimde Dortmund lehine çeviriyor (%45'e karşı %30). Guirassy'nin şüpheli olması ve Leverkusen'in son dönemde çok gol yemesi, yüksek skorlu bir maç ihtimalini destekliyor (%65). Bu maç güçlü tahmin listesine alınmadı, çünkü geçmiş benzer güven seviyesindeki tahminlerimizin isabet oranı düşük kaldı.",
-      "ai_metinler": {
-        "en": "Dortmund, as the league leader and with three consecutive home wins, holds the home advantage; Leverkusen, meanwhile, sits 5 points behind the leader and has lost two of its last 5 matches, which clearly tilts the match in Dortmund's favour (45% versus 30%). Guirassy's doubtful fitness and Leverkusen's recent habit of conceding heavily support the probability of a high-scoring game (65%). This match was not included in our strong predictions list, because the hit rate of our past predictions at a similar confidence level has remained low.",
-        "es": "Dortmund, la liga como líder y con tres victorias consecutivas en casa, tiene la ventaja de jugar como local; el Leverkusen, en cambio, está a 5 puntos del líder y ha sufrido dos derrotas en sus últimos 5 partidos, lo que inclina claramente el encuentro a favor del Dortmund (45% frente a 30%). La duda sobre Guirassy y los muchos goles que ha encajado últimamente el Leverkusen respaldan la probabilidad de un partido con muchos goles: 3 o más goles (65%). Este partido no se incluyó en la lista de pronósticos destacados, ya que nuestros pronósticos anteriores con un nivel de confianza similar han tenido una tasa de acierto baja.",
-        "de": "Dortmund führt als Tabellenführer und mit drei Heimsiegen in Folge den Heimvorteil mit sich; Leverkusen liegt 5 Punkte hinter dem Spitzenreiter und hat in den letzten 5 Spielen zwei Niederlagen kassiert, was die Partie klar zugunsten von Dortmund ausrichtet (45% gegenüber 30%). Die fragliche Einsatzbereitschaft von Guirassy und die jüngste Anfälligkeit Leverkusens in der Defensive sprechen für die Wahrscheinlichkeit eines torreichen Spiels (65%). Diese Partie wurde nicht in die Liste der starken Prognosen aufgenommen, da die Trefferquote unserer früheren Einschätzungen mit vergleichbarem Vertrauensniveau niedrig blieb.",
-        "fr": "Dortmund, en tête du championnat et forte de trois victoires consécutives à domicile, bénéficie de l'avantage du terrain ; Leverkusen, lui, pointe à 5 points du leader et a concédé deux défaites lors de ses cinq derniers matchs, ce qui penche clairement la balance en faveur de Dortmund (45 % contre 30 %). Le doute qui plane sur Guirassy et les nombreux buts encaissés récemment par Leverkusen renforcent la probabilité d'un match riche en buts (65 %). Cette rencontre n'a pas été retenue dans la liste des pronostics forts, car le taux de réussite de nos pronostics précédents au même niveau de confiance est resté faible.",
-        "it": "Dortmund, campionato in testa e tre vittorie consecutive in casa, gode del vantaggio del campo; il Leverkusen è invece a 5 punti dalla vetta e ha subito due sconfitte nelle ultime 5 partite, il che rende chiaramente la partita favorevole al Dortmund (45% contro 30%). Il fatto che Guirassy sia in dubbio e che il Leverkusen stia subendo molti gol di recente rende più probabile una partita con 3 o più gol (65%). Questa partita non è stata inserita nell'elenco delle previsioni di alta fiducia, perché il tasso di successo delle nostre previsioni passate con un livello di fiducia simile è stato basso.",
-        "pt": "Dortmund, ligin lideri olarak ve iç sahada üst üste üç galibiyetle ev sahibi avantajını taşıyor; Leverkusen ise lidere 5 puan geride ve son 5 maçta iki mağlubiyet aldı, bu da maçı açık biçimde Dortmund lehine çeviriyor (%45'e karşı %30). Guirassy'nin şüpheli olması ve Leverkusen'in son dönemde çok gol yemesi, yüksek skorlu bir maç ihtimalini destekliyor (%65). Bu maç güçlü tahmin listesine alınmadı, çünkü geçmiş benzer güven seviyesindeki tahminlerimizin isabet oranı düşük kaldı."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-24",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Arsenal",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Borussia Monchengladbach",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-07",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Elversberg",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-04",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Real Betis",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-10-31",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Bayern Munich",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 2,
-            "maglubiyet": 0,
-            "atilan": 8,
-            "yenilen": 5,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 5,
-            "yenilen": 2,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 3,
-            "maglubiyet": 0,
-            "atilan": 6,
-            "yenilen": 4,
-            "ust25": 2
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "SC Paderborn",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "1. FC Köln",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-10-31",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "VfB Stuttgart",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 4,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-10-25",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "TSG Hoffenheim",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-10-18",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "SC Freiburg",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 10,
-            "yenilen": 9,
-            "ust25": 5
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 8,
-            "yenilen": 5,
-            "ust25": 3
-          },
-          "deplasman": {
-            "mac": 2,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 2,
-            "yenilen": 4,
-            "ust25": 2
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-11-22T05:37:27Z",
-        "son_utc": "2026-11-29T05:37:19Z",
-        "ilk": {
-          "1": 0.4537,
-          "X": 0.2457,
-          "2": 0.3005
-        },
-        "son": {
-          "1": 0.4501,
-          "X": 0.2453,
-          "2": 0.3046
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 1,
-          "puan": 24,
-          "kalan_mac": 24,
-          "durum": "sampiyonluk_yarisi",
-          "onemli_eksikler": [
-            {
-              "ad": "Serhou Guirassy",
-              "supheli": true,
-              "tur": "injury"
-            }
-          ]
-        },
-        "deplasman": {
-          "sira": 5,
-          "puan": 19,
-          "kalan_mac": 24,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "3876ad367184af2f8fc04a544fc894aa",
       "lig": "soccer_italy_serie_a",
@@ -709,7 +477,7 @@
           ]
         },
         "deplasman": {
-          "sira": 9,
+          "sira": 10,
           "puan": 17,
           "kalan_mac": 23,
           "durum": null,
@@ -1403,7 +1171,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 15,
+          "sira": 14,
           "puan": 10,
           "kalan_mac": 26,
           "durum": "kume_baskisi",
@@ -2260,8 +2028,8 @@
               "it": "Il fatto che la Roma non perda da 19 partite di campionato e la sua elevata media gol, insieme al morale che il Monza ha tratto dalla vittoria nell'ultimo turno, rafforzano l'aspettativa di una partita ricca di gol.",
               "pt": "A Roma não sofre uma derrota há 19 jogos no campeonato, e a média alta de gols da equipe, somada à vitória recente do Monza que deu moral ao time, aumenta a expectativa de uma partida com muitos gols."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "4-0",
+            "tuttu": true
           },
           {
             "mac_id": "98dc79e39433bb4c59bf9753e35a5cdf",
@@ -2280,8 +2048,8 @@
               "it": "Le lacune difensive dell'Hoffenheim e la vittoria nell'ultima partita con cui l'Augsburg ha migliorato la sua forma aumentano il potenziale offensivo di entrambe le squadre e la probabilità che la partita sia ricca di gol.",
               "pt": "As deficiências defensivas do Hoffenheim e a vitória do Augsburg em seu último jogo, que elevou sua forma, aumentam o potencial de gols das duas equipes e a probabilidade de a partida ter muitos gols."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "0-4",
+            "tuttu": true
           },
           {
             "mac_id": "2aa9aa95157eb36fed45135c995cdd80",
@@ -2354,8 +2122,8 @@
             }
           }
         ],
-        "tutan": 1,
-        "sonuclanan": 1
+        "tutan": 3,
+        "sonuclanan": 3
       },
       {
         "tarih": "2026-11-30",
@@ -2449,7 +2217,8 @@
               "en": "Atalanta's having won only 1 of its last 6 matches, along with Lecce's poor form, makes the \"3 or more goals\" outcome risky.",
               "de": "Atalantas nur 1 Sieg in den letzten 6 Spielen und die schwache Form von Lecce machen die Option „3 oder mehr Tore“ riskant.",
               "pt": "Atalanta nas últimas 6 partidas venceu apenas 1 vez, e a forma ruim do Lecce torna a opção de '3 ou mais gols' arriscada.",
-              "es": "La solo 1 victoria de Atalanta en sus últimos 6 partidos y la mala forma del Lecce hacen que la opción de '3 o más goles' sea arriesgada."
+              "es": "La solo 1 victoria de Atalanta en sus últimos 6 partidos y la mala forma del Lecce hacen que la opción de '3 o más goles' sea arriesgada.",
+              "fr": "Atalanta a remporté seulement 1 victoire lors de ses 6 derniers matchs, et la mauvaise forme de Lecce rend l'option « 3 buts ou plus » risquée."
             }
           }
         ],

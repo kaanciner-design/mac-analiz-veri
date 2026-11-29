@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-29T17:30:47Z",
+  "fetched_at_utc": "2026-11-29T19:30:46Z",
   "league": "soccer_germany_bundesliga",
   "endpoint": "espn/ger.1/scoreboard",
   "params": {
@@ -28,6 +28,28 @@
       "kaynak": "espn",
       "espn_id": "401884724",
       "espn_mac": "SC Freiburg - RB Leipzig",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "98dc79e39433bb4c59bf9753e35a5cdf",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-11-29T16:30:00Z",
+      "completed": true,
+      "home_team": "TSG Hoffenheim",
+      "away_team": "Augsburg",
+      "scores": [
+        {
+          "name": "TSG Hoffenheim",
+          "score": "0"
+        },
+        {
+          "name": "Augsburg",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884725",
+      "espn_mac": "TSG Hoffenheim - FC Augsburg",
       "espn_benzerlik": 1.0
     }
   ]
