@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-29T19:30:46Z",
+  "fetched_at_utc": "2026-11-29T22:30:46Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401874769",
       "espn_mac": "AS Roma - Monza",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "3876ad367184af2f8fc04a544fc894aa",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "completed": true,
+      "home_team": "Como",
+      "away_team": "Juventus",
+      "scores": [
+        {
+          "name": "Como",
+          "score": "3"
+        },
+        {
+          "name": "Juventus",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874994",
+      "espn_mac": "Como - Juventus",
       "espn_benzerlik": 1.0
     }
   ]

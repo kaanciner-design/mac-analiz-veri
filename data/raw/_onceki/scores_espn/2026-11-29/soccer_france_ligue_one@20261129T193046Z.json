@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-11-29T19:30:46Z",
+  "league": "soccer_france_ligue_one",
+  "endpoint": "espn/fra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-29"
+    ]
+  },
+  "response": [
+    {
+      "id": "a370db12aaff183a94f8e9a6acb6d4c9",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-29T14:00:00Z",
+      "completed": true,
+      "home_team": "Auxerre",
+      "away_team": "Marseille",
+      "scores": [
+        {
+          "name": "Auxerre",
+          "score": "0"
+        },
+        {
+          "name": "Marseille",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876393",
+      "espn_mac": "AJ Auxerre - Marseille",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "71c08940a73e9f42d503449f052a1bdf",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-11-29T16:15:00Z",
+      "completed": true,
+      "home_team": "Toulouse",
+      "away_team": "Rennes",
+      "scores": [
+        {
+          "name": "Toulouse",
+          "score": "3"
+        },
+        {
+          "name": "Rennes",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876386",
+      "espn_mac": "Toulouse - Stade Rennais",
+      "espn_benzerlik": 0.76
+    }
+  ]
+}
