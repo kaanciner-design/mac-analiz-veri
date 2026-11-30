@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-11-29T22:30:46Z",
+  "guncelleme_utc": "2026-11-30T05:37:18Z",
   "mac_sayisi": 6,
   "maclar": [
     {
@@ -191,16 +191,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-11-29T05:37:18Z",
+        "son_utc": "2026-11-30T05:37:19Z",
         "ilk": {
           "1": 0.287,
           "X": 0.2537,
           "2": 0.4593
         },
         "son": {
-          "1": 0.2764,
-          "X": 0.2525,
-          "2": 0.4711
+          "1": 0.2622,
+          "X": 0.2515,
+          "2": 0.4863
         }
       },
       "baglam": {
@@ -426,17 +426,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-22T05:37:27Z",
-        "son_utc": "2026-11-29T05:37:19Z",
+        "ilk_utc": "2026-11-23T05:37:22Z",
+        "son_utc": "2026-11-30T05:37:19Z",
         "ilk": {
-          "1": 0.2485,
-          "X": 0.2539,
-          "2": 0.4976
+          "1": 0.2481,
+          "X": 0.2529,
+          "2": 0.499
         },
         "son": {
-          "1": 0.228,
-          "X": 0.2469,
-          "2": 0.5251
+          "1": 0.2273,
+          "X": 0.2489,
+          "2": 0.5238
         }
       },
       "baglam": {
@@ -650,16 +650,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-11-29T05:37:18Z",
+        "son_utc": "2026-11-30T05:37:19Z",
         "ilk": {
           "1": 0.4761,
           "X": 0.2494,
           "2": 0.2745
         },
         "son": {
-          "1": 0.4495,
-          "X": 0.2535,
-          "2": 0.297
+          "1": 0.4452,
+          "X": 0.2552,
+          "2": 0.2996
         }
       },
       "baglam": {
@@ -886,17 +886,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-22T05:37:27Z",
-        "son_utc": "2026-11-29T05:37:19Z",
+        "ilk_utc": "2026-11-23T05:37:22Z",
+        "son_utc": "2026-11-30T05:37:19Z",
         "ilk": {
-          "1": 0.1874,
-          "X": 0.2497,
-          "2": 0.5629
+          "1": 0.1881,
+          "X": 0.2498,
+          "2": 0.5621
         },
         "son": {
-          "1": 0.1831,
-          "X": 0.2502,
-          "2": 0.5667
+          "1": 0.1913,
+          "X": 0.2555,
+          "2": 0.5532
         }
       },
       "baglam": {
@@ -1118,17 +1118,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-22T05:37:27Z",
-        "son_utc": "2026-11-29T05:37:18Z",
+        "ilk_utc": "2026-11-23T05:37:22Z",
+        "son_utc": "2026-11-30T05:37:20Z",
         "ilk": {
-          "1": 0.444,
-          "X": 0.3059,
-          "2": 0.2501
+          "1": 0.4449,
+          "X": 0.3088,
+          "2": 0.2463
         },
         "son": {
-          "1": 0.4716,
-          "X": 0.3011,
-          "2": 0.2273
+          "1": 0.4931,
+          "X": 0.2969,
+          "2": 0.21
         }
       },
       "baglam": {
@@ -1185,13 +1185,33 @@
       "ev_sahibi": "Coventry City",
       "deplasman": "Ipswich Town",
       "baslama_utc": "2026-12-01T20:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.408,
+        "X": 0.2754,
+        "2": 0.3166
+      },
+      "tahmin": "1",
+      "guven": 0.0914,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.565,
+          "alt": 0.435
+        },
+        "tahmin": "ust",
+        "guven": 0.13,
+        "kaynak_sayisi": 13
+      },
+      "ai_metin": "Coventry City ev sahibi olarak hafifçe öne çıkıyor ancak fark dar: %41'e karşılık %32 ve maç büyük ölçüde dengeli görünüyor. İki takım da puan tablosunda 15. ve 16. sırada, küme düşme hattına yakın ve motivasyon açısından benzer bir baskı altında. Coventry'nin iç sahadaki son dönem formu daha iyi, Ipswich ise deplasmanda son üç maçta galibiyet alamadı. Yirenkyi'nin şüpheli olması ve Awoniyi'nin yokluğu Coventry'nin hücum planını etkileyebilir. Bu maç güçlü tahmin listesine alınmadı, çünkü olasılıklar belirgin bir üstünlük göstermiyor ve geçmiş tahminlerdeki isabet oranı beklenenin altında kalmış.",
+      "ai_metinler": {
+        "en": "Coventry City has a slight edge as the home side, but the gap is narrow: 41% versus 32%, and the match looks largely balanced. Both teams sit 15th and 16th in the table, close to the relegation zone and under similar pressure. Coventry's recent home form is better, while Ipswich have not won any of their last three away matches. Yirenkyi's doubtful status and Awoniyi's absence could affect Coventry's attacking plans. This match has not been included in the strong prediction list, because the probabilities do not show a clear advantage and the hit rate of past predictions has been below expectations.",
+        "es": "Coventry City juega como anfitrión y parte ligeramente por delante, pero la diferencia es estrecha: 41% frente a 32%, y el partido en conjunto parece bastante equilibrado. Ambos equipos ocupan los puestos 15 y 16 de la tabla, cerca de la zona de descenso, y sienten una presión motivacional similar. La forma reciente del Coventry en casa es mejor, mientras que el Ipswich no ha logrado ganar en sus últimos tres partidos fuera de casa. La duda sobre Yirenkyi y la ausencia de Awoniyi podrían afectar el plan ofensivo del Coventry. Este partido no se incluyó en la lista de pronósticos destacados, ya que las probabilidades no muestran una ventaja clara y el índice de aciertos de pronósticos anteriores ha quedado por debajo de lo esperado.",
+        "de": "Coventry City spielt als Heimmannschaft leicht im Vorteil, der Unterschied ist jedoch knapp: 41% gegenüber 32%, und die Partie wirkt insgesamt weitgehend ausgeglichen. Beide Teams stehen in der Tabelle auf den Plätzen 15 und 16, nahe der Abstiegszone, und stehen unter ähnlichem Druck. Coventrys Form zu Hause in letzter Zeit ist besser, während Ipswich in den letzten drei Auswärtsspielen keinen Sieg einfahren konnte. Dass Yirenkyi fraglich ist und Awoniyi fehlt, könnte Coventrys Offensivplanung beeinflussen. Diese Partie wurde nicht in die Liste der starken Vorhersagen aufgenommen, da die Wahrscheinlichkeiten keine deutliche Überlegenheit zeigen und die Trefferquote früherer Vorhersagen unter den Erwartungen lag.",
+        "fr": "Coventry City joue légèrement à domicile, mais l'écart est faible : 41 % contre 32 %, et la rencontre paraît largement équilibrée. Les deux équipes occupent les 15e et 16e places du classement, proches de la zone de relégation, et subissent une pression comparable sur le plan de la motivation. La forme récente de Coventry à domicile est meilleure, tandis qu'Ipswich n'a pas remporté la moindre victoire en déplacement lors de ses trois derniers matchs. Le statut incertain de Yirenkyi et l'absence d'Awoniyi pourraient peser sur le plan offensif de Coventry. Cette rencontre n'a pas été retenue dans la liste des pronostics forts, car les probabilités ne montrent pas de supériorité nette et le taux de réussite des pronostics précédents est resté inférieur aux attentes.",
+        "it": "Coventry City gioca in casa e risulta leggermente favorita, ma il vantaggio è sottile: 41% contro 32%, e la partita appare nel complesso molto equilibrata. Le due squadre occupano rispettivamente il 15° e il 16° posto in classifica, vicine alla zona retrocessione, e sono sotto una pressione motivazionale simile. La forma recente del Coventry in casa è migliore, mentre l'Ipswich non ha conquistato alcuna vittoria nelle ultime tre trasferte. I dubbi sulla disponibilità di Yirenkyi e l'assenza di Awoniyi potrebbero incidere sul piano offensivo del Coventry. Questa partita non è stata inserita nell'elenco delle previsioni forti, perché le probabilità non indicano una superiorità netta e la percentuale di previsioni corrette nelle precedenti è risultata inferiore alle attese.",
+        "pt": "Coventry City leva uma ligeira vantagem como time da casa, mas a diferença é pequena: 41% contra 32%, e a partida parece amplamente equilibrada. As duas equipes ocupam a 15ª e a 16ª posição na tabela, perto da zona de rebaixamento, e enfrentam pressão motivacional semelhante. A forma recente do Coventry em casa é melhor, enquanto o Ipswich não venceu nenhuma das últimas três partidas como visitante. A dúvida sobre Yirenkyi e a ausência de Awoniyi podem afetar o plano ofensivo do Coventry. Este jogo não foi incluído na lista de previsões fortes, pois as probabilidades não mostram uma superioridade clara e a taxa de acerto das previsões anteriores ficou abaixo do esperado."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1348,20 +1368,52 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-23T05:37:22Z",
-        "son_utc": "2026-11-29T05:37:19Z",
+        "son_utc": "2026-11-30T05:37:19Z",
         "ilk": {
           "1": 0.4154,
           "X": 0.267,
           "2": 0.3176
         },
         "son": {
-          "1": 0.4229,
-          "X": 0.2688,
-          "2": 0.3084
+          "1": 0.408,
+          "X": 0.2754,
+          "2": 0.3166
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 16,
+          "puan": 12,
+          "kalan_mac": 26,
+          "durum": "kume_baskisi",
+          "onemli_eksikler": [
+            {
+              "ad": "Caleb Yirenkyi",
+              "supheli": true,
+              "tur": "injury"
+            },
+            {
+              "ad": "Taiwo Awoniyi",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        },
+        "deplasman": {
+          "sira": 15,
+          "puan": 12,
+          "kalan_mac": 26,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     }
   ],
@@ -1512,7 +1564,8 @@
               "de": "Atalantas nur 1 Sieg in den letzten 6 Spielen und die schwache Form von Lecce machen die Option „3 oder mehr Tore“ riskant.",
               "pt": "Atalanta nas últimas 6 partidas venceu apenas 1 vez, e a forma ruim do Lecce torna a opção de '3 ou mais gols' arriscada.",
               "es": "La solo 1 victoria de Atalanta en sus últimos 6 partidos y la mala forma del Lecce hacen que la opción de '3 o más goles' sea arriesgada.",
-              "fr": "Atalanta a remporté seulement 1 victoire lors de ses 6 derniers matchs, et la mauvaise forme de Lecce rend l'option « 3 buts ou plus » risquée."
+              "fr": "Atalanta a remporté seulement 1 victoire lors de ses 6 derniers matchs, et la mauvaise forme de Lecce rend l'option « 3 buts ou plus » risquée.",
+              "it": "Il solo 1 vittoria dell'Atalanta nelle ultime 6 partite e la cattiva forma del Lecce rendono l'opzione \"3 o più gol\" più rischiosa."
             }
           }
         ],
