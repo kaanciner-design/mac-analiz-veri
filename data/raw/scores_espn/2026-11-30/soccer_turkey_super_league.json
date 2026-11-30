@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-30T19:30:48Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-30"
+    ]
+  },
+  "response": [
+    {
+      "id": "61e4741f21230122441a7a07f53f4341",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-11-30T16:00:00Z",
+      "completed": true,
+      "home_team": "Goztepe",
+      "away_team": "Trabzonspor",
+      "scores": [
+        {
+          "name": "Goztepe",
+          "score": "0"
+        },
+        {
+          "name": "Trabzonspor",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888239",
+      "espn_mac": "Goztepe - Trabzonspor",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
