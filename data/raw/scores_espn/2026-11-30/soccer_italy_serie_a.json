@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-11-30T20:30:47Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-30"
+    ]
+  },
+  "response": [
+    {
+      "id": "f1d2a6064d1452074570bbc656d36a20",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-11-30T17:30:00Z",
+      "completed": true,
+      "home_team": "Lecce",
+      "away_team": "Atalanta BC",
+      "scores": [
+        {
+          "name": "Lecce",
+          "score": "1"
+        },
+        {
+          "name": "Atalanta BC",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875095",
+      "espn_mac": "Lecce - Atalanta",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
