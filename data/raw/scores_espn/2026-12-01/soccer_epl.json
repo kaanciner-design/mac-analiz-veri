@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-01T22:30:45Z",
+  "league": "soccer_epl",
+  "endpoint": "espn/eng.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-01"
+    ]
+  },
+  "response": [
+    {
+      "id": "c7aff6bfea3ca1c4b177694977831b85",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-01T20:00:00Z",
+      "completed": true,
+      "home_team": "Coventry City",
+      "away_team": "Ipswich Town",
+      "scores": [
+        {
+          "name": "Coventry City",
+          "score": "2"
+        },
+        {
+          "name": "Ipswich Town",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879221",
+      "espn_mac": "Coventry City - Ipswich Town",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
