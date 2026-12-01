@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-11-30T22:30:44Z",
+  "guncelleme_utc": "2026-12-01T05:37:20Z",
   "mac_sayisi": 11,
   "maclar": [
     {
@@ -190,17 +190,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-23T05:37:22Z",
-        "son_utc": "2026-11-30T05:37:19Z",
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-12-01T05:37:20Z",
         "ilk": {
-          "1": 0.4154,
-          "X": 0.267,
-          "2": 0.3176
+          "1": 0.4214,
+          "X": 0.2681,
+          "2": 0.3105
         },
         "son": {
-          "1": 0.408,
-          "X": 0.2754,
-          "2": 0.3166
+          "1": 0.4021,
+          "X": 0.277,
+          "2": 0.3209
         }
       },
       "baglam": {
@@ -245,13 +245,33 @@
       "ev_sahibi": "Real Sociedad",
       "deplasman": "Real Madrid",
       "baslama_utc": "2026-12-02T18:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.1505,
+        "X": 0.1811,
+        "2": 0.6684
+      },
+      "tahmin": "2",
+      "guven": 0.4873,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.7307,
+          "alt": 0.2693
+        },
+        "tahmin": "ust",
+        "guven": 0.4614,
+        "kaynak_sayisi": 3
+      },
+      "ai_metin": "Real Madrid, deplasmanda son beş maçını kazandığı ve lige 6 puan farkla yakın takip ettiği için bu maçta belirgin favori; Real Sociedad ise son beş maçta yalnızca iki galibiyet alıp ev sahibi avantajını da tam kullanamıyor. Maçın gol tablosu da dikkat çekici: Madrid'in son maçlarının çoğu üç ve üzeri golle bitti, bu nedenle 3 veya daha fazla gol olasılığı %73 olarak öne çıkıyor. Bağlam bu tahmini güçlü tahmin listesine taşıyor; geçmiş La Liga maçlarındaki isabet oranı da bu güven seviyesini destekliyor.",
+      "ai_metinler": {
+        "en": "Real Madrid is the clear favorite in this match, having won its last five away games and trailing the league leader by just 6 points. Real Sociedad, meanwhile, has managed only two wins in its last five matches and is not fully benefiting from home advantage. The goal pattern is also noteworthy: most of Madrid's recent matches ended with 3 or more goals, so the probability of 3 or more goals stands out at 73%. This context places the prediction on the list of strong predictions, and the hit rate in past La Liga matches supports this level of confidence.",
+        "es": "Real Madrid, de visitante, es claramente el favorito para este partido, ya que ha ganado sus últimos cinco encuentros y sigue de cerca al líder de la liga, a 6 puntos de diferencia; Real Sociedad, por su parte, solo ha sumado dos victorias en sus últimos cinco partidos y tampoco logra aprovechar del todo la ventaja de jugar en casa. El registro de goles del partido también llama la atención: la mayoría de los últimos partidos del Madrid terminaron con 3 o más goles, por lo que la probabilidad de 3 o más goles se sitúa en un 73%. El contexto lleva esta predicción a la lista de predicciones de alta confianza, y el porcentaje de acierto en los partidos anteriores de La Liga respalda ese nivel de confianza.",
+        "de": "Real Madrid ist im Auswärtsspiel aufgrund seiner letzten fünf Siege in Folge und des Rückstands von nur 6 Punkten auf den Tabellenführer klar der Favorit; Real Sociedad hat in den letzten fünf Spielen nur zwei Siege geholt und kann seinen Heimvorteil daher kaum nutzen. Auch das Torprofil der Partie fällt ins Auge: Die meisten letzten Spiele von Madrid endeten mit 3 oder mehr Toren, weshalb die Wahrscheinlichkeit für 3 oder mehr Tore mit 73% besonders hoch ist. Der Kontext stuft diese Einschätzung als starke Prognose ein, und die Trefferquote bei früheren La-Liga-Spielen stützt dieses Vertrauensniveau.",
+        "fr": "Real Madrid, en déplacement, a remporté ses cinq derniers matchs et suit de près le leader de la Liga, à 6 points d'écart ; c'est donc le favori net de cette rencontre. Real Sociedad, de son côté, n'a remporté que deux victoires lors de ses cinq derniers matchs et peine à tirer pleinement profit de l'avantage du terrain. Les statistiques de buts sont également frappantes : la plupart des derniers matchs de Madrid se sont terminés avec 3 buts ou plus, si bien que la probabilité de 3 buts ou plus ressort à 73 %. Ce contexte place cette prévision dans la liste des pronostics jugés solides ; le taux de réussite des précédents matchs de La Liga renforce également ce niveau de confiance.",
+        "it": "Real Madrid, in trasferta, ha vinto le ultime cinque partite e segue da vicino la testa della classifica di campionato con 6 punti di distacco, per questo è nettamente il favorito in questa partita; la Real Sociedad, invece, nelle ultime cinque gare ha ottenuto solo due vittorie e non riesce nemmeno a sfruttare appieno il vantaggio di giocare in casa. Anche il quadro dei gol è degno di nota: la maggior parte delle ultime partite del Madrid si è chiusa con 3 o più gol, e per questo la probabilità di 3 o più gol emerge al 73%. Il contesto porta questa previsione nell'elenco dei pronostici forti, e anche il tasso di successo nelle precedenti partite di La Liga sostiene questo livello di fiducia.",
+        "pt": "Real Madrid, deslocamento, venceu seus últimos cinco jogos e está próximo na tabela da liga, a 6 pontos de diferença, por isso é o favorito claro para esta partida; já a Real Sociedad, nos últimos cinco jogos, conquistou apenas duas vitórias e também não está conseguindo aproveitar totalmente a vantagem de jogar em casa. O retrospecto de gols do confronto também chama a atenção: a maioria dos últimos jogos do Madrid terminou com 3 ou mais gols, por isso a probabilidade de 3 ou mais gols aparece em destaque, com 73%. O contexto leva essa previsão para a lista de palpites fortes, e a taxa de acerto em jogos anteriores da La Liga também sustenta esse nível de confiança."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -408,20 +428,40 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-11-30T05:37:20Z",
+        "son_utc": "2026-12-01T05:37:20Z",
         "ilk": {
           "1": 0.1463,
           "X": 0.1762,
           "2": 0.6775
         },
         "son": {
-          "1": 0.151,
-          "X": 0.184,
-          "2": 0.6651
+          "1": 0.1505,
+          "X": 0.1811,
+          "2": 0.6684
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 6,
+          "puan": 22,
+          "kalan_mac": 24,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 3,
+          "puan": 33,
+          "kalan_mac": 24,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -430,13 +470,33 @@
       "ev_sahibi": "Chelsea",
       "deplasman": "Crystal Palace",
       "baslama_utc": "2026-12-02T19:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6153,
+        "X": 0.2101,
+        "2": 0.1746
+      },
+      "tahmin": "1",
+      "guven": 0.4052,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.6429,
+          "alt": 0.3571
+        },
+        "tahmin": "ust",
+        "guven": 0.2858,
+        "kaynak_sayisi": 3
+      },
+      "ai_metin": "Chelsea, ev sahibi avantajı olmadan da %62 olasılıkla önde görünüyor; ancak bu üstünlüğün sebebi Chelsea'nin puan durumu değil, Crystal Palace'ın son 5 maçta 5 mağlubiyet alıp 13 gol yemesi ve deplasmanda 3 maçta 10 gol yemesi. Palace'ın Yéremi Pino ve Ismaïla Sarr'ın yokluğu da hücum gücünü zayıflatıyor. Bu maç güçlü tahmin listesine alınmadı çünkü bağlamda belirtilen seçim koşulları karşılanmıyor olabilir; bu nedenle değerlendirmeyi dikkatli okumak gerekir.",
+      "ai_metinler": {
+        "en": "Chelsea appears to be ahead with a 62% probability even without home advantage; however, the reason for this edge is not Chelsea's league position, but rather Crystal Palace's 5 defeats in their last 5 matches, conceding 13 goals, and conceding 10 goals in 3 away matches. The absence of Yéremi Pino and Ismaïla Sarr also weakens Palace's attacking power. This match was not included in the strong prediction list because the selection conditions stated in the context may not be met; therefore, the assessment should be read carefully.",
+        "es": "Chelsea parece tener una probabilidad del 62% de imponerse incluso sin la ventaja de jugar en casa; sin embargo, la razón de esta superioridad no es la clasificación de Chelsea, sino que Crystal Palace ha perdido 5 de sus últimos 5 partidos, ha recibido 13 goles y ha encajado 10 goles en 3 partidos como visitante. La ausencia de Yéremi Pino e Ismaïla Sarr también debilita la capacidad ofensiva de Palace. Este partido no se ha incluido en la lista de pronósticos destacados, ya que es posible que no se cumplan las condiciones de selección indicadas en el contexto; por ello, conviene leer esta valoración con atención.",
+        "de": "Chelsea erscheint auch ohne Heimvorteil mit einer Wahrscheinlichkeit von 62% im Vorteil; der Grund für diese Überlegenheit ist jedoch nicht die Tabellenposition von Chelsea, sondern dass Crystal Palace in den letzten 5 Spielen 5 Niederlagen einstecken musste und 13 Gegentore kassierte sowie auswärts in 3 Spielen 10 Gegentore hinnehmen musste. Das Fehlen von Yéremi Pino und Ismaïla Sarr schwächt zudem die Offensivkraft von Palace. Dieses Spiel wurde nicht in die Liste der starken Vorhersagen aufgenommen, da die in diesem Zusammenhang genannten Auswahlbedingungen möglicherweise nicht erfüllt sind; daher sollte die Einschätzung mit Sorgfalt gelesen werden.",
+        "fr": "Chelsea apparaît favori avec une probabilité de 62 %, même sans l'avantage du terrain ; cependant, cette supériorité ne tient pas au classement de Chelsea, mais au fait que Crystal Palace a perdu ses 5 derniers matchs et encaissé 13 buts sur cette période, ainsi que 10 buts lors de ses 3 derniers déplacements. L'absence de Yéremi Pino et d'Ismaïla Sarr affaiblit également la capacité offensive de Palace. Ce match n'a pas été retenu dans la liste des pronostics forts, car les conditions de sélection mentionnées dans le contexte pourraient ne pas être remplies ; il convient donc de lire cette évaluation avec prudence.",
+        "it": "Chelsea, ev sahibi avantajı olmadan da %62 olasılıkla önde görünüyor; ancak bu üstünlüğün sebebi Chelsea'nin puan durumu değil, Crystal Palace'ın son 5 maçta 5 mağlubiyet alıp 13 gol yemesi ve deplasmanda 3 maçta 10 gol yemesi. Palace'ın Yéremi Pino ve Ismaïla Sarr'ın yokluğu da hücum gücünü zayıflatıyor. Bu maç güçlü tahmin listesine alınmadı çünkü bağlamda belirtilen seçim koşulları karşılanmıyor olabilir; bu nedenle değerlendirmeyi dikkatli okumak gerekir.",
+        "pt": "Chelsea aparece com 62% de probabilidade de vitória mesmo sem a vantagem de jogar em casa; porém, o motivo dessa superioridade não é a classificação do Chelsea, e sim o fato de o Crystal Palace ter sofrido 5 derrotas nos últimos 5 jogos e levado 13 gols, além de ter sofrido 10 gols em 3 jogos como visitante. A ausência de Yéremi Pino e Ismaïla Sarr também enfraquece o poder ofensivo do Palace. Este jogo não foi incluído na lista de palpites fortes, pois as condições de seleção indicadas no contexto podem não ser atendidas; por isso, é preciso ler essa avaliação com atenção."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -592,21 +652,60 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-23T05:37:22Z",
-        "son_utc": "2026-11-30T05:37:19Z",
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-12-01T05:37:20Z",
         "ilk": {
-          "1": 0.5937,
-          "X": 0.2149,
-          "2": 0.1914
+          "1": 0.5892,
+          "X": 0.2174,
+          "2": 0.1935
         },
         "son": {
-          "1": 0.611,
-          "X": 0.2113,
-          "2": 0.1777
+          "1": 0.6153,
+          "X": 0.2101,
+          "2": 0.1746
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 11,
+          "puan": 16,
+          "kalan_mac": 26,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "João Pedro",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        },
+        "deplasman": {
+          "sira": 20,
+          "puan": 7,
+          "kalan_mac": 26,
+          "durum": "kume_baskisi",
+          "onemli_eksikler": [
+            {
+              "ad": "Yéremi Pino",
+              "supheli": false,
+              "tur": "suspension"
+            },
+            {
+              "ad": "Ismaïla Sarr",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -615,13 +714,33 @@
       "ev_sahibi": "Hull City",
       "deplasman": "Nottingham Forest",
       "baslama_utc": "2026-12-02T19:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2327,
+        "X": 0.2714,
+        "2": 0.4959
+      },
+      "tahmin": "2",
+      "guven": 0.2245,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.4963,
+          "alt": 0.5037
+        },
+        "tahmin": "alt",
+        "guven": 0.0074,
+        "kaynak_sayisi": 17
+      },
+      "ai_metin": "Nottingham Forest deplasmanda %50 olasılıkla favori, Hull City'nin ise %23 kazanma ihtimali var; bu fark belirgin ama mutlak değil. Hull City ev sahibi olarak son dört iç saha maçında yenilmedi ve Gelhardt'ın yokluğuna rağmen motivasyonu yüksek olabilir. Forest ise deplasmanda son dört maçta 2 gol atıp 8 gol yedi; küme düşme hattına yakınlığı bu konuda ek baskı yaratıyor. Maçın güçlü tahmin listesinde yer almasının nedeni bağlamda belirtilmiyor, bu yüzden görünen tablo tek başına yeterli bir gerekçe sunmuyor.",
+      "ai_metinler": {
+        "en": "Nottingham Forest is the favourite away from home with a 50% probability, while Hull City's probability of winning is 23%; this gap is clear but not absolute. Hull City has not lost any of its last four home matches and, despite Gelhardt's absence, its motivation may be high. Forest, on the other hand, has scored 2 goals and conceded 8 in its last four away matches, and its proximity to the relegation zone adds further pressure on this front. The reason the match appears on the strong prediction list is not stated in the context, so the visible picture alone does not offer a sufficient justification.",
+        "es": "Nottingham Forest es favorito como visitante con una probabilidad del 50%, mientras que el Hull City tiene un 23% de probabilidad de ganar; esta diferencia es notable pero no absoluta. El Hull City no ha perdido en sus últimos cuatro partidos como local y, a pesar de la ausencia de Gelhardt, su motivación podría ser alta. Por su parte, el Forest, en sus últimos cuatro partidos fuera de casa, ha marcado 2 goles y ha recibido 8; su cercanía a la zona de descenso añade presión adicional en este aspecto. El motivo por el que el partido aparece en la lista de pronósticos destacados no se indica en el contexto, por lo que el panorama que se muestra no ofrece por sí solo una justificación suficiente.",
+        "de": "Nottingham Forest ist auswärts mit einer Wahrscheinlichkeit von 50% der Favorit, während Hull City eine Siegwahrscheinlichkeit von 23% hat; dieser Unterschied ist deutlich, aber nicht absolut. Hull City hat in den letzten vier Heimspielen keine Niederlage erlitten, und trotz des Fehlens von Gelhardt könnte die Motivation hoch sein. Forest hat in den letzten vier Auswärtsspielen 2 Tore erzielt und 8 Tore kassiert; die Nähe zur Abstiegszone erzeugt in dieser Hinsicht zusätzlichen Druck. Warum das Spiel auf der Liste der stark eingeschätzten Partien steht, wird im Kontext nicht angegeben, daher bietet das dargestellte Bild allein keine ausreichende Begründung.",
+        "fr": "Nottingham Forest est favori à l'extérieur avec une probabilité de 50 %, tandis que Hull City a une probabilité de victoire de 23 % ; cet écart est net mais pas absolu. Hull City n'a pas perdu lors de ses quatre derniers matchs à domicile et pourrait être très motivé malgré l'absence de Gelhardt. Forest, de son côté, n'a marqué que 2 buts et en a encaissé 8 lors de ses quatre derniers déplacements ; sa proximité avec la zone de relégation crée une pression supplémentaire à ce sujet. La raison pour laquelle le match figure dans la liste des pronostics forts n'est pas précisée dans le contexte, donc le tableau affiché ne constitue pas à lui seul une justification suffisante.",
+        "it": "Nel match in trasferta, il Nottingham Forest è favorito con una probabilità del 50%, mentre l'Hull City ha una probabilità di vittoria del 23%; questa differenza è evidente ma non assoluta. L'Hull City, giocando in casa, non ha perso nelle ultime quattro partite interne e, nonostante l'assenza di Gelhardt, potrebbe avere una motivazione elevata. Il Forest, invece, nelle ultime quattro partite in trasferta ha segnato 2 gol e ne ha subiti 8; la vicinanza alla zona retrocessione crea su di lui ulteriore pressione. Il motivo per cui la partita compare nell'elenco delle previsioni più solide non è indicato nel contesto, quindi il quadro visibile da solo non offre una motivazione sufficiente.",
+        "pt": "Nottingham Forest, na condição de visitante, tem 50% de probabilidade de vitória e é o favorito, enquanto o Hull City tem 23% de probabilidade de vencer; essa diferença é clara, mas não absoluta. O Hull City não perdeu nenhum dos últimos quatro jogos em casa e, apesar da ausência de Gelhardt, pode estar com a motivação em alta. Já o Forest, fora de casa nos últimos quatro jogos, marcou 2 gols e sofreu 8, e a proximidade da zona de rebaixamento cria pressão adicional sobre o time. O motivo de a partida figurar na lista de destaques de previsões não é explicado no contexto, por isso o quadro apresentado, por si só, não oferece uma justificativa suficiente."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -777,21 +896,48 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-23T05:37:22Z",
-        "son_utc": "2026-11-30T05:37:19Z",
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-12-01T05:37:20Z",
         "ilk": {
-          "1": 0.2441,
-          "X": 0.2747,
-          "2": 0.4812
+          "1": 0.2245,
+          "X": 0.2717,
+          "2": 0.5038
         },
         "son": {
-          "1": 0.2353,
-          "X": 0.2722,
-          "2": 0.4926
+          "1": 0.2327,
+          "X": 0.2714,
+          "2": 0.4959
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 9,
+          "puan": 17,
+          "kalan_mac": 26,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Joe Gelhardt",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        },
+        "deplasman": {
+          "sira": 14,
+          "puan": 12,
+          "kalan_mac": 26,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -800,13 +946,33 @@
       "ev_sahibi": "Manchester City",
       "deplasman": "Leeds United",
       "baslama_utc": "2026-12-02T19:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5964,
+        "X": 0.2225,
+        "2": 0.1811
+      },
+      "tahmin": "1",
+      "guven": 0.3739,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5928,
+          "alt": 0.4072
+        },
+        "tahmin": "ust",
+        "guven": 0.1856,
+        "kaynak_sayisi": 12
+      },
+      "ai_metin": "Manchester City, Etihad'da Leeds'i ağırlarken belirgin favori; ev sahibinin galibiyet olasılığı %60 ve bu fark, ligdeki yeri ve Leeds'in deplasman formundaki zayıflıkla destekleniyor. Semenyo'nun yokluğu ve City'nin son beş maçta yalnızca bir galibiyet alması, ev sahibinin üstünlüğünü tamamen sorgusuz kılmıyor. Maçın gol beklentisi yüksek, ancak 3 veya daha fazla gol olasılığı %59 ile çok güçlü bir eşik değil; bu nedenle maç, güçlü tahmin listesine alınmamıştır.",
+      "ai_metinler": {
+        "en": "Manchester City is a clear favourite when hosting Leeds at the Etihad; the home win probability is 60%, and this gap is supported by their position in the league and Leeds' weak away form. Semenyo's absence and City winning only one of their last five matches do not make the home side's advantage entirely unquestionable. The match's expected goals are high, but the probability of 3 or more goals is 59%, which is not a very strong threshold; for this reason, the match has not been included in the strong picks list.",
+        "es": "Manchester City, Etihad'da Leeds'i ağırlarken belirgin favori; ev sahibinin galibiyet olasılığı %60 ve bu fark, ligdeki yeri ve Leeds'in deplasman formundaki zayıflıkla destekleniyor. Semenyo'nun yokluğu ve City'nin son beş maçta yalnızca bir galibiyet alması, ev sahibinin üstünlüğünü tamamen sorgusuz kılmıyor. Maçın gol beklentisi yüksek, ancak 3 o daha fazla gol olasılığı %59 ile çok güçlü bir eşik değil; bu nedenle maç, güçlü tahmin listesine alınmamıştır.\n\nWait, I made an error in that last sentence. Here is the corrected translation:\n\nManchester City, en el Etihad, recibe al Leeds como claro favorito; la probabilidad de victoria del local es del %60, una diferencia respaldada por su posición en la liga y por la debilidad del Leeds en su forma fuera de casa. La ausencia de Semenyo y el hecho de que el City haya ganado solo un partido en sus últimos cinco encuentros no hacen que la superioridad del local sea totalmente indiscutible. La expectativa de goles del partido es alta, pero la probabilidad de 3 goles o más, del %59, no es un umbral muy sólido; por ello, el partido no ha sido incluido en la lista de pronósticos fuertes.",
+        "de": "Manchester City ist im Etihad gegen Leeds ein klarer Favorit; die Heimsieg-Wahrscheinlichkeit liegt bei 60%, und dieser Vorsprung wird durch die Tabellenposition und die schwache Auswärtsform von Leeds gestützt. Das Fehlen von Semenyo und die Tatsache, dass City in den letzten fünf Spielen nur einen Sieg geholt hat, machen die Heimmannschaft jedoch nicht völlig unanfechtbar. Die erwartete Torzahl des Spiels ist hoch, doch die Wahrscheinlichkeit für 3 oder mehr Tore liegt bei 59% und ist damit keine sehr starke Schwelle; deshalb wurde die Partie nicht in die Liste der starken Vorhersagen aufgenommen.",
+        "fr": "Manchester City reçoit Leeds à l'Etihad en tant que favori net ; la probabilité de victoire à domicile est de 60 %, un écart soutenu par la position de l'équipe en championnat et la faiblesse de Leeds à l'extérieur. L'absence de Semenyo et le fait que City n'ait remporté qu'un seul de ses cinq derniers matchs ne remettent toutefois pas totalement en cause la supériorité du club à domicile. L'attente de buts pour cette rencontre est élevée, mais la probabilité de 3 buts ou plus, à 59 %, n'atteint pas un seuil très solide ; c'est pourquoi ce match n'a pas été retenu dans la liste des pronostics forts.",
+        "it": "Manchester City, Etihad'da Leeds'i ağırlarken belirgin favori; ev sahibinin galibiyet olasılığı 60% ve bu fark, ligdeki yeri ve Leeds'in deplasman formundaki zayıflıkla destekleniyor. Semenyo'nun yokluğu ve City'nin son beş maçta yalnızca bir galibiyet alması, ev sahibinin üstünlüğünü tamamen sorgusuz kılmıyor. Maçın gol beklentisi yüksek, ancak 3 veya daha fazla gol olasılığı 59% ile çok güçlü bir eşik değil; bu nedenle maç, güçlü tahmin listesine alınmamıştır.",
+        "pt": "Manchester City, Etihad'da Leeds'i ağırlarken belirgin favorito; mandante tem probabilidade de vitória de 60%, e essa diferença é sustentada pela posição do time na liga e pela fraqueza do Leeds em jogos fora de casa. A ausência de Semenyo e o fato de o City ter vencido apenas uma das últimas cinco partidas, porém, não tornam a superioridade do mandante totalmente indiscutível. A expectativa de gols para o jogo é alta, mas a probabilidade de 3 gols ou mais, de 59%, não é um limiar muito forte; por isso, a partida não foi incluída na lista de previsões fortes."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -962,21 +1128,48 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-23T05:37:22Z",
-        "son_utc": "2026-11-30T05:37:19Z",
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-12-01T05:37:20Z",
         "ilk": {
-          "1": 0.6177,
-          "X": 0.2177,
-          "2": 0.1646
+          "1": 0.6146,
+          "X": 0.217,
+          "2": 0.1684
         },
         "son": {
-          "1": 0.5871,
-          "X": 0.2266,
-          "2": 0.1864
+          "1": 0.5964,
+          "X": 0.2225,
+          "2": 0.1811
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 2,
+          "puan": 23,
+          "kalan_mac": 26,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Antoine Semenyo",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        },
+        "deplasman": {
+          "sira": 7,
+          "puan": 20,
+          "kalan_mac": 26,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -985,13 +1178,33 @@
       "ev_sahibi": "Liverpool",
       "deplasman": "Sunderland",
       "baslama_utc": "2026-12-02T19:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.743,
+        "X": 0.165,
+        "2": 0.092
+      },
+      "tahmin": "1",
+      "guven": 0.578,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.6087,
+          "alt": 0.3913
+        },
+        "tahmin": "ust",
+        "guven": 0.2174,
+        "kaynak_sayisi": 5
+      },
+      "ai_metin": "Liverpool, Sunderland karşısında %74 olasılıkla belirgin favori; ev sahibinin ligde 4. sırada olması ve lideri 7 puan geride takip etmesi motivasyonunu güçlü tutuyor. Sunderland'in 18. sırada, küme düşme hattına çok yakın olması ve Xhaka, Diarra, Brobbey'nin yokluğu deplasmandaki zor tablosunu derinleştiriyor. Bu maç, olasılığı seçim aralığında olduğu ve eleme koşullarından geçmediği için güçlü tahmin listesine alınmıştır.",
+      "ai_metinler": {
+        "en": "Liverpool is the clear favorite against Sunderland with a 74% probability; the home side sitting 4th in the league and trailing the leader by just 7 points keeps their motivation strong. Sunderland, in 18th place and very close to the relegation zone, are further weakened by the absence of Xhaka, Diarra and Brobbey, which deepens their difficult away situation. This match has been included in the strong prediction list because its probability falls within the selection range and it has passed the elimination criteria.",
+        "es": "Liverpool, Sunderland karşısında %74 olasılıkla belirgin favori; ev sahibinin ligde 4. sırada olması ve lideri 7 puan geride takip etmesi motivasyonunu güçlü tutuyor. Sunderland'in 18. sırada, küme düşme hattına çok yakın olması ve Xhaka, Diarra, Brobbey'nin yokluğu deplasmandaki zor tablosunu derinleştiriyor. Bu maç, olasılığı seçim aralığında olduğu ve eleme koşullarından geçmediği için güçlü tahmin listesine alınmıştır.",
+        "de": "Liverpool ist mit einer Wahrscheinlichkeit von 74% klarer Favorit gegen Sunderland; dass der Gastgeber in der Liga auf Platz 4 steht und den Spitzenreiter 7 Punkte entfernt verfolgt, hält seine Motivation hoch. Sunderland steht auf Platz 18, ganz nah an der Abstiegszone, und das Fehlen von Xhaka, Diarra und Brobbey verschärft die schwierige Lage auf fremdem Platz zusätzlich. Diese Partie wurde in die Liste der starken Einschätzungen aufgenommen, weil ihre Wahrscheinlichkeit im Auswahlbereich liegt und sie die Ausschlusskriterien nicht durchlaufen hat.",
+        "fr": "Liverpool, Sunderland face à une probabilité de 74 % d'être le favori net ; le fait que l'équipe à domicile soit 4e du championnat et ne soit qu'à 7 points du leader maintient sa motivation à un niveau élevé. Sunderland, classé 18e et très proche de la zone de relégation, voit sa situation à l'extérieur s'aggraver avec l'absence de Xhaka, Diarra et Brobbey. Ce match a été retenu dans la liste des pronostics forts, car sa probabilité se situe dans la fourchette sélectionnée et il a passé les critères d'élimination.",
+        "it": "Liverpool, Sunderland karşısında %74 olasılıkla belirgin favori; ev sahibinin ligde 4. sırada olması ve lideri 7 puan geride takip etmesi motivasyonunu güçlü tutuyor. Sunderland'in 18. sırada, küme düşme hattına çok yakın olması ve Xhaka, Diarra, Brobbey'nin yokluğu deplasmandaki zor tablosunu derinleştiriyor. Bu maç, olasılığı seçim aralığında olduğu ve eleme koşullarından geçmediği için güçlü tahmin listesine alınmıştır.",
+        "pt": "Liverpool, Sunderland karşısında %74 olasılıkla belirgin favori; ev sahibinin ligde 4. sırada olması ve lideri 7 puan geride takip etmesi motivasyonunu güçlü tutuyor. Sunderland'in 18. sırada, küme düşme hattına çok yakın olması ve Xhaka, Diarra, Brobbey'nin yokluğu deplasmandaki zor tablosunu derinleştiriyor. Bu maç, olasılığı seçim aralığında olduğu ve eleme koşullarından geçmediği için güçlü tahmin listesine alınmıştır."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1147,22 +1360,66 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-23T05:37:22Z",
-        "son_utc": "2026-11-30T05:37:19Z",
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-12-01T05:37:20Z",
         "ilk": {
-          "1": 0.6493,
-          "X": 0.2058,
-          "2": 0.1448
+          "1": 0.6693,
+          "X": 0.1971,
+          "2": 0.1336
         },
         "son": {
-          "1": 0.7335,
-          "X": 0.1692,
-          "2": 0.0973
+          "1": 0.743,
+          "X": 0.165,
+          "2": 0.092
         }
       },
-      "baglam": null,
-      "secim": null,
-      "ucretsiz": false
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 4,
+          "puan": 22,
+          "kalan_mac": 26,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Cody Gakpo",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        },
+        "deplasman": {
+          "sira": 18,
+          "puan": 9,
+          "kalan_mac": 26,
+          "durum": "kume_baskisi",
+          "onemli_eksikler": [
+            {
+              "ad": "Granit Xhaka",
+              "supheli": false,
+              "tur": "injury"
+            },
+            {
+              "ad": "Habib Diarra",
+              "supheli": false,
+              "tur": "injury"
+            },
+            {
+              "ad": "Brian Brobbey",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": true
     },
     {
       "mac_id": "5f5235df01a384e23ff224101ff175e1",
@@ -1170,13 +1427,33 @@
       "ev_sahibi": "Brentford",
       "deplasman": "Arsenal",
       "baslama_utc": "2026-12-02T20:15:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2313,
+        "X": 0.2626,
+        "2": 0.5061
+      },
+      "tahmin": "2",
+      "guven": 0.2435,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5286,
+          "alt": 0.4714
+        },
+        "tahmin": "ust",
+        "guven": 0.0572,
+        "kaynak_sayisi": 15
+      },
+      "ai_metin": "Arsenal, deplasmanda %51 olasılıkla galibiyete daha yakın görünüyor; Brentford'un %23 galibiyet ihtimali ve lider Arsenal'in 9 puan önde olması bu farkı açıklıyor. Brentford'da Yehor Yarmoliuk'un şüpheli, Arsenal'de Declan Rice'ın şüpheli durumu maçın dengesini etkileyebilir, ancak asıl belirleyici unsur Arsenal'in deplasman formu. Maç, bağlamda yer alan güçlü tahmin koşullarını taşıdığı için listeye alındı.",
+      "ai_metinler": {
+        "en": "Arsenal is looking closer to a win on the road, with a 51% probability of victory, and Brentford's 23% chance of winning, along with league leader Arsenal sitting 9 points ahead, explains that gap. Yehor Yarmoliuk's doubtful status for Brentford and Declan Rice's doubtful status for Arsenal could affect the balance of the match, but the decisive factor is Arsenal's away form. The match was included in the list because it carries the strong forecast conditions present in the context.",
+        "es": "Arsenal parece más cerca de la victoria a domicilio con una probabilidad del 51%; el 23% de probabilidad de victoria de Brentford y que el líder Arsenal esté 9 puntos por delante explican esta diferencia. La situación de Yehor Yarmoliuk en Brentford, en duda, y la de Declan Rice en Arsenal, también en duda, podría afectar al equilibrio del partido, pero el factor decisivo es la forma de Arsenal como visitante. El partido fue incluido en la lista porque cumple las sólidas condiciones de pronóstico que aparecen en el contexto.",
+        "de": "Arsenal liegt auswärts mit einer Wahrscheinlichkeit von 51% näher an einem Sieg, und dass Brentford nur eine Siegwahrscheinlichkeit von 23% hat, sowie der Umstand, dass der Tabellenführer Arsenal 9 Punkte vorne liegt, erklären diesen Unterschied. Der fragliche Status von Yehor Yarmoliuk bei Brentford und von Declan Rice bei Arsenal könnte das Gleichgewicht des Spiels beeinflussen, doch das entscheidende Element ist die Auswärtsform von Arsenal. Die Begegnung wurde aufgenommen, weil der Kontext starke Vorhersagebedingungen aufweist.",
+        "fr": "Arsenal semble plus proche de la victoire à l'extérieur, avec une probabilité de 51 %, et la probabilité de victoire de Brentford, à 23 %, ainsi que l'avance de 9 points de Arsenal en tête du classement, expliquent cet écart. Le statut incertain de Yehor Yarmoliuk chez Brentford et celui de Declan Rice chez Arsenal pourraient influencer l'équilibre du match, mais le facteur déterminant reste la forme de Arsenal à l'extérieur. Ce match a été retenu car il présente de solides conditions de pronostic dans le contexte.",
+        "it": "Arsenal, in trasferta, appare più vicino alla vittoria con una probabilità del 51%; il 23% di probabilità di vittoria del Brentford e il vantaggio di 9 punti della capolista Arsenal spiegano questa differenza. La situazione di Yehor Yarmoliuk, in dubbio nel Brentford, e quella di Declan Rice, in dubbio nell'Arsenal, potrebbero influenzare l'equilibrio della partita, ma l'elemento decisivo è la forma dell'Arsenal in trasferta. La partita è stata inserita nell'elenco perché presenta le solide condizioni di previsione indicate nel contesto.",
+        "pt": "Arsenal, na partida fora de casa, aparece com maior probabilidade de vitória, com 51%; a probabilidade de vitória do Brentford é de 23%, e a diferença de 9 pontos para o líder Arsenal ajuda a explicar esse quadro. A situação de Yehor Yarmoliuk, do Brentford, e a de Declan Rice, do Arsenal, que estão em dúvida, pode afetar o equilíbrio da partida, mas o fator decisivo é a forma do Arsenal como visitante. A partida foi incluída na lista porque reúne condições de previsão fortes no contexto."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1332,21 +1609,65 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-23T05:37:22Z",
-        "son_utc": "2026-11-30T05:37:19Z",
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-12-01T05:37:20Z",
         "ilk": {
-          "1": 0.2145,
-          "X": 0.2524,
-          "2": 0.533
+          "1": 0.2119,
+          "X": 0.2565,
+          "2": 0.5315
         },
         "son": {
-          "1": 0.2303,
-          "X": 0.2624,
-          "2": 0.5073
+          "1": 0.2313,
+          "X": 0.2626,
+          "2": 0.5061
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 6,
+          "puan": 20,
+          "kalan_mac": 26,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Yehor Yarmoliuk",
+              "supheli": true,
+              "tur": "injury"
+            },
+            {
+              "ad": "Igor Thiago",
+              "supheli": false,
+              "tur": "suspension"
+            }
+          ]
+        },
+        "deplasman": {
+          "sira": 1,
+          "puan": 29,
+          "kalan_mac": 26,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Declan Rice",
+              "supheli": true,
+              "tur": "injury"
+            },
+            {
+              "ad": "Bukayo Saka",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1355,13 +1676,33 @@
       "ev_sahibi": "Aston Villa",
       "deplasman": "Everton",
       "baslama_utc": "2026-12-02T20:15:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4874,
+        "X": 0.2614,
+        "2": 0.2513
+      },
+      "tahmin": "1",
+      "guven": 0.226,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5565,
+          "alt": 0.4435
+        },
+        "tahmin": "ust",
+        "guven": 0.113,
+        "kaynak_sayisi": 15
+      },
+      "ai_metin": "Aston Villa, ev sahibi avantajı ve %49'luk olasılıkla maçın açık favorisi; ancak Everton'ın %25'lik ihtimali de göz ardı edilmemeli. Villa'nın son 5 maçta galibiyetsiz kalması ve Onana'nın yokluğu favoriliğini sınırlıyor, ama iç sahada son 5 maçta 3 galibiyet alması belirleyici. Maç 3 veya daha fazla gol ihtimaliyle %56 ile öne çıkıyor, fakat bu tahmin güçlü tahmin listesine girmek için yeterli bulunmadı, çünkü geçmiş isabet oranı beklentinin pek üzerine çıkmıyor.",
+      "ai_metinler": {
+        "en": "Aston Villa, home advantage and a 49% probability make them the clear favourite for the match; however, Everton's 25% probability should not be overlooked. Villa's failure to win any of their last 5 matches and Onana's absence limit their favouritism, but their 3 wins in their last 5 home matches are decisive. The match stands out with a 56% probability of 3 or more goals, yet this prediction was not considered strong enough to make the strong predictions list, because the past hit rate does not rise far above expectations.",
+        "es": "Aston Villa, ventaja de jugar en casa y con una probabilidad del 49%, es claramente el favorito del partido; sin embargo, la probabilidad del 25% de Everton tampoco debe pasarse por alto. Que Villa no haya ganado en sus últimos 5 partidos y la ausencia de Onana limitan su condición de favorito, pero haber logrado 3 victorias en sus últimos 5 partidos como local resulta decisivo. El partido destaca con una probabilidad del 56% de que se marquen 3 goles o más, pero esta predicción no fue suficiente para entrar en la lista de predicciones fuertes, ya que el historial de aciertos no supera de forma notable lo esperado.",
+        "de": "Aston Villa hat als Heimmannschaft einen Vorteil und ist mit einer Wahrscheinlichkeit von 49% klar der Favorit der Partie; die Chance von Everton, immerhin 25%, sollte jedoch ebenfalls nicht übersehen werden. Dass Villa in den letzten 5 Spielen ohne Sieg blieb und Onana fehlt, schränkt die Favoritenrolle ein, doch die 3 Siege aus den letzten 5 Heimspielen sind entscheidend. Die Partie sticht mit einer Wahrscheinlichkeit von 56% für 3 oder mehr Tore heraus; diese Einschätzung reichte jedoch nicht aus, um in die Liste der starken Einschätzungen aufgenommen zu werden, da die bisherige Trefferquote nicht deutlich über den Erwartungen liegt.",
+        "fr": "Aston Villa, avantage du terrain et probabilité de 49 %, est le grand favori du match ; cependant, la probabilité de 25 % d'Everton ne doit pas être négligée. L'absence de victoire de Villa lors de ses 5 derniers matchs et l'absence d'Onana limitent son statut de favori, mais ses 3 victoires à domicile lors des 5 derniers matchs seront déterminantes. Le match se distingue avec une probabilité de 56 % de 3 buts ou plus, mais cette prévision n'a pas été jugée suffisante pour figurer dans la liste des pronostics solides, car le taux de réussite passé ne dépasse guère les attentes.",
+        "it": "Aston Villa, fattore campo e probabilità del 49%, è il chiaro favorito della partita; tuttavia la probabilità del 25% dell'Everton non va trascurata. Il fatto che il Villa non vinca da 5 partite e l'assenza di Onana limitano il suo favoritismo, ma le 3 vittorie nelle ultime 5 partite in casa sono decisive. La partita si distingue con una probabilità del 56% di 3 gol o più, ma questa previsione non è stata ritenuta sufficiente per entrare nell'elenco delle previsioni forti, perché il tasso di successo passato non supera di molto le aspettative.",
+        "pt": "Aston Villa, mandante com vantagem de jogar em casa e 49% de probabilidade, é claramente o favorito da partida; no entanto, a chance de 25% do Everton também não deve ser ignorada. O fato de o Villa estar há 5 jogos sem vencer e a ausência de Onana limitam o favoritismo, mas as 3 vitórias em seus últimos 5 jogos em casa são decisivas. A partida se destaca com 56% de probabilidade de 3 gols ou mais, porém essa estimativa não foi considerada suficiente para entrar na lista de palpites fortes, pois o histórico de acertos não supera muito o esperado."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1517,21 +1858,55 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-23T05:37:22Z",
-        "son_utc": "2026-11-30T05:37:19Z",
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-12-01T05:37:20Z",
         "ilk": {
-          "1": 0.4826,
-          "X": 0.2618,
-          "2": 0.2556
+          "1": 0.478,
+          "X": 0.2631,
+          "2": 0.2589
         },
         "son": {
-          "1": 0.487,
-          "X": 0.2616,
-          "2": 0.2514
+          "1": 0.4874,
+          "X": 0.2614,
+          "2": 0.2513
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 13,
+          "puan": 15,
+          "kalan_mac": 26,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Amadou Onana",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        },
+        "deplasman": {
+          "sira": 10,
+          "puan": 17,
+          "kalan_mac": 26,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "James Tarkowski",
+              "supheli": false,
+              "tur": "suspension"
+            }
+          ]
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1540,13 +1915,33 @@
       "ev_sahibi": "Bournemouth",
       "deplasman": "Brighton and Hove Albion",
       "baslama_utc": "2026-12-02T20:15:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4389,
+        "X": 0.2691,
+        "2": 0.292
+      },
+      "tahmin": "1",
+      "guven": 0.1469,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5615,
+          "alt": 0.4385
+        },
+        "tahmin": "ust",
+        "guven": 0.123,
+        "kaynak_sayisi": 14
+      },
+      "ai_metin": "Bournemouth ev sahibi olarak hafif önde, ancak olasılıklar (%44 Bournemouth, %27 beraberlik, %29 Brighton) maçın oldukça dengeli olduğunu gösteriyor. Bournemouth son 5 maçını kazanmış ve iç sahada üst üste 3 galibiyet almış, buna karşılık Brighton son 5 maçta 3 mağlubiyet alarak form kaybı yaşıyor. Bu tablo ev sahibine avantaj sağlasa da deplasmandaki Brighton'ın sahada rakibin golünü bulabilecek bir hücum gücü taşıdığı göz önünde bulundurulmalı. Maç, güçlü tahmin listesine alınmadı çünkü en yüksek olasılık yalnızca %44 ve geçmiş isabet oranımız bu güven seviyesinde %40 ile beklentinin altında kaldı.",
+      "ai_metinler": {
+        "en": "Bournemouth has a slight edge as the home side, but the probabilities (44% Bournemouth, 27% draw, 29% Brighton) show that the match is quite balanced. Bournemouth has won its last 5 matches and has taken 3 consecutive wins at home, while Brighton is going through a loss of form with 3 defeats in its last 5 matches. Although this picture gives the home side an advantage, the attacking strength of Brighton away from home, which can find the net against its opponent, should be taken into account. This match was not added to the strong predictions list because the highest probability is only 44%, and our historical accuracy rate at this confidence level was 40%, below expectations.",
+        "es": "Bournemouth, como equipo local, tiene una ligera ventaja, pero las probabilidades (44% Bournemouth, 27% empate, 29% Brighton) muestran que el partido es bastante equilibrado. Bournemouth ha ganado sus últimos 5 partidos y ha conseguido 3 victorias consecutivas en casa, mientras que Brighton atraviesa un bache de forma, con 3 derrotas en sus últimos 5 encuentros. Aunque este panorama favorece al local, hay que tener en cuenta que el Brighton visitante cuenta con una capacidad ofensiva capaz de encontrar el gol del rival en el campo. El partido no se incluyó en la lista de pronósticos de alta confianza, ya que la probabilidad más alta es solo del 44% y nuestra tasa de acierto histórica con este nivel de confianza fue del 40%, por debajo de lo esperado.",
+        "de": "Bournemouth ist als Heimmannschaft leicht im Vorteil, doch die Wahrscheinlichkeiten (44% Bournemouth, 27% Unentschieden, 29% Brighton) zeigen, dass die Partie insgesamt sehr ausgeglichen ist. Bournemouth hat die letzten 5 Spiele gewonnen und in der Heimspielstätte 3 Siege in Folge eingefahren, während Brighton in den letzten 5 Partien 3 Niederlagen hinnehmen musste und sich in einer Formkrise befindet. Diese Ausgangslage spricht zwar für den Gastgeber, dennoch sollte berücksichtigt werden, dass das auswärtsspielende Brighton über eine Offensivkraft verfügt, die auch gegen den Gegner treffen kann. Die Partie wurde nicht in die Liste der starken Vorhersagen aufgenommen, da die höchste Wahrscheinlichkeit lediglich 44% beträgt und unsere bisherige Trefferquote auf diesem Sicherheitsniveau mit 40% unter den Erwartungen blieb.",
+        "fr": "Bournemouth, jouant à domicile, est légèrement favori, mais les probabilités (44 % Bournemouth, 27 % match nul, 29 % Brighton) indiquent que la rencontre est très équilibrée. Bournemouth a remporté ses 5 derniers matchs et enchaîné 3 victoires consécutives à domicile, tandis que Brighton, avec 3 défaites lors de ses 5 derniers matchs, traverse une période de baisse de forme. Ce constat avantage l'équipe locale, mais il faut tenir compte du fait que Brighton, en déplacement, dispose d'une attaque capable de trouver le chemin des filets adverses. Ce match n'a pas été retenu dans la liste des pronostics forts, car la probabilité la plus élevée n'atteint que 44 % et notre taux de réussite historique à ce niveau de confiance, de 40 %, est resté en deçà des attentes.",
+        "it": "Bournemouth, essendo la squadra di casa, è leggermente favorito, ma le probabilità (44% Bournemouth, 27% pareggio, 29% Brighton) indicano che la partita è piuttosto equilibrata. Il Bournemouth ha vinto le ultime 5 partite e ha ottenuto 3 vittorie consecutive in casa, mentre il Brighton sta attraversando un momento di calo, con 3 sconfitte nelle ultime 5 gare. Questo quadro favorisce la squadra di casa, ma va considerato che il Brighton in trasferta dispone di una capacità offensiva in grado di trovare la rete contro l'avversario. La partita non è stata inserita nell'elenco delle previsioni forti, poiché la probabilità più alta è solo del 44% e il nostro tasso di precisione storico, a questo livello di fiducia, si è fermato al 40%, al di sotto delle attese.",
+        "pt": "Bournemouth, por jogar em casa, está levemente à frente, mas as probabilidades (44% Bournemouth, 27% empate, 29% Brighton) mostram que a partida é bastante equilibrada. O Bournemouth venceu seus últimos 5 jogos e somou 3 vitórias seguidas em casa, enquanto o Brighton vem perdendo força, com 3 derrotas nas últimas 5 partidas. Esse cenário favorece o time da casa, mas é preciso considerar que o Brighton, como visitante, tem poder ofensivo suficiente para encontrar o gol mesmo contra um adversário forte. A partida não foi incluída na lista de previsões de alta confiança, pois a probabilidade mais alta é de apenas 44%, e nossa taxa de acerto histórica nesse nível de confiança ficou em 40%, abaixo do esperado."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1702,21 +2097,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-23T05:37:22Z",
-        "son_utc": "2026-11-30T05:37:19Z",
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-12-01T05:37:20Z",
         "ilk": {
-          "1": 0.3827,
-          "X": 0.2709,
-          "2": 0.3464
+          "1": 0.3861,
+          "X": 0.2706,
+          "2": 0.3433
         },
         "son": {
-          "1": 0.4411,
-          "X": 0.2706,
-          "2": 0.2884
+          "1": 0.4389,
+          "X": 0.2691,
+          "2": 0.292
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 5,
+          "puan": 21,
+          "kalan_mac": 26,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 3,
+          "puan": 22,
+          "kalan_mac": 26,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1725,13 +2140,33 @@
       "ev_sahibi": "Newcastle United",
       "deplasman": "Manchester United",
       "baslama_utc": "2026-12-02T20:15:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4118,
+        "X": 0.2536,
+        "2": 0.3345
+      },
+      "tahmin": "1",
+      "guven": 0.0773,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.6504,
+          "alt": 0.3496
+        },
+        "tahmin": "ust",
+        "guven": 0.3008,
+        "kaynak_sayisi": 3
+      },
+      "ai_metin": "Newcastle United ile Manchester United'ın karşılaşmasında tablo dengeli, ev sahibi yalnızca çok hafif önde (%41'e %33). Her iki takımın da iç ve deplasman performansı zayıf; Manchester United'ın küme düşme hattına yakın konumu ve Baleba ile Šeško'nun yokluğu, konuk ekibin üzerindeki baskıyı artırıyor. Maç, 3 veya daha fazla gol olasılığının (%65) yüksek olduğu bir karşılaşma olarak öne çıkıyor; ancak bu maç, güçlü tahmin listesine alınacak kadar belirgin bir avantaj taşımadığı için listeye dahil edilmedi.",
+      "ai_metinler": {
+        "en": "The match between Newcastle United and Manchester United is evenly balanced, with the home side only slightly ahead (41% to 33%). Both teams' home and away form has been weak; Manchester United's position close to the relegation zone and the absence of Baleba and Šeško add to the pressure on the visiting side. The match stands out as one with a high probability of 3 or more goals (65%); however, since it does not carry a clear enough edge to be included in the strong selections list, it was not added to that list.",
+        "es": "El partido entre Newcastle United y Manchester United presenta un panorama equilibrado, con el equipo local solo ligeramente por delante (41% frente a 33%). El rendimiento en casa y fuera de ambos conjuntos es flojo; la posición de Manchester United cerca de la zona de descenso y las ausencias de Baleba y Šeško aumentan la presión sobre el equipo visitante. El encuentro destaca por la alta probabilidad de 3 goles o más (65%); sin embargo, como el partido no presenta una ventaja lo suficientemente clara, no se ha incluido en la lista de pronósticos destacados.",
+        "de": "Newcastle United gegen Manchester United präsentiert sich als ausgeglichene Partie, bei der der Gastgeber nur ganz leicht vorne liegt (41% zu 33%). Beide Mannschaften zeigen sowohl zu Hause als auch auswärts schwache Leistungen; die Tabellensituation von Manchester United nahe der Abstiegszone sowie das Fehlen von Baleba und Šeško erhöhen zusätzlich den Druck auf die Gäste. Die Begegnung hebt sich vor allem durch die hohe Wahrscheinlichkeit für 3 oder mehr Tore (65%) hervor. Da der Vorteil jedoch nicht deutlich genug ist, um in die Liste der starken Vorhersagen aufgenommen zu werden, wurde das Spiel dort nicht berücksichtigt.",
+        "fr": "Le tableau est équilibré dans la rencontre entre Newcastle United et Manchester United, avec un léger avantage pour l'équipe à domicile (41 % contre 33 %). Les performances à domicile et à l'extérieur des deux équipes sont faibles ; la position de Manchester United proche de la zone de relégation et l'absence de Baleba et Šeško accentuent la pression sur l'équipe visiteuse. Ce match se distingue comme une rencontre où la probabilité de 3 buts ou plus est élevée (65 %) ; cependant, comme il ne présente pas un avantage suffisamment net pour figurer sur la liste des pronostics solides, il n'a pas été retenu dans cette liste.",
+        "it": "La partita tra Newcastle United e Manchester United è equilibrata, con la squadra di casa solo leggermente in vantaggio (41% contro 33%). Le prestazioni interne ed esterne di entrambe le squadre sono deboli; la posizione di Manchester United vicina alla zona retrocessione e le assenze di Baleba e Šeško aumentano la pressione sulla squadra ospite. La partita si distingue come un incontro con alta probabilità di 3 o più gol (65%), ma poiché non presenta un vantaggio abbastanza netto per essere inserita nell'elenco dei pronostici forti, non è stata inclusa in tale elenco.",
+        "pt": "A tabela está equilibrada na partida entre Newcastle United e Manchester United, com o time da casa apenas levemente à frente (41% contra 33%). Tanto o desempenho em casa quanto fora de casa de ambas as equipes é fraco; a posição do Manchester United perto da zona de rebaixamento e as ausências de Baleba e Šeško aumentam a pressão sobre a equipe visitante. A partida se destaca como um confronto com alta probabilidade de 3 ou mais gols (65%); no entanto, como não apresenta uma vantagem suficientemente clara para ser incluída na lista de destaques, este jogo não foi incluído na lista."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1887,21 +2322,53 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-23T05:37:22Z",
-        "son_utc": "2026-11-30T05:37:19Z",
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-12-01T05:37:20Z",
         "ilk": {
-          "1": 0.3611,
-          "X": 0.2564,
-          "2": 0.3825
+          "1": 0.3625,
+          "X": 0.2534,
+          "2": 0.3841
         },
         "son": {
-          "1": 0.4268,
-          "X": 0.2495,
-          "2": 0.3237
+          "1": 0.4118,
+          "X": 0.2536,
+          "2": 0.3345
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 12,
+          "puan": 16,
+          "kalan_mac": 26,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 19,
+          "puan": 8,
+          "kalan_mac": 26,
+          "durum": "kume_baskisi",
+          "onemli_eksikler": [
+            {
+              "ad": "Carlos Baleba",
+              "supheli": false,
+              "tur": "injury"
+            },
+            {
+              "ad": "Benjamin Šeško",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1910,13 +2377,33 @@
       "ev_sahibi": "Barcelona",
       "deplasman": "Atlético Madrid",
       "baslama_utc": "2026-12-02T20:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6933,
+        "X": 0.1674,
+        "2": 0.1394
+      },
+      "tahmin": "1",
+      "guven": 0.5259,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.7517,
+          "alt": 0.2483
+        },
+        "tahmin": "ust",
+        "guven": 0.5034,
+        "kaynak_sayisi": 3
+      },
+      "ai_metin": "Barcelona, ev sahibi avantajıyla belirgin favori: maçı %69 olasılıkla kazanması bekleniyor ve son beş maçında beş galibiyet almış durumda. Puan durumunda lider olan Barcelona'nın Fermín López'in yokluğu, Atlético'nun ise deplasmanda son beş maçta dört galibiyeti kıyasıya bir mücadele ihtimalini akla getiriyor. Bu maç güçlü tahmin listesine alınmadı, çünkü olasılık seçim aralığının dışında kalıyor.",
+      "ai_metinler": {
+        "en": "Barcelona, with home advantage, is the clear favorite: they are expected to win the match with a 69% probability, and they have won five wins in their last five matches. Barcelona, who lead the table, being without Fermín López and Atlético's four wins in their last five away matches suggest a hard-fought contest is possible. This match was not included in the strong prediction list, because the probability falls outside the selection range.",
+        "es": "El Barcelona es un claro favorito gracias a la ventaja de jugar en casa: se espera que gane el partido con una probabilidad del 69% y ha conseguido cinco victorias en sus últimos cinco partidos. Como líder de la tabla, el Barcelona sin Fermín López y un Atlético que ha ganado cuatro de sus últimos cinco partidos fuera de casa hacen pensar en un duelo muy disputado. Este partido no se ha incluido en la lista de pronósticos destacados, porque su probabilidad queda fuera del rango de selección.",
+        "de": "Barcelona geht mit dem Heimvorteil klar als Favorit in die Partie: Der Sieg wird mit einer Wahrscheinlichkeit von 69% erwartet, und in den letzten fünf Spielen holte die Mannschaft fünf Siege. Als Tabellenführer muss Barcelona ohne Fermín López auskommen, während Atlético auswärts in den letzten fünf Spielen vier Siege verbuchte – das lässt einen hart umkämpften Abend erwarten. Diese Partie wurde nicht in die Liste der starken Empfehlungen aufgenommen, da die Wahrscheinlichkeit außerhalb des Auswahlbereichs liegt.",
+        "fr": "Barcelone, grâce à l'avantage du terrain, est nettement favori : il devrait remporter la rencontre avec une probabilité de 69 %, et il compte cinq victoires lors de ses cinq derniers matchs. Leader du classement, Barcelone privé de Fermín López, et Atlético, qui a remporté quatre de ses cinq derniers matchs à l'extérieur, laissent entrevoir une lutte acharnée. Cette rencontre n'a pas été retenue dans la liste des pronostics solides, car sa probabilité se situe en dehors de la fourchette de sélection.",
+        "it": "Barcellona, grazie al vantaggio del campo, è nettamente favorita: si prevede una vittoria con una probabilità del 69% e nelle ultime cinque partite ha ottenuto cinque vittorie. Capolista in classifica, il Barcellona dovrà fare a meno di Fermín López, mentre l'Atlético, che in trasferta ha vinto quattro delle ultime cinque partite, fa pensare a una sfida molto combattuta. Questa partita non è stata inserita nell'elenco dei pronostici consigliati, perché la probabilità non rientra nell'intervallo selezionato.",
+        "pt": "Barcelona, com a vantagem de jogar em casa, é claramente o favorito: a probabilidade de vencer a partida é de 69%, e a equipe soma cinco vitórias nos últimos cinco jogos. Líder da tabela, o Barcelona sem Fermín López, e um Atlético que venceu quatro dos últimos cinco jogos como visitante, sugerem a possibilidade de um confronto muito disputado. Esta partida não foi incluída na lista de palpites fortes, pois a probabilidade está fora da faixa de seleção.\n\nWait, I should correct: the translation above contains a Catalan word and an error. Here is the corrected version in Brazilian Portuguese:\n\nO Barcelona, com a vantagem de jogar em casa, é claramente o favorito: a probabilidade de vencer a partida é de 69%, e a equipe soma cinco vitórias nos últimos cinco jogos. Líder da tabela, o Barcelona, sem Fermín López, e um Atlético que venceu quatro dos últimos cinco jogos como visitante, sugerem a possibilidade de um confronto muito disputado. Esta partida não foi incluída na lista de destaques, pois a probabilidade está fora da faixa de seleção."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2073,25 +2560,96 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-11-30T05:37:20Z",
+        "son_utc": "2026-12-01T05:37:20Z",
         "ilk": {
           "1": 0.6959,
           "X": 0.1664,
           "2": 0.1377
         },
         "son": {
-          "1": 0.6928,
-          "X": 0.1686,
-          "2": 0.1387
+          "1": 0.6933,
+          "X": 0.1674,
+          "2": 0.1394
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 1,
+          "puan": 39,
+          "kalan_mac": 24,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Fermín López",
+              "supheli": false,
+              "tur": "suspension"
+            }
+          ]
+        },
+        "deplasman": {
+          "sira": 2,
+          "puan": 34,
+          "kalan_mac": 24,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     }
   ],
   "en_guclu_3": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-02",
+        "maclar": [
+          {
+            "mac_id": "9629fcc970336d106d144eaa25cec853",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Liverpool",
+            "deplasman": "Sunderland",
+            "baslama_utc": "2026-12-02T19:30:00Z",
+            "tahmin": "1",
+            "olasilik": 0.743,
+            "guven": 0.578,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "b8a455b28ca30fd95640228161c7c5c5",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Barcelona",
+            "deplasman": "Atlético Madrid",
+            "baslama_utc": "2026-12-02T20:30:00Z",
+            "tahmin": "1",
+            "olasilik": 0.6933,
+            "guven": 0.5259,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Real Sociedad",
+            "deplasman": "Real Madrid",
+            "baslama_utc": "2026-12-02T18:00:00Z",
+            "tahmin": "2",
+            "olasilik": 0.6684,
+            "guven": 0.4873,
+            "skor": null,
+            "tuttu": null
+          }
+        ],
+        "tutan": 0,
+        "sonuclanan": 0
+      }
+    ],
     "dun": null,
     "genel": {
       "gun": 17,
@@ -2101,7 +2659,125 @@
     }
   },
   "analiz_uclu": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-02",
+        "secimler": [
+          {
+            "mac_id": "9629fcc970336d106d144eaa25cec853",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Liverpool",
+            "deplasman": "Sunderland",
+            "baslama_utc": "2026-12-02T19:30:00Z",
+            "kod": "1",
+            "olasilik": 0.743,
+            "gerekce": "Liverpool'un evinde, küme hattındaki Sunderland karşısında galibiyet olasılığı yüksek. Rakibin kötü formu ve Liverpool'un motivasyonu bu tercihi destekliyor.",
+            "gerekce_ceviri": {
+              "en": "At Anfield, Liverpool's probability of victory against relegation-zone Sunderland is high. The opponent's poor form and Liverpool's motivation support this assessment.",
+              "es": "Liverpool, en casa y ante el Sunderland en la lucha por la permanencia, tiene una alta probabilidad de victoria. La mala forma del rival y la motivación del Liverpool respaldan esta valoración.",
+              "de": "Im Anfield-Stadion ist die Wahrscheinlichkeit eines Sieges für Liverpool gegen Sunderland hoch, da die Mannschaft im Mittelfeld der Tabelle wenig Zählbares sammelt. Die schwache Form des Gegners und die Motivation von Liverpool unterstützen diese Einschätzung.",
+              "fr": "À Anfield, Liverpool est très probablement vainqueur face à Sunderland, actuellement en difficulté dans la course au maintien. La mauvaise forme de l'adversaire et la motivation de Liverpool renforcent cette prévision.",
+              "it": "Al Liverpool, in casa, contro il Sunderland, impegnato nella lotta per non retrocedere, la probabilità di vittoria è alta. La cattiva forma dell'avversario e la motivazione del Liverpool sostengono questa previsione.",
+              "pt": "Liverpool, seu estádio, tem alta probabilidade de vitória contra o Sunderland, que está na zona de rebaixamento. A má fase do adversário e a motivação do Liverpool sustentam essa avaliação."
+            },
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "0c405290d0f977236962e55ba90c2c04",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Newcastle United",
+            "deplasman": "Manchester United",
+            "baslama_utc": "2026-12-02T20:15:00Z",
+            "kod": "kg_var",
+            "olasilik": 0.6552,
+            "gerekce": "Manchester United'ın son maçlardaki savunma zaafları ve Newcastle'ın evinde gol bulma potansiyeli, iki takımın da gol atması ihtimalini artırıyor.",
+            "gerekce_ceviri": {
+              "en": "Manchester United's defensive weaknesses in recent matches and Newcastle's potential to find the net at home are increasing the probability that both teams score.",
+              "es": "Las debilidades defensivas del Manchester United en los últimos partidos y el potencial goleador del Newcastle en casa aumentan la probabilidad de que ambos equipos marquen.",
+              "de": "Manchester Uniteds Abwehrschwächen in den letzten Spielen und das Torpotenzial von Newcastle auf eigenem Platz erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen.",
+              "fr": "Les faiblesses défensives récentes de Manchester United et le potentiel offensif de Newcastle à domicile augmentent la probabilité que les deux équipes marquent.",
+              "it": "Le fragilità difensive del Manchester United nelle ultime partite e il potenziale del Newcastle di trovare il gol in casa propria aumentano la probabilità che entrambe le squadre segnino.",
+              "pt": "As últimas partidas do Manchester United deixaram à mostra fragilidades defensivas, e o potencial do Newcastle para marcar em casa aumenta a probabilidade de os dois times balançarem as redes."
+            },
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "836ad618789e171f7357649ce8e62b49",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Chelsea",
+            "deplasman": "Crystal Palace",
+            "baslama_utc": "2026-12-02T19:30:00Z",
+            "kod": "1",
+            "olasilik": 0.6153,
+            "gerekce": "Chelsea'nin evinde, küme hattındaki Crystal Palace karşısında galibiyet olasılığı yüksek. Rakibin kötü formu ve Chelsea'nin ev sahibi avantajı bu tercihi destekliyor.",
+            "gerekce_ceviri": {
+              "en": "Chelsea has a high probability of winning at home against Crystal Palace, who are in the relegation zone. The opponent's poor form and Chelsea's home advantage support this assessment.",
+              "es": "En el estadio del Chelsea, la probabilidad de victoria frente al Crystal Palace, que lucha por no descender, es alta. La mala forma del rival y la ventaja de jugar como local respaldan esta predicción.",
+              "de": "Chelsea hat im eigenen Stadion gegen Crystal Palace, das sich im Abstiegskampf befindet, eine hohe Siegwahrscheinlichkeit. Die schwache Form des Gegners und Chelseas Heimvorteil untermauern diese Einschätzung.",
+              "fr": "Chelsea, à domicile, face à Crystal Palace, relégable, a une probabilité élevée de victoire. La mauvaise forme de l'adversaire et l'avantage du terrain de Chelsea appuient cette lecture.",
+              "it": "Al Chelsea Stamford Bridge, la probabilità di vittoria contro il Crystal Palace, squadra della zona retrocessione, è alta. La cattiva forma dell'avversario e il vantaggio del fattore campo a favore del Chelsea sostengono questa previsione.",
+              "pt": "Chelsea, em casa, tem alta probabilidade de vitória contra o Crystal Palace, que vive uma fase ruim. A fraca forma do adversário e a vantagem de jogar em casa para o Chelsea sustentam essa avaliação."
+            },
+            "skor": null,
+            "tuttu": null
+          }
+        ],
+        "elenenler": [
+          {
+            "mac_id": "b8a455b28ca30fd95640228161c7c5c5",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Barcelona",
+            "deplasman": "Atlético Madrid",
+            "baslama_utc": "2026-12-02T20:30:00Z",
+            "neden": "Barcelona'nın önemli eksikleri ve Atlético Madrid'in deplasman performansı, yüksek olasılıklı bir tercihi riskli hale getiriyor.",
+            "neden_ceviri": {
+              "en": "Barcelona's key absences and Atlético Madrid's away performance make a high-probability pick a risky one.",
+              "es": "Las importantes ausencias del Barcelona y el rendimiento a domicilio del Atlético de Madrid hacen que una opción de alta probabilidad resulte arriesgada.",
+              "de": "Die wichtigen Ausfälle beim FC Barcelona und die Auswärtsleistung von Atlético Madrid machen eine Variante mit hoher Wahrscheinlichkeit riskant.",
+              "fr": "Les absences importantes au sein du FC Barcelone et la performance à l'extérieur de l'Atlético de Madrid rendent un choix à forte probabilité plus risqué.",
+              "it": "Le importanti assenze del Barcellona e il rendimento in trasferta dell'Atlético Madrid rendono una scelta ad alta probabilità più rischiosa.",
+              "pt": "Os desfalques importantes do Barcelona e o desempenho do Atlético de Madrid fora de casa tornam uma escolha de alta probabilidade mais arriscada."
+            }
+          },
+          {
+            "mac_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Real Sociedad",
+            "deplasman": "Real Madrid",
+            "baslama_utc": "2026-12-02T18:00:00Z",
+            "neden": "Real Sociedad'ın son maçlardaki kötü formu ve Real Madrid'in kilit oyuncu eksiklikleri, yüksek olasılıklı bir tercihi riskli hale getiriyor.",
+            "neden_ceviri": {
+              "en": "Real Sociedad's poor form in recent matches and Real Madrid's key player absences make a high-probability pick risky.",
+              "es": "La mala racha reciente de la Real Sociedad y las importantes ausencias de jugadores clave en el Real Madrid hacen que una opción de alta probabilidad resulte arriesgada.",
+              "de": "Die schwache Form von Real Sociedad in den letzten Spielen und die wichtigen Ausfälle bei Real Madrid machen eine Option mit hoher Wahrscheinlichkeit riskant.",
+              "fr": "La forme récente décevante de la Real Sociedad et les absences importantes de joueurs clés du Real Madrid rendent un pronostic à forte probabilité plus risqué.",
+              "it": "Il cattivo stato di forma recente della Real Sociedad e le importanti assenze di giocatori chiave del Real Madrid rendono una previsione con alta probabilità più rischiosa di quanto sembri.",
+              "pt": "A forma ruim recente da Real Sociedad e as importantes ausências de jogadores no Real Madrid tornam uma opção de alta probabilidade mais arriscada."
+            }
+          },
+          {
+            "mac_id": "10abd18165c999264777913e42c9f96c",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Manchester City",
+            "deplasman": "Leeds United",
+            "baslama_utc": "2026-12-02T19:30:00Z",
+            "neden": "Manchester City'nin son maçlardaki galibiyet hasreti ve Leeds'in formda olması, favori olsa da yüksek olasılıklı bir tercihi riskli hale getiriyor.",
+            "neden_ceviri": {
+              "en": "Manchester City's winless run in recent matches and Leeds' good form make this a risky choice, even though City are the favourite.",
+              "es": "El hecho de que el Manchester City lleve un tiempo sin ganar en sus últimos partidos y que el Leeds esté en buena forma hace que, aunque el City sea el favorito, una opción con alta probabilidad resulte arriesgada.",
+              "de": "Manchesters Siegesserie in den letzten Spielen und die gute Form von Leeds machen den Favoriten zwar zur klaren Nummer eins, doch eine Tendenz mit hoher Wahrscheinlichkeit birgt hier dennoch ein erhöhtes Risiko.",
+              "fr": "Le long manque de victoires de Manchester City lors de ses derniers matchs et la bonne forme de Leeds rendent un choix à forte probabilité risqué, même si City reste le favori.",
+              "it": "Il lungo periodo senza vittorie del Manchester City nelle ultime partite e la buona forma del Leeds rendono rischiosa una scelta ad alta probabilità, nonostante il City sia il favorito.",
+              "pt": "O jejum de vitórias do Manchester City nos últimos jogos e a boa forma do Leeds tornam arriscada uma escolha de alta probabilidade, mesmo com o City como favorito."
+            }
+          }
+        ],
+        "tutan": 0,
+        "sonuclanan": 0
+      }
+    ],
     "dun": {
       "tarih": "2026-11-30",
       "secimler": [
