@@ -1,1189 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-02T19:30:51Z",
-  "mac_sayisi": 8,
+  "guncelleme_utc": "2026-12-02T20:30:48Z",
+  "mac_sayisi": 6,
   "maclar": [
-    {
-      "mac_id": "5f5235df01a384e23ff224101ff175e1",
-      "lig": "soccer_epl",
-      "ev_sahibi": "Brentford",
-      "deplasman": "Arsenal",
-      "baslama_utc": "2026-12-02T20:15:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.2313,
-        "X": 0.2626,
-        "2": 0.5061
-      },
-      "tahmin": "2",
-      "guven": 0.2435,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5286,
-          "alt": 0.4714
-        },
-        "tahmin": "ust",
-        "guven": 0.0572,
-        "kaynak_sayisi": 15
-      },
-      "ai_metin": "Arsenal, deplasmanda %51 olasılıkla galibiyete daha yakın görünüyor; Brentford'un %23 galibiyet ihtimali ve lider Arsenal'in 9 puan önde olması bu farkı açıklıyor. Brentford'da Yehor Yarmoliuk'un şüpheli, Arsenal'de Declan Rice'ın şüpheli durumu maçın dengesini etkileyebilir, ancak asıl belirleyici unsur Arsenal'in deplasman formu. Maç, bağlamda yer alan güçlü tahmin koşullarını taşıdığı için listeye alındı.",
-      "ai_metinler": {
-        "en": "Arsenal is looking closer to a win on the road, with a 51% probability of victory, and Brentford's 23% chance of winning, along with league leader Arsenal sitting 9 points ahead, explains that gap. Yehor Yarmoliuk's doubtful status for Brentford and Declan Rice's doubtful status for Arsenal could affect the balance of the match, but the decisive factor is Arsenal's away form. The match was included in the list because it carries the strong forecast conditions present in the context.",
-        "es": "Arsenal parece más cerca de la victoria a domicilio con una probabilidad del 51%; el 23% de probabilidad de victoria de Brentford y que el líder Arsenal esté 9 puntos por delante explican esta diferencia. La situación de Yehor Yarmoliuk en Brentford, en duda, y la de Declan Rice en Arsenal, también en duda, podría afectar al equilibrio del partido, pero el factor decisivo es la forma de Arsenal como visitante. El partido fue incluido en la lista porque cumple las sólidas condiciones de pronóstico que aparecen en el contexto.",
-        "de": "Arsenal liegt auswärts mit einer Wahrscheinlichkeit von 51% näher an einem Sieg, und dass Brentford nur eine Siegwahrscheinlichkeit von 23% hat, sowie der Umstand, dass der Tabellenführer Arsenal 9 Punkte vorne liegt, erklären diesen Unterschied. Der fragliche Status von Yehor Yarmoliuk bei Brentford und von Declan Rice bei Arsenal könnte das Gleichgewicht des Spiels beeinflussen, doch das entscheidende Element ist die Auswärtsform von Arsenal. Die Begegnung wurde aufgenommen, weil der Kontext starke Vorhersagebedingungen aufweist.",
-        "fr": "Arsenal semble plus proche de la victoire à l'extérieur, avec une probabilité de 51 %, et la probabilité de victoire de Brentford, à 23 %, ainsi que l'avance de 9 points de Arsenal en tête du classement, expliquent cet écart. Le statut incertain de Yehor Yarmoliuk chez Brentford et celui de Declan Rice chez Arsenal pourraient influencer l'équilibre du match, mais le facteur déterminant reste la forme de Arsenal à l'extérieur. Ce match a été retenu car il présente de solides conditions de pronostic dans le contexte.",
-        "it": "Arsenal, in trasferta, appare più vicino alla vittoria con una probabilità del 51%; il 23% di probabilità di vittoria del Brentford e il vantaggio di 9 punti della capolista Arsenal spiegano questa differenza. La situazione di Yehor Yarmoliuk, in dubbio nel Brentford, e quella di Declan Rice, in dubbio nell'Arsenal, potrebbero influenzare l'equilibrio della partita, ma l'elemento decisivo è la forma dell'Arsenal in trasferta. La partita è stata inserita nell'elenco perché presenta le solide condizioni di previsione indicate nel contesto.",
-        "pt": "Arsenal, na partida fora de casa, aparece com maior probabilidade de vitória, com 51%; a probabilidade de vitória do Brentford é de 23%, e a diferença de 9 pontos para o líder Arsenal ajuda a explicar esse quadro. A situação de Yehor Yarmoliuk, do Brentford, e a de Declan Rice, do Arsenal, que estão em dúvida, pode afetar o equilíbrio da partida, mas o fator decisivo é a forma do Arsenal como visitante. A partida foi incluída na lista porque reúne condições de previsão fortes no contexto."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_epl",
-              "rakip": "Manchester United",
-              "ic_saha": false,
-              "atilan": 4,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-23",
-              "lig": "soccer_epl",
-              "rakip": "Everton",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_epl",
-              "rakip": "Brighton and Hove Albion",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-10-31",
-              "lig": "soccer_epl",
-              "rakip": "Nottingham Forest",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-10-25",
-              "lig": "soccer_epl",
-              "rakip": "Hull City",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 11,
-            "yenilen": 3,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 7,
-            "yenilen": 2,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 7,
-            "yenilen": 5,
-            "ust25": 2
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_epl",
-              "rakip": "Manchester City",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Borussia Dortmund",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_epl",
-              "rakip": "Newcastle United",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-07",
-              "lig": "soccer_epl",
-              "rakip": "Hull City",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-04",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Slavia Praha",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 3,
-            "maglubiyet": 0,
-            "atilan": 8,
-            "yenilen": 6,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 2,
-            "maglubiyet": 0,
-            "atilan": 9,
-            "yenilen": 3,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 2,
-            "maglubiyet": 0,
-            "atilan": 8,
-            "yenilen": 5,
-            "ust25": 3
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-02T00:12:50Z",
-        "ilk": {
-          "1": 0.2119,
-          "X": 0.2565,
-          "2": 0.5315
-        },
-        "son": {
-          "1": 0.2412,
-          "X": 0.2653,
-          "2": 0.4935
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 6,
-          "puan": 20,
-          "kalan_mac": 26,
-          "durum": null,
-          "onemli_eksikler": [
-            {
-              "ad": "Yehor Yarmoliuk",
-              "supheli": true,
-              "tur": "injury"
-            },
-            {
-              "ad": "Igor Thiago",
-              "supheli": false,
-              "tur": "suspension"
-            }
-          ]
-        },
-        "deplasman": {
-          "sira": 1,
-          "puan": 29,
-          "kalan_mac": 26,
-          "durum": null,
-          "onemli_eksikler": [
-            {
-              "ad": "Declan Rice",
-              "supheli": true,
-              "tur": "injury"
-            },
-            {
-              "ad": "Bukayo Saka",
-              "supheli": false,
-              "tur": "injury"
-            }
-          ]
-        }
-      },
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "2198fb9aab762e9e1c8c6af4113a1d31",
-      "lig": "soccer_epl",
-      "ev_sahibi": "Aston Villa",
-      "deplasman": "Everton",
-      "baslama_utc": "2026-12-02T20:15:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.4874,
-        "X": 0.2614,
-        "2": 0.2513
-      },
-      "tahmin": "1",
-      "guven": 0.226,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5565,
-          "alt": 0.4435
-        },
-        "tahmin": "ust",
-        "guven": 0.113,
-        "kaynak_sayisi": 15
-      },
-      "ai_metin": "Aston Villa, ev sahibi avantajı ve %49'luk olasılıkla maçın açık favorisi; ancak Everton'ın %25'lik ihtimali de göz ardı edilmemeli. Villa'nın son 5 maçta galibiyetsiz kalması ve Onana'nın yokluğu favoriliğini sınırlıyor, ama iç sahada son 5 maçta 3 galibiyet alması belirleyici. Maç 3 veya daha fazla gol ihtimaliyle %56 ile öne çıkıyor, fakat bu tahmin güçlü tahmin listesine girmek için yeterli bulunmadı, çünkü geçmiş isabet oranı beklentinin pek üzerine çıkmıyor.",
-      "ai_metinler": {
-        "en": "Aston Villa, home advantage and a 49% probability make them the clear favourite for the match; however, Everton's 25% probability should not be overlooked. Villa's failure to win any of their last 5 matches and Onana's absence limit their favouritism, but their 3 wins in their last 5 home matches are decisive. The match stands out with a 56% probability of 3 or more goals, yet this prediction was not considered strong enough to make the strong predictions list, because the past hit rate does not rise far above expectations.",
-        "es": "Aston Villa, ventaja de jugar en casa y con una probabilidad del 49%, es claramente el favorito del partido; sin embargo, la probabilidad del 25% de Everton tampoco debe pasarse por alto. Que Villa no haya ganado en sus últimos 5 partidos y la ausencia de Onana limitan su condición de favorito, pero haber logrado 3 victorias en sus últimos 5 partidos como local resulta decisivo. El partido destaca con una probabilidad del 56% de que se marquen 3 goles o más, pero esta predicción no fue suficiente para entrar en la lista de predicciones fuertes, ya que el historial de aciertos no supera de forma notable lo esperado.",
-        "de": "Aston Villa hat als Heimmannschaft einen Vorteil und ist mit einer Wahrscheinlichkeit von 49% klar der Favorit der Partie; die Chance von Everton, immerhin 25%, sollte jedoch ebenfalls nicht übersehen werden. Dass Villa in den letzten 5 Spielen ohne Sieg blieb und Onana fehlt, schränkt die Favoritenrolle ein, doch die 3 Siege aus den letzten 5 Heimspielen sind entscheidend. Die Partie sticht mit einer Wahrscheinlichkeit von 56% für 3 oder mehr Tore heraus; diese Einschätzung reichte jedoch nicht aus, um in die Liste der starken Einschätzungen aufgenommen zu werden, da die bisherige Trefferquote nicht deutlich über den Erwartungen liegt.",
-        "fr": "Aston Villa, avantage du terrain et probabilité de 49 %, est le grand favori du match ; cependant, la probabilité de 25 % d'Everton ne doit pas être négligée. L'absence de victoire de Villa lors de ses 5 derniers matchs et l'absence d'Onana limitent son statut de favori, mais ses 3 victoires à domicile lors des 5 derniers matchs seront déterminantes. Le match se distingue avec une probabilité de 56 % de 3 buts ou plus, mais cette prévision n'a pas été jugée suffisante pour figurer dans la liste des pronostics solides, car le taux de réussite passé ne dépasse guère les attentes.",
-        "it": "Aston Villa, fattore campo e probabilità del 49%, è il chiaro favorito della partita; tuttavia la probabilità del 25% dell'Everton non va trascurata. Il fatto che il Villa non vinca da 5 partite e l'assenza di Onana limitano il suo favoritismo, ma le 3 vittorie nelle ultime 5 partite in casa sono decisive. La partita si distingue con una probabilità del 56% di 3 gol o più, ma questa previsione non è stata ritenuta sufficiente per entrare nell'elenco delle previsioni forti, perché il tasso di successo passato non supera di molto le aspettative.",
-        "pt": "Aston Villa, mandante com vantagem de jogar em casa e 49% de probabilidade, é claramente o favorito da partida; no entanto, a chance de 25% do Everton também não deve ser ignorada. O fato de o Villa estar há 5 jogos sem vencer e a ausência de Onana limitam o favoritismo, mas as 3 vitórias em seus últimos 5 jogos em casa são decisivas. A partida se destaca com 56% de probabilidade de 3 gols ou mais, porém essa estimativa não foi considerada suficiente para entrar na lista de palpites fortes, pois o histórico de acertos não supera muito o esperado."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_epl",
-              "rakip": "Ipswich Town",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Galatasaray",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_epl",
-              "rakip": "Sunderland",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_epl",
-              "rakip": "Manchester United",
-              "ic_saha": false,
-              "atilan": 4,
-              "yenilen": 4,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-03",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Barcelona",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 3,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 3,
-            "maglubiyet": 2,
-            "atilan": 6,
-            "yenilen": 10,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 2,
-            "maglubiyet": 0,
-            "atilan": 12,
-            "yenilen": 3,
-            "ust25": 3
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 7,
-            "yenilen": 10,
-            "ust25": 3
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_epl",
-              "rakip": "Liverpool",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-23",
-              "lig": "soccer_epl",
-              "rakip": "Brentford",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 4,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-06",
-              "lig": "soccer_epl",
-              "rakip": "Coventry City",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-02",
-              "lig": "soccer_epl",
-              "rakip": "Newcastle United",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-10-24",
-              "lig": "soccer_epl",
-              "rakip": "Arsenal",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 5,
-            "yenilen": 8,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 4,
-            "yenilen": 4,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 3,
-            "yenilen": 8,
-            "ust25": 2
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-02T00:12:50Z",
-        "ilk": {
-          "1": 0.478,
-          "X": 0.2631,
-          "2": 0.2589
-        },
-        "son": {
-          "1": 0.4915,
-          "X": 0.2618,
-          "2": 0.2468
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 13,
-          "puan": 15,
-          "kalan_mac": 26,
-          "durum": null,
-          "onemli_eksikler": [
-            {
-              "ad": "Amadou Onana",
-              "supheli": false,
-              "tur": "injury"
-            }
-          ]
-        },
-        "deplasman": {
-          "sira": 10,
-          "puan": 17,
-          "kalan_mac": 26,
-          "durum": null,
-          "onemli_eksikler": [
-            {
-              "ad": "James Tarkowski",
-              "supheli": false,
-              "tur": "suspension"
-            }
-          ]
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "28546d4aefd5efb320c2d2ceee11b66d",
-      "lig": "soccer_epl",
-      "ev_sahibi": "Bournemouth",
-      "deplasman": "Brighton and Hove Albion",
-      "baslama_utc": "2026-12-02T20:15:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.4389,
-        "X": 0.2691,
-        "2": 0.292
-      },
-      "tahmin": "1",
-      "guven": 0.1469,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5615,
-          "alt": 0.4385
-        },
-        "tahmin": "ust",
-        "guven": 0.123,
-        "kaynak_sayisi": 14
-      },
-      "ai_metin": "Bournemouth ev sahibi olarak hafif önde, ancak olasılıklar (%44 Bournemouth, %27 beraberlik, %29 Brighton) maçın oldukça dengeli olduğunu gösteriyor. Bournemouth son 5 maçını kazanmış ve iç sahada üst üste 3 galibiyet almış, buna karşılık Brighton son 5 maçta 3 mağlubiyet alarak form kaybı yaşıyor. Bu tablo ev sahibine avantaj sağlasa da deplasmandaki Brighton'ın sahada rakibin golünü bulabilecek bir hücum gücü taşıdığı göz önünde bulundurulmalı. Maç, güçlü tahmin listesine alınmadı çünkü en yüksek olasılık yalnızca %44 ve geçmiş isabet oranımız bu güven seviyesinde %40 ile beklentinin altında kaldı.",
-      "ai_metinler": {
-        "en": "Bournemouth has a slight edge as the home side, but the probabilities (44% Bournemouth, 27% draw, 29% Brighton) show that the match is quite balanced. Bournemouth has won its last 5 matches and has taken 3 consecutive wins at home, while Brighton is going through a loss of form with 3 defeats in its last 5 matches. Although this picture gives the home side an advantage, the attacking strength of Brighton away from home, which can find the net against its opponent, should be taken into account. This match was not added to the strong predictions list because the highest probability is only 44%, and our historical accuracy rate at this confidence level was 40%, below expectations.",
-        "es": "Bournemouth, como equipo local, tiene una ligera ventaja, pero las probabilidades (44% Bournemouth, 27% empate, 29% Brighton) muestran que el partido es bastante equilibrado. Bournemouth ha ganado sus últimos 5 partidos y ha conseguido 3 victorias consecutivas en casa, mientras que Brighton atraviesa un bache de forma, con 3 derrotas en sus últimos 5 encuentros. Aunque este panorama favorece al local, hay que tener en cuenta que el Brighton visitante cuenta con una capacidad ofensiva capaz de encontrar el gol del rival en el campo. El partido no se incluyó en la lista de pronósticos de alta confianza, ya que la probabilidad más alta es solo del 44% y nuestra tasa de acierto histórica con este nivel de confianza fue del 40%, por debajo de lo esperado.",
-        "de": "Bournemouth ist als Heimmannschaft leicht im Vorteil, doch die Wahrscheinlichkeiten (44% Bournemouth, 27% Unentschieden, 29% Brighton) zeigen, dass die Partie insgesamt sehr ausgeglichen ist. Bournemouth hat die letzten 5 Spiele gewonnen und in der Heimspielstätte 3 Siege in Folge eingefahren, während Brighton in den letzten 5 Partien 3 Niederlagen hinnehmen musste und sich in einer Formkrise befindet. Diese Ausgangslage spricht zwar für den Gastgeber, dennoch sollte berücksichtigt werden, dass das auswärtsspielende Brighton über eine Offensivkraft verfügt, die auch gegen den Gegner treffen kann. Die Partie wurde nicht in die Liste der starken Vorhersagen aufgenommen, da die höchste Wahrscheinlichkeit lediglich 44% beträgt und unsere bisherige Trefferquote auf diesem Sicherheitsniveau mit 40% unter den Erwartungen blieb.",
-        "fr": "Bournemouth, jouant à domicile, est légèrement favori, mais les probabilités (44 % Bournemouth, 27 % match nul, 29 % Brighton) indiquent que la rencontre est très équilibrée. Bournemouth a remporté ses 5 derniers matchs et enchaîné 3 victoires consécutives à domicile, tandis que Brighton, avec 3 défaites lors de ses 5 derniers matchs, traverse une période de baisse de forme. Ce constat avantage l'équipe locale, mais il faut tenir compte du fait que Brighton, en déplacement, dispose d'une attaque capable de trouver le chemin des filets adverses. Ce match n'a pas été retenu dans la liste des pronostics forts, car la probabilité la plus élevée n'atteint que 44 % et notre taux de réussite historique à ce niveau de confiance, de 40 %, est resté en deçà des attentes.",
-        "it": "Bournemouth, essendo la squadra di casa, è leggermente favorito, ma le probabilità (44% Bournemouth, 27% pareggio, 29% Brighton) indicano che la partita è piuttosto equilibrata. Il Bournemouth ha vinto le ultime 5 partite e ha ottenuto 3 vittorie consecutive in casa, mentre il Brighton sta attraversando un momento di calo, con 3 sconfitte nelle ultime 5 gare. Questo quadro favorisce la squadra di casa, ma va considerato che il Brighton in trasferta dispone di una capacità offensiva in grado di trovare la rete contro l'avversario. La partita non è stata inserita nell'elenco delle previsioni forti, poiché la probabilità più alta è solo del 44% e il nostro tasso di precisione storico, a questo livello di fiducia, si è fermato al 40%, al di sotto delle attese.",
-        "pt": "Bournemouth, por jogar em casa, está levemente à frente, mas as probabilidades (44% Bournemouth, 27% empate, 29% Brighton) mostram que a partida é bastante equilibrada. O Bournemouth venceu seus últimos 5 jogos e somou 3 vitórias seguidas em casa, enquanto o Brighton vem perdendo força, com 3 derrotas nas últimas 5 partidas. Esse cenário favorece o time da casa, mas é preciso considerar que o Brighton, como visitante, tem poder ofensivo suficiente para encontrar o gol mesmo contra um adversário forte. A partida não foi incluída na lista de previsões de alta confiança, pois a probabilidade mais alta é de apenas 44%, e nossa taxa de acerto histórica nesse nível de confiança ficou em 40%, abaixo do esperado."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_epl",
-              "rakip": "Fulham",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_epl",
-              "rakip": "Nottingham Forest",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_epl",
-              "rakip": "Ipswich Town",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-10-31",
-              "lig": "soccer_epl",
-              "rakip": "Leeds United",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-10-25",
-              "lig": "soccer_epl",
-              "rakip": "Manchester United",
-              "ic_saha": false,
-              "atilan": 3,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 5,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 11,
-            "yenilen": 2,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 6,
-            "yenilen": 0,
-            "ust25": 0
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 8,
-            "yenilen": 7,
-            "ust25": 4
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_epl",
-              "rakip": "Newcastle United",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_epl",
-              "rakip": "Hull City",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_epl",
-              "rakip": "Brentford",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-10-31",
-              "lig": "soccer_epl",
-              "rakip": "Manchester City",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-10-25",
-              "lig": "soccer_epl",
-              "rakip": "Liverpool",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 3,
-            "atilan": 3,
-            "yenilen": 5,
-            "ust25": 0
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 7,
-            "yenilen": 1,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 3,
-            "yenilen": 4,
-            "ust25": 0
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-02T00:12:50Z",
-        "ilk": {
-          "1": 0.3861,
-          "X": 0.2706,
-          "2": 0.3433
-        },
-        "son": {
-          "1": 0.4446,
-          "X": 0.2677,
-          "2": 0.2878
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 5,
-          "puan": 21,
-          "kalan_mac": 26,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 3,
-          "puan": 22,
-          "kalan_mac": 26,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "0c405290d0f977236962e55ba90c2c04",
-      "lig": "soccer_epl",
-      "ev_sahibi": "Newcastle United",
-      "deplasman": "Manchester United",
-      "baslama_utc": "2026-12-02T20:15:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.4118,
-        "X": 0.2536,
-        "2": 0.3345
-      },
-      "tahmin": "1",
-      "guven": 0.0773,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.6504,
-          "alt": 0.3496
-        },
-        "tahmin": "ust",
-        "guven": 0.3008,
-        "kaynak_sayisi": 3
-      },
-      "ai_metin": "Newcastle United ile Manchester United'ın karşılaşmasında tablo dengeli, ev sahibi yalnızca çok hafif önde (%41'e %33). Her iki takımın da iç ve deplasman performansı zayıf; Manchester United'ın küme düşme hattına yakın konumu ve Baleba ile Šeško'nun yokluğu, konuk ekibin üzerindeki baskıyı artırıyor. Maç, 3 veya daha fazla gol olasılığının (%65) yüksek olduğu bir karşılaşma olarak öne çıkıyor; ancak bu maç, güçlü tahmin listesine alınacak kadar belirgin bir avantaj taşımadığı için listeye dahil edilmedi.",
-      "ai_metinler": {
-        "en": "The match between Newcastle United and Manchester United is evenly balanced, with the home side only slightly ahead (41% to 33%). Both teams' home and away form has been weak; Manchester United's position close to the relegation zone and the absence of Baleba and Šeško add to the pressure on the visiting side. The match stands out as one with a high probability of 3 or more goals (65%); however, since it does not carry a clear enough edge to be included in the strong selections list, it was not added to that list.",
-        "es": "El partido entre Newcastle United y Manchester United presenta un panorama equilibrado, con el equipo local solo ligeramente por delante (41% frente a 33%). El rendimiento en casa y fuera de ambos conjuntos es flojo; la posición de Manchester United cerca de la zona de descenso y las ausencias de Baleba y Šeško aumentan la presión sobre el equipo visitante. El encuentro destaca por la alta probabilidad de 3 goles o más (65%); sin embargo, como el partido no presenta una ventaja lo suficientemente clara, no se ha incluido en la lista de pronósticos destacados.",
-        "de": "Newcastle United gegen Manchester United präsentiert sich als ausgeglichene Partie, bei der der Gastgeber nur ganz leicht vorne liegt (41% zu 33%). Beide Mannschaften zeigen sowohl zu Hause als auch auswärts schwache Leistungen; die Tabellensituation von Manchester United nahe der Abstiegszone sowie das Fehlen von Baleba und Šeško erhöhen zusätzlich den Druck auf die Gäste. Die Begegnung hebt sich vor allem durch die hohe Wahrscheinlichkeit für 3 oder mehr Tore (65%) hervor. Da der Vorteil jedoch nicht deutlich genug ist, um in die Liste der starken Vorhersagen aufgenommen zu werden, wurde das Spiel dort nicht berücksichtigt.",
-        "fr": "Le tableau est équilibré dans la rencontre entre Newcastle United et Manchester United, avec un léger avantage pour l'équipe à domicile (41 % contre 33 %). Les performances à domicile et à l'extérieur des deux équipes sont faibles ; la position de Manchester United proche de la zone de relégation et l'absence de Baleba et Šeško accentuent la pression sur l'équipe visiteuse. Ce match se distingue comme une rencontre où la probabilité de 3 buts ou plus est élevée (65 %) ; cependant, comme il ne présente pas un avantage suffisamment net pour figurer sur la liste des pronostics solides, il n'a pas été retenu dans cette liste.",
-        "it": "La partita tra Newcastle United e Manchester United è equilibrata, con la squadra di casa solo leggermente in vantaggio (41% contro 33%). Le prestazioni interne ed esterne di entrambe le squadre sono deboli; la posizione di Manchester United vicina alla zona retrocessione e le assenze di Baleba e Šeško aumentano la pressione sulla squadra ospite. La partita si distingue come un incontro con alta probabilità di 3 o più gol (65%), ma poiché non presenta un vantaggio abbastanza netto per essere inserita nell'elenco dei pronostici forti, non è stata inclusa in tale elenco.",
-        "pt": "A tabela está equilibrada na partida entre Newcastle United e Manchester United, com o time da casa apenas levemente à frente (41% contra 33%). Tanto o desempenho em casa quanto fora de casa de ambas as equipes é fraco; a posição do Manchester United perto da zona de rebaixamento e as ausências de Baleba e Šeško aumentam a pressão sobre a equipe visitante. A partida se destaca como um confronto com alta probabilidade de 3 ou mais gols (65%); no entanto, como não apresenta uma vantagem suficientemente clara para ser incluída na lista de destaques, este jogo não foi incluído na lista."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_epl",
-              "rakip": "Brighton and Hove Albion",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_epl",
-              "rakip": "Arsenal",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-07",
-              "lig": "soccer_epl",
-              "rakip": "Fulham",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-02",
-              "lig": "soccer_epl",
-              "rakip": "Everton",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-10-25",
-              "lig": "soccer_epl",
-              "rakip": "Crystal Palace",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 6,
-            "yenilen": 4,
-            "ust25": 1
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 2,
-            "yenilen": 4,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 5,
-            "yenilen": 5,
-            "ust25": 1
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_epl",
-              "rakip": "Brentford",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 4,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-25",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Sporting Lisbon",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_epl",
-              "rakip": "Liverpool",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 4,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_epl",
-              "rakip": "Aston Villa",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 4,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-03",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "AS Roma",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 2,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 9,
-            "yenilen": 16,
-            "ust25": 5
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 8,
-            "yenilen": 14,
-            "ust25": 4
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 2,
-            "maglubiyet": 3,
-            "atilan": 4,
-            "yenilen": 13,
-            "ust25": 3
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-02T00:12:50Z",
-        "ilk": {
-          "1": 0.3625,
-          "X": 0.2534,
-          "2": 0.3841
-        },
-        "son": {
-          "1": 0.415,
-          "X": 0.2526,
-          "2": 0.3324
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 12,
-          "puan": 16,
-          "kalan_mac": 26,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 19,
-          "puan": 8,
-          "kalan_mac": 26,
-          "durum": "kume_baskisi",
-          "onemli_eksikler": [
-            {
-              "ad": "Carlos Baleba",
-              "supheli": false,
-              "tur": "injury"
-            },
-            {
-              "ad": "Benjamin Šeško",
-              "supheli": false,
-              "tur": "injury"
-            }
-          ]
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "b8a455b28ca30fd95640228161c7c5c5",
-      "lig": "soccer_spain_la_liga",
-      "ev_sahibi": "Barcelona",
-      "deplasman": "Atlético Madrid",
-      "baslama_utc": "2026-12-02T20:30:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.6933,
-        "X": 0.1674,
-        "2": 0.1394
-      },
-      "tahmin": "1",
-      "guven": 0.5259,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.7517,
-          "alt": 0.2483
-        },
-        "tahmin": "ust",
-        "guven": 0.5034,
-        "kaynak_sayisi": 3
-      },
-      "ai_metin": "Barcelona, ev sahibi avantajıyla belirgin favori: maçı %69 olasılıkla kazanması bekleniyor ve son beş maçında beş galibiyet almış durumda. Puan durumunda lider olan Barcelona'nın Fermín López'in yokluğu, Atlético'nun ise deplasmanda son beş maçta dört galibiyeti kıyasıya bir mücadele ihtimalini akla getiriyor. Bu maç güçlü tahmin listesine alınmadı, çünkü olasılık seçim aralığının dışında kalıyor.",
-      "ai_metinler": {
-        "en": "Barcelona, with home advantage, is the clear favorite: they are expected to win the match with a 69% probability, and they have won five wins in their last five matches. Barcelona, who lead the table, being without Fermín López and Atlético's four wins in their last five away matches suggest a hard-fought contest is possible. This match was not included in the strong prediction list, because the probability falls outside the selection range.",
-        "es": "El Barcelona es un claro favorito gracias a la ventaja de jugar en casa: se espera que gane el partido con una probabilidad del 69% y ha conseguido cinco victorias en sus últimos cinco partidos. Como líder de la tabla, el Barcelona sin Fermín López y un Atlético que ha ganado cuatro de sus últimos cinco partidos fuera de casa hacen pensar en un duelo muy disputado. Este partido no se ha incluido en la lista de pronósticos destacados, porque su probabilidad queda fuera del rango de selección.",
-        "de": "Barcelona geht mit dem Heimvorteil klar als Favorit in die Partie: Der Sieg wird mit einer Wahrscheinlichkeit von 69% erwartet, und in den letzten fünf Spielen holte die Mannschaft fünf Siege. Als Tabellenführer muss Barcelona ohne Fermín López auskommen, während Atlético auswärts in den letzten fünf Spielen vier Siege verbuchte – das lässt einen hart umkämpften Abend erwarten. Diese Partie wurde nicht in die Liste der starken Empfehlungen aufgenommen, da die Wahrscheinlichkeit außerhalb des Auswahlbereichs liegt.",
-        "fr": "Barcelone, grâce à l'avantage du terrain, est nettement favori : il devrait remporter la rencontre avec une probabilité de 69 %, et il compte cinq victoires lors de ses cinq derniers matchs. Leader du classement, Barcelone privé de Fermín López, et Atlético, qui a remporté quatre de ses cinq derniers matchs à l'extérieur, laissent entrevoir une lutte acharnée. Cette rencontre n'a pas été retenue dans la liste des pronostics solides, car sa probabilité se situe en dehors de la fourchette de sélection.",
-        "it": "Barcellona, grazie al vantaggio del campo, è nettamente favorita: si prevede una vittoria con una probabilità del 69% e nelle ultime cinque partite ha ottenuto cinque vittorie. Capolista in classifica, il Barcellona dovrà fare a meno di Fermín López, mentre l'Atlético, che in trasferta ha vinto quattro delle ultime cinque partite, fa pensare a una sfida molto combattuta. Questa partita non è stata inserita nell'elenco dei pronostici consigliati, perché la probabilità non rientra nell'intervallo selezionato.",
-        "pt": "Barcelona, com a vantagem de jogar em casa, é claramente o favorito: a probabilidade de vencer a partida é de 69%, e a equipe soma cinco vitórias nos últimos cinco jogos. Líder da tabela, o Barcelona sem Fermín López, e um Atlético que venceu quatro dos últimos cinco jogos como visitante, sugerem a possibilidade de um confronto muito disputado. Esta partida não foi incluída na lista de palpites fortes, pois a probabilidade está fora da faixa de seleção.\n\nWait, I should correct: the translation above contains a Catalan word and an error. Here is the corrected version in Brazilian Portuguese:\n\nO Barcelona, com a vantagem de jogar em casa, é claramente o favorito: a probabilidade de vencer a partida é de 69%, e a equipe soma cinco vitórias nos últimos cinco jogos. Líder da tabela, o Barcelona, sem Fermín López, e um Atlético que venceu quatro dos últimos cinco jogos como visitante, sugerem a possibilidade de um confronto muito disputado. Esta partida não foi incluída na lista de destaques, pois a probabilidade está fora da faixa de seleção."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Deportivo La Coruña",
-              "ic_saha": false,
-              "atilan": 5,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-25",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Sabah FK",
-              "ic_saha": false,
-              "atilan": 4,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Villarreal",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Atlético Madrid",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-03",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Aston Villa",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 5,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 17,
-            "yenilen": 5,
-            "ust25": 5
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 16,
-            "yenilen": 5,
-            "ust25": 5
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 18,
-            "yenilen": 9,
-            "ust25": 5
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Elche CF",
-              "ic_saha": false,
-              "atilan": 3,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-25",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Viking FK",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Getafe",
-              "ic_saha": false,
-              "atilan": 3,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Barcelona",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-03",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Bayern Munich",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 9,
-            "yenilen": 6,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 6,
-            "yenilen": 4,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 10,
-            "yenilen": 3,
-            "ust25": 2
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-02T00:12:50Z",
-        "ilk": {
-          "1": 0.6959,
-          "X": 0.1664,
-          "2": 0.1377
-        },
-        "son": {
-          "1": 0.6987,
-          "X": 0.1658,
-          "2": 0.1355
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 1,
-          "puan": 39,
-          "kalan_mac": 24,
-          "durum": null,
-          "onemli_eksikler": [
-            {
-              "ad": "Fermín López",
-              "supheli": false,
-              "tur": "suspension"
-            }
-          ]
-        },
-        "deplasman": {
-          "sira": 2,
-          "puan": 34,
-          "kalan_mac": 24,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": true,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "0c1ccc010b185ada698661a21316696c",
       "lig": "soccer_epl",
@@ -1778,6 +596,561 @@
       "baglam": null,
       "secim": null,
       "ucretsiz": false
+    },
+    {
+      "mac_id": "7a3763ed676aa657abff78f841bb851c",
+      "lig": "soccer_italy_serie_a",
+      "ev_sahibi": "Bologna",
+      "deplasman": "AS Roma",
+      "baslama_utc": "2026-12-04T19:45:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-27",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Venezia",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-22",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Udinese",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-07",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Parma",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-10-31",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Monza",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-10-28",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "AC Milan",
+              "ic_saha": false,
+              "atilan": 4,
+              "yenilen": 2,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 2,
+            "maglubiyet": 0,
+            "atilan": 9,
+            "yenilen": 5,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 3,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 4,
+            "yenilen": 5,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 10,
+            "yenilen": 4,
+            "ust25": 3
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Monza",
+              "ic_saha": true,
+              "atilan": 4,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Paris Saint Germain",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Parma",
+              "ic_saha": false,
+              "atilan": 5,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-07",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Sassuolo",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-03",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Manchester United",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 3,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 16,
+            "yenilen": 6,
+            "ust25": 5
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 5,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 17,
+            "yenilen": 2,
+            "ust25": 4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 17,
+            "yenilen": 11,
+            "ust25": 5
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-11-30T05:37:19Z",
+        "ilk": {
+          "1": 0.2289,
+          "X": 0.2561,
+          "2": 0.515
+        },
+        "son": {
+          "1": 0.2011,
+          "X": 0.2413,
+          "2": 0.5576
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
+      "lig": "soccer_france_ligue_one",
+      "ev_sahibi": "Toulouse",
+      "deplasman": "Paris Saint Germain",
+      "baslama_utc": "2026-12-04T19:45:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Rennes",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 2,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "RC Lens",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-06",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Strasbourg",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-01",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Marseille",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-10-25",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Troyes",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 7,
+            "yenilen": 6,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 3,
+            "galibiyet": 2,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 6,
+            "yenilen": 3,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 3,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 4,
+            "yenilen": 3,
+            "ust25": 1
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-28",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Lorient",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "AS Roma",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Nice",
+              "ic_saha": false,
+              "atilan": 3,
+              "yenilen": 2,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-07",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Troyes",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-03",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Villarreal",
+              "ic_saha": false,
+              "atilan": 6,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 14,
+            "yenilen": 4,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 11,
+            "yenilen": 4,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 5,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 21,
+            "yenilen": 6,
+            "ust25": 5
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-11-25T05:37:24Z",
+        "son_utc": "2026-12-02T00:12:50Z",
+        "ilk": {
+          "1": 0.1523,
+          "X": 0.1948,
+          "2": 0.6529
+        },
+        "son": {
+          "1": 0.1488,
+          "X": 0.191,
+          "2": 0.6602
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "ae879dadcd548f1a496b6751b4d85bff",
+      "lig": "soccer_spain_la_liga",
+      "ev_sahibi": "Alavés",
+      "deplasman": "Espanyol",
+      "baslama_utc": "2026-12-04T20:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-28",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Real Madrid",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Deportivo La Coruña",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-06",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Sevilla",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-10-31",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Barcelona",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 6,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-10-23",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Málaga",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 7,
+            "yenilen": 9,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 3,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 5,
+            "yenilen": 4,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 4,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 2,
+            "atilan": 4,
+            "yenilen": 9,
+            "ust25": 3
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-30",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Getafe",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-20",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Athletic Bilbao",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-07",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Deportivo La Coruña",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-10-30",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Villarreal",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-10-24",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Real Racing Club de Santander",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 3,
+            "yenilen": 2,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 3,
+            "galibiyet": 0,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 0,
+            "yenilen": 1,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 3,
+            "galibiyet": 2,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 3,
+            "yenilen": 2,
+            "ust25": 1
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-12-02T00:12:50Z",
+        "ilk": {
+          "1": 0.4969,
+          "X": 0.2763,
+          "2": 0.2268
+        },
+        "son": {
+          "1": 0.4862,
+          "X": 0.2831,
+          "2": 0.2307
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
@@ -1818,12 +1191,12 @@
             "tahmin": "2",
             "olasilik": 0.6684,
             "guven": 0.4873,
-            "skor": null,
-            "tuttu": null
+            "skor": "0-4",
+            "tuttu": true
           }
         ],
-        "tutan": 0,
-        "sonuclanan": 0
+        "tutan": 1,
+        "sonuclanan": 1
       }
     ],
     "dun": null,
