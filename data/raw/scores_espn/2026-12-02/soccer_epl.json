@@ -1,0 +1,100 @@
+{
+  "fetched_at_utc": "2026-12-02T22:30:46Z",
+  "league": "soccer_epl",
+  "endpoint": "espn/eng.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-02"
+    ]
+  },
+  "response": [
+    {
+      "id": "836ad618789e171f7357649ce8e62b49",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-02T19:30:00Z",
+      "completed": true,
+      "home_team": "Chelsea",
+      "away_team": "Crystal Palace",
+      "scores": [
+        {
+          "name": "Chelsea",
+          "score": "2"
+        },
+        {
+          "name": "Crystal Palace",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879222",
+      "espn_mac": "Chelsea - Crystal Palace",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-02T19:30:00Z",
+      "completed": true,
+      "home_team": "Hull City",
+      "away_team": "Nottingham Forest",
+      "scores": [
+        {
+          "name": "Hull City",
+          "score": "1"
+        },
+        {
+          "name": "Nottingham Forest",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879220",
+      "espn_mac": "Hull City - Nottingham Forest",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "10abd18165c999264777913e42c9f96c",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-02T19:30:00Z",
+      "completed": true,
+      "home_team": "Manchester City",
+      "away_team": "Leeds United",
+      "scores": [
+        {
+          "name": "Manchester City",
+          "score": "2"
+        },
+        {
+          "name": "Leeds United",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879218",
+      "espn_mac": "Manchester City - Leeds United",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "9629fcc970336d106d144eaa25cec853",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-02T19:30:00Z",
+      "completed": true,
+      "home_team": "Liverpool",
+      "away_team": "Sunderland",
+      "scores": [
+        {
+          "name": "Liverpool",
+          "score": "2"
+        },
+        {
+          "name": "Sunderland",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879219",
+      "espn_mac": "Liverpool - Sunderland",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
