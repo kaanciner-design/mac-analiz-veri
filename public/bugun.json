@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-02T20:30:48Z",
+  "guncelleme_utc": "2026-12-02T21:30:52Z",
   "mac_sayisi": 6,
   "maclar": [
     {
@@ -205,7 +205,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 8,
+          "sira": 9,
           "puan": 18,
           "kalan_mac": 26,
           "durum": null
@@ -1154,52 +1154,50 @@
     }
   ],
   "en_guclu_3": {
-    "gunler": [
-      {
-        "tarih": "2026-12-02",
-        "maclar": [
-          {
-            "mac_id": "9629fcc970336d106d144eaa25cec853",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Liverpool",
-            "deplasman": "Sunderland",
-            "baslama_utc": "2026-12-02T19:30:00Z",
-            "tahmin": "1",
-            "olasilik": 0.743,
-            "guven": 0.578,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "b8a455b28ca30fd95640228161c7c5c5",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Barcelona",
-            "deplasman": "Atlético Madrid",
-            "baslama_utc": "2026-12-02T20:30:00Z",
-            "tahmin": "1",
-            "olasilik": 0.6933,
-            "guven": 0.5259,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Real Sociedad",
-            "deplasman": "Real Madrid",
-            "baslama_utc": "2026-12-02T18:00:00Z",
-            "tahmin": "2",
-            "olasilik": 0.6684,
-            "guven": 0.4873,
-            "skor": "0-4",
-            "tuttu": true
-          }
-        ],
-        "tutan": 1,
-        "sonuclanan": 1
-      }
-    ],
-    "dun": null,
+    "gunler": [],
+    "dun": {
+      "tarih": "2026-12-02",
+      "maclar": [
+        {
+          "mac_id": "9629fcc970336d106d144eaa25cec853",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Liverpool",
+          "deplasman": "Sunderland",
+          "baslama_utc": "2026-12-02T19:30:00Z",
+          "tahmin": "1",
+          "olasilik": 0.743,
+          "guven": 0.578,
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "b8a455b28ca30fd95640228161c7c5c5",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Barcelona",
+          "deplasman": "Atlético Madrid",
+          "baslama_utc": "2026-12-02T20:30:00Z",
+          "tahmin": "1",
+          "olasilik": 0.6933,
+          "guven": 0.5259,
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Real Sociedad",
+          "deplasman": "Real Madrid",
+          "baslama_utc": "2026-12-02T18:00:00Z",
+          "tahmin": "2",
+          "olasilik": 0.6684,
+          "guven": 0.4873,
+          "skor": "0-4",
+          "tuttu": true
+        }
+      ],
+      "tutan": 1,
+      "sonuclanan": 1
+    },
     "genel": {
       "gun": 17,
       "tam_isabet_gun": 11,
@@ -1208,126 +1206,124 @@
     }
   },
   "analiz_uclu": {
-    "gunler": [
-      {
-        "tarih": "2026-12-02",
-        "secimler": [
-          {
-            "mac_id": "9629fcc970336d106d144eaa25cec853",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Liverpool",
-            "deplasman": "Sunderland",
-            "baslama_utc": "2026-12-02T19:30:00Z",
-            "kod": "1",
-            "olasilik": 0.743,
-            "gerekce": "Liverpool'un evinde, küme hattındaki Sunderland karşısında galibiyet olasılığı yüksek. Rakibin kötü formu ve Liverpool'un motivasyonu bu tercihi destekliyor.",
-            "gerekce_ceviri": {
-              "en": "At Anfield, Liverpool's probability of victory against relegation-zone Sunderland is high. The opponent's poor form and Liverpool's motivation support this assessment.",
-              "es": "Liverpool, en casa y ante el Sunderland en la lucha por la permanencia, tiene una alta probabilidad de victoria. La mala forma del rival y la motivación del Liverpool respaldan esta valoración.",
-              "de": "Im Anfield-Stadion ist die Wahrscheinlichkeit eines Sieges für Liverpool gegen Sunderland hoch, da die Mannschaft im Mittelfeld der Tabelle wenig Zählbares sammelt. Die schwache Form des Gegners und die Motivation von Liverpool unterstützen diese Einschätzung.",
-              "fr": "À Anfield, Liverpool est très probablement vainqueur face à Sunderland, actuellement en difficulté dans la course au maintien. La mauvaise forme de l'adversaire et la motivation de Liverpool renforcent cette prévision.",
-              "it": "Al Liverpool, in casa, contro il Sunderland, impegnato nella lotta per non retrocedere, la probabilità di vittoria è alta. La cattiva forma dell'avversario e la motivazione del Liverpool sostengono questa previsione.",
-              "pt": "Liverpool, seu estádio, tem alta probabilidade de vitória contra o Sunderland, que está na zona de rebaixamento. A má fase do adversário e a motivação do Liverpool sustentam essa avaliação."
-            },
-            "skor": null,
-            "tuttu": null
+    "gunler": [],
+    "dun": {
+      "tarih": "2026-12-02",
+      "secimler": [
+        {
+          "mac_id": "9629fcc970336d106d144eaa25cec853",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Liverpool",
+          "deplasman": "Sunderland",
+          "baslama_utc": "2026-12-02T19:30:00Z",
+          "kod": "1",
+          "olasilik": 0.743,
+          "gerekce": "Liverpool'un evinde, küme hattındaki Sunderland karşısında galibiyet olasılığı yüksek. Rakibin kötü formu ve Liverpool'un motivasyonu bu tercihi destekliyor.",
+          "gerekce_ceviri": {
+            "en": "At Anfield, Liverpool's probability of victory against relegation-zone Sunderland is high. The opponent's poor form and Liverpool's motivation support this assessment.",
+            "es": "Liverpool, en casa y ante el Sunderland en la lucha por la permanencia, tiene una alta probabilidad de victoria. La mala forma del rival y la motivación del Liverpool respaldan esta valoración.",
+            "de": "Im Anfield-Stadion ist die Wahrscheinlichkeit eines Sieges für Liverpool gegen Sunderland hoch, da die Mannschaft im Mittelfeld der Tabelle wenig Zählbares sammelt. Die schwache Form des Gegners und die Motivation von Liverpool unterstützen diese Einschätzung.",
+            "fr": "À Anfield, Liverpool est très probablement vainqueur face à Sunderland, actuellement en difficulté dans la course au maintien. La mauvaise forme de l'adversaire et la motivation de Liverpool renforcent cette prévision.",
+            "it": "Al Liverpool, in casa, contro il Sunderland, impegnato nella lotta per non retrocedere, la probabilità di vittoria è alta. La cattiva forma dell'avversario e la motivazione del Liverpool sostengono questa previsione.",
+            "pt": "Liverpool, seu estádio, tem alta probabilidade de vitória contra o Sunderland, que está na zona de rebaixamento. A má fase do adversário e a motivação do Liverpool sustentam essa avaliação."
           },
-          {
-            "mac_id": "0c405290d0f977236962e55ba90c2c04",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Newcastle United",
-            "deplasman": "Manchester United",
-            "baslama_utc": "2026-12-02T20:15:00Z",
-            "kod": "kg_var",
-            "olasilik": 0.6552,
-            "gerekce": "Manchester United'ın son maçlardaki savunma zaafları ve Newcastle'ın evinde gol bulma potansiyeli, iki takımın da gol atması ihtimalini artırıyor.",
-            "gerekce_ceviri": {
-              "en": "Manchester United's defensive weaknesses in recent matches and Newcastle's potential to find the net at home are increasing the probability that both teams score.",
-              "es": "Las debilidades defensivas del Manchester United en los últimos partidos y el potencial goleador del Newcastle en casa aumentan la probabilidad de que ambos equipos marquen.",
-              "de": "Manchester Uniteds Abwehrschwächen in den letzten Spielen und das Torpotenzial von Newcastle auf eigenem Platz erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen.",
-              "fr": "Les faiblesses défensives récentes de Manchester United et le potentiel offensif de Newcastle à domicile augmentent la probabilité que les deux équipes marquent.",
-              "it": "Le fragilità difensive del Manchester United nelle ultime partite e il potenziale del Newcastle di trovare il gol in casa propria aumentano la probabilità che entrambe le squadre segnino.",
-              "pt": "As últimas partidas do Manchester United deixaram à mostra fragilidades defensivas, e o potencial do Newcastle para marcar em casa aumenta a probabilidade de os dois times balançarem as redes."
-            },
-            "skor": null,
-            "tuttu": null
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "0c405290d0f977236962e55ba90c2c04",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Newcastle United",
+          "deplasman": "Manchester United",
+          "baslama_utc": "2026-12-02T20:15:00Z",
+          "kod": "kg_var",
+          "olasilik": 0.6552,
+          "gerekce": "Manchester United'ın son maçlardaki savunma zaafları ve Newcastle'ın evinde gol bulma potansiyeli, iki takımın da gol atması ihtimalini artırıyor.",
+          "gerekce_ceviri": {
+            "en": "Manchester United's defensive weaknesses in recent matches and Newcastle's potential to find the net at home are increasing the probability that both teams score.",
+            "es": "Las debilidades defensivas del Manchester United en los últimos partidos y el potencial goleador del Newcastle en casa aumentan la probabilidad de que ambos equipos marquen.",
+            "de": "Manchester Uniteds Abwehrschwächen in den letzten Spielen und das Torpotenzial von Newcastle auf eigenem Platz erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen.",
+            "fr": "Les faiblesses défensives récentes de Manchester United et le potentiel offensif de Newcastle à domicile augmentent la probabilité que les deux équipes marquent.",
+            "it": "Le fragilità difensive del Manchester United nelle ultime partite e il potenziale del Newcastle di trovare il gol in casa propria aumentano la probabilità che entrambe le squadre segnino.",
+            "pt": "As últimas partidas do Manchester United deixaram à mostra fragilidades defensivas, e o potencial do Newcastle para marcar em casa aumenta a probabilidade de os dois times balançarem as redes."
           },
-          {
-            "mac_id": "836ad618789e171f7357649ce8e62b49",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Chelsea",
-            "deplasman": "Crystal Palace",
-            "baslama_utc": "2026-12-02T19:30:00Z",
-            "kod": "1",
-            "olasilik": 0.6153,
-            "gerekce": "Chelsea'nin evinde, küme hattındaki Crystal Palace karşısında galibiyet olasılığı yüksek. Rakibin kötü formu ve Chelsea'nin ev sahibi avantajı bu tercihi destekliyor.",
-            "gerekce_ceviri": {
-              "en": "Chelsea has a high probability of winning at home against Crystal Palace, who are in the relegation zone. The opponent's poor form and Chelsea's home advantage support this assessment.",
-              "es": "En el estadio del Chelsea, la probabilidad de victoria frente al Crystal Palace, que lucha por no descender, es alta. La mala forma del rival y la ventaja de jugar como local respaldan esta predicción.",
-              "de": "Chelsea hat im eigenen Stadion gegen Crystal Palace, das sich im Abstiegskampf befindet, eine hohe Siegwahrscheinlichkeit. Die schwache Form des Gegners und Chelseas Heimvorteil untermauern diese Einschätzung.",
-              "fr": "Chelsea, à domicile, face à Crystal Palace, relégable, a une probabilité élevée de victoire. La mauvaise forme de l'adversaire et l'avantage du terrain de Chelsea appuient cette lecture.",
-              "it": "Al Chelsea Stamford Bridge, la probabilità di vittoria contro il Crystal Palace, squadra della zona retrocessione, è alta. La cattiva forma dell'avversario e il vantaggio del fattore campo a favore del Chelsea sostengono questa previsione.",
-              "pt": "Chelsea, em casa, tem alta probabilidade de vitória contra o Crystal Palace, que vive uma fase ruim. A fraca forma do adversário e a vantagem de jogar em casa para o Chelsea sustentam essa avaliação."
-            },
-            "skor": null,
-            "tuttu": null
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "836ad618789e171f7357649ce8e62b49",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Chelsea",
+          "deplasman": "Crystal Palace",
+          "baslama_utc": "2026-12-02T19:30:00Z",
+          "kod": "1",
+          "olasilik": 0.6153,
+          "gerekce": "Chelsea'nin evinde, küme hattındaki Crystal Palace karşısında galibiyet olasılığı yüksek. Rakibin kötü formu ve Chelsea'nin ev sahibi avantajı bu tercihi destekliyor.",
+          "gerekce_ceviri": {
+            "en": "Chelsea has a high probability of winning at home against Crystal Palace, who are in the relegation zone. The opponent's poor form and Chelsea's home advantage support this assessment.",
+            "es": "En el estadio del Chelsea, la probabilidad de victoria frente al Crystal Palace, que lucha por no descender, es alta. La mala forma del rival y la ventaja de jugar como local respaldan esta predicción.",
+            "de": "Chelsea hat im eigenen Stadion gegen Crystal Palace, das sich im Abstiegskampf befindet, eine hohe Siegwahrscheinlichkeit. Die schwache Form des Gegners und Chelseas Heimvorteil untermauern diese Einschätzung.",
+            "fr": "Chelsea, à domicile, face à Crystal Palace, relégable, a une probabilité élevée de victoire. La mauvaise forme de l'adversaire et l'avantage du terrain de Chelsea appuient cette lecture.",
+            "it": "Al Chelsea Stamford Bridge, la probabilità di vittoria contro il Crystal Palace, squadra della zona retrocessione, è alta. La cattiva forma dell'avversario e il vantaggio del fattore campo a favore del Chelsea sostengono questa previsione.",
+            "pt": "Chelsea, em casa, tem alta probabilidade de vitória contra o Crystal Palace, que vive uma fase ruim. A fraca forma do adversário e a vantagem de jogar em casa para o Chelsea sustentam essa avaliação."
+          },
+          "skor": null,
+          "tuttu": null
+        }
+      ],
+      "elenenler": [
+        {
+          "mac_id": "b8a455b28ca30fd95640228161c7c5c5",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Barcelona",
+          "deplasman": "Atlético Madrid",
+          "baslama_utc": "2026-12-02T20:30:00Z",
+          "neden": "Barcelona'nın önemli eksikleri ve Atlético Madrid'in deplasman performansı, yüksek olasılıklı bir tercihi riskli hale getiriyor.",
+          "neden_ceviri": {
+            "en": "Barcelona's key absences and Atlético Madrid's away performance make a high-probability pick a risky one.",
+            "es": "Las importantes ausencias del Barcelona y el rendimiento a domicilio del Atlético de Madrid hacen que una opción de alta probabilidad resulte arriesgada.",
+            "de": "Die wichtigen Ausfälle beim FC Barcelona und die Auswärtsleistung von Atlético Madrid machen eine Variante mit hoher Wahrscheinlichkeit riskant.",
+            "fr": "Les absences importantes au sein du FC Barcelone et la performance à l'extérieur de l'Atlético de Madrid rendent un choix à forte probabilité plus risqué.",
+            "it": "Le importanti assenze del Barcellona e il rendimento in trasferta dell'Atlético Madrid rendono una scelta ad alta probabilità più rischiosa.",
+            "pt": "Os desfalques importantes do Barcelona e o desempenho do Atlético de Madrid fora de casa tornam uma escolha de alta probabilidade mais arriscada."
           }
-        ],
-        "elenenler": [
-          {
-            "mac_id": "b8a455b28ca30fd95640228161c7c5c5",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Barcelona",
-            "deplasman": "Atlético Madrid",
-            "baslama_utc": "2026-12-02T20:30:00Z",
-            "neden": "Barcelona'nın önemli eksikleri ve Atlético Madrid'in deplasman performansı, yüksek olasılıklı bir tercihi riskli hale getiriyor.",
-            "neden_ceviri": {
-              "en": "Barcelona's key absences and Atlético Madrid's away performance make a high-probability pick a risky one.",
-              "es": "Las importantes ausencias del Barcelona y el rendimiento a domicilio del Atlético de Madrid hacen que una opción de alta probabilidad resulte arriesgada.",
-              "de": "Die wichtigen Ausfälle beim FC Barcelona und die Auswärtsleistung von Atlético Madrid machen eine Variante mit hoher Wahrscheinlichkeit riskant.",
-              "fr": "Les absences importantes au sein du FC Barcelone et la performance à l'extérieur de l'Atlético de Madrid rendent un choix à forte probabilité plus risqué.",
-              "it": "Le importanti assenze del Barcellona e il rendimento in trasferta dell'Atlético Madrid rendono una scelta ad alta probabilità più rischiosa.",
-              "pt": "Os desfalques importantes do Barcelona e o desempenho do Atlético de Madrid fora de casa tornam uma escolha de alta probabilidade mais arriscada."
-            }
-          },
-          {
-            "mac_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Real Sociedad",
-            "deplasman": "Real Madrid",
-            "baslama_utc": "2026-12-02T18:00:00Z",
-            "neden": "Real Sociedad'ın son maçlardaki kötü formu ve Real Madrid'in kilit oyuncu eksiklikleri, yüksek olasılıklı bir tercihi riskli hale getiriyor.",
-            "neden_ceviri": {
-              "en": "Real Sociedad's poor form in recent matches and Real Madrid's key player absences make a high-probability pick risky.",
-              "es": "La mala racha reciente de la Real Sociedad y las importantes ausencias de jugadores clave en el Real Madrid hacen que una opción de alta probabilidad resulte arriesgada.",
-              "de": "Die schwache Form von Real Sociedad in den letzten Spielen und die wichtigen Ausfälle bei Real Madrid machen eine Option mit hoher Wahrscheinlichkeit riskant.",
-              "fr": "La forme récente décevante de la Real Sociedad et les absences importantes de joueurs clés du Real Madrid rendent un pronostic à forte probabilité plus risqué.",
-              "it": "Il cattivo stato di forma recente della Real Sociedad e le importanti assenze di giocatori chiave del Real Madrid rendono una previsione con alta probabilità più rischiosa di quanto sembri.",
-              "pt": "A forma ruim recente da Real Sociedad e as importantes ausências de jogadores no Real Madrid tornam uma opção de alta probabilidade mais arriscada."
-            }
-          },
-          {
-            "mac_id": "10abd18165c999264777913e42c9f96c",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Manchester City",
-            "deplasman": "Leeds United",
-            "baslama_utc": "2026-12-02T19:30:00Z",
-            "neden": "Manchester City'nin son maçlardaki galibiyet hasreti ve Leeds'in formda olması, favori olsa da yüksek olasılıklı bir tercihi riskli hale getiriyor.",
-            "neden_ceviri": {
-              "en": "Manchester City's winless run in recent matches and Leeds' good form make this a risky choice, even though City are the favourite.",
-              "es": "El hecho de que el Manchester City lleve un tiempo sin ganar en sus últimos partidos y que el Leeds esté en buena forma hace que, aunque el City sea el favorito, una opción con alta probabilidad resulte arriesgada.",
-              "de": "Manchesters Siegesserie in den letzten Spielen und die gute Form von Leeds machen den Favoriten zwar zur klaren Nummer eins, doch eine Tendenz mit hoher Wahrscheinlichkeit birgt hier dennoch ein erhöhtes Risiko.",
-              "fr": "Le long manque de victoires de Manchester City lors de ses derniers matchs et la bonne forme de Leeds rendent un choix à forte probabilité risqué, même si City reste le favori.",
-              "it": "Il lungo periodo senza vittorie del Manchester City nelle ultime partite e la buona forma del Leeds rendono rischiosa una scelta ad alta probabilità, nonostante il City sia il favorito.",
-              "pt": "O jejum de vitórias do Manchester City nos últimos jogos e a boa forma do Leeds tornam arriscada uma escolha de alta probabilidade, mesmo com o City como favorito."
-            }
+        },
+        {
+          "mac_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Real Sociedad",
+          "deplasman": "Real Madrid",
+          "baslama_utc": "2026-12-02T18:00:00Z",
+          "neden": "Real Sociedad'ın son maçlardaki kötü formu ve Real Madrid'in kilit oyuncu eksiklikleri, yüksek olasılıklı bir tercihi riskli hale getiriyor.",
+          "neden_ceviri": {
+            "en": "Real Sociedad's poor form in recent matches and Real Madrid's key player absences make a high-probability pick risky.",
+            "es": "La mala racha reciente de la Real Sociedad y las importantes ausencias de jugadores clave en el Real Madrid hacen que una opción de alta probabilidad resulte arriesgada.",
+            "de": "Die schwache Form von Real Sociedad in den letzten Spielen und die wichtigen Ausfälle bei Real Madrid machen eine Option mit hoher Wahrscheinlichkeit riskant.",
+            "fr": "La forme récente décevante de la Real Sociedad et les absences importantes de joueurs clés du Real Madrid rendent un pronostic à forte probabilité plus risqué.",
+            "it": "Il cattivo stato di forma recente della Real Sociedad e le importanti assenze di giocatori chiave del Real Madrid rendono una previsione con alta probabilità più rischiosa di quanto sembri.",
+            "pt": "A forma ruim recente da Real Sociedad e as importantes ausências de jogadores no Real Madrid tornam uma opção de alta probabilidade mais arriscada."
           }
-        ],
-        "tutan": 0,
-        "sonuclanan": 0
-      }
-    ],
-    "dun": null,
+        },
+        {
+          "mac_id": "10abd18165c999264777913e42c9f96c",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Manchester City",
+          "deplasman": "Leeds United",
+          "baslama_utc": "2026-12-02T19:30:00Z",
+          "neden": "Manchester City'nin son maçlardaki galibiyet hasreti ve Leeds'in formda olması, favori olsa da yüksek olasılıklı bir tercihi riskli hale getiriyor.",
+          "neden_ceviri": {
+            "en": "Manchester City's winless run in recent matches and Leeds' good form make this a risky choice, even though City are the favourite.",
+            "es": "El hecho de que el Manchester City lleve un tiempo sin ganar en sus últimos partidos y que el Leeds esté en buena forma hace que, aunque el City sea el favorito, una opción con alta probabilidad resulte arriesgada.",
+            "de": "Manchesters Siegesserie in den letzten Spielen und die gute Form von Leeds machen den Favoriten zwar zur klaren Nummer eins, doch eine Tendenz mit hoher Wahrscheinlichkeit birgt hier dennoch ein erhöhtes Risiko.",
+            "fr": "Le long manque de victoires de Manchester City lors de ses derniers matchs et la bonne forme de Leeds rendent un choix à forte probabilité risqué, même si City reste le favori.",
+            "it": "Il lungo periodo senza vittorie del Manchester City nelle ultime partite e la buona forma del Leeds rendono rischiosa una scelta ad alta probabilità, nonostante il City sia il favorito.",
+            "pt": "O jejum de vitórias do Manchester City nos últimos jogos e a boa forma do Leeds tornam arriscada uma escolha de alta probabilidade, mesmo com o City como favorito."
+          }
+        }
+      ],
+      "tutan": 0,
+      "sonuclanan": 0
+    },
     "genel": {
       "gun": 4,
       "tam_isabet_gun": 1,
