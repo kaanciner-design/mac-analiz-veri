@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-02T22:30:46Z",
+  "guncelleme_utc": "2026-12-03T05:29:50Z",
   "mac_sayisi": 6,
   "maclar": [
     {
@@ -191,16 +191,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-02T00:12:50Z",
+        "son_utc": "2026-12-03T05:29:51Z",
         "ilk": {
           "1": 0.5226,
           "X": 0.2553,
           "2": 0.2221
         },
         "son": {
-          "1": 0.5502,
-          "X": 0.253,
-          "2": 0.1968
+          "1": 0.5489,
+          "X": 0.2559,
+          "2": 0.1952
         }
       },
       "baglam": {
@@ -233,13 +233,24 @@
       "ev_sahibi": "Galatasaray",
       "deplasman": "Çaykur Rizespor",
       "baslama_utc": "2026-12-04T17:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.7158,
+        "X": 0.1638,
+        "2": 0.1204
+      },
+      "tahmin": "1",
+      "guven": 0.552,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Galatasaray, iç sahada son 5 maçını 5 galibiyetle kapatmış ve ligde 32 puanla zirvede; Çaykur Rizespor ise 9. sırada ve lidere 12 puan geride. Rafael Leão ve Victor Osimhen'in yokluğu ev sahibinin hücum gücünü bir miktar etkileyebilir, ancak genel tablo %72 olasılıkla Galatasaray lehine belirgin bir üstünlüğe işaret ediyor. Bu maç, bağlamdaki verilerle olasılık eşiğini aşmadığı için güçlü tahmin listesinde yer almıyor.",
+      "ai_metinler": {
+        "en": "Galatasaray has won 5 of its last 5 home matches and sits at the top of the league with 32 points, while Çaykur Rizespor is in 9th place, 12 points behind the leader. The absence of Rafael Leão and Victor Osimhen may affect the home side's attacking strength to some extent, but the overall picture points to a clear advantage for Galatasaray with a 72% probability. This match is not included in the strong picks list because the data in context does not exceed the probability threshold.",
+        "es": "Galatasaray, en su campo, ha ganado sus últimos 5 partidos con 5 victorias y lidera la liga con 32 puntos; Çaykur Rizespor, en cambio, ocupa el 9.º puesto, a 12 puntos del líder. Las ausencias de Rafael Leão y Victor Osimhen podrían afectar algo la capacidad ofensiva del equipo local, pero el panorama general apunta, con una probabilidad del 72%, a una clara ventaja para Galatasaray. Este partido no figura en la lista de pronósticos destacados, ya que los datos del contexto no superan el umbral de probabilidad establecido.",
+        "de": "Galatasaray hat seine letzten 5 Heimspiele allesamt gewonnen und führt die Liga mit 32 Punkten an; Çaykur Rizespor liegt auf Platz 9 und 12 Punkte hinter dem Spitzenreiter. Das Fehlen von Rafael Leão und Victor Osimhen könnte die Offensivkraft des Gastgebers etwas beeinträchtigen, doch insgesamt deutet das Gesamtbild mit einer Wahrscheinlichkeit von 72% auf eine klare Überlegenheit für Galatasaray hin. Da dieses Spiel auf Grundlage der vorliegenden Daten die Wahrscheinlichkeitsschwelle nicht überschreitet, ist es nicht in der Liste der starken Vorhersagen enthalten.",
+        "fr": "Galatasaray a remporté ses 5 derniers matchs à domicile, toutes en victoire, et occupe la première place du championnat avec 32 points ; Çaykur Rizespor se classe 9e, à 12 points du leader. L'absence de Rafael Leão et de Victor Osimhen peut quelque peu affecter la puissance offensive de l'équipe à domicile, mais, dans l'ensemble, le tableau indique une nette supériorité de Galatasaray, avec une probabilité de 72 %. Ce match ne figure pas dans la liste des pronostics forts, car les données du contexte ne dépassent pas le seuil de probabilité requis.",
+        "it": "Galatasaray, iç sahada son 5 maçını 5 galibiyetle kapatmış ve ligde 32 puanla zirvede; Çaykur Rizespor ise 9. sırada ve lidere 12 puan geride. Rafael Leão ve Victor Osimhen'in yokluğu ev sahibinin hücum gücünü bir miktar etkileyebilir, ancak genel tablo %72 olasılıkla Galatasaray lehine belirgin bir üstünlüğe işaret ediyor. Bu maç, bağlamdaki verilerle olasılık eşiğini aşmadığı için güçlü tahmin listesinde yer almıyor.",
+        "pt": "Galatasaray, iç sahada son 5 maçını 5 galibiyetle kapattı ve ligde 32 puanla zirvede; Çaykur Rizespor ise 9. sırada ve lidere 12 puan geride. Rafael Leão ve Victor Osimhen'in yokluğu ev sahibinin hücum gücünü bir miktar etkileyebilir, ancak genel tablo %72 olasılıkla Galatasaray lehine belirgin bir üstünlüğe işaret ediyor. Bu maç, bağlamdaki verilerle olasılık eşiğini aşmadığı için güçlü tahmin listesinde yer almıyor."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -396,21 +407,53 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-28T05:37:19Z",
-        "son_utc": "2026-11-30T05:37:19Z",
+        "son_utc": "2026-12-03T05:29:51Z",
         "ilk": {
           "1": 0.7761,
           "X": 0.1394,
           "2": 0.0845
         },
         "son": {
-          "1": 0.7788,
-          "X": 0.1401,
-          "2": 0.081
+          "1": 0.7158,
+          "X": 0.1638,
+          "2": 0.1204
         }
       },
-      "baglam": null,
-      "secim": null,
-      "ucretsiz": false
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 1,
+          "puan": 32,
+          "kalan_mac": 21,
+          "durum": "sampiyonluk_yarisi",
+          "onemli_eksikler": [
+            {
+              "ad": "Rafael Leão",
+              "supheli": false,
+              "tur": "injury"
+            },
+            {
+              "ad": "Victor Osimhen",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        },
+        "deplasman": {
+          "sira": 9,
+          "puan": 20,
+          "kalan_mac": 21,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": true
     },
     {
       "mac_id": "4535d59d6670cc8342d5e6b40ce76fb4",
@@ -418,13 +461,32 @@
       "ev_sahibi": "Bayern Munich",
       "deplasman": "SC Paderborn",
       "baslama_utc": "2026-12-04T19:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.8323,
+        "X": 0.1016,
+        "2": 0.0661
+      },
+      "tahmin": "1",
+      "guven": 0.7307,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.7959,
+          "alt": 0.2041
+        },
+        "tahmin": "ust",
+        "guven": 0.5918,
+        "kaynak_sayisi": 3
+      },
+      "ai_metin": "Bayern Munich, Paderborn karşısında belirgin biçimde önde; ev sahibinin kazanma olasılığı %83, deplasmanın kazanma olasılığı ise %7. Bayern'in lidere 1 puan mesafede olması ve Paderborn'un deplasmanda son üç maçta galibiyet alamaması bu farkı destekliyor. Ancak her iki takımın son maçlarındaki sık gol sayısı nedeniyle 3 veya daha fazla golün olasılığı %80. Maçın güçlü tahmin listesine alınmamasının nedeni, sonucun geniş ölçüde beklenen bir favori galibiyeti olması.",
+      "ai_metinler": {
+        "en": "Bayern Munich holds a clear advantage over Paderborn; the home win probability is 83%, while the away win probability is 7%. Bayern being just 1 point behind the leader and Paderborn failing to win any of its last three away matches support this gap. However, due to the frequent goals in both teams' recent matches, the probability of 3 or more goals is 80%. The reason this match is not on the strong prediction list is that the result is largely an expected favorite win.",
+        "es": "Bayern Múnich aventaja claramente al Paderborn; la probabilidad de victoria del local es del 83%, mientras que la probabilidad de victoria del visitante es del 7%. Que el Bayern esté a 1 punto del líder y que el Paderborn no haya ganado como visitante en sus últimos tres partidos respalda esta diferencia. Sin embargo, debido al alto número de goles en los últimos partidos de ambos equipos, la probabilidad de 3 goles o más es del 80%. La razón por la que el partido no se incluyó en la lista de pronósticos destacados es que el resultado es, en gran medida, una victoria esperada del favorito.",
+        "fr": "Bayern Munich est nettement favori face à Paderborn ; la probabilité de victoire de l'équipe à domicile est de 83 %, tandis que celle de l'équipe en déplacement n'est que de 7 %. Le fait que Bayern ne soit qu'à 1 point du leader et que Paderborn n'ait pas remporté de victoire à l'extérieur lors de ses trois derniers matchs renforce cet écart. Toutefois, en raison du nombre élevé de buts dans les derniers matchs des deux équipes, la probabilité de 3 buts ou plus est de 80 %. La raison pour laquelle ce match n'a pas été retenu dans la liste des pronostics forts est que le résultat correspond largement à une victoire attendue du favori.",
+        "it": "Bayern Monaco è nettamente in vantaggio sul Paderborn; la probabilità di vittoria della squadra di casa è dell'83%, mentre quella della squadra ospite è del 7%. Il fatto che il Bayern sia a 1 punto di distanza dalla capolista e che il Paderborn non vinca in trasferta da tre partite sostiene questa differenza. Tuttavia, a causa dell'alto numero di gol segnati nelle ultime partite di entrambe le squadre, la probabilità di 3 o più gol è dell'80%. La partita non è stata inserita nell'elenco delle previsioni forti perché l'esito è in larga misura un successo del favorito, ampiamente atteso.",
+        "pt": "Bayern de Munique está claramente à frente do Paderborn; a probabilidade de vitória do mandante é de 83%, enquanto a probabilidade de vitória do visitante é de 7%. O fato de o Bayern estar a 1 ponto do líder e de o Paderborn não ter vencido nenhuma das últimas três partidas como visitante reforça essa diferença. No entanto, por causa do grande número de gols nas últimas partidas de ambas as equipes, a probabilidade de 3 ou mais gols é de 80%. A partida não foi incluída na lista de destaques mais fortes porque o resultado é, em grande medida, a vitória de um favorito já esperada."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -580,21 +642,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-25T05:37:24Z",
-        "son_utc": "2026-12-02T00:12:50Z",
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-12-03T05:29:51Z",
         "ilk": {
-          "1": 0.9057,
-          "X": 0.0612,
-          "2": 0.0331
+          "1": 0.9021,
+          "X": 0.0635,
+          "2": 0.0345
         },
         "son": {
-          "1": 0.819,
-          "X": 0.1085,
-          "2": 0.0726
+          "1": 0.8323,
+          "X": 0.1016,
+          "2": 0.0661
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 2,
+          "puan": 23,
+          "kalan_mac": 23,
+          "durum": "sampiyonluk_yarisi"
+        },
+        "deplasman": {
+          "sira": 11,
+          "puan": 13,
+          "kalan_mac": 23,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": true,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -603,13 +685,33 @@
       "ev_sahibi": "Bologna",
       "deplasman": "AS Roma",
       "baslama_utc": "2026-12-04T19:45:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.1902,
+        "X": 0.2345,
+        "2": 0.5752
+      },
+      "tahmin": "2",
+      "guven": 0.3407,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5699,
+          "alt": 0.4301
+        },
+        "tahmin": "ust",
+        "guven": 0.1398,
+        "kaynak_sayisi": 14
+      },
+      "ai_metin": "Bologna'nın evinde AS Roma'ya karşı belirgin bir deplasman favorisi var: Roma'nın kazanma olasılığı %58, Bologna'nın %19. Roma ligde lidere yalnızca 2 puan geride ve son 5 maçında 16 gol atarak ciddi bir hücum formunda; Bologna ise ev sahibi olarak son 3 maçta yalnızca 4 gol atabildi. Bu tablo, maçın bir hayli açık ve gollü geçebileceğini de düşündürüyor; 3 veya daha fazla gol %57 olasılıkla. Bu maç güçlü tahmin listesinde yer alıyor çünkü olasılık seçim aralığında ve eleme koşullarının hiçbiri geçerli değil.",
+      "ai_metinler": {
+        "en": "Bologna has a clear away favourite status at home against AS Roma: Roma's probability of winning is 58%, Bologna's is 19%. Roma are just 2 points behind the league leaders and are in serious attacking form, scoring 16 goals in their last 5 matches, while Bologna managed only 4 goals in their last 3 home matches. This picture also suggests the match could be quite open and high-scoring; 3 or more goals has a 57% probability. This match appears on the strong-prediction list because the probability falls within the selection range and none of the exclusion conditions apply.",
+        "es": "El Bologna jugará en casa contra la AS Roma, pero el equipo visitante es claramente favorito: la probabilidad de victoria de la Roma es del 58%, frente al 19% del Bologna. La Roma está a solo 2 puntos del líder de la liga y atraviesa un gran momento ofensivo, con 16 goles en sus últimos 5 partidos; el Bologna, por su parte, solo ha marcado 4 goles en sus últimos 3 partidos como local. Este panorama también sugiere que el encuentro podría ser abierto y con muchos goles: la probabilidad de 3 goles o más es del 57%. Este partido figura en la lista de pronósticos destacados porque la probabilidad está dentro del rango de selección y no se cumple ninguna de las condiciones de exclusión.",
+        "de": "Bologna hat im eigenen Stadion einen klaren Auswärtsfavoriten gegen AS Rom: Die Wahrscheinlichkeit eines Sieges für Rom liegt bei 58%, die für Bologna bei 19%. Rom liegt in der Liga nur 2 Punkte hinter dem Tabellenführer und befindet sich mit 16 erzielten Toren in den letzten 5 Spielen in starker Offensivform; Bologna konnte als Gastgeber in den letzten 3 Spielen nur 4 Tore erzielen. Dieses Bild deutet zudem darauf hin, dass die Partie offen verlaufen und torreich werden könnte; 3 oder mehr Tore haben eine Wahrscheinlichkeit von 57%. Diese Begegnung steht auf der Liste der starken Einschätzungen, weil die Wahrscheinlichkeit im Auswahlbereich liegt und keine der Ausschlussbedingungen zutrifft.",
+        "fr": "Bologne jouant à domicile face à l'AS Rome, Rome est nettement favorite à l'extérieur : la probabilité de victoire de Rome est de 58 %, celle de Bologne de 19 %. Rome n'est qu'à 2 points du leader du championnat et affiche une forme offensive solide, avec 16 buts marqués lors de ses 5 derniers matchs ; Bologne, de son côté, n'a inscrit que 4 buts en 3 matchs à domicile. Ce tableau laisse aussi penser que la rencontre pourrait être ouverte et riche en buts : la probabilité de 3 buts ou plus est de 57 %. Ce match figure dans la liste des pronostics forts, car la probabilité se situe dans la plage de sélection et aucune des conditions d'exclusion n'est remplie.",
+        "it": "Bologna ospita la AS Roma e, in trasferta, la Roma è nettamente favorita: probabilità di vittoria della Roma del 58%, quella del Bologna del 19%. La Roma è a soli 2 punti dalla vetta della classifica e nelle ultime 5 partite ha segnato 16 gol, mostrando una forma offensiva davvero solida; il Bologna, invece, in casa nelle ultime 3 partite ha segnato appena 4 gol. Il quadro lascia anche intravedere una partita piuttosto aperta e ricca di reti: probabilità del 57% di 3 o più gol. Questa partita compare nell'elenco dei pronostici forti perché la probabilità rientra nell'intervallo selezionato e nessuna delle condizioni di esclusione si applica.",
+        "pt": "O Bologna, jogando em casa, tem um claro favoritismo de visitante contra a AS Roma: a probabilidade de vitória da Roma é de 58%, e a do Bologna, de 19%. A Roma está apenas 2 pontos atrás do líder da liga e, nos últimos 5 jogos, marcou 16 gols, mostrando uma forma ofensiva consistente; já o Bologna, como mandante, conseguiu marcar apenas 4 gols nos últimos 3 jogos. Esse cenário também sugere que a partida pode ser bastante aberta e com muitos gols: a probabilidade de 3 gols ou mais é de 57%. Este jogo está na lista de palpites fortes porque a probabilidade está dentro da faixa de seleção e nenhuma das condições de eliminação se aplica."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -766,20 +868,40 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-11-30T05:37:19Z",
+        "son_utc": "2026-12-03T05:29:51Z",
         "ilk": {
           "1": 0.2289,
           "X": 0.2561,
           "2": 0.515
         },
         "son": {
-          "1": 0.2011,
-          "X": 0.2413,
-          "2": 0.5576
+          "1": 0.1902,
+          "X": 0.2345,
+          "2": 0.5752
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 9,
+          "puan": 19,
+          "kalan_mac": 25,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 2,
+          "puan": 33,
+          "kalan_mac": 25,
+          "durum": "sampiyonluk_yarisi"
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -788,13 +910,33 @@
       "ev_sahibi": "Toulouse",
       "deplasman": "Paris Saint Germain",
       "baslama_utc": "2026-12-04T19:45:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.1488,
+        "X": 0.1923,
+        "2": 0.6589
+      },
+      "tahmin": "2",
+      "guven": 0.4666,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.6619,
+          "alt": 0.3381
+        },
+        "tahmin": "ust",
+        "guven": 0.3238,
+        "kaynak_sayisi": 3
+      },
+      "ai_metin": "Paris Saint Germain deplasmanda belirgin favori: %66 kazanma olasılığı ve son 5 deplasman maçını kazanmış olması, PSG'nin üstünlüğünü net gösteriyor. Ligin lideri olarak 29 puanla önde olan PSG'ye karşı Toulouse, 10. sırada ve lideri 12 puan geriden izliyor, bu da ev sahibinin sınırlı bir dengesi olduğunu düşündürüyor. Her iki takımın son maçlarındaki gol sayısı yüksek olduğundan 3 veya daha fazla gol olasılığı %66 olarak öne çıkıyor. Bu maç, bağlamdaki veriler ve geçmiş isabet oranı göz önüne alındığında güçlü tahmin listesine dahil edilmiştir.",
+      "ai_metinler": {
+        "en": "Paris Saint Germain is the clear favourite on the road: a 66% probability of winning, along with having won their last 5 away matches, points to PSG's superiority. Leading the league with 29 points, PSG face Toulouse, who sit 10th and 12 points behind the leaders, which suggests the home side has limited balance. Since both teams have scored heavily in their recent matches, a probability of 66% for 3 or more goals stands out. Given the data in context and the historical hit rate, this match has been included in the strong selections list.",
+        "es": "PSG es el claro favorito como visitante: una probabilidad de victoria del 66% y el hecho de haber ganado sus últimos 5 partidos como visitante muestran claramente su superioridad. Como líder de la liga con 29 puntos, PSG se sitúa por delante del Toulouse, que ocupa el 10.º puesto y está 12 puntos por detrás del líder, lo que sugiere que el equipo local tiene un equilibrio limitado. Dado que ambos equipos han registrado un número alto de goles en sus últimos partidos, la probabilidad de 3 goles o más destaca con un 66%. Este partido se ha incluido en la lista de pronósticos sólidos, teniendo en cuenta los datos del contexto y la tasa de acierto anterior.",
+        "de": "PSG ist auswärts klarer Favorit: Die Siegwahrscheinlichkeit liegt bei 66%, und dass PSG die letzten 5 Auswärtsspiele gewonnen hat, unterstreicht die Überlegenheit deutlich. Als Tabellenführer mit 29 Punkten steht PSG vorne, während Toulouse auf Platz 10 liegt und 12 Punkte hinter dem Spitzenreiter zurückliegt, was auf ein begrenztes Gleichgewicht des Gastgebers hindeutet. Da beide Mannschaften in ihren letzten Spielen viele Tore erzielt haben, sticht die Wahrscheinlichkeit für 3 oder mehr Tore mit 66% hervor. Dieses Spiel wurde unter Berücksichtigung der Daten im Kontext und der bisherigen Trefferquote in die Liste der starken Vorhersagen aufgenommen.",
+        "fr": "Paris Saint-Germain est nettement favori à l'extérieur : une probabilité de victoire de 66 % et une série de 5 victoires consécutives en déplacement soulignent clairement la supériorité du PSG. Leader du championnat avec 29 points, le PSG affronte Toulouse, classé 10e, qui accuse un retard de 12 points sur le leader, ce qui laisse penser que l'équipe locale dispose d'un équilibre limité. Les deux équipes ayant marqué beaucoup de buts lors de leurs derniers matchs, la probabilité de 3 buts ou plus ressort à 66 %. Compte tenu des données du contexte et du taux de réussite passé, cette rencontre a été retenue dans la liste des pronostics solides.",
+        "it": "Paris Saint Germain è nettamente favorito in trasferta: una probabilità di vittoria del 66% e il fatto di aver vinto le ultime 5 partite in trasferta evidenziano chiaramente la superiorità del PSG. Il PSG, primo in classifica con 29 punti, è davanti al Toulouse, che occupa il 10° posto e si trova 12 punti dal leader, il che suggerisce un equilibrio limitato per la squadra di casa. Poiché entrambe le squadre hanno segnato molti gol nelle ultime partite, la probabilità di 3 o più gol emerge con un 66%. Questa partita è stata inclusa nell'elenco delle previsioni più solide, tenendo conto dei dati del contesto e del tasso di successo passato.",
+        "pt": "Paris Saint Germain é claramente o favorito como visitante: 66% de probabilidade de vitória e a vitória nos últimos 5 jogos fora de casa mostram com clareza a superioridade do PSG. Líder do campeonato com 29 pontos, o PSG está 12 pontos à frente do Toulouse, que ocupa a 10ª posição, o que sugere que o mandante tem um equilíbrio limitado. Como ambas as equipes marcaram muitos gols nas últimas partidas, a probabilidade de 3 ou mais gols aparece em destaque com 66%. Considerando os dados do contexto e a taxa de acerto anterior, este jogo foi incluído na lista de previsões fortes."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -950,21 +1092,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-25T05:37:24Z",
-        "son_utc": "2026-12-02T00:12:50Z",
+        "ilk_utc": "2026-11-26T05:37:20Z",
+        "son_utc": "2026-12-03T05:29:51Z",
         "ilk": {
-          "1": 0.1523,
-          "X": 0.1948,
-          "2": 0.6529
+          "1": 0.152,
+          "X": 0.1955,
+          "2": 0.6525
         },
         "son": {
           "1": 0.1488,
-          "X": 0.191,
-          "2": 0.6602
+          "X": 0.1923,
+          "2": 0.6589
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 10,
+          "puan": 17,
+          "kalan_mac": 22,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 1,
+          "puan": 29,
+          "kalan_mac": 22,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -973,13 +1135,33 @@
       "ev_sahibi": "Alavés",
       "deplasman": "Espanyol",
       "baslama_utc": "2026-12-04T20:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4931,
+        "X": 0.2808,
+        "2": 0.2261
+      },
+      "tahmin": "1",
+      "guven": 0.2123,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.4597,
+          "alt": 0.5403
+        },
+        "tahmin": "alt",
+        "guven": 0.0806,
+        "kaynak_sayisi": 14
+      },
+      "ai_metin": "Alavés, ev sahibi avantajıyla %49 olasılıkla maçın önde giden tarafı; ancak 9. sıra ile 11. sıra arasındaki puan farkı ve Espanyol'un Edu Expósito, Urko González ve Álex Calatrava'nın yokluğu, bu üstünlüğün çok belirgin olmadığını gösteriyor. Son 5 maçta iki takımın gol üretimi de sınırlı kaldığı için maçın 3 veya daha fazla golle bitme olasılığı %46 ile en fazla 2 gol senaryosunun (%54) gerisinde kalıyor. Bu maç, bağlamdaki eksikler ve form verisine rağmen güçlü tahmin listesi için yeterince net bir üstünlük taşımadığından listeye alınmadı.",
+      "ai_metinler": {
+        "en": "Alavés, home advantage gives them a 49% probability of being the side ahead in this match; however, the point gap between 9th and 11th place and the absence of Espanyol's Edu Expósito, Urko González and Álex Calatrava suggest this edge is not very pronounced. Since both teams' goal production has been limited over their last 5 matches, the probability of the match ending with 3 or more goals is 46%, falling short of the at most 2 goals scenario (54%). Given the missing players and the form data, this match does not show a clear enough advantage to be included in the strong prediction list, so it was not added.",
+        "es": "Alavés, con la ventaja de jugar en casa, tiene una probabilidad del 49% de ser el equipo que lleva la delantera en el partido; sin embargo, la diferencia de puntos entre el 9.º y el 11.º puesto y las ausencias de Edu Expósito, Urko González y Álex Calatrava en el Espanyol indican que esta ventaja no es muy marcada. Como en los últimos 5 partidos la producción de goles de ambos equipos ha sido limitada, la probabilidad de que el partido termine con 3 goles o más es del 46%, por debajo del escenario de como máximo 2 goles (54%). Este partido no se ha incluido en la lista de pronósticos destacados, ya que, pese a las bajas en el plantel y a los datos de forma, no presenta una superioridad lo suficientemente clara.",
+        "de": "Alavés liegt dank des Heimvorteils mit einer Wahrscheinlichkeit von 49% als Favorit in der Partie; der Punkteunterschied zwischen dem 9. und dem 11. Tabellenplatz sowie das Fehlen von Edu Expósito, Urko González und Álex Calatrava bei Espanyol zeigen jedoch, dass dieser Vorsprung nicht sehr deutlich ist. Da beide Teams in den letzten 5 Spielen auch nur begrenzt Tore erzielt haben, liegt die Wahrscheinlichkeit für 3 oder mehr Tore in dieser Partie bei 46% und damit unter dem Szenario von höchstens 2 Toren (54%). Diese Partie wurde trotz der Lücken im Kontext und der Formdaten nicht in die Liste der starken Vorhersagen aufgenommen, da der Vorsprung dafür nicht deutlich genug ist.",
+        "fr": "Alavés, grâce à l'avantage du terrain, est la équipe qui devrait l'emporter avec une probabilité de 49 %. Toutefois, l'écart de points entre la 9e et la 11e place, ainsi que l'absence d'Edu Expósito, Urko González et Álex Calatrava dans les rangs de l'Espanyol, montrent que cette supériorité n'est pas très nette. Comme la production offensive des deux équipes a été limitée au cours des 5 derniers matchs, la probabilité que la rencontre se termine par 3 buts ou plus est de 46 %, soit en dessous du scénario de au plus 2 buts (54 %). Malgré les lacunes du contexte et les données de forme, ce match n'a pas été retenu dans la liste des pronostics solides, car sa supériorité n'est pas suffisamment claire.",
+        "it": "Alavés, ev sahibi avvantaggio con una probabilità del 49% di essere la squadra in vantaggio nella partita; tuttavia, la differenza di punti tra il 9° e l'11° posto e l'assenza di Edu Expósito, Urko González e Álex Calatrava dallo Espanyol mostrano che questo vantaggio non è molto marcato. Poiché nelle ultime 5 partite la produzione di gol di entrambe le squadre è stata limitata, la probabilità che la partita finisca con 3 o più gol è del 46%, mentre lo scenario di al massimo 2 gol (54%) resta in testa. Questa partita non è stata inserita nell'elenco dei pronostici forti, perché, nonostante le lacune del contesto e i dati di forma, non presenta una superiorità abbastanza netta.",
+        "pt": "Alavés, mandante, tem uma probabilidade de 49% de ser o lado que está à frente na partida; porém, a diferença de pontos entre a 9ª e a 11ª posição e a ausência de Edu Expósito, Urko González e Álex Calatrava no Espanyol mostram que essa vantagem não é muito marcante. Como a produção de gols das duas equipes ficou limitada nos últimos 5 jogos, a probabilidade de a partida terminar com 3 ou mais gols é de 46%, ficando abaixo do cenário de no máximo 2 gols, com 54%. Este jogo não foi incluído na lista de previsões fortes, pois, apesar das lacunas no contexto e dos dados de forma, não apresenta uma vantagem clara o suficiente para isso."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1136,25 +1318,106 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-02T00:12:50Z",
+        "son_utc": "2026-12-03T05:29:51Z",
         "ilk": {
           "1": 0.4969,
           "X": 0.2763,
           "2": 0.2268
         },
         "son": {
-          "1": 0.4862,
-          "X": 0.2831,
-          "2": 0.2307
+          "1": 0.4931,
+          "X": 0.2808,
+          "2": 0.2261
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 9,
+          "puan": 19,
+          "kalan_mac": 24,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 11,
+          "puan": 16,
+          "kalan_mac": 24,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Edu Expósito",
+              "supheli": false,
+              "tur": "injury"
+            },
+            {
+              "ad": "Urko González",
+              "supheli": false,
+              "tur": "injury"
+            },
+            {
+              "ad": "Álex Calatrava",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     }
   ],
   "en_guclu_3": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-04",
+        "maclar": [
+          {
+            "mac_id": "1a0b104e0d1de4302de2ed3be2e8f9af",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Galatasaray",
+            "deplasman": "Çaykur Rizespor",
+            "baslama_utc": "2026-12-04T17:00:00Z",
+            "tahmin": "1",
+            "olasilik": 0.7158,
+            "guven": 0.552,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
+            "lig": "soccer_france_ligue_one",
+            "ev_sahibi": "Toulouse",
+            "deplasman": "Paris Saint Germain",
+            "baslama_utc": "2026-12-04T19:45:00Z",
+            "tahmin": "2",
+            "olasilik": 0.6589,
+            "guven": 0.4666,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "7a3763ed676aa657abff78f841bb851c",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Bologna",
+            "deplasman": "AS Roma",
+            "baslama_utc": "2026-12-04T19:45:00Z",
+            "tahmin": "2",
+            "olasilik": 0.5752,
+            "guven": 0.3407,
+            "skor": null,
+            "tuttu": null
+          }
+        ],
+        "tutan": 0,
+        "sonuclanan": 0
+      }
+    ],
     "dun": {
       "tarih": "2026-12-02",
       "maclar": [
@@ -1179,8 +1442,8 @@
           "tahmin": "1",
           "olasilik": 0.6933,
           "guven": 0.5259,
-          "skor": null,
-          "tuttu": null
+          "skor": "2-1",
+          "tuttu": true
         },
         {
           "mac_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
@@ -1195,14 +1458,14 @@
           "tuttu": true
         }
       ],
-      "tutan": 2,
-      "sonuclanan": 2
+      "tutan": 3,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 17,
-      "tam_isabet_gun": 11,
-      "tahmin": 51,
-      "tutan": 43
+      "gun": 18,
+      "tam_isabet_gun": 12,
+      "tahmin": 54,
+      "tutan": 46
     }
   },
   "analiz_uclu": {
@@ -1247,8 +1510,8 @@
             "it": "Le fragilità difensive del Manchester United nelle ultime partite e il potenziale del Newcastle di trovare il gol in casa propria aumentano la probabilità che entrambe le squadre segnino.",
             "pt": "As últimas partidas do Manchester United deixaram à mostra fragilidades defensivas, e o potencial do Newcastle para marcar em casa aumenta a probabilidade de os dois times balançarem as redes."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "2-1",
+          "tuttu": true
         },
         {
           "mac_id": "836ad618789e171f7357649ce8e62b49",
@@ -1321,14 +1584,14 @@
           }
         }
       ],
-      "tutan": 2,
-      "sonuclanan": 2
+      "tutan": 3,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 4,
-      "tam_isabet_gun": 1,
-      "tahmin": 12,
-      "tutan": 9
+      "gun": 5,
+      "tam_isabet_gun": 2,
+      "tahmin": 15,
+      "tutan": 12
     }
   }
 }
