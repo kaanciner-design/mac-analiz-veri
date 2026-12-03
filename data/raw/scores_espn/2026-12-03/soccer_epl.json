@@ -1,10 +1,10 @@
 {
-  "fetched_at_utc": "2026-12-03T05:29:52Z",
+  "fetched_at_utc": "2026-12-03T22:30:48Z",
   "league": "soccer_epl",
   "endpoint": "espn/eng.1/scoreboard",
   "params": {
     "dates": [
-      "2026-12-02"
+      "2026-12-03"
     ]
   },
   "response": [
@@ -94,6 +94,28 @@
       "kaynak": "espn",
       "espn_id": "401879217",
       "espn_mac": "Newcastle United - Manchester United",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "0c1ccc010b185ada698661a21316696c",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "completed": true,
+      "home_team": "Tottenham Hotspur",
+      "away_team": "Fulham",
+      "scores": [
+        {
+          "name": "Tottenham Hotspur",
+          "score": "1"
+        },
+        {
+          "name": "Fulham",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878749",
+      "espn_mac": "Tottenham Hotspur - Fulham",
       "espn_benzerlik": 1.0
     }
   ]
