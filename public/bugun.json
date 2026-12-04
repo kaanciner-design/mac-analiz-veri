@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-04T20:30:47Z",
+  "guncelleme_utc": "2026-12-04T21:30:46Z",
   "mac_sayisi": 48,
   "maclar": [
     {
@@ -1516,7 +1516,7 @@
           "sira": 5,
           "puan": 22,
           "kalan_mac": 23,
-          "durum": "sampiyonluk_yarisi"
+          "durum": null
         },
         "deplasman": {
           "sira": 18,
@@ -1732,7 +1732,7 @@
           "sira": 4,
           "puan": 22,
           "kalan_mac": 23,
-          "durum": "sampiyonluk_yarisi"
+          "durum": null
         },
         "deplasman": {
           "sira": 12,
@@ -9862,49 +9862,6 @@
   "en_guclu_3": {
     "gunler": [
       {
-        "tarih": "2026-12-04",
-        "maclar": [
-          {
-            "mac_id": "1a0b104e0d1de4302de2ed3be2e8f9af",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Galatasaray",
-            "deplasman": "Çaykur Rizespor",
-            "baslama_utc": "2026-12-04T17:00:00Z",
-            "tahmin": "1",
-            "olasilik": 0.7158,
-            "guven": 0.552,
-            "skor": "3-2",
-            "tuttu": true
-          },
-          {
-            "mac_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
-            "lig": "soccer_france_ligue_one",
-            "ev_sahibi": "Toulouse",
-            "deplasman": "Paris Saint Germain",
-            "baslama_utc": "2026-12-04T19:45:00Z",
-            "tahmin": "2",
-            "olasilik": 0.6589,
-            "guven": 0.4666,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "7a3763ed676aa657abff78f841bb851c",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Bologna",
-            "deplasman": "AS Roma",
-            "baslama_utc": "2026-12-04T19:45:00Z",
-            "tahmin": "2",
-            "olasilik": 0.5752,
-            "guven": 0.3407,
-            "skor": null,
-            "tuttu": null
-          }
-        ],
-        "tutan": 1,
-        "sonuclanan": 1
-      },
-      {
         "tarih": "2026-12-05",
         "maclar": [
           {
@@ -9948,7 +9905,49 @@
         "sonuclanan": 0
       }
     ],
-    "dun": null,
+    "dun": {
+      "tarih": "2026-12-04",
+      "maclar": [
+        {
+          "mac_id": "1a0b104e0d1de4302de2ed3be2e8f9af",
+          "lig": "soccer_turkey_super_league",
+          "ev_sahibi": "Galatasaray",
+          "deplasman": "Çaykur Rizespor",
+          "baslama_utc": "2026-12-04T17:00:00Z",
+          "tahmin": "1",
+          "olasilik": 0.7158,
+          "guven": 0.552,
+          "skor": "3-2",
+          "tuttu": true
+        },
+        {
+          "mac_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
+          "lig": "soccer_france_ligue_one",
+          "ev_sahibi": "Toulouse",
+          "deplasman": "Paris Saint Germain",
+          "baslama_utc": "2026-12-04T19:45:00Z",
+          "tahmin": "2",
+          "olasilik": 0.6589,
+          "guven": 0.4666,
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "7a3763ed676aa657abff78f841bb851c",
+          "lig": "soccer_italy_serie_a",
+          "ev_sahibi": "Bologna",
+          "deplasman": "AS Roma",
+          "baslama_utc": "2026-12-04T19:45:00Z",
+          "tahmin": "2",
+          "olasilik": 0.5752,
+          "guven": 0.3407,
+          "skor": null,
+          "tuttu": null
+        }
+      ],
+      "tutan": 1,
+      "sonuclanan": 1
+    },
     "genel": {
       "gun": 18,
       "tam_isabet_gun": 12,
