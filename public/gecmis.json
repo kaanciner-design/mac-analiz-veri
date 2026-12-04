@@ -1,7 +1,45 @@
 {
-  "guncelleme_utc": "2026-12-04T17:30:48Z",
-  "mac_sayisi": 550,
+  "guncelleme_utc": "2026-12-04T19:30:45Z",
+  "mac_sayisi": 551,
   "maclar": [
+    {
+      "mac_id": "4535d59d6670cc8342d5e6b40ce76fb4",
+      "lig": "soccer_germany_bundesliga",
+      "ev_sahibi": "Bayern Munich",
+      "deplasman": "SC Paderborn",
+      "baslama_utc": "2026-12-04T19:30:00Z",
+      "olasiliklar": {
+        "1": 0.8323,
+        "X": 0.1016,
+        "2": 0.0661
+      },
+      "tahmin": "1",
+      "guven": 0.7307,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.7959,
+          "alt": 0.2041
+        },
+        "tahmin": "ust",
+        "guven": 0.5918,
+        "kaynak_sayisi": 3
+      },
+      "ai_metin": "Bayern Munich, Paderborn karşısında belirgin biçimde önde; ev sahibinin kazanma olasılığı %83, deplasmanın kazanma olasılığı ise %7. Bayern'in lidere 1 puan mesafede olması ve Paderborn'un deplasmanda son üç maçta galibiyet alamaması bu farkı destekliyor. Ancak her iki takımın son maçlarındaki sık gol sayısı nedeniyle 3 veya daha fazla golün olasılığı %80. Maçın güçlü tahmin listesine alınmamasının nedeni, sonucun geniş ölçüde beklenen bir favori galibiyeti olması.",
+      "ai_metinler": {
+        "en": "Bayern Munich holds a clear advantage over Paderborn; the home win probability is 83%, while the away win probability is 7%. Bayern being just 1 point behind the leader and Paderborn failing to win any of its last three away matches support this gap. However, due to the frequent goals in both teams' recent matches, the probability of 3 or more goals is 80%. The reason this match is not on the strong prediction list is that the result is largely an expected favorite win.",
+        "es": "Bayern Múnich aventaja claramente al Paderborn; la probabilidad de victoria del local es del 83%, mientras que la probabilidad de victoria del visitante es del 7%. Que el Bayern esté a 1 punto del líder y que el Paderborn no haya ganado como visitante en sus últimos tres partidos respalda esta diferencia. Sin embargo, debido al alto número de goles en los últimos partidos de ambos equipos, la probabilidad de 3 goles o más es del 80%. La razón por la que el partido no se incluyó en la lista de pronósticos destacados es que el resultado es, en gran medida, una victoria esperada del favorito.",
+        "fr": "Bayern Munich est nettement favori face à Paderborn ; la probabilité de victoire de l'équipe à domicile est de 83 %, tandis que celle de l'équipe en déplacement n'est que de 7 %. Le fait que Bayern ne soit qu'à 1 point du leader et que Paderborn n'ait pas remporté de victoire à l'extérieur lors de ses trois derniers matchs renforce cet écart. Toutefois, en raison du nombre élevé de buts dans les derniers matchs des deux équipes, la probabilité de 3 buts ou plus est de 80 %. La raison pour laquelle ce match n'a pas été retenu dans la liste des pronostics forts est que le résultat correspond largement à une victoire attendue du favori.",
+        "it": "Bayern Monaco è nettamente in vantaggio sul Paderborn; la probabilità di vittoria della squadra di casa è dell'83%, mentre quella della squadra ospite è del 7%. Il fatto che il Bayern sia a 1 punto di distanza dalla capolista e che il Paderborn non vinca in trasferta da tre partite sostiene questa differenza. Tuttavia, a causa dell'alto numero di gol segnati nelle ultime partite di entrambe le squadre, la probabilità di 3 o più gol è dell'80%. La partita non è stata inserita nell'elenco delle previsioni forti perché l'esito è in larga misura un successo del favorito, ampiamente atteso.",
+        "pt": "Bayern de Munique está claramente à frente do Paderborn; a probabilidade de vitória do mandante é de 83%, enquanto a probabilidade de vitória do visitante é de 7%. O fato de o Bayern estar a 1 ponto do líder e de o Paderborn não ter vencido nenhuma das últimas três partidas como visitante reforça essa diferença. No entanto, por causa do grande número de gols nas últimas partidas de ambas as equipes, a probabilidade de 3 ou mais gols é de 80%. A partida não foi incluída na lista de destaques mais fortes porque o resultado é, em grande medida, a vitória de um favorito já esperada."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "1a0b104e0d1de4302de2ed3be2e8f9af",
       "lig": "soccer_turkey_super_league",
@@ -25,10 +63,10 @@
         "it": "Galatasaray, iç sahada son 5 maçını 5 galibiyetle kapatmış ve ligde 32 puanla zirvede; Çaykur Rizespor ise 9. sırada ve lidere 12 puan geride. Rafael Leão ve Victor Osimhen'in yokluğu ev sahibinin hücum gücünü bir miktar etkileyebilir, ancak genel tablo %72 olasılıkla Galatasaray lehine belirgin bir üstünlüğe işaret ediyor. Bu maç, bağlamdaki verilerle olasılık eşiğini aşmadığı için güçlü tahmin listesinde yer almıyor.",
         "pt": "Galatasaray, iç sahada son 5 maçını 5 galibiyetle kapattı ve ligde 32 puanla zirvede; Çaykur Rizespor ise 9. sırada ve lidere 12 puan geride. Rafael Leão ve Victor Osimhen'in yokluğu ev sahibinin hücum gücünü bir miktar etkileyebilir, ancak genel tablo %72 olasılıkla Galatasaray lehine belirgin bir üstünlüğe işaret ediyor. Bu maç, bağlamdaki verilerle olasılık eşiğini aşmadığı için güçlü tahmin listesinde yer almıyor."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "3-2",
+      "toplam_gol": 5,
+      "tuttu": true,
       "alt_ust_tuttu": null,
       "ucretsiz": true
     },
@@ -11215,38 +11253,6 @@
       "skor": "1-1",
       "toplam_gol": 2,
       "tuttu": false,
-      "alt_ust_tuttu": true,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "605767f0e7114a23442d92831c12c767",
-      "lig": "soccer_turkey_super_league",
-      "ev_sahibi": "Samsunspor",
-      "deplasman": "Torku Konyaspor",
-      "baslama_utc": "2026-11-07T13:00:00Z",
-      "olasiliklar": {
-        "1": 0.4112,
-        "X": 0.2823,
-        "2": 0.3065
-      },
-      "tahmin": "1",
-      "guven": 0.1047,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.4861,
-          "alt": 0.5139
-        },
-        "tahmin": "alt",
-        "guven": 0.0278,
-        "kaynak_sayisi": 14
-      },
-      "ai_metin": "Samsunspor %41 ile çok hafif önde, ancak maç dengeli görünüyor. Gol olasılıkları da neredeyse yarı yarıya bölünmüş (3 veya daha fazla gol %49, en fazla 2 gol %51), yani iki senaryo da açık. Samsunspor son 4 maçını kaybetti ve 14 gol yedi, bu dört maçın hepsinde de 3 veya daha fazla gol vardı; bu seri, Konyaspor'un son 4 maçında yalnızca birinde gol sayısının 3'e ulaşmasıyla keskin bir fark oluşturuyor. Konyaspor'un galibiyeti %31 ile beraberliğin (%28) biraz önünde, yani en olası ikinci sonuç ve bu ihtimal hiç de küçümsenecek düzeyde değil.",
-      "ai_metinler": null,
-      "gercek_sonuc": "1",
-      "skor": "1-0",
-      "toplam_gol": 1,
-      "tuttu": true,
       "alt_ust_tuttu": true,
       "ucretsiz": false
     }
