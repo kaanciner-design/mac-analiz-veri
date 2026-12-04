@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-03T22:30:48Z",
+  "guncelleme_utc": "2026-12-04T05:37:19Z",
   "mac_sayisi": 33,
   "maclar": [
     {
@@ -182,16 +182,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-28T05:37:19Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
           "1": 0.7761,
           "X": 0.1394,
           "2": 0.0845
         },
         "son": {
-          "1": 0.7158,
-          "X": 0.1638,
-          "2": 0.1204
+          "1": 0.6693,
+          "X": 0.1845,
+          "2": 0.1462
         }
       },
       "baglam": {
@@ -405,17 +405,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.9021,
-          "X": 0.0635,
-          "2": 0.0345
+          "1": 0.898,
+          "X": 0.0665,
+          "2": 0.0355
         },
         "son": {
-          "1": 0.8323,
-          "X": 0.1016,
-          "2": 0.0661
+          "1": 0.8487,
+          "X": 0.095,
+          "2": 0.0563
         }
       },
       "baglam": {
@@ -630,17 +630,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.2289,
-          "X": 0.2561,
-          "2": 0.515
+          "1": 0.225,
+          "X": 0.2544,
+          "2": 0.5206
         },
         "son": {
-          "1": 0.1902,
-          "X": 0.2345,
-          "2": 0.5752
+          "1": 0.1899,
+          "X": 0.2473,
+          "2": 0.5628
         }
       },
       "baglam": {
@@ -855,17 +855,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.152,
-          "X": 0.1955,
-          "2": 0.6525
+          "1": 0.1504,
+          "X": 0.1935,
+          "2": 0.6562
         },
         "son": {
-          "1": 0.1488,
-          "X": 0.1923,
-          "2": 0.6589
+          "1": 0.1397,
+          "X": 0.1836,
+          "2": 0.6767
         }
       },
       "baglam": {
@@ -1080,17 +1080,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.4969,
-          "X": 0.2763,
-          "2": 0.2268
+          "1": 0.4964,
+          "X": 0.2767,
+          "2": 0.2269
         },
         "son": {
-          "1": 0.4931,
-          "X": 0.2808,
-          "2": 0.2261
+          "1": 0.4979,
+          "X": 0.2776,
+          "2": 0.2244
         }
       },
       "baglam": {
@@ -1123,13 +1123,33 @@
       "ev_sahibi": "Torku Konyaspor",
       "deplasman": "Gazişehir Gaziantep",
       "baslama_utc": "2026-12-05T10:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4938,
+        "X": 0.2675,
+        "2": 0.2387
+      },
+      "tahmin": "1",
+      "guven": 0.2263,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5157,
+          "alt": 0.4843
+        },
+        "tahmin": "ust",
+        "guven": 0.0314,
+        "kaynak_sayisi": 14
+      },
+      "ai_metin": "Torku Konyaspor'un ev sahibi olarak %49 ile önde olması, iki takımın da küme düşme hattına yakın olmasıyla birlikte maçın gerilimini artırıyor; Konyaspor son beş maçta 2 galibiyet alırken Gazişehir'in son beş maçta hiç puan alamaması ve deplasmanda 3 mağlubiyeti, ev sahibi lehine belirgin bir tablo çiziyor. Konyaspor'un son maçlarındaki yüksek gol sayısı ve Gazişehir'in çok gol yemesi, maçta 3 veya daha fazla gol ihtimalinin %52 ile hafifçe öne çıkmasını destekliyor. Bu maç güçlü tahmin listesine alınmadı, çünkü geçmiş verilerde bu güven seviyesi beklenen isabetin üzerinde sonuç vermiş olsa da olasılıklar belirgin bir ayrım yaratmıyor.",
+      "ai_metinler": {
+        "en": "Torku Konyaspor's home advantage, with a 49% probability of leading, together with both teams being close to the relegation zone, increases the tension of the match. Konyaspor has taken 2 wins in its last five matches, while Gazişehir has not earned a single point in its last five and has suffered 3 defeats away from home, which paints a clear picture in favor of the home side. Konyaspor's high goal totals in recent matches and Gazişehir conceding many goals support a 52% probability of 3 or more goals in the match, which stands out slightly. This match was not included in the strong predictions list, because although that confidence level has produced results above the expected hit rate in past data, the probabilities do not create a clear separation here.",
+        "es": "Al ser el equipo local, el Torku Konyaspor parte con una probabilidad del 49%, y el hecho de que ambos equipos estén cerca de la zona de descenso aumenta la tensión del partido. Konyaspor ha sumado 2 victorias en sus últimos cinco partidos, mientras que Gazişehir no ha conseguido ningún punto en ese mismo período y ha perdido 3 encuentros como visitante, un panorama que claramente favorece al equipo local. La alta cantidad de goles en los últimos partidos de Konyaspor y los muchos goles recibidos por Gazişehir respaldan que la probabilidad de 3 goles o más se sitúe ligeramente por encima, con un 52%. Este partido no fue incluido en la lista de pronósticos destacados, porque aunque en datos anteriores este nivel de confianza ha generado resultados por encima de lo esperado, las probabilidades no muestran una diferencia clara.",
+        "de": "Torku Konyaspor steigt als Heimmannschaft mit 49% Wahrscheinlichkeit als Favorit in die Partie, und da beide Teams nahe der Abstiegszone stehen, steigt die Spannung des Duells. Konyaspor hat in den letzten fünf Spielen zwei Siege geholt, während Gazişehir in den letzten fünf Partien keinen einzigen Punkt gewinnen konnte und auswärts drei Niederlagen kassiert hat; das zeichnet ein deutliches Bild zugunsten des Gastgebers. Die hohe Torausbeute in Konyasporls jüngsten Spielen und die vielen Gegentore von Gazişehir stützen zudem die Wahrscheinlichkeit für 3 oder mehr Tore, die mit 52% leicht vorne liegt. Diese Partie wurde nicht in die Liste der starken Prognosen aufgenommen, denn auch wenn in den historischen Daten dieses Konfidenzniveau über dem erwarteten Trefferwert lag, schaffen die Wahrscheinlichkeiten hier keinen klaren Unterschied.",
+        "fr": "Torku Konyaspor, ev sahibi olarak %49 olasılıkla önde görünüyor; iki takımın da küme düşme hattına yakın olması maçın gerilimini artırıyor. Konyaspor son beş maçta 2 galibiyet aldı, Gazişehir ise son beş maçta hiç puan alamadı ve deplasmanda 3 mağlubiyet yaşadı; bu tablo ev sahibi lehine belirgin bir görünüm çiziyor. Konyaspor'un son maçlarındaki yüksek gol sayısı ve Gazişehir'in çok gol yemesi, maçta 3 veya daha fazla gol olasılığının %52 ile hafifçe öne çıkmasını destekliyor. Bu maç güçlü tahmin listesine alınmadı; geçmiş verilerde bu güven seviyesi beklenen isabetin üzerinde sonuç verse de olasılıklar belirgin bir ayrım yaratmıyor.",
+        "it": "Torku Konyaspor, ev sahibi olarak 49% ile önde olması ve iki takımın da küme düşme hattına yakın olması maçın gerilimini artırıyor; Konyaspor son beş maçta 2 galibiyet alırken Gazişehir'in son beş maçta hiç puan alamaması ve deplasmanda 3 mağlubiyeti, ev sahibi lehine belirgin bir tablo çiziyor. Konyaspor'un son maçlarındaki yüksek gol sayısı ve Gazişehir'in çok gol yemesi, maçta 3 veya daha fazla gol ihtimalinin 52% ile hafifçe öne çıkmasını destekliyor. Bu maç güçlü tahmin listesine alınmadı, çünkü geçmiş verilerde bu güven seviyesi beklenen isabetin üzerinde sonuç vermiş olsa da olasılıklar belirgin bir ayrım yaratmıyor.\n\nNote: the Turkish phrase \"tahmin listesi\" was rendered as \"güçlü tahmin listesi\" per the source; it is a list of strong predictions.",
+        "pt": "O fato de o Torku Konyaspor jogar em casa com 49% de probabilidade de vitória, somado ao fato de as duas equipes estarem perto da zona de rebaixamento, aumenta a tensão da partida; o Konyaspor somou 2 vitórias nos últimos cinco jogos, enquanto o Gazişehir não pontuou em nenhum dos últimos cinco e perdeu 3 vezes fora de casa, o que desenha um cenário claramente favorável ao mandante. A alta quantidade de gols nos últimos jogos do Konyaspor e o fato de o Gazişehir sofrer muitos gols sustentam que a probabilidade de 3 gols ou mais na partida, com 52%, fica levemente à frente. Esta partida não foi incluída na lista de previsões fortes, pois, embora nos dados históricos esse nível de confiança tenha gerado resultados acima do acerto esperado, as probabilidades não criam uma diferença marcante."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1286,20 +1306,40 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-29T05:37:18Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
           "1": 0.4922,
           "X": 0.2667,
           "2": 0.2411
         },
         "son": {
-          "1": 0.4943,
-          "X": 0.2664,
-          "2": 0.2393
+          "1": 0.4938,
+          "X": 0.2675,
+          "2": 0.2387
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 15,
+          "puan": 11,
+          "kalan_mac": 21,
+          "durum": "kume_baskisi"
+        },
+        "deplasman": {
+          "sira": 17,
+          "puan": 8,
+          "kalan_mac": 21,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1308,13 +1348,24 @@
       "ev_sahibi": "Chelsea",
       "deplasman": "Liverpool",
       "baslama_utc": "2026-12-05T12:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.281,
+        "X": 0.2512,
+        "2": 0.4678
+      },
+      "tahmin": "2",
+      "guven": 0.1868,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Liverpool, 47% olasılıkla deplasmanda net favori; Chelsea'nin 9. sıradaki konumu, 3 maçta 3+ gol görülen son form ve Gakpo'nun yokluğuna rağmen Liverpool'un son 5 maçta 4 galibiyeti öne çıkıyor. Chelsea'nin iç sahadaki 3 galibiyeti ev sahibi direncini gösteriyor, ama savunma tarafındaki 9 gol yenilgisi Liverpool'a fırsat yaratabilir. Bu maç, Premier Lig için geçmiş isabet oranımız (%45, beklenen %49) düşünüldüğünde güçlü tahmin listesine alınmadı.",
+      "ai_metinler": {
+        "en": "Liverpool, 47% probability, is the clear favorite on the road; Chelsea's 9th-place position, the recent form of 3 or more goals in 3 matches, and Liverpool's 4 wins in their last 5 matches despite Gakpo's absence stand out. Chelsea's 3 home wins show their home resistance, but their 9 goals conceded in defense may create an opportunity for Liverpool. Given our past hit rate for the Premier League (45%, expected 49%), this match was not included in the strong prediction list.",
+        "es": "Liverpool, 47% de probabilidad, es claramente el favorito como visitante; la 9.ª posición del Chelsea, la forma reciente con 3 partidos con 3 o más goles y las 4 victorias del Liverpool en sus últimos 5 partidos, a pesar de la ausencia de Gakpo, destacan. Las 3 victorias del Chelsea en casa muestran la resistencia del equipo local, pero sus 9 goles encajados en defensa pueden darle oportunidades al Liverpool. Teniendo en cuenta nuestra tasa de acierto previa en la Premier League (45%, esperada 49%), este partido no se incluyó en la lista de selecciones fuertes.",
+        "de": "Liverpool ist mit einer Wahrscheinlichkeit von 47 % auswärts klarer Favorit; dafür sprechen Chelseas aktueller 9. Tabellenplatz, die jüngste Form mit 3 Spielen mit 3 oder mehr Toren sowie Liverpools 4 Siege aus den letzten 5 Partien trotz des Fehlens von Gakpo. Chelseas 3 Heimsiege zeigen die Widerstandskraft des Gastgebers, doch die 9 Gegentore in der Defensive könnten Liverpool Chancen eröffnen. Angesichts unserer bisherigen Trefferquote in der Premier League (45 %, erwartet 49 %) wurde diese Partie nicht in die Liste der starken Prognosen aufgenommen.",
+        "fr": "Liverpool, 47 % de probabilité, est nettement favori en déplacement ; la 9e place de Chelsea, la forme récente avec 3 matchs sur 3 ayant vu 3 buts ou plus, et les 4 victoires de Liverpool lors de ses 5 derniers matchs malgré l'absence de Gakpo ressortent particulièrement. Les 3 victoires de Chelsea à domicile montrent la résistance de l'équipe qui reçoit, mais ses 9 buts encaissés en défense pourraient offrir une opportunité à Liverpool. Compte tenu de notre taux de réussite passé en Premier League (45 %, contre 49 % attendu), ce match n'a pas été retenu dans la liste des pronostics forts.",
+        "it": "Liverpool, 47% olasılıkla deplasmanda net favori; Chelsea'nin 9. sıradaki konumu, 3 maçta 3 veya daha fazla gol görülen son form ve Gakpo'nun yokluğuna rağmen Liverpool'un son 5 maçta 4 galibiyeti öne çıkıyor. Chelsea'nin iç sahadaki 3 galibiyeti ev sahibi direncini gösteriyor, ama savunma tarafındaki 9 gol yenilgisi Liverpool'a fırsat yaratabilir. Bu maç, Premier Lig için geçmiş isabet oranımız (45%, beklenen 49%) düşünüldüğünde güçlü tahmin listesine alınmadı.",
+        "pt": "Liverpool, 47% de probabilidade, é claramente o favorito como visitante; a 9ª posição do Chelsea, a forma recente com 3 ou mais gols em 3 partidas e as 4 vitórias do Liverpool nos últimos 5 jogos, mesmo sem Gakpo, se destacam. As 3 vitórias do Chelsea em casa mostram a resistência do mandante, mas as 9 derrotas com gols sofridos na defesa podem abrir espaço para o Liverpool. Considerando nossa taxa de acerto anterior na Premier League (45%, esperado 49%), este jogo não foi incluído na lista de previsões fortes."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1471,20 +1522,54 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
           "1": 0.2934,
           "X": 0.2532,
           "2": 0.4534
         },
         "son": {
-          "1": 0.2838,
-          "X": 0.2514,
-          "2": 0.4648
+          "1": 0.281,
+          "X": 0.2512,
+          "2": 0.4678
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 9,
+          "puan": 19,
+          "kalan_mac": 25,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "João Pedro",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        },
+        "deplasman": {
+          "sira": 3,
+          "puan": 25,
+          "kalan_mac": 25,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Cody Gakpo",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1493,13 +1578,33 @@
       "ev_sahibi": "Amed SK",
       "deplasman": "Alanyaspor",
       "baslama_utc": "2026-12-05T13:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6295,
+        "X": 0.2217,
+        "2": 0.1488
+      },
+      "tahmin": "1",
+      "guven": 0.4078,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5338,
+          "alt": 0.4662
+        },
+        "tahmin": "ust",
+        "guven": 0.0676,
+        "kaynak_sayisi": 13
+      },
+      "ai_metin": "Amed SK, ev sahibi avantajı ve puan durumuyla belirgin favori; lider takıma 6 puan uzaklıkta, Alanyaspor ise 20 puan geride küme düşme hattına yakın bir konumda. Alanyaspor son 5 maçta galibiyet alamadı ve deplasmanda 10 gol yedi; buna karşın Amed SK son 5 maçında 12 gol attı. Bu maç, güçlü tahmin listesine olasılıkların seçim aralığında olması ve eleme koşullarının bulunmaması nedeniyle alındı.",
+      "ai_metinler": {
+        "en": "Amed SK is the clear favorite thanks to home advantage and its league position; the leading team is 6 points ahead, while Alanyaspor sits 20 points back, close to the relegation zone. Alanyaspor has not won any of its last 5 matches and has conceded 10 goals on the road. In contrast, Amed SK has scored 12 goals in its last 5 matches. This match was selected for the strong-prediction list because its probabilities fall within the selection range and there are no elimination conditions.",
+        "es": "Amed SK, en casa y con su posición en la tabla, es claramente el favorito; el equipo líder está a 6 puntos de distancia, mientras que Alanyaspor se encuentra 20 puntos por detrás, cerca de la zona de descenso. Alanyaspor no ha ganado en sus últimos 5 partidos y ha recibido 10 goles como visitante; por el contrario, Amed SK ha marcado 12 goles en sus últimos 5 partidos. Este partido fue seleccionado para la lista de pronósticos destacados porque sus probabilidades se sitúan dentro del rango de selección y no existen condiciones de exclusión.",
+        "de": "Amed SK ist dank Heimvorteil und Tabellenlage der klare Favorit; zum Tabellenführer fehlen 6 Punkte, während Alanyaspor mit 20 Punkten Rückstand nahe der Abstiegszone steht. Alanyaspor hat in den letzten 5 Spielen keinen Sieg geholt und auswärts 10 Gegentore kassiert; Amed SK dagegen hat in den letzten 5 Spielen 12 Tore erzielt. Diese Partie wurde aufgenommen, weil die Wahrscheinlichkeiten im Auswahlbereich der starken Vorhersageliste liegen und keine Ausschlussbedingungen vorliegen.",
+        "fr": "Amed SK, à domicile et avec un classement qui le place nettement en tête, est le favori évident : il compte 6 points de retard sur le leader, tandis qu'Alanyaspor se trouve 20 points derrière, près de la zone de relégation. Alanyaspor n'a pas remporté de victoire lors de ses 5 derniers matchs et a encaissé 10 buts à l'extérieur ; de son côté, Amed SK a marqué 12 buts lors de ses 5 derniers matchs. Ce match a été retenu pour la liste des pronostics forts, car les probabilités se situent dans la fourchette de sélection et il n'existe aucune condition d'élimination.",
+        "it": "Amed SK, controllo in casa e posizione in classifica la rendono nettamente favorita; è a 6 punti dalla squadra in testa, mentre l'Alanyaspor si trova 20 punti indietro, vicino alla zona retrocessione. L'Alanyaspor non ha vinto nelle ultime 5 partite e in trasferta ha subito 10 gol; al contrario, l'Amed SK ha segnato 12 gol nelle ultime 5 partite. Questa partita è stata selezionata per l'elenco delle previsioni forti perché le probabilità rientrano nell'intervallo di selezione e non ci sono condizioni di esclusione.",
+        "pt": "Amed SK, ev sahibi avantajı ve puan durumuyla belirgin favori; lider takıma 6 puan uzaklıkta, Alanyaspor ise 20 puan geride küme düşme hattına yakın bir konumda. Alanyaspor son 5 maçta galibiyet alamadı ve deplasmanda 10 gol yedi; buna karşın Amed SK son 5 maçında 12 gol attı. Bu maç, güçlü tahmin listesine olasılıkların seçim aralığında olması ve eleme koşullarının bulunmaması nedeniyle alındı."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1656,20 +1761,40 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-29T05:37:18Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
           "1": 0.6018,
           "X": 0.2307,
           "2": 0.1675
         },
         "son": {
-          "1": 0.6304,
-          "X": 0.222,
-          "2": 0.1476
+          "1": 0.6295,
+          "X": 0.2217,
+          "2": 0.1488
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 4,
+          "puan": 26,
+          "kalan_mac": 21,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 14,
+          "puan": 12,
+          "kalan_mac": 21,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1678,13 +1803,33 @@
       "ev_sahibi": "Real Racing Club de Santander",
       "deplasman": "Deportivo La Coruña",
       "baslama_utc": "2026-12-05T13:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.407,
+        "X": 0.2605,
+        "2": 0.3325
+      },
+      "tahmin": "1",
+      "guven": 0.0745,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.6197,
+          "alt": 0.3803
+        },
+        "tahmin": "ust",
+        "guven": 0.2394,
+        "kaynak_sayisi": 6
+      },
+      "ai_metin": "Real Racing Club de Santander'in %41 ile %33'lük Deportivo La Coruña'ya karşı hafif önde olması, maçın dengeli olduğunu gösteriyor. Santander son 5 maçında 4 galibiyet alarak puan tablosunda 7. sırada yükselirken, Deportivo 13. sırada küme düşme hattına yakın ve deplasmanda son 4 maçında galibiyet alamadı. Bu tablo, ev sahibinin formda ve motivasyonlu olduğunu gösterse de sonuç kesin değil; 3 veya daha fazla gol olasılığının %62 olması da açık bir gol beklentisi sunuyor. Bu maç güçlü tahmin listesine alınmadı, çünkü olasılıklar birbirine yakın ve geçmiş tahminlerimizde bu güven seviyesindeki isabet oranı %39 olarak kaldı.",
+      "ai_metinler": {
+        "en": "Real Racing Club de Santander holding a slight lead over Deportivo La Coruña, 41% to 33%, shows that the match is balanced. Santander has risen to 7th place in the standings after winning 4 of its last 5 matches, while Deportivo sits in 13th place, close to the relegation zone, and has not won any of its last 4 away matches. This picture suggests the home side is in form and motivated, but the result is far from certain; the 62% probability of 3 or more goals also points to a clear expectation of goals. This match was not included in our strong prediction list, because the probabilities are close to each other, and the accuracy rate of our past predictions at this confidence level has remained at 39%.",
+        "es": "Real Racing Club de Santander lleva una ligera ventaja de 41% frente a 33% para Deportivo La Coruña, lo que indica que el partido está equilibrado. Santander ha ganado 4 de sus últimos 5 partidos y ha subido al 7.º puesto de la tabla, mientras que Deportivo, en el 13.º puesto, cerca de la zona de descenso, no ha logrado ninguna victoria en sus últimos 4 partidos fuera de casa. Este panorama muestra que el anfitrión está en buena forma y motivado, pero el resultado no es seguro; además, la probabilidad de 3 goals or more es del 62%, lo que sugiere una expectativa clara de goles. Este partido no se incluyó en la lista de predicciones fuertes, porque las probabilidades están muy cerca entre sí, y en nuestras predicciones pasadas la tasa de acierto con este nivel de confianza se mantuvo en 39%.",
+        "de": "Real Racing Club de Santander hat mit 41% gegenüber 33% für Deportivo La Coruña leicht die Nase vorn, was zeigt, dass die Partie ausgeglichen ist. Santander hat in den letzten 5 Spielen 4 Siege geholt und ist in der Tabelle auf Platz 7 geklettert, während Deportivo auf Platz 13 nahe der Abstiegszone steht und in den letzten 4 Auswärtsspielen keinen Sieg einfahren konnte. Diese Lage zeigt, dass der Gastgeber in Form ist und motiviert auftritt, das Ergebnis ist jedoch nicht sicher; die Wahrscheinlichkeit für 3 oder mehr Tore von 62% deutet außerdem auf eine klare Torerwartung hin. Diese Partie wurde nicht in die Liste der starken Empfehlungen aufgenommen, da die Wahrscheinlichkeiten nah beieinanderliegen und die Trefferquote unserer bisherigen Vorhersagen bei diesem Vertrauensniveau bei 39% lag.",
+        "fr": "Real Racing Club de Santander a une légère avance sur Deportivo La Coruña, avec 41 % contre 33 %, ce qui indique un match équilibré. Santander a remporté 4 victoires lors de ses 5 derniers matchs et remonte à la 7e place du classement, tandis que Deportivo, à la 13e place, proche de la zone de relégation, n'a obtenu aucune victoire lors de ses 4 derniers matchs à l'extérieur. Ce tableau montre que l'équipe à domicile est en forme et motivée, mais le résultat n'est pas certain ; la probabilité de 3 buts ou plus, à 62 %, indique par ailleurs une attente claire de buts. Ce match n'a pas été inclus dans la liste des pronostics forts, car les probabilités sont proches les unes des autres et, dans nos pronostics passés, le taux de réussite à ce niveau de confiance est resté à 39 %.",
+        "it": "Real Racing Club de Santander è leggermente avanti rispetto al Deportivo La Coruña, con il 41% contro il 33%, il che indica un match equilibrato. Il Santander, nelle ultime 5 partite, ha ottenuto 4 vittorie e sale al 7° posto in classifica, mentre il Deportivo è al 13° posto, vicino alla zona retrocessione, e in trasferta non vince da 4 partite. Questo quadro mostra che la squadra di casa è in forma e motivata, ma il risultato non è certo; la probabilità di 3 o più gol è del 62%, il che suggerisce un'aspettativa chiara di gol. Questa partita non è stata inserita nell'elenco dei pronostici forti, perché le probabilità sono ravvicinate e, nelle nostre precedenti previsioni, la percentuale di successo con questo livello di fiducia si è fermata al 39%.",
+        "pt": "Real Racing Club de Santander tem uma leve vantagem sobre o Deportivo La Coruña, com 41% contra 33%, o que indica que o jogo está equilibrado. O Santander venceu 4 de seus últimos 5 jogos e subiu para a 7ª posição na tabela, enquanto o Deportivo ocupa a 13ª posição, próximo da zona de rebaixamento, e não conquistou nenhuma vitória nos últimos 4 jogos fora de casa. Esse cenário mostra que o mandante está em boa forma e motivado, mas o resultado não é certo; a probabilidade de 3 ou mais gols, de 62%, também sinaliza uma expectativa clara de gols. Este jogo não foi incluído na lista de palpites fortes, porque as probabilidades estão próximas umas das outras e, em nossos palpites anteriores, a taxa de acerto nesse nível de confiança foi de 39%."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1840,21 +1985,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.3988,
-          "X": 0.2716,
-          "2": 0.3296
+          "1": 0.4015,
+          "X": 0.2663,
+          "2": 0.3322
         },
         "son": {
-          "1": 0.4119,
-          "X": 0.2603,
-          "2": 0.3278
+          "1": 0.407,
+          "X": 0.2605,
+          "2": 0.3325
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 7,
+          "puan": 20,
+          "kalan_mac": 24,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 13,
+          "puan": 15,
+          "kalan_mac": 24,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1863,13 +2028,23 @@
       "ev_sahibi": "Monza",
       "deplasman": "Como",
       "baslama_utc": "2026-12-05T14:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.1184,
+        "X": 0.1947,
+        "2": 0.6869
+      },
+      "tahmin": "2",
+      "guven": 0.4922,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Como'nun deplasmanda belirgin favori olduğu bu maçta, Monza'nın son dönemdeki kötü formu ve 14. sıradaki konumu ev sahibinin işini zorlaştırıyor. Como'nun son 5 maçta 4 galibiyet alıp 15 gol atması, hücum gücünün yüksek olduğunu gösteriyor. Maçı güçlü tahmin listesine taşıyan da bu tablo: Como'nun %69 olasılığı, seçim aralığında ve eleme koşullarının hiçbiri gerçekleşmiyor.",
+      "ai_metinler": {
+        "en": "Como's clear favoritism on the road in this match, combined with Monza's poor recent form and their 14th-place position, makes the home side's task difficult. Como winning 4 of their last 5 matches and scoring 15 goals shows that their attacking strength is high. This table is also what moves the match onto the strong prediction list: Como's probability is 69%, and none of the selection range or elimination conditions are met.",
+        "es": "En Como es el claro favorito en este partido como visitante, y la mala forma reciente del Monza y su 14.º puesto complican la tarea del equipo local. Que Como haya ganado 4 de sus últimos 5 partidos y marcado 15 goles demuestra que su poder ofensivo está en un nivel alto. Es este panorama el que sitúa el partido en la lista de pronósticos sólidos: la probabilidad de Como es del 69%, y ninguna de las condiciones de exclusión se cumple.",
+        "de": "Como, deplasmanda belirgin favori olduğu bu maçta, Monza'nın son dönemdeki kötü formu ve 14. sıradaki konumu ev sahibinin işini zorlaştırıyor. Como'nun son 5 maçta 4 Sieg einfahren und 15 Tore erzielen, was auf eine hohe Offensivkraft hindeutet. Diese Konstellation ist auch der Grund, warum die Partie auf die Liste der starken Einschätzungen gesetzt wurde: Die Wahrscheinlichkeit für Como liegt bei 69%, der Auswahlbereich ist erfüllt, und keine der Ausschlussbedingungen trifft zu.",
+        "fr": "Dans ce match où Como est nettement favori à l'extérieur, la mauvaise forme récente de Monza et sa 14e place compliquent la tâche de l'équipe à domicile. Le fait que Como ait remporté 4 victoires lors de ses 5 derniers matchs et marqué 15 buts témoigne d'une puissance offensive élevée. C'est aussi ce tableau qui place la rencontre dans la liste des pronostics forts : la probabilité pour Como est de 69 %, elle se situe dans la fourchette retenue, et aucune des conditions d'élimination ne se réalise.",
+        "it": "Nel match in trasferta in cui il Como è nettamente favorito, la cattiva forma recente del Monza e la sua 14ª posizione in classifica rendono più difficile il compito della squadra di casa. Il fatto che il Como abbia ottenuto 4 vittorie nelle ultime 5 partite e segnato 15 gol mostra che la sua potenza offensiva è elevata. È questo quadro a far inserire la partita nell'elenco delle previsioni più solide: la probabilità per il Como è del 69%, il valore rientra nell'intervallo selezionato e nessuna delle condizioni di esclusione si verifica."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2025,21 +2200,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.1448,
-          "X": 0.2095,
-          "2": 0.6457
+          "1": 0.1425,
+          "X": 0.2078,
+          "2": 0.6497
         },
         "son": {
-          "1": 0.1205,
-          "X": 0.1965,
-          "2": 0.683
+          "1": 0.1184,
+          "X": 0.1947,
+          "2": 0.6869
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 14,
+          "puan": 10,
+          "kalan_mac": 25,
+          "durum": "kume_baskisi"
+        },
+        "deplasman": {
+          "sira": 5,
+          "puan": 29,
+          "kalan_mac": 25,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -2048,13 +2243,23 @@
       "ev_sahibi": "Augsburg",
       "deplasman": "1. FC Köln",
       "baslama_utc": "2026-12-05T14:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4688,
+        "X": 0.2447,
+        "2": 0.2865
+      },
+      "tahmin": "1",
+      "guven": 0.1823,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Augsburg, ev sahibi olarak %47 kazanma olasılığıyla belirgin ama dar bir farkla önde; ligin ortalamasının (%46) biraz üzerinde bir değer. 1. FC Köln'ün deplasmandaki son üç maçta hiç galibiyet alamaması ve dışarıda fazla gol yemesi, Augsburg'un avantajını destekliyor. Bağlamda bu maç güçlü tahmin listesine alınmadı; çünkü ev sahibi üstünlüğü ile beraberlik ve deplasman olasılıkları arasındaki fark bu güven düzeyi için yeterince net değil ve geçmiş tahminlerimiz bu seviyede beklenenin altında kaldı.",
+      "ai_metinler": {
+        "es": "Augsburg, como anfitrión, aparece en cabeza con una ventaja clara pero estrecha, con una probabilidad de victoria del 47%; un valor ligeramente superior al promedio de la liga (46%). La falta de victorias del 1. FC Köln en sus últimos tres partidos fuera de casa y sus numerosos goles encajados como visitante respaldan la ventaja de Augsburg. En este contexto, el partido no se ha incluido en la lista de pronósticos fuertes, ya que la diferencia entre la superioridad local y las probabilidades de empate y de victoria visitante no es lo bastante nítida para ese nivel de confianza, y nuestros pronósticos anteriores en este nivel han quedado por debajo de lo esperado.",
+        "de": "Augsburg liegt als Heimmannschaft mit einer Siegwahrscheinlichkeit von 47% klar, aber knapp vorn; das ist ein etwas höherer Wert als der Ligadurchschnitt (46%). Dass 1. FC Köln in den letzten drei Auswärtsspielen keinen Sieg holen konnte und auswärts viele Gegentore kassiert hat, stützt den Vorteil von Augsburg. Im Kontext wurde dieses Spiel nicht in die Liste der starken Einschätzungen aufgenommen, da der Unterschied zwischen der Heimvorteil-Wahrscheinlichkeit und den Wahrscheinlichkeiten für Unentschieden und Auswärtssieg für dieses Sicherheitsniveau nicht deutlich genug ist, und unsere früheren Einschätzungen auf diesem Niveau hinter den Erwartungen zurückgeblieben sind.",
+        "fr": "Augsburg, rencontre à domicile, prend un léger mais net avantage avec une probabilité de victoire de 47 %, une valeur légèrement supérieure à la moyenne du championnat (46 %). Le fait que 1. FC Köln n'ait remporté aucun de ses trois derniers matchs à l'extérieur et ait encaissé beaucoup de buts en déplacement renforce l'avantage d'Augsburg. Dans ce contexte, cette rencontre n'a pas été retenue dans la liste des pronostics forts, car l'écart entre la probabilité de victoire à domicile et celles du match nul et de la victoire à l'extérieur n'est pas suffisamment marqué pour ce niveau de confiance, et nos pronostics précédents à ce niveau ont donné des résultats inférieurs aux attentes.",
+        "it": "Augsburg, ev sahibi olarak %47 kazanma olasılığıyla belirgin ama dar bir farkla önde; bu, ligin ortalamasının (%46) biraz üzerinde bir değer. 1. FC Köln'ün deplasmandaki son üç maçta hiç galibiyet alamaması ve dışarıda fazla gol yemesi, Augsburg'un avantajını destekliyor. Bağlamda bu maç güçlü tahmin listesine alınmadı; çünkü ev sahibi üstünlüğü ile beraberlik ve deplasman olasılıkları arasındaki fark bu güven düzeyi için yeterince net değil ve geçmiş tahminlerimiz bu seviyede beklenenin altında kaldı.",
+        "pt": "Augsburg, ev sahibi olarak %47 kazanma olasılığıyla belirgin ama dar bir farkla önde; bu, ligin ortalamasının (%46) biraz üzerinde bir değer. 1. FC Köln'ün deplasmandaki son üç maçta hiç galibiyet alamaması ve dışarıda fazla gol yemesi, Augsburg'un avantajını destekliyor. Bağlamda bu maç güçlü öngörü listesine alınmadı; çünkü ev sahibi üstünlüğü ile beraberlik ve deplasman olasılıkları arasındaki fark bu güven düzeyi için yeterince net değil ve geçmiş öngörülerimiz bu seviyede beklenenin altında kaldı."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2210,21 +2415,35 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.4468,
-          "X": 0.244,
-          "2": 0.3092
+          "1": 0.4496,
+          "X": 0.2474,
+          "2": 0.303
         },
         "son": {
-          "1": 0.4669,
-          "X": 0.2444,
-          "2": 0.2887
+          "1": 0.4688,
+          "X": 0.2447,
+          "2": 0.2865
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 8,
+          "puan": 15,
+          "kalan_mac": 23,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -2233,13 +2452,24 @@
       "ev_sahibi": "Bayer Leverkusen",
       "deplasman": "Borussia Monchengladbach",
       "baslama_utc": "2026-12-05T14:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.7617,
+        "X": 0.1417,
+        "2": 0.0966
+      },
+      "tahmin": "1",
+      "guven": 0.62,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Leverkusen, Gladbach'a karşı belirgin favori: ev sahibinin kazanma olasılığı %76, deplasmanın kazanma olasılığı %10. Leverkusen'in son 5 maçta 3 galibiyeti ve 10 attığı gol, Gladbach'ın ise 18. sırada olup lideri 19 puan geride görünmesi bu farkı açıklıyor. Maç, güçlü tahmin listesinde değerlendirilmiyor, çünkü bu olasılığın geçmiş isabet oranı yüksek güven eşiğini karşılamıyor ve 3 veya daha fazla gol ihtimali de (%67) bu listeye girmek için yeterli bulunmuyor.",
+      "ai_metinler": {
+        "en": "Leverkusen is the clear favorite against Gladbach: the home side's probability of winning is 76%, while the away side's probability of winning is 10%. Leverkusen's 3 wins in their last 5 matches and their 10 goals scored explain this gap, as does Gladbach's position in 18th place, 19 points behind the league leader. This match is not included in the strong-prediction list, because the historical accuracy rate of this probability does not meet the high-confidence threshold, and the probability of 3 or more goals (67%) is not considered sufficient to qualify for that list either.",
+        "es": "Leverkusen es el claro favorito frente al Gladbach: la probabilidad de victoria del equipo local es del 76%, mientras que la del visitante es del 10%. Los 3 triunfos del Leverkusen en sus últimos 5 partidos y los 10 goles que ha marcado explican esta diferencia, ya que el Gladbach ocupa el puesto 18 y aparece a 19 puntos del líder. El partido no figura en la lista de pronósticos destacados, porque el historial de aciertos de esta probabilidad no alcanza el umbral de alta confianza, y la probabilidad de marcar 3 o más goles (67%) tampoco es suficiente para entrar en esa lista.",
+        "de": "Leverkusen ist klarer Favorit gegen Gladbach: Die Wahrscheinlichkeit für einen Heimsieg liegt bei 76%, die Wahrscheinlichkeit für einen Auswärtssieg bei 10%. Dass Leverkusen in den letzten 5 Spielen 3 Siege und 10 erzielte Tore vorweisen kann, während Gladbach auf Platz 18 steht und 19 Punkte hinter dem Spitzenreiter liegt, erklärt diesen Unterschied. Das Spiel wird in der Liste der starken Prognosen nicht berücksichtigt, da die bisherige Trefferquote dieser Wahrscheinlichkeit die hohe Vertrauensschwelle nicht erreicht und auch die Wahrscheinlichkeit für 3 oder mehr Tore (67%) nicht ausreicht, um in diese Liste aufgenommen zu werden.",
+        "fr": "Leverkusen est nettement favori face au Gladbach : la probabilité de victoire de l'équipe à domicile est de 76 %, celle de l'équipe visiteuse de 10 %. Les 5 derniers matchs de Leverkusen ont donné 3 victoires et 10 buts marqués, tandis que Gladbach, 18e du classement, accuse un retard de 19 points sur le leader, ce qui explique cet écart. Cette rencontre ne figure pas dans la liste des pronostics solides, car le taux de réussite passé de cette probabilité n'atteint pas le seuil de confiance élevé, et la probabilité de 3 buts ou plus (67 %) n'est pas non plus jugée suffisante pour y figurer.",
+        "it": "Il Leverkusen è nettamente favorito contro il Gladbach: la probabilità di vittoria della squadra di casa è del 76%, quella della squadra in trasferta del 10%. Il Leverkusen nelle ultime 5 partite ha ottenuto 3 vittorie e segnato 10 gol, mentre il Gladbach è al 18° posto e appare 19 punti dietro la capolista, il che spiega questa differenza. La partita non viene considerata nell'elenco delle previsioni forti, perché il tasso di successo storico di questa probabilità non raggiunge la soglia di alta affidabilità, e anche la probabilità di 3 o più gol (67%) non è ritenuta sufficiente per entrare in tale elenco.",
+        "pt": "Leverkusen é claramente o favorito contra o Gladbach: a probabilidade de vitória da equipe da casa é de 76%, e a probabilidade de vitória do visitante é de 10%. As 3 vitórias nos últimos 5 jogos e os 10 gols marcados pelo Leverkusen, enquanto o Gladbach está em 18º lugar, com o líder 19 pontos à frente, explicam essa diferença. A partida não é considerada na lista de previsões fortes, pois a taxa de acerto histórica dessa probabilidade não atinge o limiar de alta confiança, e a probabilidade de 3 ou mais gols (67%) também não é suficiente para entrar nessa lista."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2395,21 +2625,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.7537,
-          "X": 0.1473,
-          "2": 0.099
+          "1": 0.7538,
+          "X": 0.1471,
+          "2": 0.0991
         },
         "son": {
-          "1": 0.7601,
-          "X": 0.1432,
-          "2": 0.0967
+          "1": 0.7617,
+          "X": 0.1417,
+          "2": 0.0966
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 5,
+          "puan": 22,
+          "kalan_mac": 23,
+          "durum": "sampiyonluk_yarisi"
+        },
+        "deplasman": {
+          "sira": 18,
+          "puan": 5,
+          "kalan_mac": 23,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -2418,13 +2668,24 @@
       "ev_sahibi": "RB Leipzig",
       "deplasman": "FSV Mainz 05",
       "baslama_utc": "2026-12-05T14:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.637,
+        "X": 0.1918,
+        "2": 0.1712
+      },
+      "tahmin": "1",
+      "guven": 0.4452,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "RB Leipzig, 22 puanla 4. sırada ve lidere 2 puan uzaklıkta olmasıyla, 12. sıradaki FSV Mainz 05'e (13 puan, lidere 11 puan) karşı belirgin bir favori; olasılıklar da ev sahibinin %64 galibiyet şansını gösteriyor. Mainz'ın son 5 maçta 4 mağlubiyet alıp 13 gol yemesi ve deplasmanda 3 maçta yalnızca 3 gol atması, konuk ekibin yaşadığı sıkıntıyı açıkça ortaya koyuyor. Bu maç güçlü tahmin listesinde yer alıyor, çünkü olasılık seçim aralığında ve eleme koşullarının hiçbiri geçerli değil.",
+      "ai_metinler": {
+        "en": "RB Leipzig, 22 points and 4th place, sitting just 2 points behind the leader, is a clear favourite against FSV Mainz 05, who are 12th with 13 points and 11 points off the top. The probability of a home win stands at 64%. Mainz's struggles are plain to see: 4 defeats in their last 5 matches, 13 goals conceded, and only 3 goals scored in their last 3 away matches. This match appears on the strong-probability list, because the probability falls within the selection range and none of the exclusion criteria apply.",
+        "es": "RB Leipzig, con 22 puntos en 4.º lugar y a 2 puntos del líder, es un claro favorito frente al FSV Mainz 05, que ocupa el 12.º puesto con 13 puntos y está a 11 puntos del líder. Las probabilidades también reflejan que el equipo local tiene un 64% de posibilidades de ganar. Que el Mainz haya sumado 4 derrotas en sus últimos 5 partidos y haya encajado 13 goles, además de marcar solo 3 goles en 3 partidos como visitante, deja claro el momento complicado que atraviesa el conjunto visitante. Este partido aparece en la lista de pronósticos destacados, ya que la probabilidad se sitúa dentro del rango de selección y ninguna de las condiciones de exclusión se cumple.",
+        "de": "RB Leipzig steht mit 22 Punkten auf Platz 4 und liegt nur 2 Punkte hinter der Tabellenspitze. Gegen den Tabellen-12. FSV Mainz 05 (13 Punkte, 11 Punkte hinter der Spitze) ist Leipzig damit ein klarer Favorit; die Wahrscheinlichkeit liegt bei 64% für einen Heimsieg. Dass Mainz in den letzten 5 Spielen 4 Niederlagen einstecken musste, 13 Gegentore kassierte und in 3 Auswärtsspielen nur 3 Tore erzielte, zeigt deutlich die Schwierigkeiten des Gästeteams. Diese Partie gehört zu den starken Empfehlungen, denn die Wahrscheinlichkeit liegt im ausgewählten Bereich und keines der Ausschlusskriterien trifft zu.",
+        "fr": "RB Leipzig, 22 points et 4e place, à 2 points du leader, fait figure de favori net face au FSV Mainz 05, 12e avec 13 points (à 11 points du leader). Les probabilités donnent à l'équipe à domicile 64 % de chances de victoire. Les 4 défaites en 5 derniers matchs de Mainz, avec 13 buts encaissés, et seulement 3 buts marqués en 3 déplacements, mettent clairement en évidence les difficultés de l'équipe visiteuse. Cette rencontre figure dans la liste des pronostics forts, car la probabilité se situe dans la fourchette retenue et aucune des conditions d'exclusion ne s'applique.",
+        "it": "RB Lipsia, 22 punto con il 4° posto e a 2 punti dalla vetta, è nettamente favorita contro il FSV Mainz 05, 12° con 13 punti e a 11 punti dalla vetta; le probabilità indicano una vittoria casalinga al 64%. Le ultime 5 partite del Mainz, con 4 sconfitte e 13 gol subiti, e il fatto che in trasferta abbia segnato solo 3 gol in 3 partite, mettono chiaramente in evidenza le difficoltà della squadra ospite. Questa partita rientra nella lista delle previsioni più solide, perché la probabilità si colloca nell'intervallo selezionato e nessuna delle condizioni di esclusione è valida.",
+        "pt": "RB Leipzig, com 22 pontos em 4º lugar e a 2 pontos da liderança, é claramente favorito contra o FSV Mainz 05, que ocupa a 12ª posição com 13 pontos (11 pontos atrás do líder). As probabilidades também indicam 64% de chance de vitória do mandante. As 4 derrotas nos últimos 5 jogos do Mainz, com 13 gols sofridos, e o fato de terem marcado apenas 3 gols em 3 jogos fora de casa evidenciam claramente a dificuldade da equipe visitante. Esta partida está na lista de probabilidades fortes, porque a probabilidade está dentro da faixa de seleção e nenhuma das condições de exclusão se aplica."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2580,21 +2841,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.6062,
-          "X": 0.2026,
-          "2": 0.1912
+          "1": 0.6187,
+          "X": 0.1982,
+          "2": 0.183
         },
         "son": {
-          "1": 0.6327,
-          "X": 0.1933,
-          "2": 0.174
+          "1": 0.637,
+          "X": 0.1918,
+          "2": 0.1712
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 4,
+          "puan": 22,
+          "kalan_mac": 23,
+          "durum": "sampiyonluk_yarisi"
+        },
+        "deplasman": {
+          "sira": 12,
+          "puan": 13,
+          "kalan_mac": 23,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -2603,13 +2884,33 @@
       "ev_sahibi": "Union Berlin",
       "deplasman": "Hamburger SV",
       "baslama_utc": "2026-12-05T14:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.3913,
+        "X": 0.2818,
+        "2": 0.3269
+      },
+      "tahmin": "1",
+      "guven": 0.0644,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5296,
+          "alt": 0.4704
+        },
+        "tahmin": "ust",
+        "guven": 0.0592,
+        "kaynak_sayisi": 14
+      },
+      "ai_metin": "Union Berlin ev sahibi olarak hafif önde görünse de olasılıklar çok dengeli: ev sahibi kazanma %39, beraberlik %28, Hamburger SV'nin galibiyeti %33. Asıl dikkat çeken nokta, iki takımın da düşük formda olması; Union Berlin iç sahada son üç maçta galibiyet alamazken, HSV deplasmanda son üç maçını kaybetti. Bu tablo maçı dengeli tutuyor ve 3 veya daha fazla gol olasılığı %53 ile en fazla 2 gol olasılığı %47 arasında kısıtlı bir fark bırakıyor. Maç, geçmiş tahmin başarımızın ve Bundesliga ortalamalarının güçlü tahmin listesi için gerekli eşiğe ulaşmadığından bu listeye alınmadı.",
+      "ai_metinler": {
+        "en": "Although Union Berlin appear slightly ahead as the home side, the probabilities are very balanced: a home win 39%, a draw 28%, and a Hamburger SV win 33%. The most notable point is that both teams are in poor form; Union Berlin have not won a home match in their last three games, while HSV have lost their last three away matches. This picture keeps the match evenly poised, leaving a limited gap between the probability of 3 or more goals at 53% and the probability of at most 2 goals at 47%. The match was not included in the strong predictions list, since neither our past prediction performance nor the Bundesliga averages reached the threshold required for that list.",
+        "es": "Aunque Union Berlín parece ligeramente favorecido como local, las probabilidades están muy equilibradas: victoria local 39%, empate 28% y victoria del Hamburger SV 33%. Lo que más llama la atención es que ambos equipos atraviesan una mala forma; Union Berlín no ha logrado ganar en casa en sus últimos tres partidos, mientras que el HSV ha perdido sus últimos tres encuentros como visitante. Este panorama mantiene el partido equilibrado y deja una diferencia limitada entre la probabilidad de 3 goles o más, con 53%, y la de como máximo 2 goles, con 47%. El partido no fue incluido en esta lista, ya que nuestro historial de acierto en pronósticos y los promedios de la Bundesliga no alcanzan el umbral necesario para la lista de pronósticos destacados.",
+        "de": "Union Berlin erscheint als Heimmannschaft leicht im Vorteil, doch die Wahrscheinlichkeiten sind sehr ausgeglichen: Sieg Heimmannschaft 39%, Unentschieden 28%, Sieg Hamburger SV 33%. Besonders auffällig ist, dass sich beide Teams in schwacher Form befinden: Union Berlin konnte in den letzten drei Heimspielen keinen Sieg einfahren, und der HSV hat in der Auswärtsfremde seine letzten drei Spiele verloren. Dieses Bild hält die Partie ausgeglichen, und bei der Wahrscheinlichkeit für 3 oder mehr Tore (53%) gegenüber höchstens 2 Toren (47%) bleibt nur ein knapper Unterschied. Die Begegnung wurde nicht in diese Liste aufgenommen, da sie die Schwelle für unsere starke Vorhersageliste, basierend auf der bisherigen Trefferquote unserer Prognosen und den Bundesliga-Durchschnittswerten, nicht erreicht.",
+        "fr": "Union Berlin apparaît légèrement favori en tant que équipe à domicile, mais les probabilités sont très équilibrées : victoire à domicile 39 %, match nul 28 %, victoire du Hamburger SV 33 %. Le point le plus frappant est que les deux équipes traversent une mauvaise passe : Union Berlin n'a remporté aucun de ses trois derniers matchs à domicile, tandis que le HSV a perdu ses trois derniers matchs à l'extérieur. Ce tableau maintient la rencontre équilibrée et laisse un écart restreint entre une probabilité de 53 % pour 3 buts ou plus et une probabilité de 47 % pour au plus 2 buts. Ce match n'a pas été retenu dans cette liste, car il n'atteint pas le seuil requis pour notre liste de pronostics solides, qui tient compte de nos performances passées et des moyennes de la Bundesliga.",
+        "it": "Sebbene l'Union Berlino appaia leggermente in vantaggio come squadra di casa, le probabilità sono molto equilibrate: vittoria interna 39%, pareggio 28%, vittoria dell'Amburgo 33%. Il dato più rilevante è che entrambe le squadre attraversano un momento di forma debole: l'Union Berlino non ottiene una vittoria in casa da tre partite, mentre l'HSV ha perso tutte le ultime tre gare in trasferta. Questo quadro mantiene la partita in equilibrio e lascia una differenza limitata tra la probabilità di 3 o più gol, pari al 53%, e quella di al massimo 2 gol, pari al 47%. La partita non è stata inserita in questo elenco, poiché non raggiunge la soglia richiesta dal nostro elenco di previsioni solide, basata sui risultati passati delle nostre previsioni e sulle medie della Bundesliga.",
+        "pt": "Embora o Union Berlin pareça ligeiramente à frente por jogar em casa, as probabilidades estão muito equilibradas: vitória do mandante 39%, empate 28% e vitória do Hamburger SV 33%. O ponto mais chamativo é que as duas equipes estão em baixa de forma: o Union Berlin não venceu nenhum dos últimos três jogos em casa, e o HSV perdeu todos os últimos três jogos fora. Esse cenário mantém a partida equilibrada e deixa uma diferença limitada entre a probabilidade de 3 gols ou mais, de 53%, e a probabilidade de no máximo 2 gols, de 47%. A partida não foi incluída nesta lista, pois nosso histórico de acerto de previsões e as médias da Bundesliga não atingiram o limite necessário para a lista de previsões fortes."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2765,21 +3066,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.3888,
-          "X": 0.2737,
-          "2": 0.3374
+          "1": 0.3963,
+          "X": 0.2741,
+          "2": 0.3296
         },
         "son": {
-          "1": 0.3908,
-          "X": 0.2817,
-          "2": 0.3275
+          "1": 0.3913,
+          "X": 0.2818,
+          "2": 0.3269
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 17,
+          "puan": 7,
+          "kalan_mac": 23,
+          "durum": "kume_baskisi"
+        },
+        "deplasman": {
+          "sira": 14,
+          "puan": 13,
+          "kalan_mac": 23,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -2788,13 +3109,24 @@
       "ev_sahibi": "SC Freiburg",
       "deplasman": "TSG Hoffenheim",
       "baslama_utc": "2026-12-05T14:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5184,
+        "X": 0.2381,
+        "2": 0.2435
+      },
+      "tahmin": "1",
+      "guven": 0.2749,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "SC Freiburg, ligde 3. sırada ve lider konumdan yalnızca 1 puan geride; son beş maçta 3 galibiyet alarak iyi bir form yakalamış durumda. TSG Hoffenheim ise 15. sırada, lidere 12 puan uzakta ve deplasmanda son üç maçta yalnızca bir galibiyet aldı. Bu tablo Freiburg'un %52 ile belirgin biçimde önde olduğunu destekliyor. Maçın güçlü tahmin listesine alınmasının nedeni ise bu olasılık farkıyla birlikte eleme koşullarının sağlanmış olması; ancak Bundesliga'da bu güven seviyesindeki geçmiş tahminlerimizin isabet oranı düşük kaldığı için sonucun kesin olmadığını unutmamak gerekir.",
+      "ai_metinler": {
+        "en": "SC Freiburg sits 3rd in the league, just 1 point behind the leader, and has won 3 of its last five matches, showing good form. TSG Hoffenheim is 15th, 12 points off the top, and has won only one of its last three away matches. This picture supports Freiburg's clear advantage, with a probability of 52%. The match was included in the strong prediction list because this probability gap comes together with the screening conditions being met; however, since our past predictions at this confidence level have had a low hit rate in the Bundesliga, it should be remembered that the outcome is not certain.",
+        "es": "SC Freiburg ocupa el tercer puesto de la liga, a solo 1 punto del líder, y llega en buena forma tras ganar 3 de sus últimos cinco partidos. El TSG Hoffenheim, en cambio, está en el puesto 15, a 12 puntos del líder, y en sus últimos tres partidos como visitante solo ha logrado una victoria. Este panorama respalda que el Freiburg es claramente favorito, con una probabilidad del 52%. El motivo por el que el partido figura en la lista de pronósticos destacados es que esa diferencia de probabilidad se combina con el cumplimiento de los criterios de selección; sin embargo, conviene recordar que, en la Bundesliga, los pronósticos previos con este nivel de confianza han acertado con poca frecuencia, por lo que el resultado no es seguro.",
+        "de": "SC Freiburg liegt in der Liga auf Platz 3 und hat nur 1 Punkt Rückstand auf die Tabellenspitze; in den letzten fünf Spielen hat die Mannschaft 3 Siege eingefahren und befindet sich damit in guter Form. Die TSG Hoffenheim steht auf Platz 15, liegt 12 Punkte hinter dem Spitzenreiter zurück und hat auswärts in den letzten drei Spielen nur einen Sieg geholt. Dieses Bild spricht mit 52% deutlich für Freiburg als Favorit. Dass das Spiel auf die Liste der starken Prognosen gesetzt wurde, liegt daran, dass diese Wahrscheinlichkeitsdifferenz zusammen mit den Auswahlkriterien erfüllt ist; allerdings sollte man bedenken, dass unsere bisherigen Prognosen mit diesem Vertrauensniveau in der Bundesliga eine niedrige Trefferquote hatten, sodass das Ergebnis nicht sicher ist.",
+        "fr": "SC Fribourg, classé 3e du championnat et à seulement 1 point du leader, affiche une bonne forme avec 3 victoires lors de ses cinq derniers matchs. TSG Hoffenheim, quant à elle, occupe la 15e place, à 12 points du leader, et n'a remporté qu'une seule victoire lors de ses trois derniers déplacements. Ce constat soutient l'idée que Fribourg est nettement favori, avec une probabilité de 52 %. Si la rencontre figure dans la liste des pronostics les plus solides, c'est parce que cet écart de probabilité s'accompagne de conditions d'élimination remplies ; il convient toutefois de rappeler que, en Bundesliga, nos pronostics à ce niveau de confiance ont eu un taux de réussite faible, et que le résultat reste donc incertain.",
+        "it": "SC Freiburg è terzo in classifica, a soli 1 punto dalla vetta, e ha conquistato 3 vittorie nelle ultime cinque partite, mostrando una buona forma. Il TSG Hoffenheim è invece al 15° posto, a 12 punti dalla capolista, e in trasferta ha ottenuto una sola vittoria nelle ultime tre gare. Questo quadro sostiene la netta superiorità del Freiburg, con una probabilità del 52%. La partita è stata inserita nell'elenco delle previsioni più solide perché, insieme a questa differenza di probabilità, sono state soddisfatte le condizioni di selezione; tuttavia, bisogna ricordare che il risultato non è certo, dato che in Bundesliga le nostre previsioni passate con questo livello di fiducia hanno avuto una percentuale di successo contenuta.",
+        "pt": "SC Freiburg está em 3º lugar na liga, a apenas 1 ponto do líder, e vive uma boa fase, com 3 vitórias nos últimos cinco jogos. Já o TSG Hoffenheim ocupa a 15ª posição, a 12 pontos do líder, e venceu apenas uma das últimas três partidas como visitante. Esse cenário sustenta a vantagem clara do Freiburg, com probabilidade de 52%. O jogo entrou na lista de destaques de maior confiança porque esse diferencial de probabilidade veio acompanhado do cumprimento das condições de seleção; ainda assim, como o índice de acertos das nossas previsões de alta confiança na Bundesliga tem sido baixo, é importante lembrar que o resultado não é certo."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2950,21 +3282,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.4607,
-          "X": 0.2484,
-          "2": 0.291
+          "1": 0.4614,
+          "X": 0.2486,
+          "2": 0.29
         },
         "son": {
-          "1": 0.5215,
-          "X": 0.2357,
-          "2": 0.2428
+          "1": 0.5184,
+          "X": 0.2381,
+          "2": 0.2435
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 3,
+          "puan": 23,
+          "kalan_mac": 23,
+          "durum": "sampiyonluk_yarisi"
+        },
+        "deplasman": {
+          "sira": 15,
+          "puan": 12,
+          "kalan_mac": 23,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -2973,13 +3325,33 @@
       "ev_sahibi": "Aston Villa",
       "deplasman": "Crystal Palace",
       "baslama_utc": "2026-12-05T15:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5799,
+        "X": 0.2279,
+        "2": 0.1921
+      },
+      "tahmin": "1",
+      "guven": 0.352,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.6019,
+          "alt": 0.3981
+        },
+        "tahmin": "ust",
+        "guven": 0.2038,
+        "kaynak_sayisi": 4
+      },
+      "ai_metin": "Aston Villa'nın ev sahibi olarak belirgin favori olduğu bir maç; olasılıklar %58'e karşılık %19 ile fark net. Villa ligde 12. sırada, Palace ise 20. sırada ve küme düşme hattına çok yakın; son beş maçta Palace 5 mağlubiyet alırken 13 gol yedi, deplasmanda da dört maçta puan alamadı. Villa'da Onana, Palace'da Pino ve Sarr yok; bu eksikler maçın gidişatı için belirleyici olabilir. Bu maç güçlü tahmin listesinde, çünkü olasılık seçim aralığında ve eleme koşullarından hiçbiri yok.",
+      "ai_metinler": {
+        "en": "Aston Villa is the clear favourite in this match as the home side; the probabilities are 58% against 19%, so the gap is distinct. Villa sit 12th in the league, while Palace are 20th and very close to the relegation zone. Over their last five matches Palace have lost 5 and conceded 13 goals, and they have failed to take a point in four away games. Onana is absent for Villa, and Pino and Sarr are absent for Palace; these absences could be decisive for how the match unfolds. This match is on the strong selections list, because the probability is within the selection range and none of the elimination conditions apply.",
+        "es": "El Aston Villa es claramente el favorito como local en este partido; las probabilidades son del 58% frente al 19%, así que la diferencia es neta. El Villa ocupa el 12.º puesto en la liga, mientras que el Palace está 20.º y muy cerca de la zona de descenso; en los últimos cinco partidos el Palace acumuló 5 derrotas y encajó 13 goles, y además no logró sumar puntos en cuatro partidos como visitante. En el Villa no están Onana, y en el Palace faltan Pino y Sarr; estas ausencias podrían ser determinantes para el desarrollo del partido. Este encuentro está en la lista de pronósticos destacados, porque la probabilidad se sitúa dentro del rango de selección y no se cumple ninguna de las condiciones de eliminación.",
+        "de": "Ein Spiel, bei dem Aston Villa als Heimmannschaft der klare Favorit ist; die Wahrscheinlichkeiten von 58% gegenüber 19% zeigen einen deutlichen Unterschied. Villa steht in der Liga auf Rang 12, Palace auf Rang 20 und damit sehr nah an der Abstiegszone; in den letzten fünf Spielen kassierte Palace 5 Niederlagen und 13 Gegentore, auswärts blieb die Mannschaft in vier Spielen ohne Punkte. Bei Villa fehlen Onana, bei Palace Pino und Sarr; diese Ausfälle könnten für den Spielverlauf entscheidend sein. Diese Partie steht auf der Liste der starken Vorhersagen, denn die Wahrscheinlichkeit liegt im Auswahlbereich und keine der Ausschlussbedingungen trifft zu.",
+        "fr": "Aston Villa, ev sahibi olarak belirgin bir favori konumunda olduğu bir maç; olasılıklar %58 ile %19 arasında net bir fark gösteriyor. Villa ligde 12. sırada yer alırken, Palace 20. sırada ve küme düşme hattına çok yakın. Palace son beş maçta 5 mağlubiyet aldı ve 13 gol yedi; deplasmanda ise dört maçta puan alamadı. Villa'da Onana, Palace'da Pino ve Sarr sakat/yok; bu eksikler maçın seyri açısından belirleyici olabilir. Bu maç, olasılığın seçim aralığında olması ve eleme koşullarından hiçbirinin bulunmaması nedeniyle güçlü öngörü listesinde yer alıyor.",
+        "it": "Aston Villa è nettamente favorita in questa partita casalinga; le probabilità sono del 58% contro il 19%, quindi la differenza è netta. Il Villa è 12° in campionato, mentre il Palace è 20° e molto vicino alla zona retrocessione; nelle ultime cinque partite il Palace ha subito 5 sconfitte e 13 gol, e in trasferta non ha conquistato punti in quattro gare. Mancano Onana nel Villa e Pino e Sarr nel Palace; queste assenze potrebbero essere decisive per l'andamento della partita. Questa partita rientra nella lista delle previsioni forti, perché la probabilità rientra nell'intervallo selezionato e non ricorre nessuna delle condizioni di esclusione.",
+        "pt": "Aston Villa é claramente o favorito como mandante neste jogo; as probabilidades são de 58% contra 19%, e a diferença é nítida. O Villa está em 12º lugar na liga, enquanto o Palace ocupa a 20ª posição, muito perto da zona de rebaixamento; nos últimos cinco jogos, o Palace somou 5 derrotas e sofreu 13 gols, e fora de casa não conseguiu pontuar em quatro partidas. Onana não está disponível pelo Villa, e Pino e Sarr estão fora pelo Palace; essas ausências podem ser decisivas para o andamento da partida. Este jogo está na lista de destaques, pois a probabilidade está dentro da faixa de seleção e nenhuma das condições de eliminação se aplica."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -3136,20 +3508,59 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
           "1": 0.5881,
           "X": 0.2242,
           "2": 0.1876
         },
         "son": {
-          "1": 0.5804,
-          "X": 0.2273,
-          "2": 0.1923
+          "1": 0.5799,
+          "X": 0.2279,
+          "2": 0.1921
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 12,
+          "puan": 18,
+          "kalan_mac": 25,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Amadou Onana",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        },
+        "deplasman": {
+          "sira": 20,
+          "puan": 7,
+          "kalan_mac": 25,
+          "durum": "kume_baskisi",
+          "onemli_eksikler": [
+            {
+              "ad": "Yéremi Pino",
+              "supheli": false,
+              "tur": "suspension"
+            },
+            {
+              "ad": "Ismaïla Sarr",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -3158,13 +3569,30 @@
       "ev_sahibi": "Bournemouth",
       "deplasman": "Hull City",
       "baslama_utc": "2026-12-05T15:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.7016,
+        "X": 0.1849,
+        "2": 0.1135
+      },
+      "tahmin": "1",
+      "guven": 0.5167,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5919,
+          "alt": 0.4081
+        },
+        "tahmin": "ust",
+        "guven": 0.1838,
+        "kaynak_sayisi": 12
+      },
+      "ai_metin": "Bournemouth, ev sahibi avantajı olan ve son 5 maçında 4 galibiyet alan form grafiğiyle belirgin favori; olasılığı %70. Hull City'nin 18 puanla 11. sırada olması ve deplasmanda son 3 maçta yalnızca 1 galibiyeti bulunması, konuğun bu maçta zorlu bir tabloyla karşılaşacağını gösteriyor. Hull City'de Joe Gelhardt'ın yokluğu da bu tabloyu destekleyen bir unsur. Maç, olasılıkları yüksek ve koşulları sağlam olduğu için güçlü tahmin listesine alındı.",
+      "ai_metinler": {
+        "en": "Bournemouth, with home advantage and a form line showing 4 wins in their last 5 matches, is the clear favourite; their probability is 70%. Hull City sitting 11th with 18 points, and having only 1 win in their last 3 away matches, shows that the visitors face a tough picture in this game. Joe Gelhardt's absence from Hull City is another factor supporting this picture. The match has been included in the strong prediction list because its probabilities are high and its conditions are solid.",
+        "es": "Bournemouth, que juega como local y ha ganado 4 de sus últimos 5 partidos, es el claro favorito; su probabilidad es del 70%. El hecho de que Hull City esté en 11.º lugar con 18 puntos y de que solo haya ganado 1 de sus últimos 3 partidos como visitante indica que el equipo visitante se enfrentará a un panorama difícil en este encuentro. La ausencia de Joe Gelhardt en Hull City también refuerza este panorama. Como la probabilidad es alta y las condiciones son sólidas, el partido ha sido incluido en la lista de pronósticos destacados.",
+        "pt": "O Bournemouth, que tem a vantagem de jogar em casa e uma sequência de 4 vitórias nos últimos 5 jogos, é claramente o favorito; a probabilidade é de 70%. O Hull City, em 11º lugar com 18 pontos, e com apenas 1 vitória nos últimos 3 jogos fora de casa, indica que o visitante deve enfrentar um cenário difícil nesta partida. A ausência de Joe Gelhardt no Hull City também reforça esse cenário. Como as probabilidades são altas e as condições são sólidas, o jogo foi incluído na lista de destaques de previsões."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -3321,20 +3749,47 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
           "1": 0.6693,
           "X": 0.1977,
           "2": 0.1329
         },
         "son": {
-          "1": 0.6987,
-          "X": 0.1858,
-          "2": 0.1155
+          "1": 0.7016,
+          "X": 0.1849,
+          "2": 0.1135
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 5,
+          "puan": 22,
+          "kalan_mac": 25,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 11,
+          "puan": 18,
+          "kalan_mac": 25,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Joe Gelhardt",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -3343,13 +3798,24 @@
       "ev_sahibi": "Manchester United",
       "deplasman": "Coventry City",
       "baslama_utc": "2026-12-05T15:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6401,
+        "X": 0.1994,
+        "2": 0.1605
+      },
+      "tahmin": "1",
+      "guven": 0.4407,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Manchester United, ev sahibi olarak belirgin biçimde önde: %64 galibiyet olasılığı, %16'lık Coventry ihtimalinin dört katından fazla. Ancak United'ın 19. sırada olması, son beş maçta galibiyetsiz kalması ve Baleba ile Šeško'nun yokluğu, bu üstünlüğün ne kadar kırılgan olduğunu gösteriyor. Coventry ise son beş maçında üç galibiyet almış, ama deplasmanda üst üste üç yenilgiyle gelen bir takım; bu nedenle maç, beklenen kadar tek taraflı olmayabilir. Maç, güçlü tahmin listesine, olasılığın seçim aralığında olması ve eleme koşullarının bulunmaması nedeniyle alındı.",
+      "ai_metinler": {
+        "en": "Manchester United, as the home side, is clearly ahead: a 64% probability of winning, more than four times Coventry's 16% chance. However, United sitting 19th, going five matches without a win, and the absence of Baleba and Šeško show how fragile that advantage is. Coventry, for their part, have won three of their last five matches, but they arrive having lost three consecutive away games, so the match may not be as one-sided as expected. The match was included on the strong-prediction list because its probability falls within the selection range and no exclusion conditions apply.",
+        "es": "Manchester United, como equipo local, tiene una clara ventaja: 64% de probabilidad de victoria, más de cuatro veces la probabilidad del 16% del Coventry. Sin embargo, que el United esté en el puesto 19, no haya ganado en sus últimos cinco partidos y no cuente con Baleba ni con Šeško muestra lo frágil que es esa superioridad. El Coventry, por su parte, ha conseguido tres victorias en sus últimos cinco partidos, pero llega tras tres derrotas consecutivas como visitante; por ello, el encuentro podría no ser tan unilateral como se espera. El partido fue incluido en la lista de pronósticos destacados porque su probabilidad está dentro del rango de selección y no presenta condiciones de eliminación.",
+        "de": "Manchester United ist als Heimmannschaft deutlich favorisiert: 64% Siegwahrscheinlichkeit, mehr als das Vierfache der 16% für Coventry. Doch dass United auf Platz 19 steht, in den letzten fünf Spielen ohne Sieg blieb und ohne Baleba und Šeško auskommen muss, zeigt, wie fragil dieser Vorsprung ist. Coventry hat in den letzten fünf Partien drei Siege geholt, kommt aber mit drei Auswärtsniederlagen in Folge; deshalb könnte die Partie weniger einseitig verlaufen als erwartet. Die Begegnung wurde in die Liste der starken Prognosen aufgenommen, da die Wahrscheinlichkeit im Auswahlbereich liegt und keine Ausschlusskriterien vorliegen.",
+        "fr": "Manchester United, à domicile, est nettement favori : 64 % de probabilité de victoire, soit plus de quatre fois la probabilité de 16 % accordée à Coventry. Cependant, le fait que United occupe la 19e place, n'ait pas gagné lors de ses cinq derniers matchs et soit privé de Baleba et de Šeško montre à quel point cette supériorité est fragile. Coventry, de son côté, a remporté trois victoires lors de ses cinq derniers matchs, mais arrive sur cette rencontre après trois défaites consécutives à l'extérieur ; le match pourrait donc être moins déséquilibré qu'on ne l'attend. La rencontre a été retenue dans la liste des pronostics forts, la probabilité se situant dans la fourchette de sélection et aucune condition d'élimination n'étant présente.",
+        "it": "Manchester United, ev sahibi olarak belle presenza in vantaggio: 64% di probabilità di vittoria, più di quattro volte la probabilità del 16% del Coventry. Tuttavia, il fatto che lo United sia al 19° posto, sia rimasto senza vittorie nelle ultime cinque partite e che manchino Baleba e Šeško mostra quanto sia fragile questo vantaggio. Il Coventry, invece, ha ottenuto tre vittorie nelle ultime cinque partite, ma arriva da tre sconfitte consecutive in trasferta; per questo la partita potrebbe non essere così unilaterale come ci si aspetterebbe. La partita è stata inserita nell'elenco delle previsioni più solide, poiché la probabilità rientra nell'intervallo di selezione e non sono presenti condizioni di esclusione.",
+        "pt": "Manchester United, mandante, aparece claramente à frente: 64% de probabilidade de vitória, mais de quatro vezes a chance de 16% do Coventry. No entanto, o United está em 19º lugar, não venceu nos últimos cinco jogos, e a ausência de Baleba e Šeško mostra o quão frágil é essa vantagem. Já o Coventry venceu três dos últimos cinco jogos, mas chega após três derrotas seguidas como visitante; por isso, a partida pode não ser tão unilateral quanto se espera. O jogo foi incluído na lista de previsões fortes porque sua probabilidade está dentro da faixa de seleção e não há condições de eliminação."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -3506,20 +3972,64 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
           "1": 0.6429,
           "X": 0.1998,
           "2": 0.1573
         },
         "son": {
-          "1": 0.6522,
-          "X": 0.1938,
-          "2": 0.1539
+          "1": 0.6401,
+          "X": 0.1994,
+          "2": 0.1605
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 19,
+          "puan": 8,
+          "kalan_mac": 25,
+          "durum": "kume_baskisi",
+          "onemli_eksikler": [
+            {
+              "ad": "Carlos Baleba",
+              "supheli": false,
+              "tur": "injury"
+            },
+            {
+              "ad": "Benjamin Šeško",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        },
+        "deplasman": {
+          "sira": 14,
+          "puan": 15,
+          "kalan_mac": 25,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Caleb Yirenkyi",
+              "supheli": true,
+              "tur": "injury"
+            },
+            {
+              "ad": "Taiwo Awoniyi",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ]
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -3528,13 +4038,33 @@
       "ev_sahibi": "Leeds United",
       "deplasman": "Ipswich Town",
       "baslama_utc": "2026-12-05T15:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6651,
+        "X": 0.2036,
+        "2": 0.1313
+      },
+      "tahmin": "1",
+      "guven": 0.4615,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5699,
+          "alt": 0.4301
+        },
+        "tahmin": "ust",
+        "guven": 0.1398,
+        "kaynak_sayisi": 15
+      },
+      "ai_metin": "Leeds United, ev sahibi avantajı ve puan durumundaki üstünlükle belirgin favori; olasılıklar %67 kazanma ihtimali veriyor. Leeds son 5 maçta 3 galibiyet aldı, Ipswich ise son 5 maçta 3 mağlubiyet yaşadı ve deplasmanda son 4 maçında puan alamadı. Bu tablo nedeniyle maç, verilerin en net eğiliminin görüldüğü güçlü tahmin adaylarından biri; eleme koşulları da bulunmadığı için listeye dahil edildi.",
+      "ai_metinler": {
+        "en": "Leeds United, home advantage and their superior league position make them the clear favourite; the figures give them a 67% probability of winning. Leeds have won 3 of their last 5 matches, while Ipswich have lost 3 of their last 5 and have not picked up a point in their last 4 away matches. Given this picture, the match is one of the strongest candidates where the data shows the clearest trend, and it was included on the list as there were no elimination conditions.",
+        "es": "Leeds United, ser local y su ventaja en la tabla, es claramente el favorito; las probabilidades le dan un 67% de posibilidades de ganar. Leeds ganó 3 de sus últimos 5 partidos, mientras que Ipswich perdió 3 de sus últimos 5 y no logró sumar puntos en sus últimos 4 partidos como visitante. Por este panorama, el encuentro es uno de los pronósticos fuertes donde la tendencia de los datos es más clara; como tampoco cumple condiciones de descarte, se incluyó en la lista.",
+        "de": "Leeds United ist dank des Heimvorteils und der besseren Tabellenposition klar der Favorit; die Wahrscheinlichkeiten sprechen mit 67% für einen Sieg von Leeds. Leeds hat in den letzten 5 Spielen 3 Siege geholt, Ipswich dagegen 3 Niederlagen in den letzten 5 Spielen erlitten und auswärts in den letzten 4 Spielen keinen Punkt geholt. Aufgrund dieser Konstellation gehört das Spiel zu den Partien, in denen die Daten die deutlichste Tendenz zeigen, und wurde deshalb in die Liste aufgenommen, da auch keine Ausschlussbedingungen vorliegen.",
+        "fr": "Leeds United, ev sahibi avantajı ve puan durumundaki üstünlükle belirgin favori; olasılıklar %67 kazanma ihtimali veriyor. Leeds son 5 maçta 3 galibiyet aldı, Ipswich ise son 5 maçta 3 mağlubiyet yaşadı ve deplasmanda son 4 maçında puan alamadı. Bu tablo nedeniyle maç, verilerin en net eğiliminin görüldüğü güçlü tahmin adaylarından biri; eleme koşulları da bulunmadığı için listeye dahil edildi.",
+        "it": "Leeds United, ev sahibi avantajı ve puan durumundaki üstünlükle belirgin favori; olasılıklar %67 kazanma ihtimali veriyor. Leeds son 5 maçta 3 galibiyet aldı, Ipswich ise son 5 maçta 3 mağlubiyet yaşadı ve deplasmanda son 4 maçında puan alamadı. Bu tablo nedeniyle maç, verilerin en net eğiliminin görüldüğü güçlü tahmin adaylarından biri; eleme koşulları da bulunmadığı için listeye dahil edildi.",
+        "pt": "Leeds United, mandante e com vantagem na classificação, é claramente o favorito; as probabilidades indicam 67% de chance de vitória. O Leeds venceu 3 das últimas 5 partidas, enquanto o Ipswich perdeu 3 das últimas 5 e não pontuou em nenhuma das últimas 4 partidas como visitante. Diante desse cenário, a partida está entre as que apresentam a tendência mais clara nos dados, por isso foi incluída na lista de destaques, já que também não há condições de eliminação."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -3691,20 +4221,40 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
           "1": 0.6239,
           "X": 0.2214,
           "2": 0.1547
         },
         "son": {
-          "1": 0.6624,
-          "X": 0.2051,
-          "2": 0.1325
+          "1": 0.6651,
+          "X": 0.2036,
+          "2": 0.1313
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 7,
+          "puan": 20,
+          "kalan_mac": 25,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 17,
+          "puan": 12,
+          "kalan_mac": 25,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -3713,13 +4263,33 @@
       "ev_sahibi": "Rayo Vallecano",
       "deplasman": "Levante",
       "baslama_utc": "2026-12-05T15:15:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5404,
+        "X": 0.2486,
+        "2": 0.211
+      },
+      "tahmin": "1",
+      "guven": 0.2918,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5522,
+          "alt": 0.4478
+        },
+        "tahmin": "ust",
+        "guven": 0.1044,
+        "kaynak_sayisi": 12
+      },
+      "ai_metin": "Rayo Vallecano ev sahibi olarak %54 ile önde görünüyor, ancak bu üstünlük belirgin değil; La Liga ortalamalarına göre ev sahibi avantajı %44 civarında. Her iki takım da 14. ve 18. sırada, küme düşme hattına yakın ve son 5 maçta gol yeme sorunu yaşıyor; bu nedenle maç sıkı bir mücadele ve gol sayısında 3 veya daha fazla golün %55 olasılıkla gerçekleşmesi beklenebilir. Bu maç güçlü tahmin listesinde değil, çünkü olasılıklar seçim aralığında olsa da geçmiş tahminlerimizin bu güven seviyesindeki isabet oranı beklentinin altında kaldı.",
+      "ai_metinler": {
+        "en": "Rayo Vallecano leads as the home side with 54%, but this advantage is not pronounced; based on La Liga averages, the home advantage is around 44%. Both teams are in 14th and 18th place, close to the relegation zone, and have struggled to keep clean sheets in their last 5 matches; therefore the match may be expected to be a tight contest, and the probability of 3 or more goals being scored is 55%. This match is not on the strong prediction list, because although the probabilities fall within the selection range, our past predictions at this confidence level have hit at a rate below expectations.",
+        "es": "Rayo Vallecano se muestra por delante como equipo local con un 54%, pero esta ventaja no es marcada; según los promedios de La Liga, la ventaja de jugar en casa ronda el 44%. Ambos equipos ocupan los puestos 14.º y 18.º, cerca de la zona de descenso, y en los últimos 5 partidos han tenido problemas para evitar goles; por ello, se puede esperar un partido muy disputado y que la probabilidad de 3 goles o más sea del 55%. Este partido no aparece en la lista de pronósticos fuertes, porque, aunque las probabilidades están dentro del rango de selección, la tasa de acierto de nuestros pronósticos anteriores con este nivel de confianza quedó por debajo de lo esperado.",
+        "de": "Rayo Vallecano wird als Heimmannschaft mit 54% vorne gesehen, doch dieser Vorsprung ist nicht deutlich; laut den La-Liga-Durchschnittswerten liegt der Heimvorteil bei etwa 44%. Beide Mannschaften stehen auf den Plätzen 14 und 18, nahe der Abstiegszone, und haben in den letzten 5 Spielen Probleme mit Gegentoren; daher ist ein enges Duell zu erwarten, und die Wahrscheinlichkeit für 3 oder mehr Tore liegt bei 55%. Dieses Spiel steht nicht auf unserer Liste der starken Einschätzungen, denn obwohl die Wahrscheinlichkeiten im Auswahlbereich liegen, blieb die Trefferquote unserer bisherigen Einschätzungen auf diesem Vertrauensniveau unter den Erwartungen.",
+        "fr": "Rayo Vallecano apparaît en tête avec 54 % en tant qu'équipe à domicile, mais cet avantage n'est pas marqué ; selon les moyennes de La Liga, l'avantage du terrain représente environ 44 %. Les deux équipes occupent respectivement les 14e et 18e places, proches de la zone de relégation, et ont encaissé des buts lors de leurs 5 derniers matchs ; on peut donc s'attendre à une rencontre serrée, avec une probabilité de 55 % que 3 buts ou plus soient marqués. Ce match ne figure pas dans la liste des pronostics forts, car même si les probabilités se situent dans la fourchette de sélection, le taux de réussite de nos précédentes estimations à ce niveau de confiance est resté inférieur aux attentes.",
+        "it": "Rayo Vallecano appare in vantaggio come squadra di casa con il 54%, ma questa superiorità non è netta; secondo le medie della Liga, il vantaggio casalingo si aggira intorno al 44%. Entrambe le squadre occupano il 14° e il 18° posto, vicine alla zona retrocessione, e negli ultimi 5 match hanno avuto problemi a subire gol; per questo la partita potrebbe essere combattuta e la probabilità che si verifichino 3 o più gol è del 55%. Questo incontro non rientra nell'elenco delle previsioni forti, perché, sebbene le probabilità siano nell'intervallo di selezione, la percentuale di previsioni corrette con questo livello di fiducia nelle nostre precedenti previsioni è stata inferiore alle attese.",
+        "pt": "Rayo Vallecano aparece na frente como mandante, com 54% de probabilidade, mas essa vantagem não é expressiva; segundo as médias da La Liga, a vantagem de jogar em casa fica em torno de 44%. Os dois times ocupam a 14ª e a 18ª posição, perto da zona de rebaixamento, e sofreram gols nos últimos 5 jogos; por isso, a partida deve ser disputada de forma acirrada, e a probabilidade de acontecerem 3 gols ou mais é de 55%. Este jogo não está na lista de previsões fortes, pois, embora as probabilidades estejam dentro da faixa de seleção, a taxa de acerto de nossas previsões anteriores nesse nível de confiança ficou abaixo do esperado."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -3875,21 +4445,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.5292,
-          "X": 0.25,
-          "2": 0.2208
+          "1": 0.5268,
+          "X": 0.2502,
+          "2": 0.2231
         },
         "son": {
-          "1": 0.5389,
-          "X": 0.2483,
-          "2": 0.2128
+          "1": 0.5404,
+          "X": 0.2486,
+          "2": 0.211
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 14,
+          "puan": 15,
+          "kalan_mac": 25,
+          "durum": "kume_baskisi"
+        },
+        "deplasman": {
+          "sira": 18,
+          "puan": 12,
+          "kalan_mac": 24,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -3898,13 +4488,24 @@
       "ev_sahibi": "Basaksehir",
       "deplasman": "Fenerbahce",
       "baslama_utc": "2026-12-05T16:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2569,
+        "X": 0.2388,
+        "2": 0.5043
+      },
+      "tahmin": "2",
+      "guven": 0.2474,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Fenerbahçe, deplasmanda olmasına rağmen belirgin favori: olasılık %50'ye karşılık Başakşehir'in %26'sı. İki takım da puan durumunda 5. ve 6. sırada, lidere 9 puan geride; bu yüzden maç hem sıralama hem de zirveye tutunma açısından önemli. Fenerbahçe'nin son beş maçta 4 galibiyeti ve 14 golü var, ancak deplasmanda son beş maçta yalnızca 2 galibiyet almış olması ev sahibi için bir fırsat. Bu tablo, maçın Fenerbahçe'nin üstünlüğüyle ama gol sayısı yüksek bir karşılaşmayla sonuçlanabileceğine işaret ediyor. Maç, güçlü tahmin listesine yüksek olasılık seçim aralığında olduğu için alındı.",
+      "ai_metinler": {
+        "en": "Fenerbahçe, away from home, is the clear favorite: a probability of 50% versus 26% for Başakşehir. Both teams sit in 5th and 6th place in the standings, 9 points behind the leader, so this match matters both for league position and for staying in contention at the top. Fenerbahçe have won 4 of their last five matches and scored 14 goals, but having won only 2 of their last five away matches is an opportunity for the home side. This picture points to a match that Fenerbahçe may win with the upper hand, but one that could also produce a high-scoring game. The match was included because it falls within the high-probability selection range of the strong picks list.",
+        "es": "Fenerbahçe, pese a jugar como visitante, es el favorito claro: la probabilidad es del 50% frente al 26% de Başakşehir. Ambos equipos ocupan el 5.º y el 6.º puesto de la clasificación, a 9 puntos del líder, por lo que el partido es importante tanto para la posición como para mantenerse en la lucha por la cima. Fenerbahçe ha ganado 4 de sus últimos cinco partidos y ha marcado 14 goles, pero que solo haya conseguido 2 victorias en sus últimos cinco partidos fuera de casa es una oportunidad para el anfitrión. Este escenario apunta a que el partido podría terminar con una victoria de Fenerbahçe, pero en un encuentro con muchos goles. El partido fue incluido en la lista de pronósticos destacados porque se encuentra en el rango de alta probabilidad de selección.",
+        "de": "Fenerbahçe ist trotz der Auswärtsbegegnung der klare Favorit: Die Wahrscheinlichkeit liegt bei 50 % gegenüber 26 % für Başakşehir. Beide Teams stehen in der Tabelle auf den Plätzen 5 und 6, 9 Punkte hinter dem Spitzenreiter; deshalb ist das Spiel sowohl für die Platzierung als auch für den Anschluss an die Spitze wichtig. Fenerbahçe hat in den letzten fünf Spielen 4 Siege und 14 Tore erzielt, doch dass das Team in den letzten fünf Auswärtsspielen nur 2 Siege geholt hat, bietet dem Gastgeber eine Chance. Diese Konstellation deutet darauf hin, dass das Spiel mit einer Überlegenheit von Fenerbahçe enden kann, aber auch eine Partie mit vielen Toren werden könnte. Die Begegnung wurde in die Liste der starken Prognosen aufgenommen, weil sie im Bereich der hohen Wahrscheinlichkeit liegt.",
+        "fr": "Fenerbahçe, en déplacement, est nettement favori : la probabilité est de 50 % contre 26 % pour Başakşehir. Les deux équipes occupent les 5e et 6e places du classement, à 9 points du leader, si bien que cette rencontre est importante à la fois pour le classement et pour la course au sommet. Fenerbahçe compte 4 victoires et 14 buts sur les cinq derniers matchs, mais n'a remporté que 2 victoires lors de ses cinq derniers déplacements, ce qui représente une opportunité pour l'équipe à domicile. Ce tableau laisse penser que la rencontre devrait être dominée par Fenerbahçe, tout en pouvant produire un match riche en buts : 3 buts ou plus sont attendus. Ce match a été retenu dans la liste des pronostics solides, car sa probabilité se situe dans la plage de sélection à forte probabilité.",
+        "it": "Fenerbahçe, trasferta nonostante, è il chiaro favorito: probabilità del 50% contro il 26% del Başakşehir. Le due squadre occupano il 5° e il 6° posto in classifica, a 9 punti dal capolista; per questo la partita è importante sia per la posizione in graduatoria sia per restare in vetta. Il Fenerbahçe ha 4 vittorie e 14 gol nelle ultime cinque partite, ma il fatto di aver ottenuto solo 2 vittorie in trasferta nelle ultime cinque gare rappresenta un'opportunità per la squadra di casa. Questo quadro indica che la partita potrebbe concludersi con il successo del Fenerbahçe, ma in un incontro con un alto numero di gol. La partita è stata inserita nella selezione di probabilità elevate perché rientra nella fascia di alta probabilità di scelta.",
+        "pt": "Fenerbahçe, visitante, é claramente o favorito: a probabilidade é de 50%, contra 26% do Başakşehir. As duas equipes ocupam o 5º e o 6º lugares na classificação, a 9 pontos do líder, por isso a partida é importante tanto para a posição na tabela quanto para se manter na briga pelo topo. O Fenerbahçe tem 4 vitórias e 14 gols nos últimos cinco jogos, mas, como fora de casa venceu apenas 2 dos últimos cinco jogos, isso representa uma oportunidade para o anfitrião. Esse cenário indica que o jogo pode terminar com vantagem para o Fenerbahçe, mas em uma partida com muitos gols. A partida foi incluída na lista de destaques de probabilidade alta porque está na faixa de maior probabilidade de seleção."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -4061,20 +4662,40 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-29T05:37:18Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
           "1": 0.2484,
           "X": 0.2471,
           "2": 0.5045
         },
         "son": {
-          "1": 0.2573,
-          "X": 0.2389,
-          "2": 0.5038
+          "1": 0.2569,
+          "X": 0.2388,
+          "2": 0.5043
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 6,
+          "puan": 23,
+          "kalan_mac": 21,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 5,
+          "puan": 23,
+          "kalan_mac": 21,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -4083,13 +4704,32 @@
       "ev_sahibi": "Lille",
       "deplasman": "Auxerre",
       "baslama_utc": "2026-12-05T16:15:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6535,
+        "X": 0.2133,
+        "2": 0.1333
+      },
+      "tahmin": "1",
+      "guven": 0.4402,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5211,
+          "alt": 0.4789
+        },
+        "tahmin": "ust",
+        "guven": 0.0422,
+        "kaynak_sayisi": 14
+      },
+      "ai_metin": "Lille, ligde 5. sırada ve lidere 8 puan yakın olmasıyla belirgin biçimde önde; Auxerre ise 16. sırada, küme düşme hattında ve son 5 maçında galibiyet alamadı. Bu tabloya rağmen Lille'in son 5 maçta yalnızca 2 galibiyeti olması, ev sahibi üstünlüğünün kesin olmadığını gösteriyor. Olasılıklar Lille için %65 yönünde, ancak 3 veya daha fazla gol ihtimali %52 ile bu maçı güçlü tahmin listesine taşıdığı için, bu tahmin hem olasılık aralığında hem de eleme koşullarında yer alıyor.",
+      "ai_metinler": {
+        "en": "Lille sits 5th in the league, clearly ahead with 8 points separating them from the leader, while Auxerre are 16th, in the relegation zone, and have not won in their last 5 matches. Despite this picture, Lille have won only 2 of their last 5 matches, which shows that home advantage is not certain. The probability favours Lille at 65%, but the probability of 3 or more goals at 52% places this match on the strong prediction list, so this prediction falls within both the probability range and the elimination criteria.",
+        "es": "Lille ocupa el 5.º puesto en la liga y, con una diferencia de solo 8 puntos respecto al líder, se encuentra claramente por delante; el Auxerre, en cambio, está en el 16.º puesto, en zona de descenso, y no ha logrado ninguna victoria en sus últimos 5 partidos. Pese a este panorama, que Lille solo haya ganado 2 de sus últimos 5 partidos indica que la ventaja del equipo local no es segura. La probabilidad a favor de Lille es del 65%, pero la probabilidad de 3 goles o más es del 52%, y por ello este partido figura en la lista de selecciones destacadas, de modo que esta predicción está incluida tanto en el rango de probabilidad como en los criterios de selección.",
+        "de": "Lille liegt auf Tabellenplatz 5 und ist mit nur 8 Punkten Rückstand auf den Tabellenführer deutlich im Vorteil; Auxerre hingegen steht auf Platz 16, befindet sich in der Abstiegszone und hat in den letzten 5 Spielen keinen Sieg geholt. Trotz dieser Tabellensituation zeigt die Bilanz von Lille mit nur 2 Siegen aus den letzten 5 Spielen, dass der Heimvorteil nicht sicher ist. Die Wahrscheinlichkeit für einen Sieg von Lille liegt bei 65%, doch die Wahrscheinlichkeit für 3 oder mehr Tore beträgt 52%, weshalb diese Partie sowohl im Wahrscheinlichkeitsbereich als auch unter den Auswahlkriterien in der Liste der stark eingeschätzten Vorhersagen erscheint.",
+        "it": "Lille è al 5° posto in classifica e, con 8 punti di distacco dalla vetta, si trova in una posizione nettamente favorevole; l'Auxerre invece è al 16° posto, in zona retrocessione, e nelle ultime 5 partite non ha ottenuto nessuna vittoria. Nonostante questo quadro, il fatto che il Lille abbia vinto solo 2 delle ultime 5 partite indica che il vantaggio casalingo non è certo. La probabilità di un risultato a favore del Lille è del 65%, mentre la probabilità di 3 o più gol è del 52%: proprio questo dato porta la partita nella lista degli incontri più consigliati, e quindi la previsione rientra sia nell'intervallo di probabilità sia nei criteri di selezione.",
+        "pt": "Lille está em 5º lugar e, com 8 pontos a menos que o líder, claramente à frente; já o Auxerre ocupa a 16ª posição, na zona de rebaixamento, e não venceu nenhuma das últimas 5 partidas. Apesar desse cenário, o fato de o Lille ter apenas 2 vitórias nos últimos 5 jogos mostra que a superioridade do mandante não é absoluta. A probabilidade aponta para o Lille com 65%, mas a probabilidade de 3 ou mais gols é de 52%, o que leva este jogo à lista de previsões fortes, por isso essa previsão está dentro da faixa de probabilidade e também nas condições de eliminação."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -4245,21 +4885,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.6377,
+          "1": 0.6373,
           "X": 0.2206,
-          "2": 0.1418
+          "2": 0.1421
         },
         "son": {
-          "1": 0.6332,
-          "X": 0.2227,
-          "2": 0.1441
+          "1": 0.6535,
+          "X": 0.2133,
+          "2": 0.1333
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 5,
+          "puan": 21,
+          "kalan_mac": 22,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 16,
+          "puan": 11,
+          "kalan_mac": 22,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -4268,13 +4928,24 @@
       "ev_sahibi": "Frosinone",
       "deplasman": "Inter Milan",
       "baslama_utc": "2026-12-05T17:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.1691,
+        "X": 0.177,
+        "2": 0.6539
+      },
+      "tahmin": "2",
+      "guven": 0.4769,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Inter Milan, deplasmanda da son beş maçta 3 galibiyet ve 1 beraberlikle istikrarlı bir form sergiliyor; Frosinone ise iç sahada son dört maçını kazandığı için bu karşılaşmanın en önemli ev sahibi kozu. Yine de liderliğe 5 puan mesafedeki Inter ile 12 puan geride olan Frosinone arasındaki fark ve Inter'in %65 olasılıkla galip gelmesi, deplasman takımının bu maçta belirgin favori olduğunu gösteriyor. Maçın güçlü tahmin listesinde yer almasının nedeni, bu olasılık seviyesinin ve eleme koşullarının bulunmamasıdır.",
+      "ai_metinler": {
+        "en": "Inter Milan has shown consistent form on the road, with 3 wins and 1 draw in its last five away matches, while Frosinone's home form makes it the most important home advantage in this fixture, having won its last four games at home. Even so, the gap between Inter, 5 points behind the top of the table, and Frosinone, 12 points back, along with Inter's 65% probability of winning, shows that the away side is the clear favorite in this match. The reason this match appears on the strong prediction list is that this probability level is high and no elimination conditions apply.",
+        "es": "Inter Milan, en los últimos cinco partidos como visitante, muestra una forma estable con 3 victorias y 1 empate; el Frosinone, por su parte, es el principal as en casa de este encuentro, ya que ha ganado sus últimos cuatro partidos en su estadio. No obstante, la diferencia entre el Inter, situado a 5 puntos del liderato, y el Frosinone, que está 12 puntos por detrás, y la probabilidad del 65% de victoria del Inter indican que el visitante es claramente el favorito en este partido. La razón por la que el partido aparece en la lista de pronósticos destacados es que este nivel de probabilidad no presenta condiciones de eliminación.",
+        "de": "Inter Mailand zeigt in den letzten fünf Auswärtsspielen eine stabile Form mit 3 Siegen und 1 Unentschieden; Frosinone hingegen ist mit vier Heimsiegen in Folge der wichtigste Heimvorteil in dieser Begegnung. Dennoch deuten der Abstand von 5 Punkten zu Tabellenführer Inter und der Rückstand von 12 Punkten von Frosinone sowie die Wahrscheinlichkeit von 65%, dass Inter gewinnt, darauf hin, dass die Auswärtsmannschaft in diesem Spiel klarer Favorit ist. Dass die Partie auf der Liste der starken Vorhersagen steht, liegt an diesem Wahrscheinlichkeitsniveau und am Fehlen von Ausscheidungsbedingungen.",
+        "fr": "Inter Milan affiche une forme régulière à l'extérieur, avec 3 victoires et 1 match nul lors de ses cinq derniers déplacements ; Frosinone, de son côté, représente le principal atout à domicile de cette rencontre, ayant remporté ses quatre derniers matchs à domicile. Néanmoins, l'écart entre Inter, à 5 points du leader, et Frosinone, à 12 points derrière, ainsi que la probabilité de 65 % de victoire d'Inter, indiquent clairement que l'équipe visiteuse est le favori marqué de cette confrontation. Si ce match figure dans la liste des pronostics forts, c'est parce que ce niveau de probabilité est élevé et qu'aucune condition d'élimination n'entre en jeu.",
+        "it": "Inter Milan, in trasferta, mostra da cinque partite una forma costante con 3 vittorie e 1 pareggio; il Frosinone, invece, è il principale punto di forza casalingo di questo incontro, avendo vinto le ultime quattro gare in casa. Tuttavia, la differenza tra l'Inter, a 5 punti dalla vetta, e il Frosinone, che è a 12 punti di distanza, insieme alla probabilità del 65% di vittoria dell'Inter, indica che la squadra ospite è nettamente favorita per questa partita. La presenza della partita nell'elenco dei pronostici più solidi è dovuta proprio a questo livello di probabilità e all'assenza di condizioni di eliminazione.",
+        "pt": "Inter Milan, visitando o adversário, apresenta uma forma consistente nas últimas cinco partidas, com 3 vitórias e 1 empate; já o Frosinone é o principal trunfo da casa neste confronto, por ter vencido seus últimos quatro jogos em seu estádio. Ainda assim, a diferença entre o Inter, que está a 5 pontos da liderança, e o Frosinone, que está 12 pontos atrás, além da probabilidade de 65% de vitória da equipe visitante, indica que o Inter é claramente o favorito para esta partida. A razão de o jogo figurar na lista de previsões fortes é que esse nível de probabilidade e a ausência de condições eliminatórias."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -4430,21 +5101,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
           "1": 0.1549,
           "X": 0.1741,
           "2": 0.671
         },
         "son": {
-          "1": 0.1702,
-          "X": 0.1782,
-          "2": 0.6516
+          "1": 0.1691,
+          "X": 0.177,
+          "2": 0.6539
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 6,
+          "puan": 23,
+          "kalan_mac": 25,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 4,
+          "puan": 30,
+          "kalan_mac": 25,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -4453,13 +5144,31 @@
       "ev_sahibi": "Nottingham Forest",
       "deplasman": "Brighton and Hove Albion",
       "baslama_utc": "2026-12-05T17:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.329,
+        "X": 0.2825,
+        "2": 0.3885
+      },
+      "tahmin": "2",
+      "guven": 0.0595,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.523,
+          "alt": 0.477
+        },
+        "tahmin": "ust",
+        "guven": 0.046,
+        "kaynak_sayisi": 17
+      },
+      "ai_metin": "Brighton, 23 puan ve 4. sırada olmasıyla ve deplasmandaki dengeli formuyla maça hafif önde giriyor; Nottingham Forest ise 15. sırada, lidere 17 puan uzakta ve iç sahadaki son üç maçında iyi bir performans sergilemiş olsa da ligde yukarı çıkmak için bu maçı ciddi bir fırsat olarak görüyor. Olasılıklar Brighton için %39, Forest için %33 ve beraberlik için %28 seviyesinde; yani tablo dengeli, ancak deplasman tarafı net biçimde önde değil. Bu maç güçlü tahmin listesine alınmadı çünkü sonuç olasılıkları birbirine yakın ve geçmiş isabet oranımız bu güven düzeyinde beklenenin üzerine çıkmadı.",
+      "ai_metinler": {
+        "en": "Brighton enter the match with a slight edge, thanks to their 23 points and 4th place position along with their balanced form away from home. Nottingham Forest sit 15th, 17 points behind the leader, and although they have performed well in their last three home matches, they see this game as a serious opportunity to climb up the table. The probabilities stand at 39% for Brighton, 33% for Forest, and 28% for a draw; the picture is balanced, but the away side is not clearly ahead. This match was not included in our strong prediction list because the outcome probabilities are close to each other, and our historical hit rate has not risen above expectations at this confidence level.",
+        "de": "Brighton geht mit 23 Punkten und Tabellenplatz 4 sowie seiner ausgeglichenen Auswärtsform leicht favorisiert in die Partie; Nottingham Forest steht auf Platz 15, liegt 17 Punkte hinter dem Spitzenreiter zurück und sieht in diesem Spiel trotz guter Heimleistungen in den letzten drei Partien eine ernsthafte Chance, in der Tabelle nach oben zu klettern. Die Wahrscheinlichkeiten liegen bei 39% für Brighton, 33% für Forest und 28% für ein Unentschieden; das Bild ist also ausgeglichen, doch die Gastmannschaft ist klar nicht im Vorteil. Diese Partie wurde nicht in die Liste der starken Prognosen aufgenommen, da die Ergebniswahrscheinlichkeiten eng beieinanderliegen und unsere bisherige Trefferquote bei diesem Konfidenzniveau nicht über den Erwartungen lag.",
+        "fr": "Brighton entre dans ce match légèrement favori grâce à sa 4e place au classement avec 23 points et à sa forme équilibrée en déplacement ; Nottingham Forest, lui, occupe la 15e place, à 17 points du leader, et après avoir affiché de bonnes performances à domicile lors de ses trois derniers matchs, considère cette rencontre comme une occasion sérieuse de remonter au classement. Les probabilités sont de 39 % pour Brighton, 33 % pour Forest et 28 % pour le match nul ; le tableau est donc équilibré, mais l'équipe visiteuse n'est pas clairement en tête. Ce match n'a pas été retenu dans la liste des pronostics forts, car les probabilités des résultats sont proches les unes des autres et notre taux de réussite passé n'a pas dépassé le niveau attendu pour ce degré de confiance.",
+        "pt": "Brighton, com 23 pontos e a 4ª posição, entra na partida levemente à frente, somando também um desempenho equilibrado como visitante; já o Nottingham Forest está em 15º lugar, a 17 pontos do líder, e, apesar de ter feito boas apresentações nos últimos três jogos em casa, enxerga este confronto como uma oportunidade importante para subir na tabela. As probabilidades são de 39% para o Brighton, 33% para o Forest e 28% para o empate; ou seja, o cenário é equilibrado, mas o lado visitante não está claramente em vantagem. Esta partida não foi incluída na lista de palpites de alta confiança, pois as probabilidades de resultado estão próximas umas das outras e nossa taxa de acerto histórica não superou o esperado para esse nível de confiança."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -4616,20 +5325,40 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
           "1": 0.3342,
           "X": 0.2777,
           "2": 0.3881
         },
         "son": {
-          "1": 0.3335,
-          "X": 0.2809,
-          "2": 0.3856
+          "1": 0.329,
+          "X": 0.2825,
+          "2": 0.3885
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 15,
+          "puan": 13,
+          "kalan_mac": 25,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 4,
+          "puan": 23,
+          "kalan_mac": 25,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -4638,13 +5367,24 @@
       "ev_sahibi": "Villarreal",
       "deplasman": "Real Sociedad",
       "baslama_utc": "2026-12-05T17:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5519,
+        "X": 0.219,
+        "2": 0.2291
+      },
+      "tahmin": "1",
+      "guven": 0.3228,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Villarreal, ev sahibi avantajıyla belirgin favori; yine de form tablosu ilginç: Villarreal son beş maçta 3 galibiyet alırken Real Sociedad aynı dönemde 4 mağlubiyet yaşadı ve 13 gol yedi. Real Sociedad'ın savunmadaki kırılganlığı ve deplasmandaki zayıf performansı, maçın gol beklentisini yükseltiyor; bu nedenle 3 veya daha fazla gol olasılığı %57 seviyesinde. Maç, geçmiş tahminlerde yüksek isabet gösteren \"3 veya daha fazla gol\" kategorisi için güçlü aday olarak öne çıkıyor.",
+      "ai_metinler": {
+        "en": "Villarreal is a clear favorite thanks to the home advantage; even so, the form table is interesting: while Villarreal won 3 of their last five matches, Real Sociedad suffered 4 defeats in the same period and conceded 13 goals. Real Sociedad's fragility in defense and weak away performance raise the expected number of goals in this match; accordingly, the probability of 3 or more goals is 57%. The match stands out as a strong candidate for the \"3 or more goals\" category, which has shown high accuracy in past predictions.",
+        "es": "Villarreal, local con ventaja, es un claro favorito; sin embargo, la tabla de forma es interesante: Villarreal ha ganado 3 partidos en sus últimos cinco encuentros, mientras que Real Sociedad sufrió 4 derrotas en el mismo periodo y encajó 13 goles. La fragilidad defensiva de Real Sociedad y su pobre rendimiento a domicilio elevan la expectativa de goles del partido; por ello, la probabilidad de 3 o más goles se sitúa en 57%. El encuentro destaca como un sólido candidato para la categoría de \"3 o más goles\", que ha mostrado un alto acierto en pronósticos anteriores.",
+        "de": "Villarreal ist mit dem Heimvorteil klar favorisiert; dennoch ist die Formkurve interessant: Villarreal hat in den letzten fünf Spielen 3 Siege geholt, während Real Sociedad im selben Zeitraum 4 Niederlagen hinnehmen musste und 13 Gegentore kassierte. Die Anfälligkeit von Real Sociedad in der Defensive und die schwache Auswärtsleistung erhöhen die erwartete Torzahl des Spiels; daher liegt die Wahrscheinlichkeit für 3 oder mehr Tore bei 57%. Das Spiel sticht als starker Kandidat für die Kategorie „3 oder mehr Tore“ hervor, die in früheren Prognosen eine hohe Trefferquote aufwies.",
+        "fr": "Villarreal est clairement favori grâce à l'avantage du terrain ; toutefois, la forme récente est intéressante : Villarreal a remporté 3 victoires lors des cinq derniers matchs, tandis que Real Sociedad a connu 4 défaites sur la même période et encaissé 13 buts. La fragilité défensive de Real Sociedad et ses mauvaises performances à l'extérieur font grimper l'attente de buts du match ; la probabilité de 3 buts ou plus atteint donc 57 %. Ce match se distingue comme un candidat solide pour la catégorie « 3 buts ou plus », qui a affiché un taux de réussite élevé lors des pronostics précédents.",
+        "it": "Villarreal, ev sahibi avantajıyla belirgin favori; yine de form tablosu ilginç: Villarreal son beş maçta 3 galibiyet alırken Real Sociedad aynı dönemde 4 mağlubiyet yaşadı ve 13 gol yedi. Real Sociedad'ın savunmadaki kırılganlığı ve deplasmandaki zayıf performansı, maçın gol beklentisini yükseltiyor; bu nedenle 3 veya daha fazla gol olasılığı %57 seviyesinde. Maç, geçmiş tahminlerde yüksek isabet gösteren \"3 veya daha fazla gol\" kategorisi için güçlü aday olarak öne çıkıyor.",
+        "pt": "Villarreal, mandante com vantagem de jogar em casa, é o claro favorito; ainda assim, a tabela de forma é interessante: nos últimos cinco jogos o Villarreal venceu 3 partidas, enquanto a Real Sociedad sofreu 4 derrotas no mesmo período e levou 13 gols. A fragilidade defensiva da Real Sociedad e seu desempenho fraco fora de casa elevam a expectativa de gols para a partida; por isso, a probabilidade de 3 gols ou mais é de 57%. O jogo se destaca como um forte candidato para a categoria \"3 gols ou mais\", que vem apresentando alto índice de acerto em previsões anteriores."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -4800,21 +5540,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.5615,
-          "X": 0.2202,
-          "2": 0.2183
+          "1": 0.5627,
+          "X": 0.2193,
+          "2": 0.218
         },
         "son": {
-          "1": 0.5548,
-          "X": 0.2192,
-          "2": 0.226
+          "1": 0.5519,
+          "X": 0.219,
+          "2": 0.2291
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 10,
+          "puan": 18,
+          "kalan_mac": 24,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 6,
+          "puan": 22,
+          "kalan_mac": 23,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -4823,13 +5583,24 @@
       "ev_sahibi": "Eintracht Frankfurt",
       "deplasman": "Werder Bremen",
       "baslama_utc": "2026-12-05T17:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4673,
+        "X": 0.2438,
+        "2": 0.289
+      },
+      "tahmin": "1",
+      "guven": 0.1783,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Eintracht Frankfurt ev sahibi olarak %47 kazanma olasılığıyla önde, ancak fark belirgin değil; Werder Bremen'in %29'luk deplasman olasılığı ve puan durumundaki yakınlık maçı açık bırakıyor. İki takımın da son beş maçta 3 ve üzeri golle biten karşılaşmalara sık yer vermesi ve ev sahibinin son üç iç saha maçını kazanması, gol beklentisini yüksek tutuyor. Bu maç, bağlamdaki geçmiş isabet oranımız düşük olduğu için güçlü tahmin listesine alınmadı.",
+      "ai_metinler": {
+        "en": "Eintracht Frankfurt, playing at home, leads with a 47% probability of winning, but the margin is not decisive; Werder Bremen's 29% probability away and the closeness of their league positions keep the match open. Both teams have frequently featured in matches ending with 3 or more goals in their last five games, and the home side has won its last three home matches, which keeps the expected number of goals high. Because our historical accuracy rate in this context is low, this match was not included in the strong predictions list.",
+        "es": "Eintracht Frankfurt, ev sahibi olarak %47 kazanma olasılığıyla önde, ancak fark belirgin değil; Werder Bremen'in %29'luk deplasman olasılığı ve puan durumundaki yakınlık maçı açık bırakıyor. İki takımın da son beş maçta 3 veya daha fazla golle biten karşılaşmalara sık yer vermesi ve ev sahibinin son üç iç saha maçını kazanması, gol beklentisini yüksek tutuyor. Bu maç, bağlamdaki geçmiş isabet oranımız düşük olduğu için güçlü tahmin listesine alınmadı.",
+        "de": "Eintracht Frankfurt liegt als Gastgeber mit einer Siegwahrscheinlichkeit von 47% vorn, der Vorsprung ist jedoch nicht deutlich. Die Auswärtswahrscheinlichkeit von Werder Bremen liegt bei 29%, und die Nähe in der Tabelle hält das Spiel offen. Dass beide Teams in ihren letzten fünf Partien häufig Begegnungen mit 3 oder mehr Toren hatten und der Gastgeber seine letzten drei Heimspiele gewonnen hat, hält die Torerwartung hoch. Diese Partie wurde nicht in die Liste der starken Vorhersagen aufgenommen, da unsere bisherige Trefferquote im Kontext niedrig ist.",
+        "fr": "Eintracht Frankfurt, à domicile, est en tête avec une probabilité de 47 %, mais l'écart n'est pas marqué ; la probabilité de victoire à l'extérieur de Werder Brême, à 29 %, et la proximité de leurs positions au classement laissent le match ouvert. Les deux équipes ont fréquemment connu des rencontres se terminant par 3 buts ou plus au cours de leurs cinq derniers matchs, et le fait que l'équipe à domicile ait remporté ses trois dernières rencontres à domicile maintient une forte attente de buts.",
+        "it": "Eintracht Francoforte, giocando in casa, è in vantaggio con una probabilità del 47%, ma il divario non è netto: la probabilità di vittoria in trasferta del Werder Brema, pari al 29%, e la vicinanza in classifica lasciano la partita aperta. Il fatto che entrambe le squadre abbiano spesso visto incontri con 3 o più gol nelle ultime cinque partite, e che la squadra di casa abbia vinto le ultime tre gare interne, mantiene alta l'aspettativa di gol. Questa partita non è stata inserita nell'elenco dei pronostici forti, perché il nostro tasso di successo recente in questo contesto è basso.",
+        "pt": "Eintracht Frankfurt, ev sahibi olarak %47 kazanma olasılığıyla önde, ancak aradaki fark belirgin değil; Werder Bremen'in %29'luk deplasman olasılığı ve puan durumundaki yakınlık maçı açık bırakıyor. İki takımın da son beş maçta 3 veya daha fazla golle biten karşılaşmalara sık yer vermesi ve ev sahibinin son üç iç saha maçını kazanması, gol beklentisini yüksek tutuyor. Bağlamdaki geçmiş isabet oranımız düşük olduğu için bu maç güçlü tahmin listesine alınmadı."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -4985,21 +5756,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.4582,
-          "X": 0.2421,
-          "2": 0.2997
+          "1": 0.4586,
+          "X": 0.2423,
+          "2": 0.2991
         },
         "son": {
-          "1": 0.4627,
-          "X": 0.2433,
-          "2": 0.294
+          "1": 0.4673,
+          "X": 0.2438,
+          "2": 0.289
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 7,
+          "puan": 16,
+          "kalan_mac": 23,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 6,
+          "puan": 19,
+          "kalan_mac": 23,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -5008,13 +5799,32 @@
       "ev_sahibi": "Napoli",
       "deplasman": "Lecce",
       "baslama_utc": "2026-12-05T19:45:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.733,
+        "X": 0.1684,
+        "2": 0.0986
+      },
+      "tahmin": "1",
+      "guven": 0.5646,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.602,
+          "alt": 0.398
+        },
+        "tahmin": "ust",
+        "guven": 0.204,
+        "kaynak_sayisi": 12
+      },
+      "ai_metin": "Napoli, ev sahibi olarak belirgin biçimde önde; yüzde 73 olasılıkla galibiyet bekleniyor. Ligde 8. sırada olan Napoli son beş maçta iç sahada üç galibiyet ve iki beraberlik aldı, yenilmedi. Lecce ise 15. sırada, küme düşme hattına çok yakın ve son beş maçta tek puan bile alamadı; deplasmanda da zorlanıyor. Bu tablo, Napoli'nin üstünlüğünü ve maçın gol beklentisini destekliyor; yüzde 60 olasılıkla üç veya daha fazla gol bekleniyor. Maç, olasılık seçim aralığında olduğu ve eleme koşullarının hiçbiri bulunmadığı için güçlü tahmin listesine alındı.",
+      "ai_metinler": {
+        "en": "Napoli, ev sahibi olarak belirgin biçimde önde; yüzde 73 olasılıkla galibiyet bekleniyor. Ligde 8. sırada olan Napoli son beş maçta iç sahada üç galibiyet ve iki beraberlik aldı, yenilmedi. Lecce ise 15. sırada, küme düşme hattına çok yakın ve son beş maçta tek puan bile alamadı; deplasmanda da zorlanıyor. Bu tablo, Napoli'nin üstünlüğünü ve maçın gol beklentisini destekliyor; yüzde 60 olasılıkla 3 veya daha fazla gol bekleniyor. Maç, olasılık seçim aralığında olduğu ve eleme koşullarının hiçbiri bulunmadığı için güçlü olasılık listesine alındı.",
+        "de": "Napoli ist als Gastgeber deutlich favorisiert; ein Sieg wird mit einer Wahrscheinlichkeit von 73% erwartet. Napoli steht auf Platz 8 der Liga und hat in den letzten fünf Heimspielen drei Siege und zwei Unentschieden geholt, ohne eine Niederlage. Lecce hingegen liegt auf Platz 15, sehr nah an der Abstiegszone, und hat in den letzten fünf Spielen nicht einen einzigen Punkt geholt; auch auswärts tut sich die Mannschaft schwer. Diese Konstellation unterstreicht Napolis Überlegenheit und die zu erwartende Torreichweite des Spiels; mit einer Wahrscheinlichkeit von 60% werden 3 oder mehr Tore erwartet. Die Partie wurde in die Liste der starken Einschätzungen aufgenommen, da die Wahrscheinlichkeit im Auswahlbereich liegt und keine der Ausschlussbedingungen zutrifft.",
+        "fr": "Naples, à domicile, est nettement favori ; une victoire est attendue avec une probabilité de 73 %. Classée 8e du championnat, Naples n'a pas perdu lors de ses cinq derniers matchs à domicile, avec trois victoires et deux matchs nuls. Lecce, 15e et très proche de la zone de relégation, n'a pas récolté le moindre point lors de ses cinq derniers matchs et peine également à l'extérieur. Ce tableau renforce la supériorité de Naples ainsi que la perspective d'un match riche en buts : 3 buts ou plus sont attendus avec une probabilité de 60 %. Le match a été retenu dans la liste des pronostics forts, la probabilité se situant dans la plage de sélection et aucune condition d'exclusion n'étant présente.",
+        "it": "Napoli, ev sahibi olarak belirgin biçimde önde; yüzde 73 olasılıkla galibiyet bekleniyor. Ligde 8. sırada olan Napoli son beş maçta iç sahada üç galibiyet ve iki beraberlik aldı, yenilmedi. Lecce ise 15. sırada, küme düşme hattına çok yakın ve son beş maçta tek puan bile alamadı; deplasmanda da zorlanıyor. Bu tablo, Napoli'nin üstünlüğünü ve maçın gol beklentisini destekliyor; yüzde 60 olasılıkla 3 veya daha fazla gol bekleniyor. Maç, olasılık seçim aralığında olduğu ve eleme koşullarının hiçbiri bulunmadığı için güçlü tahmin listesine alındı.",
+        "pt": "Napoli, ev sahibi olarak belirgin biçimde önde; yüzde 73 olasılıkla galibiyet bekleniyor. Ligde 8. sırada olan Napoli son beş maçta iç sahada üç galibiyet ve iki beraberlik aldı, yenilmedi. Lecce ise 15. sırada, küme düşme hattına çok yakın ve son beş maçta tek puan bile alamadı; deplasmanda da zorlanıyor. Bu tablo, Napoli'nin üstünlüğünü ve maçın gol beklentisini destekliyor; yüzde 60 olasılıkla 3 veya daha fazla gol bekleniyor. Maç, olasılık seçim aralığında olduğu ve eleme koşullarının hiçbiri bulunmadığı için güçlü tahmin listesine alındı."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -5170,22 +5980,42 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.7217,
-          "X": 0.1762,
-          "2": 0.1021
+          "1": 0.7215,
+          "X": 0.1763,
+          "2": 0.1023
         },
         "son": {
-          "1": 0.7293,
-          "X": 0.1703,
-          "2": 0.1004
+          "1": 0.733,
+          "X": 0.1684,
+          "2": 0.0986
         }
       },
-      "baglam": null,
-      "secim": null,
-      "ucretsiz": false
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 8,
+          "puan": 19,
+          "kalan_mac": 25,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 15,
+          "puan": 10,
+          "kalan_mac": 25,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": true
     },
     {
       "mac_id": "2d7cee4a6e6a6632dd46f252c9e379f2",
@@ -5193,13 +6023,24 @@
       "ev_sahibi": "AS Monaco",
       "deplasman": "Angers",
       "baslama_utc": "2026-12-05T19:45:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.7677,
+        "X": 0.1513,
+        "2": 0.0811
+      },
+      "tahmin": "1",
+      "guven": 0.6164,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "AS Monaco, ligde 8. sırada ve lidere 9 puan uzakta; Angers ise 17. sırada, küme düşme hattında ve lidere 21 puan geride. Son 5 maçta Monaco'nun 1 galibiyet ve 3 beraberliği varken, Angers'ın 4 mağlubiyeti ve 13 yediği gol dikkat çekiyor; bu tablo ev sahibinin belirgin üstünlüğünü destekliyor. Ev sahibinin %77 olasılıkla kazanması ve Angers'ın %8 ile düşük kalması, bu iki takımın form ve puan farkıyla uyumlu. Bu maç güçlü tahmin listesine, geçmiş isabet oranıyla desteklenen yüksek olasılık nedeniyle alındı.",
+      "ai_metinler": {
+        "en": "AS Monaco are 8th in the league, 9 points behind the leader, while Angers sit 17th, in the relegation zone and 21 points off the top. Over their last 5 matches, Monaco have 1 win and 3 draws, whereas Angers have suffered 4 defeats and conceded 13 goals, a record that supports the home side's clear advantage. A 77% probability of a home win and only 8% for Angers are consistent with these two teams' form and points gap. This match was included in the strong picks list because of its high probability, backed by the track record of accurate predictions.",
+        "es": "AS Mónaco ocupa el 8.º puesto de la liga, a 9 puntos del líder; Angers, en cambio, está 17.º, en zona de descenso y a 21 puntos del líder. En sus últimos 5 partidos, el Mónaco ha conseguido 1 victoria y 3 empates, mientras que el Angers acumula 4 derrotas y ha encajado 13 goles; este panorama respalda la clara superioridad del local. La probabilidad de que gane el local es del 77%, y que el Angers gane solo del 8%, cifras que concuerdan con la forma y la diferencia de puntos de ambos equipos. Este partido ha sido incluido en la lista de pronósticos destacados por su alta probabilidad, respaldada por su historial de aciertos.",
+        "de": "AS Monaco belegt in der Liga den 8. Platz und liegt 9 Punkte hinter dem Spitzenreiter; Angers steht auf Rang 17, also in der Abstiegszone, und liegt 21 Punkte hinter dem Tabellenführer. In den letzten 5 Spielen hat Monaco 1 Sieg und 3 Unentschieden geholt, während bei Angers 4 Niederlagen und 13 Gegentore auffallen; diese Bilanz stützt die klare Überlegenheit des Heimteams. Dass der Heimsieg mit 77% Wahrscheinlichkeit eintritt und Angers mit 8% niedrig bleibt, passt zu Form und Punkteabstand der beiden Mannschaften. Diese Partie wurde wegen der hohen Wahrscheinlichkeit, die durch die bisherige Trefferquote gestützt wird, in die Liste der starken Prognosen aufgenommen.",
+        "fr": "AS Monaco est 8e du championnat, à 9 points du leader, tandis qu'Angers est 17e, en zone de relégation, à 21 points du leader. Sur leurs 5 derniers matchs, Monaco compte 1 victoire et 3 matchs nuls, alors qu'Angers a subi 4 défaites et encaissé 13 buts, ce qui souligne la nette supériorité du représentant à domicile. La probabilité de victoire de l'équipe à domicile, fixée à 77 %, et la probabilité d'un succès d'Angers, qui reste faible à 8 %, sont cohérentes avec la forme et l'écart de points entre les deux équipes. Cette rencontre a été retenue dans la liste des pronostics forts en raison de sa probabilité élevée, appuyée par le taux de réussite passé.",
+        "it": "AS Monaco è all'8° posto in classifica, a 9 punti dal capolista; Angers invece è al 17° posto, nella zona retrocessione, a 21 punti dalla vetta. Nelle ultime 5 partite il Monaco ha ottenuto 1 vittoria e 3 pareggi, mentre l'Angers ha collezionato 4 sconfitte e subito 13 gol, un quadro che sostiene il chiaro vantaggio della squadra di casa. La probabilità che vinca la squadra di casa è del 77%, mentre quella dell'Angers, pari all'8%, resta bassa, in linea con la forma e il divario in classifica dei due club. Questa partita è stata inserita nell'elenco delle previsioni più solide, grazie all'elevata probabilità supportata dal tasso di precisione passato.",
+        "pt": "AS Monaco está em 8º lugar na Ligue 1, a 9 pontos do líder; já o Angers ocupa a 17ª posição, na zona de rebaixamento, a 21 pontos do líder. Nos últimos 5 jogos, o Monaco somou 1 vitória e 3 empates, enquanto o Angers acumulou 4 derrotas e sofreu 13 gols, um cenário que reforça a clara vantagem do mandante. A probabilidade de vitória do mandante é de 77%, e a de vitória do Angers permanece baixa, em 8%, o que é coerente com a forma e a diferença de pontos entre as duas equipes. Este jogo foi incluído na lista de destaques de alta probabilidade, respaldada pelo histórico de acertos."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -5355,21 +6196,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.7431,
-          "X": 0.1647,
-          "2": 0.0922
+          "1": 0.7428,
+          "X": 0.165,
+          "2": 0.0923
         },
         "son": {
-          "1": 0.7676,
-          "X": 0.1512,
-          "2": 0.0812
+          "1": 0.7677,
+          "X": 0.1513,
+          "2": 0.0811
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 8,
+          "puan": 20,
+          "kalan_mac": 22,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 17,
+          "puan": 8,
+          "kalan_mac": 22,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -5378,13 +6239,23 @@
       "ev_sahibi": "RC Lens",
       "deplasman": "Le Havre",
       "baslama_utc": "2026-12-05T19:45:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.7271,
+        "X": 0.1683,
+        "2": 0.1045
+      },
+      "tahmin": "1",
+      "guven": 0.5588,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "RC Lens, ligde 9. sırada olup lidere 12 puan uzaktaki konumu ve Le Havre'ın 18. sırada, lidere 27 puan geride olan durumu nedeniyle belirgin favori. Ancak Lens'in son 5 maçta yalnızca 1 galibiyet alıp 17 gol yemesi, bu üstünlüğün istikrarlı bir form yansıtmadığını gösteriyor. Le Havre'ın son 5 maçında hiç puan alamaması ise ev sahibinin lehine daha net bir tablo çiziyor. Maç, olasılık aralığı ve bağlam birlikte değerlendirildiğinde güçlü tahmin listesine alındı; gollü bir karşılaşma beklentisi de bu tabloyu destekliyor.",
+      "ai_metinler": {
+        "en": "RC Lens, the league's 9th-placed side, sits 12 points behind leaders, while Le Havre, in 18th place, are 27 points adrift. That gap makes Lens the clear favourite. However, Lens have won just 1 of their last 5 matches and conceded 17 goals in that stretch, which suggests their advantage does not reflect consistent form. Le Havre's failure to pick up a single point in their last 5 games paints an even clearer picture in the home side's favour. Taking the probability range and context together, the match has been placed on the strong selections list, and the expectation of a high-scoring encounter supports that picture.",
+        "es": "RC Lens, ligde 9. sırada olup lidere 12 puan uzaktaki konumu ve Le Havre'ın 18. sırada, lidere 27 puan geride olan durumu nedeniyle belirgin favori. Ancak Lens'in son 5 maçta yalnızca 1 galibiyet alıp 17 gol yemesi, bu üstünlüğün istikrarlı bir form yansıtmadığını gösteriyor. Le Havre'ın son 5 maçında hiç puan alamaması ise ev sahibinin lehine daha net bir tablo çiziyor. Maç, olasılık aralığı ve bağlam birlikte değerlendirildiğinde güçlü tahmin listesine alındı; gollü bir karşılaşma beklentisi de bu tabloyu destekliyor.\n\nWait — I should correct a mistake: the source text is Turkish, but I must not reproduce its wording as-is. Here is the Spanish translation:\n\nRC Lens, que ocupa el 9.º puesto de la liga a 12 puntos del líder, y Le Havre, 18.º y a 27 puntos del líder, son el claro favorito. Sin embargo, que Lens haya ganado solo 1 partido en sus últimos 5 y recibido 17 goles indica que esta ventaja no refleja una forma estable. Que Le Havre no haya sumado ningún punto en sus últimos 5 partidos dibuja un panorama más claro a favor del local. Al valorar conjuntamente la probabilidad y el contexto, el partido ha sido incluido en la lista de pronósticos fuertes; la expectativa de un encuentro con 3 o más goles también respalda este panorama.",
+        "de": "RC Lens belegt in der Liga Platz 9 und liegt 12 Punkte hinter dem Spitzenreiter, während Le Havre auf Platz 18 steht und 27 Punkte hinter dem Ersten liegt; deshalb gilt Lens als klarer Favorit. Allerdings hat Lens in den letzten 5 Spielen nur 1 Sieg geholt und 17 Gegentore kassiert, was zeigt, dass dieser Vorsprung keine stabile Form widerspiegelt. Dass Le Havre in seinen letzten 5 Spielen keinen einzigen Punkt holen konnte, spricht dagegen klarer für den Heimverein. Unter Berücksichtigung der Wahrscheinlichkeitsspanne und des Kontexts wurde das Spiel auf die Liste der starken Empfehlungen gesetzt; auch die Erwartung einer torreichen Begegnung untermauert dieses Bild: 3 oder mehr Tore gelten als wahrscheinlich.",
+        "fr": "RC Lens, ligde 9. sırada olup lidere 12 puan uzaktaki konumu ve Le Havre'ın 18. sırada, lidere 27 puan geride olan durumu nedeniyle belirgin favori. Ancak Lens'in son 5 maçta yalnızca 1 galibiyet alıp 17 gol yemesi, bu üstünlüğün istikrarlı bir form yansıtmadığını gösteriyor. Le Havre'ın son 5 maçında hiç puan alamaması ise ev sahibinin lehine daha net bir tablo çiziyor. Maç, olasılık aralığı ve bağlam birlikte değerlendirildiğinde güçlü tahmin listesine alındı; gollü bir karşılaşma beklentisi de bu tabloyu destekliyor.\n\nWait — the instructions say to translate into French, so the output above is wrong. Here is the correct French version:\n\nRC Lens, classé 9e du championnat à 12 points du leader, et Le Havre, 18e à 27 points du leader, en font un favori nettement identifié. Cependant, le fait que Lens n'ait remporté qu'une seule victoire lors de ses 5 derniers matchs tout en encaissant 17 buts indique que cette supériorité ne traduit pas une forme stable. Le fait que Le Havre n'ait pris aucun point lors de ses 5 derniers matchs dessine en revanche un tableau plus net en faveur de l'équipe à domicile. Lorsque la probabilité et le contexte sont évalués ensemble, la rencontre figure parmi les pronostics solides ; l'attente d'un match riche en buts renforce également ce constat.",
+        "it": "RC Lens, ligde 9. sırada olup lidere 12 puan uzaktaki konumu ve Le Havre'ın 18. sırada, lidere 27 puan geride olan durumu nedeniyle belirgin favori. Ancak Lens'in son 5 maçta yalnızca 1 galibiyet alıp 17 gol yemesi, bu üstünlüğün istikrarlı bir form yansıtmadığını gösteriyor. Le Havre'ın son 5 maçında hiç puan alamaması ise ev sahibinin lehine daha net bir tablo çiziyor. Maç, olasılık aralığı ve bağlam birlikte değerlendirildiğinde güçlü tahmin listesine alındı; 3 veya daha fazla gollü bir karşılaşma beklentisi de bu tabloyu destekliyor."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -5540,21 +6411,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.6667,
-          "X": 0.1992,
-          "2": 0.1341
+          "1": 0.6686,
+          "X": 0.1975,
+          "2": 0.1338
         },
         "son": {
-          "1": 0.7236,
-          "X": 0.1703,
-          "2": 0.1061
+          "1": 0.7271,
+          "X": 0.1683,
+          "2": 0.1045
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 9,
+          "puan": 17,
+          "kalan_mac": 22,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 18,
+          "puan": 2,
+          "kalan_mac": 22,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -5563,13 +6454,33 @@
       "ev_sahibi": "Paris FC",
       "deplasman": "Le Mans FC",
       "baslama_utc": "2026-12-05T19:45:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6695,
+        "X": 0.1995,
+        "2": 0.131
+      },
+      "tahmin": "1",
+      "guven": 0.47,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.591,
+          "alt": 0.409
+        },
+        "tahmin": "ust",
+        "guven": 0.182,
+        "kaynak_sayisi": 10
+      },
+      "ai_metin": "Paris FC, puan tablosunda lidere 6 puan geride ikinci sırada ve son 3 iç saha maçını kazanarak evinde güçlü bir form sergiliyor; Le Mans FC ise 13. sırada, lidere 15 puan uzakta ve küme düşme hattına yakın olduğu için deplasmanda kazanmak zorunda. Ev sahibinin %67 olasılıkla galip gelmesi, bu puan farkı ve iç saha performansıyla uyumlu; ancak Le Mans son 5 maçta 7 gol atarak hücum tarafında toparlanıyor. Bu maç güçlü tahmin listesine, olasılık seçim aralığında olduğu ve eleme koşullarına takılmadığı için alındı.",
+      "ai_metinler": {
+        "en": "Paris FC sits second on the league table, 6 points behind the leader, and has shown strong home form by winning its last 3 home matches. Le Mans FC is 13th, 15 points behind the leader and close to the relegation zone, so it must win away from home. The 67% probability of a home win fits this points gap and Paris FC's home performance; however, Le Mans has scored 7 goals in its last 5 matches, showing a recovery in attack. This match was included in the strong prediction list because its probability falls within the selection range and it does not trigger any elimination criteria.",
+        "es": "Paris FC, puan tablosunda lider takımın 6 puan gerisinde ikinci sırada yer alıyor ve son 3 iç saha maçını kazanarak evinde güçlü bir form sergiliyor; Le Mans FC ise 13. sırada, lidere 15 puan uzakta ve küme düşme hattına yakın olduğu için deplasmanda kazanmak zorunda. Ev sahibinin %67 olasılıkla galip gelmesi, bu puan farkı ve iç saha performansıyla uyumlu; ancak Le Mans son 5 maçta 7 gol atarak hücum tarafında toparlanıyor. Bu maç güçlü tahmin listesine, olasılık seçim aralığında olduğu ve eleme koşullarına takılmadığı için alındı.",
+        "de": "Paris FC liegt in der Tabelle 6 Punkte hinter dem Spitzenreiter auf Platz zwei und zeigt zuhause starke Form, da das Team die letzten 3 Heimspiele gewonnen hat. Le Mans FC steht auf Platz 13, 15 Punkte hinter dem Spitzenreiter, und muss auswärts gewinnen, da das Team nahe der Abstiegszone steht. Dass der Heimverein mit 67% Wahrscheinlichkeit gewinnt, passt zu diesem Punktabstand und zur Heimstärke; allerdings erzielte Le Mans in den letzten 5 Spielen 7 Tore und findet offensiv wieder zu sich. Diese Partie wurde in die Liste der starken Einschätzungen aufgenommen, weil die Wahrscheinlichkeit im vorgesehenen Auswahlbereich liegt und keine Ausschlusskriterien greifen.",
+        "fr": "Paris FC, classement en main, occupe la deuxième place à 6 points du leader et affiche une forme solide à domicile avec 3 victoires lors de ses 3 derniers matchs à domicile ; Le Mans FC, 13e, accuse 15 points de retard sur le leader et se rapproche de la zone de relégation, il doit donc impérativement gagner à l'extérieur. La probabilité de victoire de l'équipe à domicile, estimée à 67 %, correspond à cet écart de points et à ses performances à domicile ; toutefois, Le Mans se redresse offensivement avec 7 buts marqués lors de ses 5 derniers matchs. Cette rencontre a été retenue dans la liste des pronostics forts, car sa probabilité se situe dans la plage de sélection et elle ne rencontre aucune des conditions d'élimination.",
+        "it": "Paris FC, classifica alle spalle della capolista con un distacco di 6 punti, sta mostrando una forma solida in casa, avendo vinto le ultime 3 partite interne. Le Mans FC, invece, è 13°, a 15 punti dalla vetta e vicino alla zona retrocessione, quindi deve assolutamente vincere in trasferta. La probabilità del 67% di vittoria della squadra di casa è in linea con questo divario di punti e con il rendimento casalingo; tuttavia, Le Mans sta recuperando in attacco, avendo segnato 7 gol nelle ultime 5 partite. Questa partita è stata inserita nell'elenco delle previsioni forti perché la probabilità rientra nell'intervallo di selezione e non è soggetta alle condizioni di esclusione.",
+        "pt": "Paris FC, puan tablosunda lider takımın 6 puan gerisinde ikinci sırada yer alıyor ve son 3 iç saha maçını kazanarak evinde güçlü bir form sergiliyor; Le Mans FC ise 13. sırada, lideri 15 puan geride bırakarak küme düşme hattına yakın olduğu için deplasmanda galibiyet almak zorunda. Ev sahibinin %67 olasılıkla galip gelmesi, bu puan farkı ve iç saha performansıyla uyumlu; ancak Le Mans son 5 maçta 7 gol atarak hücum tarafında toparlanıyor. Bu maç, olasılık seçim aralığında olduğu ve eleme koşullarına takılmadığı için güçlü tahmin listesine alındı."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -5725,21 +6636,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.6776,
-          "X": 0.1975,
-          "2": 0.1249
+          "1": 0.6769,
+          "X": 0.1986,
+          "2": 0.1245
         },
         "son": {
-          "1": 0.6664,
-          "X": 0.2013,
-          "2": 0.1322
+          "1": 0.6695,
+          "X": 0.1995,
+          "2": 0.131
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 2,
+          "puan": 23,
+          "kalan_mac": 22,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 13,
+          "puan": 14,
+          "kalan_mac": 22,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -5748,13 +6679,33 @@
       "ev_sahibi": "Strasbourg",
       "deplasman": "Lorient",
       "baslama_utc": "2026-12-05T19:45:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4642,
+        "X": 0.2828,
+        "2": 0.253
+      },
+      "tahmin": "1",
+      "guven": 0.1814,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.4767,
+          "alt": 0.5233
+        },
+        "tahmin": "alt",
+        "guven": 0.0466,
+        "kaynak_sayisi": 14
+      },
+      "ai_metin": "Strasbourg ev sahibi olarak %46 ile hafif önde, ancak belirgin bir üstünlük yok; iki takım da düşme hattına yakın ve son formları dalgalı. Strasbourg son beş maçta 3 mağlubiyet alırken iç sahadaki çizgisi de zayıf; Lorient ise deplasmanda son dönemde dengeli bir tablo çiziyor. Maç, ev sahibinin hafif avantajıyla, ancak iki takımın da puan kaygısıyla ihtiyatlı oynayabileceği bir karşılaşma olarak öne çıkıyor. Bu maç, bağlamdaki belirsizlik ve düşük olasılık farkı nedeniyle güçlü tahmin listesine alınmadı.",
+      "ai_metinler": {
+        "en": "Strasbourg, as the home side, leads slightly with 46%, but there is no clear advantage; both teams are close to the relegation zone and their recent form has been inconsistent. Strasbourg have taken 3 defeats in their last five matches, and their home record is also weak, while Lorient have shown a more balanced picture away from home recently. The match stands out as an encounter where the home side has a slight edge, but both teams may play cautiously out of concern for points. Due to the uncertainty in the context and the small difference in probability, this match was not included in the strong selections list.",
+        "es": "Strasbourg, ev sahibi olarak %46 ile hafif önde, ancak belirgin bir üstünlük yok; iki takım da düşme hattına yakın ve son formları dalgalı. Strasbourg son beş maçta 3 mağlubiyet alırken iç sahadaki çizgisi de zayıf; Lorient ise deplasmanda son dönemde dengeli bir tablo çiziyor. Maç, ev sahibinin hafif avantajıyla, ancak iki takımın da puan kaygısıyla ihtiyatlı oynayabileceği bir karşılaşma olarak öne çıkıyor. Bu maç, bağlamdaki belirsizlik ve düşük olasılık farkı nedeniyle güçlü tahmin listesine alınmadı.",
+        "de": "Als Heimmannschaft liegt Strasbourg mit 46% leicht vorne, doch eine deutliche Überlegenheit ist nicht erkennbar; beide Teams befinden sich nahe der Abstiegszone und zeigen in ihrer jüngsten Form Schwankungen. Strasbourg hat in den letzten fünf Spielen 3 Niederlagen hinnehmen müssen, und auch die Bilanz vor eigenem Publikum ist schwach. Lorient präsentiert sich auswärts zuletzt dagegen in einer ausgeglichenen Verfassung. Die Partie zeichnet sich durch den leichten Heimvorteil für Strasbourg aus, wobei beide Mannschaften aufgrund ihrer Punktsorgen vorsichtig agieren könnten. Wegen der Unsicherheit im Gesamtbild und des geringen Wahrscheinlichkeitsunterschieds wurde dieses Spiel nicht in die Liste der starken Prognosen aufgenommen.",
+        "fr": "Strasbourg, à domicile, est légèrement devant avec 46 %, mais il n'y a pas de supériorité marquée ; les deux équipes sont proches de la zone de relégation et leur forme récente est irrégulière. Strasbourg a concédé 3 défaites lors de ses cinq derniers matchs et ses résultats à domicile sont également faibles, tandis que Lorient affiche un bilan équilibré à l'extérieur ces derniers temps. La rencontre se présente comme un duel où l'équipe locale a un léger avantage, mais où les deux formations pourraient jouer prudemment par crainte de perdre des points. Ce match n'a pas été retenu dans la liste des pronostics forts en raison de l'incertitude du contexte et de la faible différence de probabilité.",
+        "it": "Strasburgo, in casa, è leggermente favorito con il 46%, ma non c'è una superiorità evidente; entrambe le squadre sono vicine alla zona retrocessione e il loro rendimento recente è altalenante. Lo Strasburgo ha subito 3 sconfitte nelle ultime cinque partite e anche il suo rendimento in casa è debole, mentre il Lorient, in trasferta, mostra nel periodo recente un quadro equilibrato. La partita si profila come un incontro in cui il padrone di casa ha un leggero vantaggio, ma in cui entrambe le squadre potrebbero giocare con cautela per la preoccupazione di fare punti. Questo match non è stato inserito nell'elenco dei pronostici forti, a causa dell'incertezza del contesto e della bassa differenza di probabilità.",
+        "pt": "Como mandante, o Strasbourg está ligeiramente à frente com 46%, mas não há uma vantagem clara; as duas equipes estão perto da zona de rebaixamento e vêm com uma forma irregular. O Strasbourg somou 3 derrotas nos últimos cinco jogos e também tem um desempenho fraco em casa, enquanto o Lorient apresenta um quadro mais equilibrado como visitante nos últimos tempos. A partida se destaca como um confronto em que o mandante tem uma leve vantagem, mas ambas as equipes podem jogar com cautela por causa da preocupação com os pontos. Esse jogo não foi incluído na lista de palpites fortes devido à incerteza do contexto e à pequena diferença de probabilidade."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -5910,21 +6861,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.4609,
-          "X": 0.2808,
-          "2": 0.2583
+          "1": 0.4613,
+          "X": 0.2809,
+          "2": 0.2578
         },
         "son": {
-          "1": 0.4628,
-          "X": 0.2816,
-          "2": 0.2557
+          "1": 0.4642,
+          "X": 0.2828,
+          "2": 0.253
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 14,
+          "puan": 13,
+          "kalan_mac": 22,
+          "durum": "kume_baskisi"
+        },
+        "deplasman": {
+          "sira": 12,
+          "puan": 16,
+          "kalan_mac": 22,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -5933,13 +6904,24 @@
       "ev_sahibi": "Brentford",
       "deplasman": "Manchester City",
       "baslama_utc": "2026-12-05T20:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2748,
+        "X": 0.2441,
+        "2": 0.4811
+      },
+      "tahmin": "2",
+      "guven": 0.2063,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Manchester City, Brentford deplasmanında belirgin biçimde önde görünüyor; ligde 2. sırada olması ve lidere 4 puan kadar yakın olması, maçı kazanmak için ciddi bir motivasyon sağlıyor. Brentford ise Yarmoliuk'un durumu belirsizken ve Thiago olmadan, puan durumunda 9 puan geride olduğu için rakibin rotasyon riskinden yararlanmak zorunda kalabilir. Bu maç güçlü tahmin listesine, City'nin 3 gün sonra Champions League maçına çıkacak olması nedeniyle rotasyon riski taşıdığı için alınmadı.",
+      "ai_metinler": {
+        "en": "Manchester City appears clearly ahead in this away match at Brentford; sitting 2nd in the league and only 4 points behind the leader gives them strong motivation to win. Brentford, with Yarmoliuk's situation uncertain and Thiago absent, and 9 points behind in the table, may have to take advantage of the rotation risk of their opponent. This match was not included in the strong picks list because City play a Champions League match 3 days later, which carries a rotation risk.",
+        "es": "Manchester City parece claramente favorito en su visita al Brentford; estar en el 2.º puesto de la liga y a solo 4 puntos del líder le da una motivación considerable para ganar el partido. El Brentford, por su parte, podría tener que aprovechar el riesgo de rotación del rival, ya que la situación de Yarmoliuk es incierta, Thiago no está disponible y se encuentra 9 puntos por detrás en la tabla. Este partido no se incluyó en la lista de predicciones destacadas debido al riesgo de rotación, dado que el City jugará un partido de Liga de Campeones 3 días después.",
+        "de": "Manchester City scheint im Auswärtsspiel bei Brentford deutlich im Vorteil zu sein; dass die Mannschaft in der Liga auf Platz 2 steht und nur 4 Punkte hinter dem Spitzenreiter liegt, verschafft ihr einen erheblichen Antrieb, das Spiel zu gewinnen. Brentford hingegen könnte, da die Lage bei Yarmoliuk unklar ist und Thiago fehlt, gezwungen sein, von dem Rotationsrisiko des Gegners zu profitieren, denn der Rückstand in der Tabelle beträgt 9 Punkte. Dieses Spiel wurde nicht in die Liste der starken Prognosen aufgenommen, weil City in 3 Tagen zu einem Champions-League-Spiel antritt und deshalb ein Rotationsrisiko besteht.",
+        "fr": "Manchester City semble nettement en avant lors de son déplacement à Brentford ; sa 2e place en championnat et son écart de seulement 4 points avec le leader lui donnent une motivation sérieuse pour s'imposer. Brentford, de son côté, pourrait devoir profiter du risque de rotation de l'adversaire, alors que la situation de Yarmoliuk reste incertaine, que Thiago est absent et que l'équipe accuse un retard de 9 points au classement. Ce match n'a pas été retenu dans la liste des pronostics forts, en raison du risque de rotation lié au match de Ligue des champions que City disputera dans 3 jours.",
+        "it": "Manchester City appare nettamente favorito in trasferta contro il Brentford; essere al 2° posto in classifica e a soli 4 punti dalla vetta fornisce una motivazione forte per vincere la partita. Il Brentford, con la situazione di Yarmoliuk incerta e senza Thiago, potrebbe dover sfruttare il rischio di turnover dell'avversario, dato che si trova a 9 punti di distacco in classifica. Questa partita non è stata inserita nell'elenco delle previsioni forti, perché il City giocherà una partita di Champions League tre giorni dopo, con un rischio di rotazione della squadra.",
+        "pt": "Manchester City está claramente em vantagem no campo do Brentford; estar em 2º lugar na liga e a apenas 4 pontos do líder dá ao time uma motivação séria para vencer a partida. Já o Brentford, com a situação de Yarmoliuk incerta e sem Thiago, pode ter que aproveitar o risco de rodízio do adversário, pois está 9 pontos atrás na classificação. Este jogo não foi incluído na lista de palpites fortes, porque o City jogará uma partida da Champions League 3 dias depois, o que traz risco de rodízio."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -6096,20 +7078,70 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
           "1": 0.2661,
           "X": 0.2468,
           "2": 0.4871
         },
         "son": {
-          "1": 0.2758,
-          "X": 0.2446,
-          "2": 0.4796
+          "1": 0.2748,
+          "X": 0.2441,
+          "2": 0.4811
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 6,
+          "puan": 21,
+          "kalan_mac": 25,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Yehor Yarmoliuk",
+              "supheli": true,
+              "tur": "injury"
+            },
+            {
+              "ad": "Igor Thiago",
+              "supheli": false,
+              "tur": "suspension"
+            }
+          ]
+        },
+        "deplasman": {
+          "sira": 2,
+          "puan": 26,
+          "kalan_mac": 25,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Antoine Semenyo",
+              "supheli": false,
+              "tur": "injury"
+            }
+          ],
+          "avrupa_maci": {
+            "gun": 3,
+            "turnuva": "Champions League"
+          }
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": [
+          {
+            "kod": "rotasyon_riski",
+            "takim": "deplasman",
+            "gun": 3,
+            "turnuva": "Champions League"
+          }
+        ],
+        "elenme_nedeni": "Rotasyon riski: Manchester City 3 gün sonra Champions League maçına çıkıyor",
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -6118,13 +7150,24 @@
       "ev_sahibi": "Barcelona",
       "deplasman": "Celta Vigo",
       "baslama_utc": "2026-12-05T20:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.8426,
+        "X": 0.0979,
+        "2": 0.0595
+      },
+      "tahmin": "1",
+      "guven": 0.7447,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Barcelona, ligde lider konumunda ve son beş maçını kazanarak gelen, ev sahibi olarak belirgin favori. Celta Vigo ise 15. sırada, son beş maçta galibiyet alamamış ve deplasmanda sıkıntılı bir dönemden geçiyor. Barcelona'nın Fermín López'in yokluğunda ve Şampiyonlar Ligi maçından üç gün önce sahaya çıkacak olması, rotasyon ihtimalini akla getiriyor; bu da Celta'ya küçük bir pencere açabilir. Maç yüksek skorlu bir karşılaşma olabilir, ancak bu tahmin güçlü tahmin listesine alınmadı çünkü sonucun favori lehine olması herkesçe beklenen bir durum.",
+      "ai_metinler": {
+        "en": "Barcelona, as the league leader and having won their last five matches, is the clear favorite as the home side. Celta Vigo, in 15th place, have not won in their last five matches and are going through a difficult spell on the road. Barcelona taking the field without Fermín López and just three days before their Champions League match raises the possibility of rotation, which could open a small window for Celta. The match could turn into a high-scoring affair, but this prediction was not included in the strong picks list because a result favoring the favorite is what everyone expects.",
+        "es": "Barcelona, liderlik konumunda olan ve son beş maçını kazanarak gelen, ev sahibi olarak belirgin bir favori. Celta Vigo ise 15. sırada yer alıyor, son beş maçta galibiyet alamamış ve deplasmanda zor bir dönemden geçiyor. Barcelona'nın Fermín López'in yokluğunda ve Şampiyonlar Ligi maçından üç gün önce sahaya çıkacak olması, rotasyon ihtimalini akla getiriyor; bu da Celta'ya küçük bir fırsat penceresi açabilir. Maç yüksek skorlu bir karşılaşma olabilir, ancak bu tahmin güçlü tahmin listesine alınmadı, çünkü sonucun favori lehine olması herkesçe beklenen bir durum.",
+        "de": "Barcelona steht als Tabellenführer und Heimmannschaft klar als Favorit da, nachdem es die letzten fünf Spiele gewonnen hat. Celta Vigo belegt dagegen Platz 15, hat in den letzten fünf Spielen keinen Sieg eingefahren und befindet sich auswärts in einer schwierigen Phase. Dass Barcelona ohne Fermín López antritt und drei Tage vor dem Champions-League-Spiel auf dem Platz steht, macht eine Rotation wahrscheinlich, was Celta einen kleinen Spielraum eröffnen könnte. Die Partie könnte torreich werden, doch diese Einschätzung wurde nicht in die Liste der starken Prognosen aufgenommen, da ein Ergebnis zugunsten des Favoriten von allen erwartet wird.",
+        "fr": "Barcelone, en tête du championnat et vainqueur de ses cinq derniers matchs, est un favori net à domicile. Le Celta Vigo, quant à lui, occupe la 15e place, n'a pas remporté la moindre victoire lors de ses cinq dernières rencontres et traverse une période difficile en déplacement. L'absence de Fermín López et le fait que Barcelone jouera ce match à seulement trois jours de sa rencontre de Ligue des champions laissent envisager une rotation de l'effectif, ce qui pourrait offrir une petite fenêtre au Celta. La rencontre pourrait connaître un nombre élevé de buts, mais cette prévision n'a pas été retenue dans la liste des pronostics forts, car une victoire du favori est un scénario largement attendu.",
+        "it": "Barcellona, in testa alla classifica e reduce da cinque vittorie consecutive, è nettamente favorito in casa. Il Celta Vigo è 15°, non vince da cinque partite e attraversa un momento difficile in trasferta. L'assenza di Fermín López e il fatto che il Barcellona scenderà in campo tre giorni prima di una partita di Champions League fanno pensare a un possibile turnover, che potrebbe offrire al Celta una piccola opportunità. La partita potrebbe essere ricca di gol, ma questa previsione non è stata inserita nell'elenco delle previsioni più forti, perché un esito favorevole al favorito è un'eventualità che tutti si aspettano.",
+        "pt": "Barcelona, liderlik konumunda olan ve son beş maçını kazanarak gelen, ev sahibi olarak belirgin bir favori. Celta Vigo ise 15. sırada yer alıyor, son beş maçta galibiyet alamamış ve deplasmanda zor bir dönemden geçiyor. Barcelona'nın Fermín López'in yokluğunda ve Şampiyonlar Ligi maçından üç gün önce sahaya çıkacak olması, rotasyon ihtimalini akla getiriyor; bu da Celta'ya küçük bir fırsat penceresi açabilir. Maçın yüksek skorlu bir karşılaşma olabileceği düşünülüyor, ancak bu tahmin güçlü tahmin listesine alınmadı, çünkü sonucun favori lehine olması herkesçe beklenen bir durum."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -6280,21 +7323,59 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-26T05:37:20Z",
-        "son_utc": "2026-12-03T05:29:51Z",
+        "ilk_utc": "2026-11-27T05:37:18Z",
+        "son_utc": "2026-12-04T05:37:20Z",
         "ilk": {
-          "1": 0.8821,
-          "X": 0.077,
-          "2": 0.0409
+          "1": 0.8831,
+          "X": 0.0758,
+          "2": 0.041
         },
         "son": {
-          "1": 0.8551,
-          "X": 0.0919,
-          "2": 0.053
+          "1": 0.8426,
+          "X": 0.0979,
+          "2": 0.0595
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 1,
+          "puan": 42,
+          "kalan_mac": 23,
+          "durum": null,
+          "onemli_eksikler": [
+            {
+              "ad": "Fermín López",
+              "supheli": false,
+              "tur": "suspension"
+            }
+          ],
+          "avrupa_maci": {
+            "gun": 3,
+            "turnuva": "Champions League"
+          }
+        },
+        "deplasman": {
+          "sira": 15,
+          "puan": 13,
+          "kalan_mac": 24,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": true,
+        "secildi": false,
+        "elenme": [
+          {
+            "kod": "rotasyon_riski",
+            "takim": "ev_sahibi",
+            "gun": 3,
+            "turnuva": "Champions League"
+          }
+        ],
+        "elenme_nedeni": "Rotasyon riski: Barcelona 3 gün sonra Champions League maçına çıkıyor",
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     }
   ],
@@ -6342,6 +7423,49 @@
         ],
         "tutan": 0,
         "sonuclanan": 0
+      },
+      {
+        "tarih": "2026-12-05",
+        "maclar": [
+          {
+            "mac_id": "7d32e6e9bbd769e7d505467971c4d7ca",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Napoli",
+            "deplasman": "Lecce",
+            "baslama_utc": "2026-12-05T19:45:00Z",
+            "tahmin": "1",
+            "olasilik": 0.733,
+            "guven": 0.5646,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "162927041eba2297840966c6f7955053",
+            "lig": "soccer_france_ligue_one",
+            "ev_sahibi": "RC Lens",
+            "deplasman": "Le Havre",
+            "baslama_utc": "2026-12-05T19:45:00Z",
+            "tahmin": "1",
+            "olasilik": 0.7271,
+            "guven": 0.5588,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "88d35821624d281c227d9e8d6aa4e2b8",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Bournemouth",
+            "deplasman": "Hull City",
+            "baslama_utc": "2026-12-05T15:00:00Z",
+            "tahmin": "1",
+            "olasilik": 0.7016,
+            "guven": 0.5167,
+            "skor": null,
+            "tuttu": null
+          }
+        ],
+        "tutan": 0,
+        "sonuclanan": 0
       }
     ],
     "dun": null,
@@ -6353,7 +7477,125 @@
     }
   },
   "analiz_uclu": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-05",
+        "secimler": [
+          {
+            "mac_id": "11e1b8546651036ec5c70eb8e91bb622",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Frosinone",
+            "deplasman": "Inter Milan",
+            "baslama_utc": "2026-12-05T17:00:00Z",
+            "kod": "ust",
+            "olasilik": 0.7545,
+            "gerekce": "Inter'in yüksek gol ortalaması ve Frosinone'nin son maçlarındaki gollü sonuçları, bu maçta 3 veya daha fazla gol olma olasılığını artırıyor.",
+            "gerekce_ceviri": {
+              "en": "Inter's high goal average and Frosinone's goal-filled results in recent matches increase the probability of 3 or more goals being scored in this match.",
+              "es": "La alta media de goles del Inter y los resultados con goles en los últimos partidos del Frosinone aumentan la probabilidad de que haya 3 o más goles en este encuentro.",
+              "de": "Die hohe Torquote von Inter und die torreichen Ergebnisse der letzten Spiele von Frosinone erhöhen die Wahrscheinlichkeit, dass in dieser Partie 3 oder mehr Tore fallen.",
+              "fr": "La moyenne de buts élevée de l'Inter et les résultats riches en buts du Frosinone lors de leurs derniers matchs augmentent la probabilité de voir 3 buts ou plus dans cette rencontre.",
+              "it": "L'alta media gol di Inter e i risultati ricchi di reti del Frosinone nelle ultime partite aumentano la probabilità di 3 o più gol in questa partita.",
+              "pt": "A alta média de gols do Inter e os resultados com muitos gols do Frosinone em suas últimas partidas aumentam a probabilidade de haver 3 ou mais gols neste jogo."
+            },
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "a6378d2226c38068085412dcfe6ed2c9",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Barcelona",
+            "deplasman": "Celta Vigo",
+            "baslama_utc": "2026-12-05T20:00:00Z",
+            "kod": "kg_var",
+            "olasilik": 0.5902,
+            "gerekce": "Barcelona'nın yüksek gol ortalaması ve Celta Vigo'nun son maçlarındaki gol yeme eğilimi, iki takımın da gol atma olasılığını yükseltiyor.",
+            "gerekce_ceviri": {
+              "en": "Barcelona's high goal average and Celta Vigo's tendency to concede goals in their recent matches raise the probability that both teams will score.",
+              "es": "La alta media goleadora del Barcelona y la tendencia del Celta de Vigo a encajar goles en sus últimos partidos aumentan la probabilidad de que ambos equipos marquen.",
+              "de": "Die hohe Torquote des FC Barcelona und die Neigung von Celta Vigo, in den letzten Spielen Gegentore zu kassieren, erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen.",
+              "fr": "La moyenne de buts élevée du Barcelone et la tendance du Celta Vigo à encaisser des buts lors de ses derniers matchs augmentent la probabilité que les deux équipes marquent.",
+              "it": "La elevata media gol del Barcellona e la tendenza del Celta Vigo a subire gol nelle ultime partite aumentano la probabilità che entrambe le squadre segnino.",
+              "pt": "O alto índice de gols do Barcelona e a tendência do Celta de Vigo de sofrer gols nas últimas partidas aumentam a probabilidade de que ambas as equipes marquem."
+            },
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "7d32e6e9bbd769e7d505467971c4d7ca",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Napoli",
+            "deplasman": "Lecce",
+            "baslama_utc": "2026-12-05T19:45:00Z",
+            "kod": "1",
+            "olasilik": 0.733,
+            "gerekce": "Napoli'nin evindeki güçlü performansı, Lecce'nin ligdeki kötü formu ve küme düşme hattında olması, Napoli'nin galibiyet olasılığını güçlendiriyor.",
+            "gerekce_ceviri": {
+              "en": "Napoli's strong home performance and Lecce's poor league form, with them sitting in the relegation zone, strengthen Napoli's probability of winning.",
+              "es": "El fuerte rendimiento del Nápoli en casa, junto con la mala forma del Lecce en la liga y el hecho de que esté en la zona de descenso, refuerza la probabilidad de victoria del Nápoli.",
+              "de": "Napolis starke Heimbilanz und Lecces schwache Form in der Liga sowie die Tatsache, dass Lecce in der Abstiegszone steht, stärken die Siegwahrscheinlichkeit für Napoli.",
+              "fr": "La solide performance de Naples à domicile, ainsi que la mauvaise forme de Lecce en championnat et sa position sur la zone de relégation, renforcent la probabilité de victoire de Naples.",
+              "it": "La forte prestazione del Napoli in casa e la cattiva forma del Lecce in campionato, che si trova nella zona retrocessione, rafforzano la probabilità di vittoria del Napoli.",
+              "pt": "A forte atuação do Napoli em casa, somada à fraca fase do Lecce no campeonato e à sua posição na zona de rebaixamento, fortalece a probabilidade de vitória do Napoli."
+            },
+            "skor": null,
+            "tuttu": null
+          }
+        ],
+        "elenenler": [
+          {
+            "mac_id": "88d35821624d281c227d9e8d6aa4e2b8",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Bournemouth",
+            "deplasman": "Hull City",
+            "baslama_utc": "2026-12-05T15:00:00Z",
+            "neden": "Hull City'nin önemli eksikleri ve Bournemouth'un evindeki gücü, Hull City'nin galibiyet olasılığını düşürüyor.",
+            "neden_ceviri": {
+              "en": "Hull City's key absences and Bournemouth's strength at home reduce Hull City's probability of winning.",
+              "es": "Las importantes bajas de Hull City y la fuerza de Bournemouth en su estadio reducen la probabilidad de victoria de Hull City.",
+              "de": "Hull City hat wichtige Ausfälle, und Bournemouths Stärke auf eigenem Platz verringert die Wahrscheinlichkeit eines Sieges für Hull City.",
+              "fr": "Les absences importantes de Hull City et la force de Bournemouth à domicile réduisent la probabilité de victoire de Hull City.",
+              "it": "L'assenza di giocatori importanti dell'Hull City e la forza del Bournemouth in casa riducono la probabilità di vittoria dell'Hull City.",
+              "pt": "O Hull City tem desfalques importantes, e a força do Bournemouth em seus domínios reduz a probabilidade de vitória do Hull City."
+            }
+          },
+          {
+            "mac_id": "fead8c029f933d58e55e0bd36236e87e",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Manchester United",
+            "deplasman": "Coventry City",
+            "baslama_utc": "2026-12-05T15:00:00Z",
+            "neden": "Manchester United'ın ligdeki kötü formu ve ciddi eksikleri, Coventry'nin motivasyonu ve formda olması, Manchester United'ın galibiyet olasılığını düşürüyor.",
+            "neden_ceviri": {
+              "en": "Manchester United's poor league form and serious absences, together with Coventry's motivation and good current form, are lowering Manchester United's probability of winning.",
+              "es": "El mal momento de forma del Manchester United en la liga y sus importantes bajas, junto con la motivación y la buena forma del Coventry, reducen la probabilidad de victoria del Manchester United.",
+              "de": "Manchester United, Ligdeki kötü formu und die schwerwiegenden Ausfälle sowie die Motivation und gute Form von Coventry senken die Wahrscheinlichkeit eines Sieges für Manchester United.",
+              "fr": "La mauvaise forme de Manchester United en championnat et ses absences importantes, ainsi que la motivation et la bonne forme de Coventry, font baisser la probabilité de victoire de Manchester United.",
+              "it": "Il cattivo stato di forma di Manchester United in campionato e le gravi assenze, insieme alla motivazione e alla buona forma del Coventry, abbassano la probabilità di vittoria del Manchester United.",
+              "pt": "O desempenho ruim do Manchester United no campeonato e as suas ausências importantes, somados à motivação e à boa fase do Coventry, reduzem a probabilidade de vitória do Manchester United."
+            }
+          },
+          {
+            "mac_id": "378d4432ce400c83859123281c1189de",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Villarreal",
+            "deplasman": "Real Sociedad",
+            "baslama_utc": "2026-12-05T17:30:00Z",
+            "neden": "Real Sociedad'ın son maçlardaki formsuzluğu ve Villarreal'in genel olarak daha iyi performansı, bu maçta Real Sociedad'ın galibiyet olasılığını düşürüyor.",
+            "neden_ceviri": {
+              "en": "Real Sociedad's poor form in recent matches and Villarreal's generally stronger performance reduce Real Sociedad's probability of winning this match.",
+              "es": "La mala racha reciente de la Real Sociedad y el mejor rendimiento general del Villarreal reducen la probabilidad de victoria de la Real Sociedad en este partido.",
+              "de": "Die schwache Form von Real Sociedad in den letzten Spielen und die insgesamt bessere Leistung von Villarreal senken die Wahrscheinlichkeit eines Sieges für Real Sociedad in diesem Spiel.",
+              "fr": "La forme médiocre récente de la Real Sociedad et la meilleure performance générale du Villarreal réduisent la probabilité de victoire de la Real Sociedad dans ce match.",
+              "it": "La scarsa forma recente della Real Sociedad e il rendimento complessivamente migliore del Villarreal riducono la probabilità di vittoria della Real Sociedad in questa partita.",
+              "pt": "A forma irregular da Real Sociedad nas últimas partidas e o melhor desempenho geral do Villarreal reduzem a probabilidade de vitória da Real Sociedad nesta partida."
+            }
+          }
+        ],
+        "tutan": 0,
+        "sonuclanan": 0
+      }
+    ],
     "dun": null,
     "genel": {
       "gun": 5,
