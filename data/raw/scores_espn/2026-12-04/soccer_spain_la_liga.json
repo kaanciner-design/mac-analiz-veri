@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-04T22:30:44Z",
+  "league": "soccer_spain_la_liga",
+  "endpoint": "espn/esp.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-04"
+    ]
+  },
+  "response": [
+    {
+      "id": "ae879dadcd548f1a496b6751b4d85bff",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-04T20:00:00Z",
+      "completed": true,
+      "home_team": "Alavés",
+      "away_team": "Espanyol",
+      "scores": [
+        {
+          "name": "Alavés",
+          "score": "2"
+        },
+        {
+          "name": "Espanyol",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882786",
+      "espn_mac": "Alavés - Espanyol",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

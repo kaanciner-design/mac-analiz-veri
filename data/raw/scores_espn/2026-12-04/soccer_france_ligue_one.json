@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-04T22:30:45Z",
+  "league": "soccer_france_ligue_one",
+  "endpoint": "espn/fra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-04"
+    ]
+  },
+  "response": [
+    {
+      "id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-04T19:45:00Z",
+      "completed": true,
+      "home_team": "Toulouse",
+      "away_team": "Paris Saint Germain",
+      "scores": [
+        {
+          "name": "Toulouse",
+          "score": "0"
+        },
+        {
+          "name": "Paris Saint Germain",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876378",
+      "espn_mac": "Toulouse - Paris Saint-Germain",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

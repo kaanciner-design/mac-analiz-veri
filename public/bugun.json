@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-04T21:30:46Z",
+  "guncelleme_utc": "2026-12-04T22:30:44Z",
   "mac_sayisi": 48,
   "maclar": [
     {
@@ -871,7 +871,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 7,
+          "sira": 8,
           "puan": 20,
           "kalan_mac": 24,
           "durum": null
@@ -4822,7 +4822,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 8,
+          "sira": 9,
           "puan": 19,
           "kalan_mac": 25,
           "durum": null
@@ -9929,8 +9929,8 @@
           "tahmin": "2",
           "olasilik": 0.6589,
           "guven": 0.4666,
-          "skor": null,
-          "tuttu": null
+          "skor": "0-2",
+          "tuttu": true
         },
         {
           "mac_id": "7a3763ed676aa657abff78f841bb851c",
@@ -9941,18 +9941,18 @@
           "tahmin": "2",
           "olasilik": 0.5752,
           "guven": 0.3407,
-          "skor": null,
-          "tuttu": null
+          "skor": "1-0",
+          "tuttu": false
         }
       ],
-      "tutan": 1,
-      "sonuclanan": 1
+      "tutan": 2,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 18,
+      "gun": 19,
       "tam_isabet_gun": 12,
-      "tahmin": 54,
-      "tutan": 46
+      "tahmin": 57,
+      "tutan": 48
     }
   },
   "analiz_uclu": {
