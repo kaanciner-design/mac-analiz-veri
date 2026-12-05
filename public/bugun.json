@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-05T20:30:45Z",
+  "guncelleme_utc": "2026-12-05T21:30:42Z",
   "mac_sayisi": 24,
   "maclar": [
     {
@@ -5168,49 +5168,6 @@
   "en_guclu_3": {
     "gunler": [
       {
-        "tarih": "2026-12-05",
-        "maclar": [
-          {
-            "mac_id": "7d32e6e9bbd769e7d505467971c4d7ca",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Napoli",
-            "deplasman": "Lecce",
-            "baslama_utc": "2026-12-05T19:45:00Z",
-            "tahmin": "1",
-            "olasilik": 0.733,
-            "guven": 0.5646,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "162927041eba2297840966c6f7955053",
-            "lig": "soccer_france_ligue_one",
-            "ev_sahibi": "RC Lens",
-            "deplasman": "Le Havre",
-            "baslama_utc": "2026-12-05T19:45:00Z",
-            "tahmin": "1",
-            "olasilik": 0.7271,
-            "guven": 0.5588,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "88d35821624d281c227d9e8d6aa4e2b8",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Bournemouth",
-            "deplasman": "Hull City",
-            "baslama_utc": "2026-12-05T15:00:00Z",
-            "tahmin": "1",
-            "olasilik": 0.7016,
-            "guven": 0.5167,
-            "skor": "0-2",
-            "tuttu": false
-          }
-        ],
-        "tutan": 0,
-        "sonuclanan": 1
-      },
-      {
         "tarih": "2026-12-06",
         "maclar": [
           {
@@ -5255,47 +5212,47 @@
       }
     ],
     "dun": {
-      "tarih": "2026-12-04",
+      "tarih": "2026-12-05",
       "maclar": [
         {
-          "mac_id": "1a0b104e0d1de4302de2ed3be2e8f9af",
-          "lig": "soccer_turkey_super_league",
-          "ev_sahibi": "Galatasaray",
-          "deplasman": "Çaykur Rizespor",
-          "baslama_utc": "2026-12-04T17:00:00Z",
-          "tahmin": "1",
-          "olasilik": 0.7158,
-          "guven": 0.552,
-          "skor": "3-2",
-          "tuttu": true
-        },
-        {
-          "mac_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
-          "lig": "soccer_france_ligue_one",
-          "ev_sahibi": "Toulouse",
-          "deplasman": "Paris Saint Germain",
-          "baslama_utc": "2026-12-04T19:45:00Z",
-          "tahmin": "2",
-          "olasilik": 0.6589,
-          "guven": 0.4666,
-          "skor": "0-2",
-          "tuttu": true
-        },
-        {
-          "mac_id": "7a3763ed676aa657abff78f841bb851c",
+          "mac_id": "7d32e6e9bbd769e7d505467971c4d7ca",
           "lig": "soccer_italy_serie_a",
-          "ev_sahibi": "Bologna",
-          "deplasman": "AS Roma",
-          "baslama_utc": "2026-12-04T19:45:00Z",
-          "tahmin": "2",
-          "olasilik": 0.5752,
-          "guven": 0.3407,
-          "skor": "1-0",
+          "ev_sahibi": "Napoli",
+          "deplasman": "Lecce",
+          "baslama_utc": "2026-12-05T19:45:00Z",
+          "tahmin": "1",
+          "olasilik": 0.733,
+          "guven": 0.5646,
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "162927041eba2297840966c6f7955053",
+          "lig": "soccer_france_ligue_one",
+          "ev_sahibi": "RC Lens",
+          "deplasman": "Le Havre",
+          "baslama_utc": "2026-12-05T19:45:00Z",
+          "tahmin": "1",
+          "olasilik": 0.7271,
+          "guven": 0.5588,
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "88d35821624d281c227d9e8d6aa4e2b8",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Bournemouth",
+          "deplasman": "Hull City",
+          "baslama_utc": "2026-12-05T15:00:00Z",
+          "tahmin": "1",
+          "olasilik": 0.7016,
+          "guven": 0.5167,
+          "skor": "0-2",
           "tuttu": false
         }
       ],
-      "tutan": 2,
-      "sonuclanan": 3
+      "tutan": 0,
+      "sonuclanan": 1
     },
     "genel": {
       "gun": 19,
@@ -5306,123 +5263,6 @@
   },
   "analiz_uclu": {
     "gunler": [
-      {
-        "tarih": "2026-12-05",
-        "secimler": [
-          {
-            "mac_id": "11e1b8546651036ec5c70eb8e91bb622",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Frosinone",
-            "deplasman": "Inter Milan",
-            "baslama_utc": "2026-12-05T17:00:00Z",
-            "kod": "ust",
-            "olasilik": 0.7545,
-            "gerekce": "Inter'in yüksek gol ortalaması ve Frosinone'nin son maçlarındaki gollü sonuçları, bu maçta 3 veya daha fazla gol olma olasılığını artırıyor.",
-            "gerekce_ceviri": {
-              "en": "Inter's high goal average and Frosinone's goal-filled results in recent matches increase the probability of 3 or more goals being scored in this match.",
-              "es": "La alta media de goles del Inter y los resultados con goles en los últimos partidos del Frosinone aumentan la probabilidad de que haya 3 o más goles en este encuentro.",
-              "de": "Die hohe Torquote von Inter und die torreichen Ergebnisse der letzten Spiele von Frosinone erhöhen die Wahrscheinlichkeit, dass in dieser Partie 3 oder mehr Tore fallen.",
-              "fr": "La moyenne de buts élevée de l'Inter et les résultats riches en buts du Frosinone lors de leurs derniers matchs augmentent la probabilité de voir 3 buts ou plus dans cette rencontre.",
-              "it": "L'alta media gol di Inter e i risultati ricchi di reti del Frosinone nelle ultime partite aumentano la probabilità di 3 o più gol in questa partita.",
-              "pt": "A alta média de gols do Inter e os resultados com muitos gols do Frosinone em suas últimas partidas aumentam a probabilidade de haver 3 ou mais gols neste jogo."
-            },
-            "skor": "4-4",
-            "tuttu": true
-          },
-          {
-            "mac_id": "a6378d2226c38068085412dcfe6ed2c9",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Barcelona",
-            "deplasman": "Celta Vigo",
-            "baslama_utc": "2026-12-05T20:00:00Z",
-            "kod": "kg_var",
-            "olasilik": 0.5902,
-            "gerekce": "Barcelona'nın yüksek gol ortalaması ve Celta Vigo'nun son maçlarındaki gol yeme eğilimi, iki takımın da gol atma olasılığını yükseltiyor.",
-            "gerekce_ceviri": {
-              "en": "Barcelona's high goal average and Celta Vigo's tendency to concede goals in their recent matches raise the probability that both teams will score.",
-              "es": "La alta media goleadora del Barcelona y la tendencia del Celta de Vigo a encajar goles en sus últimos partidos aumentan la probabilidad de que ambos equipos marquen.",
-              "de": "Die hohe Torquote des FC Barcelona und die Neigung von Celta Vigo, in den letzten Spielen Gegentore zu kassieren, erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen.",
-              "fr": "La moyenne de buts élevée du Barcelone et la tendance du Celta Vigo à encaisser des buts lors de ses derniers matchs augmentent la probabilité que les deux équipes marquent.",
-              "it": "La elevata media gol del Barcellona e la tendenza del Celta Vigo a subire gol nelle ultime partite aumentano la probabilità che entrambe le squadre segnino.",
-              "pt": "O alto índice de gols do Barcelona e a tendência do Celta de Vigo de sofrer gols nas últimas partidas aumentam a probabilidade de que ambas as equipes marquem."
-            },
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "7d32e6e9bbd769e7d505467971c4d7ca",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Napoli",
-            "deplasman": "Lecce",
-            "baslama_utc": "2026-12-05T19:45:00Z",
-            "kod": "1",
-            "olasilik": 0.733,
-            "gerekce": "Napoli'nin evindeki güçlü performansı, Lecce'nin ligdeki kötü formu ve küme düşme hattında olması, Napoli'nin galibiyet olasılığını güçlendiriyor.",
-            "gerekce_ceviri": {
-              "en": "Napoli's strong home performance and Lecce's poor league form, with them sitting in the relegation zone, strengthen Napoli's probability of winning.",
-              "es": "El fuerte rendimiento del Nápoli en casa, junto con la mala forma del Lecce en la liga y el hecho de que esté en la zona de descenso, refuerza la probabilidad de victoria del Nápoli.",
-              "de": "Napolis starke Heimbilanz und Lecces schwache Form in der Liga sowie die Tatsache, dass Lecce in der Abstiegszone steht, stärken die Siegwahrscheinlichkeit für Napoli.",
-              "fr": "La solide performance de Naples à domicile, ainsi que la mauvaise forme de Lecce en championnat et sa position sur la zone de relégation, renforcent la probabilité de victoire de Naples.",
-              "it": "La forte prestazione del Napoli in casa e la cattiva forma del Lecce in campionato, che si trova nella zona retrocessione, rafforzano la probabilità di vittoria del Napoli.",
-              "pt": "A forte atuação do Napoli em casa, somada à fraca fase do Lecce no campeonato e à sua posição na zona de rebaixamento, fortalece a probabilidade de vitória do Napoli."
-            },
-            "skor": null,
-            "tuttu": null
-          }
-        ],
-        "elenenler": [
-          {
-            "mac_id": "88d35821624d281c227d9e8d6aa4e2b8",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Bournemouth",
-            "deplasman": "Hull City",
-            "baslama_utc": "2026-12-05T15:00:00Z",
-            "neden": "Hull City'nin önemli eksikleri ve Bournemouth'un evindeki gücü, Hull City'nin galibiyet olasılığını düşürüyor.",
-            "neden_ceviri": {
-              "en": "Hull City's key absences and Bournemouth's strength at home reduce Hull City's probability of winning.",
-              "es": "Las importantes bajas de Hull City y la fuerza de Bournemouth en su estadio reducen la probabilidad de victoria de Hull City.",
-              "de": "Hull City hat wichtige Ausfälle, und Bournemouths Stärke auf eigenem Platz verringert die Wahrscheinlichkeit eines Sieges für Hull City.",
-              "fr": "Les absences importantes de Hull City et la force de Bournemouth à domicile réduisent la probabilité de victoire de Hull City.",
-              "it": "L'assenza di giocatori importanti dell'Hull City e la forza del Bournemouth in casa riducono la probabilità di vittoria dell'Hull City.",
-              "pt": "O Hull City tem desfalques importantes, e a força do Bournemouth em seus domínios reduz a probabilidade de vitória do Hull City."
-            }
-          },
-          {
-            "mac_id": "fead8c029f933d58e55e0bd36236e87e",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Manchester United",
-            "deplasman": "Coventry City",
-            "baslama_utc": "2026-12-05T15:00:00Z",
-            "neden": "Manchester United'ın ligdeki kötü formu ve ciddi eksikleri, Coventry'nin motivasyonu ve formda olması, Manchester United'ın galibiyet olasılığını düşürüyor.",
-            "neden_ceviri": {
-              "en": "Manchester United's poor league form and serious absences, together with Coventry's motivation and good current form, are lowering Manchester United's probability of winning.",
-              "es": "El mal momento de forma del Manchester United en la liga y sus importantes bajas, junto con la motivación y la buena forma del Coventry, reducen la probabilidad de victoria del Manchester United.",
-              "de": "Manchester United, Ligdeki kötü formu und die schwerwiegenden Ausfälle sowie die Motivation und gute Form von Coventry senken die Wahrscheinlichkeit eines Sieges für Manchester United.",
-              "fr": "La mauvaise forme de Manchester United en championnat et ses absences importantes, ainsi que la motivation et la bonne forme de Coventry, font baisser la probabilité de victoire de Manchester United.",
-              "it": "Il cattivo stato di forma di Manchester United in campionato e le gravi assenze, insieme alla motivazione e alla buona forma del Coventry, abbassano la probabilità di vittoria del Manchester United.",
-              "pt": "O desempenho ruim do Manchester United no campeonato e as suas ausências importantes, somados à motivação e à boa fase do Coventry, reduzem a probabilidade de vitória do Manchester United."
-            }
-          },
-          {
-            "mac_id": "378d4432ce400c83859123281c1189de",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Villarreal",
-            "deplasman": "Real Sociedad",
-            "baslama_utc": "2026-12-05T17:30:00Z",
-            "neden": "Real Sociedad'ın son maçlardaki formsuzluğu ve Villarreal'in genel olarak daha iyi performansı, bu maçta Real Sociedad'ın galibiyet olasılığını düşürüyor.",
-            "neden_ceviri": {
-              "en": "Real Sociedad's poor form in recent matches and Villarreal's generally stronger performance reduce Real Sociedad's probability of winning this match.",
-              "es": "La mala racha reciente de la Real Sociedad y el mejor rendimiento general del Villarreal reducen la probabilidad de victoria de la Real Sociedad en este partido.",
-              "de": "Die schwache Form von Real Sociedad in den letzten Spielen und die insgesamt bessere Leistung von Villarreal senken die Wahrscheinlichkeit eines Sieges für Real Sociedad in diesem Spiel.",
-              "fr": "La forme médiocre récente de la Real Sociedad et la meilleure performance générale du Villarreal réduisent la probabilité de victoire de la Real Sociedad dans ce match.",
-              "it": "La scarsa forma recente della Real Sociedad e il rendimento complessivamente migliore del Villarreal riducono la probabilità di vittoria della Real Sociedad in questa partita.",
-              "pt": "A forma irregular da Real Sociedad nas últimas partidas e o melhor desempenho geral do Villarreal reduzem a probabilidade de vitória da Real Sociedad nesta partida."
-            }
-          }
-        ],
-        "tutan": 1,
-        "sonuclanan": 1
-      },
       {
         "tarih": "2026-12-06",
         "secimler": [
@@ -5541,7 +5381,123 @@
         "sonuclanan": 0
       }
     ],
-    "dun": null,
+    "dun": {
+      "tarih": "2026-12-05",
+      "secimler": [
+        {
+          "mac_id": "11e1b8546651036ec5c70eb8e91bb622",
+          "lig": "soccer_italy_serie_a",
+          "ev_sahibi": "Frosinone",
+          "deplasman": "Inter Milan",
+          "baslama_utc": "2026-12-05T17:00:00Z",
+          "kod": "ust",
+          "olasilik": 0.7545,
+          "gerekce": "Inter'in yüksek gol ortalaması ve Frosinone'nin son maçlarındaki gollü sonuçları, bu maçta 3 veya daha fazla gol olma olasılığını artırıyor.",
+          "gerekce_ceviri": {
+            "en": "Inter's high goal average and Frosinone's goal-filled results in recent matches increase the probability of 3 or more goals being scored in this match.",
+            "es": "La alta media de goles del Inter y los resultados con goles en los últimos partidos del Frosinone aumentan la probabilidad de que haya 3 o más goles en este encuentro.",
+            "de": "Die hohe Torquote von Inter und die torreichen Ergebnisse der letzten Spiele von Frosinone erhöhen die Wahrscheinlichkeit, dass in dieser Partie 3 oder mehr Tore fallen.",
+            "fr": "La moyenne de buts élevée de l'Inter et les résultats riches en buts du Frosinone lors de leurs derniers matchs augmentent la probabilité de voir 3 buts ou plus dans cette rencontre.",
+            "it": "L'alta media gol di Inter e i risultati ricchi di reti del Frosinone nelle ultime partite aumentano la probabilità di 3 o più gol in questa partita.",
+            "pt": "A alta média de gols do Inter e os resultados com muitos gols do Frosinone em suas últimas partidas aumentam a probabilidade de haver 3 ou mais gols neste jogo."
+          },
+          "skor": "4-4",
+          "tuttu": true
+        },
+        {
+          "mac_id": "a6378d2226c38068085412dcfe6ed2c9",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Barcelona",
+          "deplasman": "Celta Vigo",
+          "baslama_utc": "2026-12-05T20:00:00Z",
+          "kod": "kg_var",
+          "olasilik": 0.5902,
+          "gerekce": "Barcelona'nın yüksek gol ortalaması ve Celta Vigo'nun son maçlarındaki gol yeme eğilimi, iki takımın da gol atma olasılığını yükseltiyor.",
+          "gerekce_ceviri": {
+            "en": "Barcelona's high goal average and Celta Vigo's tendency to concede goals in their recent matches raise the probability that both teams will score.",
+            "es": "La alta media goleadora del Barcelona y la tendencia del Celta de Vigo a encajar goles en sus últimos partidos aumentan la probabilidad de que ambos equipos marquen.",
+            "de": "Die hohe Torquote des FC Barcelona und die Neigung von Celta Vigo, in den letzten Spielen Gegentore zu kassieren, erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen.",
+            "fr": "La moyenne de buts élevée du Barcelone et la tendance du Celta Vigo à encaisser des buts lors de ses derniers matchs augmentent la probabilité que les deux équipes marquent.",
+            "it": "La elevata media gol del Barcellona e la tendenza del Celta Vigo a subire gol nelle ultime partite aumentano la probabilità che entrambe le squadre segnino.",
+            "pt": "O alto índice de gols do Barcelona e a tendência do Celta de Vigo de sofrer gols nas últimas partidas aumentam a probabilidade de que ambas as equipes marquem."
+          },
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "7d32e6e9bbd769e7d505467971c4d7ca",
+          "lig": "soccer_italy_serie_a",
+          "ev_sahibi": "Napoli",
+          "deplasman": "Lecce",
+          "baslama_utc": "2026-12-05T19:45:00Z",
+          "kod": "1",
+          "olasilik": 0.733,
+          "gerekce": "Napoli'nin evindeki güçlü performansı, Lecce'nin ligdeki kötü formu ve küme düşme hattında olması, Napoli'nin galibiyet olasılığını güçlendiriyor.",
+          "gerekce_ceviri": {
+            "en": "Napoli's strong home performance and Lecce's poor league form, with them sitting in the relegation zone, strengthen Napoli's probability of winning.",
+            "es": "El fuerte rendimiento del Nápoli en casa, junto con la mala forma del Lecce en la liga y el hecho de que esté en la zona de descenso, refuerza la probabilidad de victoria del Nápoli.",
+            "de": "Napolis starke Heimbilanz und Lecces schwache Form in der Liga sowie die Tatsache, dass Lecce in der Abstiegszone steht, stärken die Siegwahrscheinlichkeit für Napoli.",
+            "fr": "La solide performance de Naples à domicile, ainsi que la mauvaise forme de Lecce en championnat et sa position sur la zone de relégation, renforcent la probabilité de victoire de Naples.",
+            "it": "La forte prestazione del Napoli in casa e la cattiva forma del Lecce in campionato, che si trova nella zona retrocessione, rafforzano la probabilità di vittoria del Napoli.",
+            "pt": "A forte atuação do Napoli em casa, somada à fraca fase do Lecce no campeonato e à sua posição na zona de rebaixamento, fortalece a probabilidade de vitória do Napoli."
+          },
+          "skor": null,
+          "tuttu": null
+        }
+      ],
+      "elenenler": [
+        {
+          "mac_id": "88d35821624d281c227d9e8d6aa4e2b8",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Bournemouth",
+          "deplasman": "Hull City",
+          "baslama_utc": "2026-12-05T15:00:00Z",
+          "neden": "Hull City'nin önemli eksikleri ve Bournemouth'un evindeki gücü, Hull City'nin galibiyet olasılığını düşürüyor.",
+          "neden_ceviri": {
+            "en": "Hull City's key absences and Bournemouth's strength at home reduce Hull City's probability of winning.",
+            "es": "Las importantes bajas de Hull City y la fuerza de Bournemouth en su estadio reducen la probabilidad de victoria de Hull City.",
+            "de": "Hull City hat wichtige Ausfälle, und Bournemouths Stärke auf eigenem Platz verringert die Wahrscheinlichkeit eines Sieges für Hull City.",
+            "fr": "Les absences importantes de Hull City et la force de Bournemouth à domicile réduisent la probabilité de victoire de Hull City.",
+            "it": "L'assenza di giocatori importanti dell'Hull City e la forza del Bournemouth in casa riducono la probabilità di vittoria dell'Hull City.",
+            "pt": "O Hull City tem desfalques importantes, e a força do Bournemouth em seus domínios reduz a probabilidade de vitória do Hull City."
+          }
+        },
+        {
+          "mac_id": "fead8c029f933d58e55e0bd36236e87e",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Manchester United",
+          "deplasman": "Coventry City",
+          "baslama_utc": "2026-12-05T15:00:00Z",
+          "neden": "Manchester United'ın ligdeki kötü formu ve ciddi eksikleri, Coventry'nin motivasyonu ve formda olması, Manchester United'ın galibiyet olasılığını düşürüyor.",
+          "neden_ceviri": {
+            "en": "Manchester United's poor league form and serious absences, together with Coventry's motivation and good current form, are lowering Manchester United's probability of winning.",
+            "es": "El mal momento de forma del Manchester United en la liga y sus importantes bajas, junto con la motivación y la buena forma del Coventry, reducen la probabilidad de victoria del Manchester United.",
+            "de": "Manchester United, Ligdeki kötü formu und die schwerwiegenden Ausfälle sowie die Motivation und gute Form von Coventry senken die Wahrscheinlichkeit eines Sieges für Manchester United.",
+            "fr": "La mauvaise forme de Manchester United en championnat et ses absences importantes, ainsi que la motivation et la bonne forme de Coventry, font baisser la probabilité de victoire de Manchester United.",
+            "it": "Il cattivo stato di forma di Manchester United in campionato e le gravi assenze, insieme alla motivazione e alla buona forma del Coventry, abbassano la probabilità di vittoria del Manchester United.",
+            "pt": "O desempenho ruim do Manchester United no campeonato e as suas ausências importantes, somados à motivação e à boa fase do Coventry, reduzem a probabilidade de vitória do Manchester United."
+          }
+        },
+        {
+          "mac_id": "378d4432ce400c83859123281c1189de",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Villarreal",
+          "deplasman": "Real Sociedad",
+          "baslama_utc": "2026-12-05T17:30:00Z",
+          "neden": "Real Sociedad'ın son maçlardaki formsuzluğu ve Villarreal'in genel olarak daha iyi performansı, bu maçta Real Sociedad'ın galibiyet olasılığını düşürüyor.",
+          "neden_ceviri": {
+            "en": "Real Sociedad's poor form in recent matches and Villarreal's generally stronger performance reduce Real Sociedad's probability of winning this match.",
+            "es": "La mala racha reciente de la Real Sociedad y el mejor rendimiento general del Villarreal reducen la probabilidad de victoria de la Real Sociedad en este partido.",
+            "de": "Die schwache Form von Real Sociedad in den letzten Spielen und die insgesamt bessere Leistung von Villarreal senken die Wahrscheinlichkeit eines Sieges für Real Sociedad in diesem Spiel.",
+            "fr": "La forme médiocre récente de la Real Sociedad et la meilleure performance générale du Villarreal réduisent la probabilité de victoire de la Real Sociedad dans ce match.",
+            "it": "La scarsa forma recente della Real Sociedad e il rendimento complessivamente migliore del Villarreal riducono la probabilità di vittoria della Real Sociedad in questa partita.",
+            "pt": "A forma irregular da Real Sociedad nas últimas partidas e o melhor desempenho geral do Villarreal reduzem a probabilidade de vitória da Real Sociedad nesta partida."
+          }
+        }
+      ],
+      "tutan": 1,
+      "sonuclanan": 1
+    },
     "genel": {
       "gun": 5,
       "tam_isabet_gun": 2,
