@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-05T19:30:54Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-05"
+    ]
+  },
+  "response": [
+    {
+      "id": "a57d8cacc423d2a63545b240790dcdba",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-05T14:00:00Z",
+      "completed": true,
+      "home_team": "Monza",
+      "away_team": "Como",
+      "scores": [
+        {
+          "name": "Monza",
+          "score": "2"
+        },
+        {
+          "name": "Como",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874975",
+      "espn_mac": "Monza - Como",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "11e1b8546651036ec5c70eb8e91bb622",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-05T17:00:00Z",
+      "completed": true,
+      "home_team": "Frosinone",
+      "away_team": "Inter Milan",
+      "scores": [
+        {
+          "name": "Frosinone",
+          "score": "4"
+        },
+        {
+          "name": "Inter Milan",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875023",
+      "espn_mac": "Frosinone - Internazionale",
+      "espn_benzerlik": 0.78
+    }
+  ]
+}

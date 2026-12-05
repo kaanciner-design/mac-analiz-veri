@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-05T21:30:42Z",
+  "guncelleme_utc": "2026-12-05T22:30:43Z",
   "mac_sayisi": 24,
   "maclar": [
     {
@@ -1990,7 +1990,7 @@
           "durum": "kume_baskisi"
         },
         "deplasman": {
-          "sira": 7,
+          "sira": 8,
           "puan": 20,
           "kalan_mac": 22,
           "durum": null
@@ -2865,13 +2865,13 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 9,
+          "sira": 10,
           "puan": 17,
-          "kalan_mac": 22,
+          "kalan_mac": 21,
           "durum": null
         },
         "deplasman": {
-          "sira": 5,
+          "sira": 6,
           "puan": 21,
           "kalan_mac": 22,
           "durum": null
@@ -3099,7 +3099,7 @@
           "sira": 1,
           "puan": 30,
           "kalan_mac": 25,
-          "durum": null
+          "durum": "sampiyonluk_yarisi"
         }
       },
       "secim": {
@@ -4186,13 +4186,13 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 4,
+          "sira": 5,
           "puan": 21,
           "kalan_mac": 22,
           "durum": null
         },
         "deplasman": {
-          "sira": 6,
+          "sira": 7,
           "puan": 20,
           "kalan_mac": 22,
           "durum": null
@@ -5223,8 +5223,8 @@
           "tahmin": "1",
           "olasilik": 0.733,
           "guven": 0.5646,
-          "skor": null,
-          "tuttu": null
+          "skor": "0-1",
+          "tuttu": false
         },
         {
           "mac_id": "162927041eba2297840966c6f7955053",
@@ -5235,8 +5235,8 @@
           "tahmin": "1",
           "olasilik": 0.7271,
           "guven": 0.5588,
-          "skor": null,
-          "tuttu": null
+          "skor": "0-1",
+          "tuttu": false
         },
         {
           "mac_id": "88d35821624d281c227d9e8d6aa4e2b8",
@@ -5252,12 +5252,12 @@
         }
       ],
       "tutan": 0,
-      "sonuclanan": 1
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 19,
+      "gun": 20,
       "tam_isabet_gun": 12,
-      "tahmin": 57,
+      "tahmin": 60,
       "tutan": 48
     }
   },
@@ -5421,8 +5421,8 @@
             "it": "La elevata media gol del Barcellona e la tendenza del Celta Vigo a subire gol nelle ultime partite aumentano la probabilità che entrambe le squadre segnino.",
             "pt": "O alto índice de gols do Barcelona e a tendência do Celta de Vigo de sofrer gols nas últimas partidas aumentam a probabilidade de que ambas as equipes marquem."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "4-1",
+          "tuttu": true
         },
         {
           "mac_id": "7d32e6e9bbd769e7d505467971c4d7ca",
@@ -5441,8 +5441,8 @@
             "it": "La forte prestazione del Napoli in casa e la cattiva forma del Lecce in campionato, che si trova nella zona retrocessione, rafforzano la probabilità di vittoria del Napoli.",
             "pt": "A forte atuação do Napoli em casa, somada à fraca fase do Lecce no campeonato e à sua posição na zona de rebaixamento, fortalece a probabilidade de vitória do Napoli."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "0-1",
+          "tuttu": false
         }
       ],
       "elenenler": [
@@ -5495,14 +5495,14 @@
           }
         }
       ],
-      "tutan": 1,
-      "sonuclanan": 1
+      "tutan": 2,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 5,
+      "gun": 6,
       "tam_isabet_gun": 2,
-      "tahmin": 15,
-      "tutan": 12
+      "tahmin": 18,
+      "tutan": 14
     }
   }
 }

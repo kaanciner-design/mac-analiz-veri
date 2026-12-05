@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-05T19:30:54Z",
+  "fetched_at_utc": "2026-12-05T22:30:43Z",
   "league": "soccer_france_ligue_one",
   "endpoint": "espn/fra.1/scoreboard",
   "params": {
@@ -28,6 +28,94 @@
       "kaynak": "espn",
       "espn_id": "401876384",
       "espn_mac": "Lille - AJ Auxerre",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "2d7cee4a6e6a6632dd46f252c9e379f2",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-05T19:45:00Z",
+      "completed": true,
+      "home_team": "AS Monaco",
+      "away_team": "Angers",
+      "scores": [
+        {
+          "name": "AS Monaco",
+          "score": "2"
+        },
+        {
+          "name": "Angers",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876382",
+      "espn_mac": "AS Monaco - Angers",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "162927041eba2297840966c6f7955053",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-05T19:45:00Z",
+      "completed": true,
+      "home_team": "RC Lens",
+      "away_team": "Le Havre",
+      "scores": [
+        {
+          "name": "RC Lens",
+          "score": "0"
+        },
+        {
+          "name": "Le Havre",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876385",
+      "espn_mac": "Lens - Le Havre AC",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "ebe354c9e9e99226e30939d97baeca99",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-05T19:45:00Z",
+      "completed": true,
+      "home_team": "Paris FC",
+      "away_team": "Le Mans FC",
+      "scores": [
+        {
+          "name": "Paris FC",
+          "score": "0"
+        },
+        {
+          "name": "Le Mans FC",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876381",
+      "espn_mac": "Paris FC - Le Mans",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "219b1f7a6a968c14cb9777d7b994cdb9",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-05T19:45:00Z",
+      "completed": true,
+      "home_team": "Strasbourg",
+      "away_team": "Lorient",
+      "scores": [
+        {
+          "name": "Strasbourg",
+          "score": "0"
+        },
+        {
+          "name": "Lorient",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876379",
+      "espn_mac": "Strasbourg - Lorient",
       "espn_benzerlik": 1.0
     }
   ]

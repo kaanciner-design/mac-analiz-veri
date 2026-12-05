@@ -1,0 +1,78 @@
+{
+  "fetched_at_utc": "2026-12-05T20:30:45Z",
+  "league": "soccer_spain_la_liga",
+  "endpoint": "espn/esp.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-05"
+    ]
+  },
+  "response": [
+    {
+      "id": "48c892928774ec33befa04f76c52cb4a",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-05T13:00:00Z",
+      "completed": true,
+      "home_team": "Real Racing Club de Santander",
+      "away_team": "Deportivo La Coruña",
+      "scores": [
+        {
+          "name": "Real Racing Club de Santander",
+          "score": "1"
+        },
+        {
+          "name": "Deportivo La Coruña",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882780",
+      "espn_mac": "Racing Santander - Deportivo",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "188e30796d25595e117480df1cfb19b8",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-05T15:15:00Z",
+      "completed": true,
+      "home_team": "Rayo Vallecano",
+      "away_team": "Levante",
+      "scores": [
+        {
+          "name": "Rayo Vallecano",
+          "score": "2"
+        },
+        {
+          "name": "Levante",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882779",
+      "espn_mac": "Rayo Vallecano - Levante",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "378d4432ce400c83859123281c1189de",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-05T17:30:00Z",
+      "completed": true,
+      "home_team": "Villarreal",
+      "away_team": "Real Sociedad",
+      "scores": [
+        {
+          "name": "Villarreal",
+          "score": "3"
+        },
+        {
+          "name": "Real Sociedad",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882777",
+      "espn_mac": "Villarreal - Real Sociedad",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

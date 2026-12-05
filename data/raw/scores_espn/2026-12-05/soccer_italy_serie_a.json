@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-05T19:30:54Z",
+  "fetched_at_utc": "2026-12-05T22:30:43Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -51,6 +51,28 @@
       "espn_id": "401875023",
       "espn_mac": "Frosinone - Internazionale",
       "espn_benzerlik": 0.78
+    },
+    {
+      "id": "7d32e6e9bbd769e7d505467971c4d7ca",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-05T19:45:00Z",
+      "completed": true,
+      "home_team": "Napoli",
+      "away_team": "Lecce",
+      "scores": [
+        {
+          "name": "Napoli",
+          "score": "0"
+        },
+        {
+          "name": "Lecce",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874788",
+      "espn_mac": "Napoli - Lecce",
+      "espn_benzerlik": 1.0
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-05T20:30:45Z",
+  "fetched_at_utc": "2026-12-05T22:30:43Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401882777",
       "espn_mac": "Villarreal - Real Sociedad",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "a6378d2226c38068085412dcfe6ed2c9",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-05T20:00:00Z",
+      "completed": true,
+      "home_team": "Barcelona",
+      "away_team": "Celta Vigo",
+      "scores": [
+        {
+          "name": "Barcelona",
+          "score": "4"
+        },
+        {
+          "name": "Celta Vigo",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882783",
+      "espn_mac": "Barcelona - Celta Vigo",
       "espn_benzerlik": 1.0
     }
   ]
