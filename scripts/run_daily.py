@@ -116,6 +116,8 @@ LEAGUE_NAMES = {
     "soccer_italy_coppa_italia": "İtalya Kupası",
     "soccer_germany_dfb_pokal": "Almanya Kupası",
     "soccer_france_coupe_de_france": "Fransa Kupası",
+    "soccer_uefa_europa_league": "UEFA Avrupa Ligi",
+    "soccer_uefa_europa_conference_league": "UEFA Konferans Ligi",
 }
 
 # AI bağlamı: lig ortalaması ve kendi başarı kaydımız ancak bu kadar örnekle anlamlı sayılır.
@@ -445,6 +447,8 @@ ESPN_LEAGUES = {
     "soccer_italy_coppa_italia": "ita.coppa_italia",
     "soccer_germany_dfb_pokal": "ger.dfb_pokal",
     "soccer_france_coupe_de_france": "fra.coupe_de_france",
+    "soccer_uefa_europa_league": "uefa.europa",
+    "soccer_uefa_europa_conference_league": "uefa.europa.conf",
 }
 ESPN_KICKOFF_TOLERANCE = timedelta(minutes=20)
 ESPN_LOOKBACK_DAYS = 7  # The Odds API en fazla 3 gün geriye skor verir; ESPN'de birkaç günlük kesinti de telafi edilir
@@ -468,7 +472,9 @@ def _team_similarity(a: str, b: str) -> float:
 
 # Uzatma/penaltı olabilen kupalar: skor 90 dakikaya göre değerlendirilir.
 CUP_LEAGUES = {"soccer_fa_cup", "soccer_england_efl_cup", "soccer_spain_copa_del_rey", "soccer_italy_coppa_italia",
-               "soccer_germany_dfb_pokal", "soccer_france_coupe_de_france"}
+               "soccer_germany_dfb_pokal", "soccer_france_coupe_de_france",
+               # Avrupa kupalarının eleme turlarında da uzatma var
+               "soccer_uefa_champs_league", "soccer_uefa_europa_league", "soccer_uefa_europa_conference_league"}
 _MINUTE = re.compile(r"^\s*(\d+)")
 
 

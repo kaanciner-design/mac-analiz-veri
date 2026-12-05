@@ -28,6 +28,8 @@ const LEAGUES = {
   soccer_italy_coppa_italia: "ita.coppa_italia",
   soccer_germany_dfb_pokal: "ger.dfb_pokal",
   soccer_france_coupe_de_france: "fra.coupe_de_france",
+  soccer_uefa_europa_league: "uefa.europa",
+  soccer_uefa_europa_conference_league: "uefa.europa.conf",
 };
 const LIVE_TTL = 30; // saniye
 const OUR_TTL = 300; // bizim maç listemiz daha seyrek değişir
