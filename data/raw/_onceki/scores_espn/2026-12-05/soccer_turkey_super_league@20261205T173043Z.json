@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-05T17:30:43Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-05"
+    ]
+  },
+  "response": [
+    {
+      "id": "56c8e2a62c106a6753d1216205dfe5c9",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-05T10:30:00Z",
+      "completed": true,
+      "home_team": "Torku Konyaspor",
+      "away_team": "Gazişehir Gaziantep",
+      "scores": [
+        {
+          "name": "Torku Konyaspor",
+          "score": "2"
+        },
+        {
+          "name": "Gazişehir Gaziantep",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888232",
+      "espn_mac": "Konyaspor - Gaziantep FK",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "9db945fb9b6d02d00118e0556979887d",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-05T13:00:00Z",
+      "completed": true,
+      "home_team": "Amed SK",
+      "away_team": "Alanyaspor",
+      "scores": [
+        {
+          "name": "Amed SK",
+          "score": "1"
+        },
+        {
+          "name": "Alanyaspor",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888365",
+      "espn_mac": "Amed SFK - Alanyaspor",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

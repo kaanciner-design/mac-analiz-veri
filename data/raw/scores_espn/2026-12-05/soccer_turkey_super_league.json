@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-05T17:30:43Z",
+  "fetched_at_utc": "2026-12-05T19:30:48Z",
   "league": "soccer_turkey_super_league",
   "endpoint": "espn/tur.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401888365",
       "espn_mac": "Amed SFK - Alanyaspor",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "4ba4e54c3b1b8f062b018f0269025dd7",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-05T16:00:00Z",
+      "completed": true,
+      "home_team": "Basaksehir",
+      "away_team": "Fenerbahce",
+      "scores": [
+        {
+          "name": "Basaksehir",
+          "score": "2"
+        },
+        {
+          "name": "Fenerbahce",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888234",
+      "espn_mac": "Istanbul Basaksehir - Fenerbahce",
       "espn_benzerlik": 1.0
     }
   ]

@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-05T19:30:54Z",
+  "league": "soccer_france_ligue_one",
+  "endpoint": "espn/fra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-05"
+    ]
+  },
+  "response": [
+    {
+      "id": "0664eb46841c1e73a465bfca504b9b54",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-05T16:15:00Z",
+      "completed": true,
+      "home_team": "Lille",
+      "away_team": "Auxerre",
+      "scores": [
+        {
+          "name": "Lille",
+          "score": "1"
+        },
+        {
+          "name": "Auxerre",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876384",
+      "espn_mac": "Lille - AJ Auxerre",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
