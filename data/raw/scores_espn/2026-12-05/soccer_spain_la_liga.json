@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-05T17:30:44Z",
+  "league": "soccer_spain_la_liga",
+  "endpoint": "espn/esp.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-05"
+    ]
+  },
+  "response": [
+    {
+      "id": "48c892928774ec33befa04f76c52cb4a",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-05T13:00:00Z",
+      "completed": true,
+      "home_team": "Real Racing Club de Santander",
+      "away_team": "Deportivo La Coruña",
+      "scores": [
+        {
+          "name": "Real Racing Club de Santander",
+          "score": "1"
+        },
+        {
+          "name": "Deportivo La Coruña",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882780",
+      "espn_mac": "Racing Santander - Deportivo",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

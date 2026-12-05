@@ -1,0 +1,122 @@
+{
+  "fetched_at_utc": "2026-12-05T17:30:44Z",
+  "league": "soccer_germany_bundesliga",
+  "endpoint": "espn/ger.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-05"
+    ]
+  },
+  "response": [
+    {
+      "id": "5089643216359c9456d425930e6c57d9",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "completed": true,
+      "home_team": "Augsburg",
+      "away_team": "1. FC Köln",
+      "scores": [
+        {
+          "name": "Augsburg",
+          "score": "2"
+        },
+        {
+          "name": "1. FC Köln",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884713",
+      "espn_mac": "FC Augsburg - FC Cologne",
+      "espn_benzerlik": 0.73
+    },
+    {
+      "id": "a7ef7acc0225e0ff03816f515299f248",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "completed": true,
+      "home_team": "Bayer Leverkusen",
+      "away_team": "Borussia Monchengladbach",
+      "scores": [
+        {
+          "name": "Bayer Leverkusen",
+          "score": "3"
+        },
+        {
+          "name": "Borussia Monchengladbach",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884716",
+      "espn_mac": "Bayer Leverkusen - Borussia Mönchengladbach",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "cd71180a378c01105112f52d2764b922",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "completed": true,
+      "home_team": "RB Leipzig",
+      "away_team": "FSV Mainz 05",
+      "scores": [
+        {
+          "name": "RB Leipzig",
+          "score": "1"
+        },
+        {
+          "name": "FSV Mainz 05",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884717",
+      "espn_mac": "RB Leipzig - Mainz",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "08bc048e18105e5b3e41fae5d67a0500",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "completed": true,
+      "home_team": "Union Berlin",
+      "away_team": "Hamburger SV",
+      "scores": [
+        {
+          "name": "Union Berlin",
+          "score": "1"
+        },
+        {
+          "name": "Hamburger SV",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884712",
+      "espn_mac": "1. FC Union Berlin - Hamburg SV",
+      "espn_benzerlik": 0.95
+    },
+    {
+      "id": "2d1c66b6eb335336d2dd0739e090ed37",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "completed": true,
+      "home_team": "SC Freiburg",
+      "away_team": "TSG Hoffenheim",
+      "scores": [
+        {
+          "name": "SC Freiburg",
+          "score": "1"
+        },
+        {
+          "name": "TSG Hoffenheim",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884715",
+      "espn_mac": "SC Freiburg - TSG Hoffenheim",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
