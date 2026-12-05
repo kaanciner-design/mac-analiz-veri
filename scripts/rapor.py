@@ -33,6 +33,8 @@ LIG = {
     "soccer_fifa_world_cup_qualifiers_europe": "DK Elemeleri (Avrupa)",
     "soccer_fifa_world_cup_qualifiers_south_america": "DK Elemeleri (G. Amerika)",
     "soccer_england_league1": "League One", "soccer_england_league2": "League Two", "soccer_spain_segunda_division": "İspanya 2. Lig", "soccer_brazil_campeonato": "Brezilya Série A",
+    "soccer_fa_cup": "FA Cup", "soccer_england_efl_cup": "İngiltere Lig Kupası", "soccer_spain_copa_del_rey": "Kral Kupası",
+    "soccer_italy_coppa_italia": "İtalya Kupası", "soccer_germany_dfb_pokal": "Almanya Kupası", "soccer_france_coupe_de_france": "Fransa Kupası",
 }
 SONUC = {"1": "Ev sahibi", "X": "Beraberlik", "2": "Deplasman"}
 ROL = ("Favori", "İkinci", "En zayıf ihtimal")

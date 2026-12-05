@@ -22,6 +22,12 @@ const LEAGUES = {
   soccer_england_league2: "eng.4",
   soccer_spain_segunda_division: "esp.2",
   soccer_brazil_campeonato: "bra.1",
+  soccer_fa_cup: "eng.fa",
+  soccer_england_efl_cup: "eng.league_cup",
+  soccer_spain_copa_del_rey: "esp.copa_del_rey",
+  soccer_italy_coppa_italia: "ita.coppa_italia",
+  soccer_germany_dfb_pokal: "ger.dfb_pokal",
+  soccer_france_coupe_de_france: "fra.coupe_de_france",
 };
 const LIVE_TTL = 30; // saniye
 const OUR_TTL = 300; // bizim maç listemiz daha seyrek değişir

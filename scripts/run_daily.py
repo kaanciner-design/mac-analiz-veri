@@ -110,6 +110,12 @@ LEAGUE_NAMES = {
     "soccer_england_league2": "İngiltere League Two",
     "soccer_spain_segunda_division": "İspanya 2. Lig",
     "soccer_brazil_campeonato": "Brezilya Série A",
+    "soccer_fa_cup": "FA Cup",
+    "soccer_england_efl_cup": "İngiltere Lig Kupası",
+    "soccer_spain_copa_del_rey": "İspanya Kral Kupası",
+    "soccer_italy_coppa_italia": "İtalya Kupası",
+    "soccer_germany_dfb_pokal": "Almanya Kupası",
+    "soccer_france_coupe_de_france": "Fransa Kupası",
 }
 
 # AI bağlamı: lig ortalaması ve kendi başarı kaydımız ancak bu kadar örnekle anlamlı sayılır.
@@ -319,7 +325,19 @@ def has_upcoming(leagues: list[str], cfg: dict) -> bool:
     return False
 
 
-def plan_odds(leagues: list[str], cfg: dict, remaining: int | None) -> list[str]:
+def has_event_soon(client: "OddsClient | None", league: str, horizon: datetime) -> bool:
+    """Ücretsiz /events uç noktasıyla ligde horizon'a kadar maç var mı. Bilinemezse True (eski davranış)."""
+    if client is None:
+        return True
+    try:
+        events = client.get(f"/sports/{league}/events", league)  # kota harcamaz
+    except Exception as e:
+        log(f"{league}: fikstür kontrolü yapılamadı ({e}); oran çekilecek")
+        return True
+    return any(NOW < parse_time(ev["commence_time"]) <= horizon for ev in events or [])
+
+
+def plan_odds(leagues: list[str], cfg: dict, remaining: int | None, client: "OddsClient | None" = None) -> list[str]:
     """Hangi liglerin oranı çekilecek; aylık krediyi ay sonuna kadar yetecek şekilde böler.
 
     Zorunlu: 48 saat içinde tahmini henüz kaydedilmemiş maçı olan lig ya da fikstür bilgisi eski olan lig.
@@ -335,7 +353,11 @@ def plan_odds(leagues: list[str], cfg: dict, remaining: int | None) -> list[str]
     for lg in leagues:
         latest = latest_odds_file(lg)
         if latest is None or (TODAY - latest[0]).days >= oc["odds_refresh_days"]:
-            mandatory.append(lg)
+            # Kupalar gibi seyrek oynanan ligler için boşuna kredi harcanmasın: önce ücretsiz fikstüre bak.
+            if has_event_soon(client, lg, horizon):
+                mandatory.append(lg)
+            else:
+                log(f"{lg}: fikstürde {oc['odds_lookahead_hours']} saat içinde maç yok, oran çekilmiyor (kredi harcanmadı)")
             continue
         upcoming = [ev for ev in latest[1].get("response") or [] if NOW < parse_time(ev["commence_time"]) <= horizon]
         if not upcoming:
@@ -417,6 +439,12 @@ ESPN_LEAGUES = {
     "soccer_england_league2": "eng.4",
     "soccer_spain_segunda_division": "esp.2",
     "soccer_brazil_campeonato": "bra.1",
+    "soccer_fa_cup": "eng.fa",
+    "soccer_england_efl_cup": "eng.league_cup",
+    "soccer_spain_copa_del_rey": "esp.copa_del_rey",
+    "soccer_italy_coppa_italia": "ita.coppa_italia",
+    "soccer_germany_dfb_pokal": "ger.dfb_pokal",
+    "soccer_france_coupe_de_france": "fra.coupe_de_france",
 }
 ESPN_KICKOFF_TOLERANCE = timedelta(minutes=20)
 ESPN_LOOKBACK_DAYS = 7  # The Odds API en fazla 3 gün geriye skor verir; ESPN'de birkaç günlük kesinti de telafi edilir
@@ -436,6 +464,36 @@ def _team_similarity(a: str, b: str) -> float:
     if fa and fb and (fa in fb or fb in fa):
         return 1.0
     return difflib.SequenceMatcher(None, fa, fb).ratio()
+
+
+# Uzatma/penaltı olabilen kupalar: skor 90 dakikaya göre değerlendirilir.
+CUP_LEAGUES = {"soccer_fa_cup", "soccer_england_efl_cup", "soccer_spain_copa_del_rey", "soccer_italy_coppa_italia",
+               "soccer_germany_dfb_pokal", "soccer_france_coupe_de_france"}
+_MINUTE = re.compile(r"^\s*(\d+)")
+
+
+def _regulation_score(comp: dict, teams: dict) -> tuple[int, int] | None:
+    """Uzatmaya/penaltıya giden kupa maçında 90 dakika skoru (tahminler 90 dakikaya göre).
+
+    ESPN'in skoru uzatma gollerini içerir; gol listesinden 90+ uzatma dakikaları dahil, 91. dakikadan önceki
+    goller sayılır. Gol listesi son skorla tutmazsa (eksik veri) None: maç değerlendirilmez, yanlış sonuç yazılmaz.
+    """
+    side = {c["team"]["id"]: c.get("homeAway") for c in teams.values()}
+    reg = {"home": 0, "away": 0}
+    total = {"home": 0, "away": 0}
+    for g in comp.get("details") or []:
+        if not g.get("scoringPlay") or g.get("shootout"):
+            continue
+        who = side.get((g.get("team") or {}).get("id"))
+        m = _MINUTE.match(((g.get("clock") or {}).get("displayValue")) or "")
+        if who not in reg or not m:
+            return None
+        total[who] += 1
+        if int(m.group(1)) <= 90:
+            reg[who] += 1
+    if total["home"] != int(teams["home"]["score"]) or total["away"] != int(teams["away"]["score"]):
+        return None
+    return reg["home"], reg["away"]
 
 
 def _espn_finished(slug: str, day: date) -> list[dict] | None:
@@ -459,9 +517,17 @@ def _espn_finished(slug: str, day: date) -> list[dict] | None:
         if not ((ev.get("status") or {}).get("type") or {}).get("completed") or not {"home", "away"} <= teams.keys():
             continue
         try:
+            h, a = int(teams["home"]["score"]), int(teams["away"]["score"])
+            status = (((ev.get("status") or {}).get("type") or {}).get("name")) or ""
+            if status in ("STATUS_FINAL_AET", "STATUS_FINAL_PEN"):
+                reg = _regulation_score(comp, teams)
+                if reg is None:
+                    log(f"ESPN {slug}: {ev.get('name')} uzatmalı, 90 dk skoru çıkarılamadı; atlanıyor")
+                    continue
+                h, a = reg
             games.append({"id": ev["id"], "start": parse_time(ev["date"]),
                           "home": teams["home"]["team"]["displayName"], "away": teams["away"]["team"]["displayName"],
-                          "h": int(teams["home"]["score"]), "a": int(teams["away"]["score"])})
+                          "h": h, "a": a})
         except (KeyError, TypeError, ValueError):
             continue
     return games
@@ -1663,11 +1729,11 @@ def main() -> int:
         active_fallback = [lg for lg in active if lg in fallback]
         odds_leagues = []
         if active_main:
-            odds_leagues = plan_odds(active_main, cfg, client.remaining)
+            odds_leagues = plan_odds(active_main, cfg, client.remaining, client)
             ok &= step("ORAN ÇEK", fetch_odds, client, odds_leagues, cfg)
         if active_fallback and not has_upcoming(active_main, cfg):
             log(f"ana liglerde {cfg['odds']['odds_lookahead_hours']} saatte maç yok; milli takım turnuvalarına bakılıyor")
-            extra = plan_odds(active_fallback, cfg, client.remaining)
+            extra = plan_odds(active_fallback, cfg, client.remaining, client)
             odds_leagues = odds_leagues + extra
             ok &= step("MİLLİ MAÇ ORAN ÇEK", fetch_odds, client, extra, cfg)
         HEALTH["sayilar"]["oran_ligleri"] = odds_leagues
@@ -1675,6 +1741,11 @@ def main() -> int:
         # Sezonu biten ligin bekleyen tahminleri olabilir; skor için aktiflik şartı yok.
         ok &= step("ESPN SONUÇ", fetch_espn_scores, leagues, cfg)
         score_leagues = leagues_needing_scores(leagues, cfg)
+        # Kupalarda The Odds API skoru uzatma gollerini içerebilir (tahmin 90 dakikaya göre) → yedek kullanılmaz.
+        skipped_cups = [lg for lg in score_leagues if lg in CUP_LEAGUES]
+        if skipped_cups:
+            warn(f"kupa maçı skoru ESPN'de bulunamadı, yedek kaynak kullanılmıyor (uzatma riski): {skipped_cups}")
+        score_leagues = [lg for lg in score_leagues if lg not in CUP_LEAGUES]
         HEALTH["sayilar"]["skor_ligleri"] = score_leagues
         if score_leagues:
             ok &= step("SONUÇ ÇEK", fetch_scores, client, score_leagues, cfg)
