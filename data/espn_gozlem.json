@@ -1,11 +1,11 @@
 {
- "guncelleme_utc": "2026-12-05T16:33:28+00:00",
+ "guncelleme_utc": "2026-12-05T17:34:12+00:00",
  "ozet": {
   "uyumlu": 0,
   "UYUSMAZ": 0,
-  "sadece_espn": 21,
+  "sadece_espn": 29,
   "espn_bulamadi": 0,
-  "ikisinde_de_yok": 0
+  "ikisinde_de_yok": 1
  },
  "erisilemeyen": [],
  "maclar": [
@@ -200,6 +200,46 @@
    "durum": "sadece_espn"
   },
   {
+   "mac_id": "c1b32a69a95876364c09e6c6fbae8a18",
+   "mac": "Aston Villa - Crystal Palace",
+   "baslama_utc": "2026-12-05T15:00:00Z",
+   "odds_api": null,
+   "espn": "3-3",
+   "espn_mac": "Aston Villa - Crystal Palace",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "88d35821624d281c227d9e8d6aa4e2b8",
+   "mac": "Bournemouth - Hull City",
+   "baslama_utc": "2026-12-05T15:00:00Z",
+   "odds_api": null,
+   "espn": "0-2",
+   "espn_mac": "AFC Bournemouth - Hull City",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "fead8c029f933d58e55e0bd36236e87e",
+   "mac": "Manchester United - Coventry City",
+   "baslama_utc": "2026-12-05T15:00:00Z",
+   "odds_api": null,
+   "espn": null,
+   "espn_mac": null,
+   "benzerlik": 0.43,
+   "durum": "ikisinde_de_yok"
+  },
+  {
+   "mac_id": "d9b748c2294aa4a1c25edef3545c3dc1",
+   "mac": "Leeds United - Ipswich Town",
+   "baslama_utc": "2026-12-05T15:00:00Z",
+   "odds_api": null,
+   "espn": "2-1",
+   "espn_mac": "Leeds United - Ipswich Town",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
    "mac_id": "48c892928774ec33befa04f76c52cb4a",
    "mac": "Real Racing Club de Santander - Deportivo La Coruña",
    "baslama_utc": "2026-12-05T13:00:00Z",
@@ -216,6 +256,56 @@
    "odds_api": null,
    "espn": "2-0",
    "espn_mac": "Monza - Como",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "5089643216359c9456d425930e6c57d9",
+   "mac": "Augsburg - 1. FC Köln",
+   "baslama_utc": "2026-12-05T14:30:00Z",
+   "odds_api": null,
+   "espn": "2-0",
+   "espn_mac": "FC Augsburg - FC Cologne",
+   "benzerlik": 0.73,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "a7ef7acc0225e0ff03816f515299f248",
+   "mac": "Bayer Leverkusen - Borussia Monchengladbach",
+   "baslama_utc": "2026-12-05T14:30:00Z",
+   "odds_api": null,
+   "espn": "3-1",
+   "espn_mac": "Bayer Leverkusen - Borussia Mönchengladbach",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "cd71180a378c01105112f52d2764b922",
+   "mac": "RB Leipzig - FSV Mainz 05",
+   "baslama_utc": "2026-12-05T14:30:00Z",
+   "odds_api": null,
+   "espn": "1-3",
+   "espn_mac": "RB Leipzig - Mainz",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "08bc048e18105e5b3e41fae5d67a0500",
+   "mac": "Union Berlin - Hamburger SV",
+   "baslama_utc": "2026-12-05T14:30:00Z",
+   "odds_api": null,
+   "espn": "1-2",
+   "espn_mac": "1. FC Union Berlin - Hamburg SV",
+   "benzerlik": 0.95,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "2d1c66b6eb335336d2dd0739e090ed37",
+   "mac": "SC Freiburg - TSG Hoffenheim",
+   "baslama_utc": "2026-12-05T14:30:00Z",
+   "odds_api": null,
+   "espn": "1-1",
+   "espn_mac": "SC Freiburg - TSG Hoffenheim",
    "benzerlik": 1.0,
    "durum": "sadece_espn"
   }
@@ -495,9 +585,9 @@
    "tarih": "2026-12-05",
    "uyumlu": 0,
    "UYUSMAZ": 0,
-   "sadece_espn": 21,
+   "sadece_espn": 29,
    "espn_bulamadi": 0,
-   "ikisinde_de_yok": 0,
+   "ikisinde_de_yok": 1,
    "erisilemeyen": 0
   }
  ]
