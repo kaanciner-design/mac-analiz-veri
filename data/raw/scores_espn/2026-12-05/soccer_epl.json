@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-05T17:30:44Z",
+  "fetched_at_utc": "2026-12-05T20:30:45Z",
   "league": "soccer_epl",
   "endpoint": "espn/eng.1/scoreboard",
   "params": {
@@ -95,6 +95,28 @@
       "espn_id": "401879211",
       "espn_mac": "Leeds United - Ipswich Town",
       "espn_benzerlik": 1.0
+    },
+    {
+      "id": "dfaf905afe62b3d0dbfe1757da362f21",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-05T17:30:00Z",
+      "completed": true,
+      "home_team": "Nottingham Forest",
+      "away_team": "Brighton and Hove Albion",
+      "scores": [
+        {
+          "name": "Nottingham Forest",
+          "score": "0"
+        },
+        {
+          "name": "Brighton and Hove Albion",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878747",
+      "espn_mac": "Nottingham Forest - Brighton & Hove Albion",
+      "espn_benzerlik": 0.95
     }
   ]
 }

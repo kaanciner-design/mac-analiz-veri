@@ -1,0 +1,100 @@
+{
+  "fetched_at_utc": "2026-12-05T17:30:44Z",
+  "league": "soccer_epl",
+  "endpoint": "espn/eng.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-05"
+    ]
+  },
+  "response": [
+    {
+      "id": "04d179c8e39e54b01cb2a4477a92b5f5",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-05T12:30:00Z",
+      "completed": true,
+      "home_team": "Chelsea",
+      "away_team": "Liverpool",
+      "scores": [
+        {
+          "name": "Chelsea",
+          "score": "3"
+        },
+        {
+          "name": "Liverpool",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879213",
+      "espn_mac": "Chelsea - Liverpool",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "c1b32a69a95876364c09e6c6fbae8a18",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "completed": true,
+      "home_team": "Aston Villa",
+      "away_team": "Crystal Palace",
+      "scores": [
+        {
+          "name": "Aston Villa",
+          "score": "3"
+        },
+        {
+          "name": "Crystal Palace",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879215",
+      "espn_mac": "Aston Villa - Crystal Palace",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "88d35821624d281c227d9e8d6aa4e2b8",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "completed": true,
+      "home_team": "Bournemouth",
+      "away_team": "Hull City",
+      "scores": [
+        {
+          "name": "Bournemouth",
+          "score": "0"
+        },
+        {
+          "name": "Hull City",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879216",
+      "espn_mac": "AFC Bournemouth - Hull City",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "d9b748c2294aa4a1c25edef3545c3dc1",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "completed": true,
+      "home_team": "Leeds United",
+      "away_team": "Ipswich Town",
+      "scores": [
+        {
+          "name": "Leeds United",
+          "score": "2"
+        },
+        {
+          "name": "Ipswich Town",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879211",
+      "espn_mac": "Leeds United - Ipswich Town",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-05T17:30:44Z",
+  "fetched_at_utc": "2026-12-05T20:30:45Z",
   "league": "soccer_germany_bundesliga",
   "endpoint": "espn/ger.1/scoreboard",
   "params": {
@@ -116,6 +116,28 @@
       "kaynak": "espn",
       "espn_id": "401884715",
       "espn_mac": "SC Freiburg - TSG Hoffenheim",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "550c0c298df8a95f8c64eba817ec8f55",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-05T17:30:00Z",
+      "completed": true,
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "Werder Bremen",
+      "scores": [
+        {
+          "name": "Eintracht Frankfurt",
+          "score": "2"
+        },
+        {
+          "name": "Werder Bremen",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884714",
+      "espn_mac": "Eintracht Frankfurt - Werder Bremen",
       "espn_benzerlik": 1.0
     }
   ]
