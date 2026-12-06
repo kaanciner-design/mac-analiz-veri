@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-06T11:22:04Z",
+  "guncelleme_utc": "2026-12-06T11:29:43Z",
   "mac_sayisi": 28,
   "maclar": [
     {
@@ -6048,17 +6048,9 @@
         "paketler": {
           "saglam": {
             "ad": "Sağlam",
-            "olasilik": 0.5806,
-            "mantik": "Sevilla ve Fiorentina'nın kaybetmeyeceği, Notts County'nin ise en az 2 gol atacağı maçlar.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Matches where Sevilla and Fiorentina won't lose, and Notts County will score at least 2 goals.",
-              "es": "Partidos en los que Sevilla y Fiorentina no perderán, y en los que Notts County marcará al menos 2 goles.",
-              "de": "Spiele, in denen Sevilla und Fiorentina nicht verlieren werden und Notts County mindestens 2 Tore erzielen wird.",
-              "fr": "Matchs où Séville et la Fiorentina ne perdront pas, et où Notts County marquera au moins 2 buts.",
-              "it": "Partite in cui il Siviglia e la Fiorentina non perderanno, mentre il Notts County segnerà almeno 2 gol.",
-              "pt": "Jogos em que o Sevilla e a Fiorentina não perderão, e o Notts County marcará pelo menos 2 gols."
-            },
+            "olasilik": 0.6532,
+            "mantik": null,
+            "kaynak": "kural",
             "secimler": [
               {
                 "mac_id": "dce7c3c907eb304c1884dc9f87ecda2f",
@@ -6078,9 +6070,9 @@
                 "ev_sahibi": "Guiseley AFC",
                 "deplasman": "Notts County FC",
                 "baslama_utc": "2026-12-07T19:30:00Z",
-                "kod": "ust15",
-                "etiket": "En az 2 gol",
-                "olasilik": 0.8082,
+                "kod": "dep_gol",
+                "etiket": "Notts County FC gol atar",
+                "olasilik": 0.876,
                 "skor": null,
                 "tuttu": null
               },
@@ -6090,9 +6082,9 @@
                 "ev_sahibi": "Fiorentina",
                 "deplasman": "Cagliari",
                 "baslama_utc": "2026-12-07T19:45:00Z",
-                "kod": "1X",
-                "etiket": "Fiorentina kaybetmez",
-                "olasilik": 0.8174,
+                "kod": "ev_gol",
+                "etiket": "Fiorentina gol atar",
+                "olasilik": 0.8485,
                 "skor": null,
                 "tuttu": null
               }
@@ -6103,15 +6095,15 @@
           "dengeli": {
             "ad": "Dengeli",
             "olasilik": 0.2549,
-            "mantik": "Maçlarda en az 2 gol, Sevilla'nın kaybetmeyeceği ve en az 2 gol, Sassuolo'nun gol atacağı ve toplamda en fazla 3 gol olacağı öngörülüyor.",
+            "mantik": "Kasımpaşa-Göztepe maçında gol beklentisi yüksek. Sevilla evinde kaybetmez ve en az 2 gol atar. Sassuolo'nun gol atması ve Fiorentina-Cagliari maçında 3 gol civarı olması muhtemel.",
             "kaynak": "yapay_zeka",
             "mantik_ceviri": {
-              "en": "In matches, at least 2 goals, Sevilla not losing, and at least 2 goals, Sassuolo scoring, and a total of at most 3 goals are predicted.",
-              "es": "En los partidos se prevé al menos 2 goles, que el Sevilla no perderá y que el Sassuolo marcará, y que habrá como máximo 3 goles en total.",
-              "de": "Bei den Spielen wird erwartet, dass mindestens 2 Tore fallen, Sevilla nicht verlieren wird und Sassuolo mindestens 2 Tore erzielen wird, wobei insgesamt höchstens 3 Tore fallen.",
-              "fr": "Dans les matchs, il est prévu au moins 2 buts, que le Séville ne perdra pas, et au moins 2 buts, que Sassuolo marquera, avec au maximum 3 buts au total.",
-              "it": "Nelle partite si prevede almeno 2 gol, che il Sevilla non perderà e almeno 2 gol, che il Sassuolo segnerà, e un totale di al massimo 3 gol.",
-              "pt": "Prevê-se que a partida tenha pelo menos 2 gols, que o Sevilla não perca e que o Sassuolo marque pelo menos 2 gols, com no máximo 3 gols no total."
+              "en": "High goal expectation in the Kasımpaşa-Göztepe match. Sevilla will not lose at home and is likely to score at least 2 goals. Sassuolo scoring and the Fiorentina-Cagliari match producing around 3 goals are both likely.",
+              "es": "En el partido Kasımpaşa-Göztepe se espera una alta cantidad de goles. Sevilla no pierde en casa y marcará al menos 2 goles. Es probable que Sassuolo marque y que en el partido Fiorentina-Cagliari haya alrededor de 3 goles.",
+              "de": "Im Spiel Kasımpaşa gegen Göztepe wird mit einer hohen Torerwartung gerechnet. Sevilla verliert im eigenen Stadion nicht und erzielt mindestens 2 Tore. Es ist wahrscheinlich, dass Sassuolo trifft und das Spiel Fiorentina gegen Cagliari etwa 3 Tore bringt.",
+              "fr": "Le nombre de buts attendus est élevé dans le match Kasımpaşa-Göztepe. Séville ne perd pas à domicile et marque au moins 2 buts. Il est probable que Sassuolo marque et que le match Fiorentina-Cagliari compte environ 3 buts.",
+              "it": "La partita Kasımpaşa-Göztepe ha un'alta aspettativa di gol. Il Siviglia non perde in casa e segna almeno 2 gol. È probabile che il Sassuolo segni e che la partita Fiorentina-Cagliari finisca con circa 3 gol.",
+              "pt": "A expectativa de gols no jogo Kasımpaşa-Göztepe é alta. O Sevilla não perde em casa e marca pelo menos 2 gols. É provável que o Sassuolo marque gols e que o jogo Fiorentina-Cagliari tenha por volta de 3 gols."
             },
             "secimler": [
               {
@@ -6121,7 +6113,7 @@
                 "deplasman": "Goztepe",
                 "baslama_utc": "2026-12-07T17:00:00Z",
                 "kod": "ust15",
-                "etiket": "En az 2 gol",
+                "etiket": "Maçta en az 2 gol",
                 "olasilik": 0.7603,
                 "skor": null,
                 "tuttu": null
@@ -6133,7 +6125,7 @@
                 "deplasman": "Málaga",
                 "baslama_utc": "2026-12-07T20:00:00Z",
                 "kod": "1X_ust15",
-                "etiket": "Sevilla kaybetmez ve en az 2 gol",
+                "etiket": "Sevilla kaybetmez ve maçta en az 2 gol",
                 "olasilik": 0.6961,
                 "skor": null,
                 "tuttu": null
@@ -6157,7 +6149,7 @@
                 "deplasman": "Cagliari",
                 "baslama_utc": "2026-12-07T19:45:00Z",
                 "kod": "alt35",
-                "etiket": "En fazla 3 gol",
+                "etiket": "Maçta en fazla 3 gol",
                 "olasilik": 0.6752,
                 "skor": null,
                 "tuttu": null
@@ -6168,16 +6160,16 @@
           },
           "cesur": {
             "ad": "Cesur",
-            "olasilik": 0.0488,
-            "mantik": "Karşılıklı goller, en az 3 goller ve Fiorentina'nın kazanıp en az 2 gol atacağı maçlar ile Notts County'nin en az 3 gol atacağı öngörülüyor.",
+            "olasilik": 0.0583,
+            "mantik": "Kasımpaşa-Göztepe ve Venezia-Sassuolo maçlarında iki takımın da gol atması sürpriz değil. Sevilla'nın gol atması ve Fiorentina'nın kazanması, Notts County maçında ise en az 3 gol olması bekleniyor.",
             "kaynak": "yapay_zeka",
             "mantik_ceviri": {
-              "en": "Both teams to score, 3 or more goals, and matches where Fiorentina win and score at least 2 goals are predicted, along with Notts County scoring at least 3 goals.",
-              "es": "Se prevé que ambos equipos marquen, que haya 3 goles o más, y que Fiorentina gane y marque al menos 2 goles, así como que Notts County marque 3 goles o más.",
-              "de": "Beidseitige Tore, 3 oder mehr Tore sowie Spiele, in denen Fiorentina gewinnt und mindestens 2 Tore erzielt, sowie Notts County mit mindestens 3 erzielten Toren werden vorhergesagt.",
-              "fr": "Les buts des deux équipes, 3 buts ou plus et les matchs où la Fiorentina l'emporte en marquant au moins 2 buts, ainsi que ceux où Notts County marque au moins 3 buts, sont prévus.",
-              "it": "Si prevedono partite con gol di entrambe le squadre, con 3 o più gol e con una vittoria della Fiorentina che segna almeno 2 gol, oltre a partite in cui il Notts County segnerà almeno 3 gol.",
-              "pt": "Ambas as equipes marcarem, 3 ou mais gols e jogos em que a Fiorentina vence e marca pelo menos 2 gols, além de o Notts County marcar pelo menos 3 gols, são os cenários previstos."
+              "en": "Kasımpaşa-Göztepe and Venezia-Sassuolo matches: both teams scoring is no surprise. Sevilla scoring and Fiorentina winning are expected, and in the Notts County match, 3 or more goals are expected.",
+              "es": "Que ambos equipos marquen en los partidos Kasımpaşa-Göztepe y Venezia-Sassuolo no es una sorpresa. Se espera que el Sevilla marque y que la Fiorentina gane, mientras que en el partido del Notts County se espera que haya 3 goles o más.",
+              "de": "Dass in den Spielen Kasımpaşa–Göztepe und Venezia–Sassuolo beide Teams treffen, ist keine Überraschung. Für Sevilla wird ein Treffer erwartet, und Fiorentina dürfte gewinnen; im Spiel gegen Notts County wird hingegen mit 3 oder mehr Toren gerechnet.",
+              "fr": "Le fait que les deux équipes marquent dans les matchs Kasımpaşa-Göztepe et Venezia-Sassuolo n'a rien de surprenant. Il est attendu que Sevilla marque et que Fiorentina gagne, tandis que dans le match Notts County, il est attendu 3 buts ou plus.",
+              "it": "Le partite Kasımpaşa-Göztepe e Venezia-Sassuolo non sorprendono: è previsto che entrambe le squadre segnino in ciascuna gara. Per il match Sevilla-Fiorentina ci si aspetta che il Sevilla segni e che la Fiorentina vinca, mentre nella partita del Notts County è atteso che si verifichino 3 o più gol.",
+              "pt": "Na partida Kasımpaşa-Göztepe e na partida Venezia-Sassuolo, o fato de as duas equipes marcarem não é surpresa. Espera-se que o Sevilla marque gols e que a Fiorentina vença, enquanto na partida do Notts County são esperados 3 ou mais gols."
             },
             "secimler": [
               {
@@ -6198,9 +6190,9 @@
                 "ev_sahibi": "Sevilla",
                 "deplasman": "Málaga",
                 "baslama_utc": "2026-12-07T20:00:00Z",
-                "kod": "ust",
-                "etiket": "En az 3 gol",
-                "olasilik": 0.5459,
+                "kod": "dep_gol",
+                "etiket": "Málaga gol atar",
+                "olasilik": 0.5393,
                 "skor": null,
                 "tuttu": null
               },
@@ -6222,9 +6214,9 @@
                 "ev_sahibi": "Fiorentina",
                 "deplasman": "Cagliari",
                 "baslama_utc": "2026-12-07T19:45:00Z",
-                "kod": "1_ust15",
-                "etiket": "Fiorentina kazanır ve en az 2 gol",
-                "olasilik": 0.4778,
+                "kod": "1",
+                "etiket": "Fiorentina kazanır",
+                "olasilik": 0.5781,
                 "skor": null,
                 "tuttu": null
               },
@@ -6235,7 +6227,7 @@
                 "deplasman": "Notts County FC",
                 "baslama_utc": "2026-12-07T19:30:00Z",
                 "kod": "ust",
-                "etiket": "En az 3 gol",
+                "etiket": "Maçta en az 3 gol",
                 "olasilik": 0.5923,
                 "skor": null,
                 "tuttu": null
