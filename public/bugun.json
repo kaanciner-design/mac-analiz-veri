@@ -1,232 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-06T11:29:43Z",
-  "mac_sayisi": 28,
+  "guncelleme_utc": "2026-12-06T11:34:07Z",
+  "mac_sayisi": 27,
   "maclar": [
-    {
-      "mac_id": "388c70bbc3bc49af4a2245b4caebd730",
-      "lig": "soccer_italy_serie_a",
-      "ev_sahibi": "Genoa",
-      "deplasman": "Torino",
-      "baslama_utc": "2026-12-06T11:30:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.4218,
-        "X": 0.3081,
-        "2": 0.2701
-      },
-      "tahmin": "1",
-      "guven": 0.1137,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.4243,
-          "alt": 0.5757
-        },
-        "tahmin": "alt",
-        "guven": 0.1514,
-        "kaynak_sayisi": 13
-      },
-      "ai_metin": "Genoa, ev sahibi avantajıyla %42 olasılıkla önde, ancak fark belirgin değil; iki takım da alt sıralarda, lidere 19 ve 21 puan geride. Genoa son beş maçta toparlanırken Torino son beşte sadece bir beraberlik alıp dokuz gol yedi ve deplasmanda da zorlanıyor, bu yüzden ev sahibinin formu bu hafif üstünlüğü destekliyor. Maç, güçlü tahmin listesine alınmadı; çünkü olasılıklar dengeli ve 24 kaynağın hemfikirliği bu maçta öne çıkan bir güven sinyali üretmiyor.",
-      "ai_metinler": {
-        "en": "Genoa leads with a 42% probability thanks to home advantage, but the gap is not significant; both teams sit in the lower table positions, 19 and 21 points behind the leader. Genoa has been recovering over its last five matches, while Torino has taken just one draw in its last five and conceded nine goals, and it is also struggling away from home, so the home side's form supports this slight edge. The match was not included in the strong prediction list, because the probabilities are balanced and the agreement among 24 sources does not produce a notable confidence signal for this match.",
-        "es": "Genoa, ev sahibi avantajıyla %42 olasılıkla önde, ancak fark belirgin değil; iki takım da alt sıralarda, lidere 19 ve 21 puan geride. Genoa son beş maçta toparlanırken Torino son beşte sadece bir beraberlik alıp dokuz gol yedi ve deplasmanda da zorlanıyor, bu yüzden ev sahibinin formu bu hafif üstünlüğü destekliyor. Maç, güçlü tahmin listesine alınmadı; çünkü olasılıklar dengeli ve 24 kaynağın hemfikirliği bu maçta öne çıkan bir güven sinyali üretmiyor.",
-        "de": "Genoa liegt dank des Heimvorteils mit einer Wahrscheinlichkeit von 42% vorne, der Vorsprung ist jedoch nicht deutlich. Beide Mannschaften stehen in den unteren Tabellenregionen, 19 bzw. 21 Punkte hinter dem Spitzenreiter. Genoa hat sich in den letzten fünf Spielen gefangen, während Torino aus den letzten fünf Partien nur ein Unentschieden holte, neun Gegentore kassierte und auch auswärts Mühe hat. Die Form des Gastgebers stützt daher diesen leichten Vorteil. Die Partie wurde nicht in die Liste der starken Vorhersagen aufgenommen, da die Wahrscheinlichkeiten ausgeglichen sind und die Übereinstimmung der 24 Quellen in diesem Spiel kein deutliches Vertrauenssignal ergibt.",
-        "fr": "Genoa, grâce à l'avantage du terrain, est donné favori avec une probabilité de 42 %, mais l'écart n'est pas marqué ; les deux équipes sont dans le bas du classement, à 19 et 21 points du leader. Genoa a retrouvé de la solidité sur les cinq derniers matchs, tandis que Torino n'a pris qu'un seul point sur les cinq dernières rencontres, encaissé neuf buts et peine également à l'extérieur ; la forme du club local vient donc soutenir cet léger avantage. Cette rencontre n'a pas été retenue dans la liste des pronostics forts, car les probabilités sont équilibrées et le consensus de 24 sources ne produit pas de signal de confiance marqué pour ce match.",
-        "it": "Genoa, ev sahibi avantajıyla %42 olasılıkla önde, ancak fark belirgin değil; iki takım da alt sıralarda, lidere 19 ve 21 puan geride. Genoa son beş maçta toparlanırken Torino son beşte sadece bir beraberlik alıp dokuz gol yedi ve deplasmanda da zorlanıyor, bu yüzden ev sahibinin formu bu hafif üstünlüğü destekliyor. Maç, güçlü tahmin listesine alınmadı; çünkü olasılıklar dengeli ve 24 kaynağın hemfikirliği bu maçta öne çıkan bir güven sinyali üretmiyor.",
-        "pt": "Genoa, mandante com vantagem, está à frente com 42% de probabilidade, mas a diferença não é marcante; as duas equipes estão nas posições inferiores da tabela, 19 e 21 pontos atrás do líder. O Genoa vem se recuperando nas últimas cinco partidas, enquanto o Torino somou apenas um empate nas últimas cinco e sofreu nove gols, além de ter dificuldades fora de casa, por isso a boa fase do mandante reforça essa leve vantagem. A partida não foi incluída na lista de palpites fortes, pois as probabilidades estão equilibradas e a concordância de 24 fontes não gera um sinal de confiança destacado para este jogo."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Inter Milan",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 4,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Sassuolo",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "AC Milan",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-01",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Lecce",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-10-28",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Juventus",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 7,
-            "yenilen": 7,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 6,
-            "yenilen": 3,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 4,
-            "yenilen": 7,
-            "ust25": 2
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Lazio",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Napoli",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-07",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Lecce",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-01",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Frosinone",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-10-27",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Como",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 3,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 4,
-            "atilan": 3,
-            "yenilen": 9,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 8,
-            "yenilen": 9,
-            "ust25": 4
-          },
-          "deplasman": {
-            "mac": 3,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 3,
-            "yenilen": 3,
-            "ust25": 1
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-11-29T05:37:19Z",
-        "son_utc": "2026-12-06T05:37:19Z",
-        "ilk": {
-          "1": 0.4208,
-          "X": 0.3044,
-          "2": 0.2749
-        },
-        "son": {
-          "1": 0.4195,
-          "X": 0.3111,
-          "2": 0.2694
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 11,
-          "puan": 16,
-          "kalan_mac": 25,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 13,
-          "puan": 14,
-          "kalan_mac": 25,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "2340b9cd6f5d4642539e1649205d9845",
       "lig": "soccer_fa_cup",
@@ -6094,18 +5869,46 @@
           },
           "dengeli": {
             "ad": "Dengeli",
-            "olasilik": 0.2549,
-            "mantik": "Kasımpaşa-Göztepe maçında gol beklentisi yüksek. Sevilla evinde kaybetmez ve en az 2 gol atar. Sassuolo'nun gol atması ve Fiorentina-Cagliari maçında 3 gol civarı olması muhtemel.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "High goal expectation in the Kasımpaşa-Göztepe match. Sevilla will not lose at home and is likely to score at least 2 goals. Sassuolo scoring and the Fiorentina-Cagliari match producing around 3 goals are both likely.",
-              "es": "En el partido Kasımpaşa-Göztepe se espera una alta cantidad de goles. Sevilla no pierde en casa y marcará al menos 2 goles. Es probable que Sassuolo marque y que en el partido Fiorentina-Cagliari haya alrededor de 3 goles.",
-              "de": "Im Spiel Kasımpaşa gegen Göztepe wird mit einer hohen Torerwartung gerechnet. Sevilla verliert im eigenen Stadion nicht und erzielt mindestens 2 Tore. Es ist wahrscheinlich, dass Sassuolo trifft und das Spiel Fiorentina gegen Cagliari etwa 3 Tore bringt.",
-              "fr": "Le nombre de buts attendus est élevé dans le match Kasımpaşa-Göztepe. Séville ne perd pas à domicile et marque au moins 2 buts. Il est probable que Sassuolo marque et que le match Fiorentina-Cagliari compte environ 3 buts.",
-              "it": "La partita Kasımpaşa-Göztepe ha un'alta aspettativa di gol. Il Siviglia non perde in casa e segna almeno 2 gol. È probabile che il Sassuolo segni e che la partita Fiorentina-Cagliari finisca con circa 3 gol.",
-              "pt": "A expectativa de gols no jogo Kasımpaşa-Göztepe é alta. O Sevilla não perde em casa e marca pelo menos 2 gols. É provável que o Sassuolo marque gols e que o jogo Fiorentina-Cagliari tenha por volta de 3 gols."
-            },
+            "olasilik": 0.3485,
+            "mantik": null,
+            "kaynak": "kural",
             "secimler": [
+              {
+                "mac_id": "dce7c3c907eb304c1884dc9f87ecda2f",
+                "lig": "soccer_spain_la_liga",
+                "ev_sahibi": "Sevilla",
+                "deplasman": "Málaga",
+                "baslama_utc": "2026-12-07T20:00:00Z",
+                "kod": "ust15",
+                "etiket": "Maçta en az 2 gol",
+                "olasilik": 0.7793,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "b179b898dfd55412a2e75dfe42752adc",
+                "lig": "soccer_italy_serie_a",
+                "ev_sahibi": "Venezia",
+                "deplasman": "Sassuolo",
+                "baslama_utc": "2026-12-07T17:30:00Z",
+                "kod": "ust15",
+                "etiket": "Maçta en az 2 gol",
+                "olasilik": 0.7731,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
+                "lig": "soccer_italy_serie_a",
+                "ev_sahibi": "Fiorentina",
+                "deplasman": "Cagliari",
+                "baslama_utc": "2026-12-07T19:45:00Z",
+                "kod": "12",
+                "etiket": "Beraberlik olmaz",
+                "olasilik": 0.7608,
+                "skor": null,
+                "tuttu": null
+              },
               {
                 "mac_id": "151b28716c53b3d5493e572e3825abb9",
                 "lig": "soccer_turkey_super_league",
@@ -6117,42 +5920,6 @@
                 "olasilik": 0.7603,
                 "skor": null,
                 "tuttu": null
-              },
-              {
-                "mac_id": "dce7c3c907eb304c1884dc9f87ecda2f",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Sevilla",
-                "deplasman": "Málaga",
-                "baslama_utc": "2026-12-07T20:00:00Z",
-                "kod": "1X_ust15",
-                "etiket": "Sevilla kaybetmez ve maçta en az 2 gol",
-                "olasilik": 0.6961,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "b179b898dfd55412a2e75dfe42752adc",
-                "lig": "soccer_italy_serie_a",
-                "ev_sahibi": "Venezia",
-                "deplasman": "Sassuolo",
-                "baslama_utc": "2026-12-07T17:30:00Z",
-                "kod": "dep_gol",
-                "etiket": "Sassuolo gol atar",
-                "olasilik": 0.7135,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
-                "lig": "soccer_italy_serie_a",
-                "ev_sahibi": "Fiorentina",
-                "deplasman": "Cagliari",
-                "baslama_utc": "2026-12-07T19:45:00Z",
-                "kod": "alt35",
-                "etiket": "Maçta en fazla 3 gol",
-                "olasilik": 0.6752,
-                "skor": null,
-                "tuttu": null
               }
             ],
             "tuttu": null,
@@ -6160,51 +5927,19 @@
           },
           "cesur": {
             "ad": "Cesur",
-            "olasilik": 0.0583,
-            "mantik": "Kasımpaşa-Göztepe ve Venezia-Sassuolo maçlarında iki takımın da gol atması sürpriz değil. Sevilla'nın gol atması ve Fiorentina'nın kazanması, Notts County maçında ise en az 3 gol olması bekleniyor.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Kasımpaşa-Göztepe and Venezia-Sassuolo matches: both teams scoring is no surprise. Sevilla scoring and Fiorentina winning are expected, and in the Notts County match, 3 or more goals are expected.",
-              "es": "Que ambos equipos marquen en los partidos Kasımpaşa-Göztepe y Venezia-Sassuolo no es una sorpresa. Se espera que el Sevilla marque y que la Fiorentina gane, mientras que en el partido del Notts County se espera que haya 3 goles o más.",
-              "de": "Dass in den Spielen Kasımpaşa–Göztepe und Venezia–Sassuolo beide Teams treffen, ist keine Überraschung. Für Sevilla wird ein Treffer erwartet, und Fiorentina dürfte gewinnen; im Spiel gegen Notts County wird hingegen mit 3 oder mehr Toren gerechnet.",
-              "fr": "Le fait que les deux équipes marquent dans les matchs Kasımpaşa-Göztepe et Venezia-Sassuolo n'a rien de surprenant. Il est attendu que Sevilla marque et que Fiorentina gagne, tandis que dans le match Notts County, il est attendu 3 buts ou plus.",
-              "it": "Le partite Kasımpaşa-Göztepe e Venezia-Sassuolo non sorprendono: è previsto che entrambe le squadre segnino in ciascuna gara. Per il match Sevilla-Fiorentina ci si aspetta che il Sevilla segni e che la Fiorentina vinca, mentre nella partita del Notts County è atteso che si verifichino 3 o più gol.",
-              "pt": "Na partida Kasımpaşa-Göztepe e na partida Venezia-Sassuolo, o fato de as duas equipes marcarem não é surpresa. Espera-se que o Sevilla marque gols e que a Fiorentina vença, enquanto na partida do Notts County são esperados 3 ou mais gols."
-            },
+            "olasilik": 0.0604,
+            "mantik": null,
+            "kaynak": "kural",
             "secimler": [
               {
-                "mac_id": "151b28716c53b3d5493e572e3825abb9",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Kasimpasa SK",
-                "deplasman": "Goztepe",
-                "baslama_utc": "2026-12-07T17:00:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da gol atar",
-                "olasilik": 0.5581,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "dce7c3c907eb304c1884dc9f87ecda2f",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Sevilla",
-                "deplasman": "Málaga",
-                "baslama_utc": "2026-12-07T20:00:00Z",
-                "kod": "dep_gol",
-                "etiket": "Málaga gol atar",
-                "olasilik": 0.5393,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "b179b898dfd55412a2e75dfe42752adc",
-                "lig": "soccer_italy_serie_a",
-                "ev_sahibi": "Venezia",
-                "deplasman": "Sassuolo",
-                "baslama_utc": "2026-12-07T17:30:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da gol atar",
-                "olasilik": 0.5658,
+                "mac_id": "65dc4828cb292f311e5252ec86277cf3",
+                "lig": "soccer_fa_cup",
+                "ev_sahibi": "Guiseley AFC",
+                "deplasman": "Notts County FC",
+                "baslama_utc": "2026-12-07T19:30:00Z",
+                "kod": "ust",
+                "etiket": "Maçta en az 3 gol",
+                "olasilik": 0.5923,
                 "skor": null,
                 "tuttu": null
               },
@@ -6221,14 +5956,38 @@
                 "tuttu": null
               },
               {
-                "mac_id": "65dc4828cb292f311e5252ec86277cf3",
-                "lig": "soccer_fa_cup",
-                "ev_sahibi": "Guiseley AFC",
-                "deplasman": "Notts County FC",
-                "baslama_utc": "2026-12-07T19:30:00Z",
-                "kod": "ust",
-                "etiket": "Maçta en az 3 gol",
-                "olasilik": 0.5923,
+                "mac_id": "b179b898dfd55412a2e75dfe42752adc",
+                "lig": "soccer_italy_serie_a",
+                "ev_sahibi": "Venezia",
+                "deplasman": "Sassuolo",
+                "baslama_utc": "2026-12-07T17:30:00Z",
+                "kod": "kg_var",
+                "etiket": "İki takım da gol atar",
+                "olasilik": 0.5658,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "dce7c3c907eb304c1884dc9f87ecda2f",
+                "lig": "soccer_spain_la_liga",
+                "ev_sahibi": "Sevilla",
+                "deplasman": "Málaga",
+                "baslama_utc": "2026-12-07T20:00:00Z",
+                "kod": "1_ust15",
+                "etiket": "Sevilla kazanır ve maçta en az 2 gol",
+                "olasilik": 0.5588,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "151b28716c53b3d5493e572e3825abb9",
+                "lig": "soccer_turkey_super_league",
+                "ev_sahibi": "Kasimpasa SK",
+                "deplasman": "Goztepe",
+                "baslama_utc": "2026-12-07T17:00:00Z",
+                "kod": "kg_var",
+                "etiket": "İki takım da gol atar",
+                "olasilik": 0.5581,
                 "skor": null,
                 "tuttu": null
               }
