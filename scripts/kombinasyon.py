@@ -251,6 +251,19 @@ def _clean(text: str) -> str | None:
     return t[:240]
 
 
+def fill_package(key: str, legs: list[tuple[int, str]], cands: list[dict]) -> list[tuple[int, str]] | None:
+    """Modelin geçerli seçimlerini korur, eksik kalan bacakları kural tabanlı seçimle (farklı maçlardan) tamamlar."""
+    pkg = PACKAGES[key]
+    used = {i for i, _ in legs}
+    for i, code in rule_package_all(key, cands):
+        if len(legs) >= pkg["n"]:
+            break
+        if i not in used:
+            legs.append((i, code))
+            used.add(i)
+    return legs if len(legs) >= pkg["n"] else None
+
+
 def validate_package(key: str, raw: dict, cands: list[dict]) -> list[tuple[int, str]] | None:
     pkg = PACKAGES[key]
     legs, used = [], set()
@@ -263,7 +276,19 @@ def validate_package(key: str, raw: dict, cands: list[dict]) -> list[tuple[int, 
             continue
         used.add(i)
         legs.append((i, code))
-    return legs[:pkg["n"]] if len(legs) >= pkg["n"] else None
+    return legs[:pkg["n"]]
+
+
+def rule_package_all(key: str, cands: list[dict]) -> list[tuple[int, str]]:
+    pkg = PACKAGES[key]
+    best = []
+    for i, c in enumerate(cands):
+        opts = package_options(c, pkg)
+        if opts:
+            code, p = next(iter(opts.items()))
+            best.append((p, i, code))
+    best.sort(reverse=True)
+    return [(i, code) for _, i, code in best]
 
 
 def rule_package(key: str, cands: list[dict]) -> list[tuple[int, str]] | None:
@@ -320,15 +345,16 @@ def choose_day(day: str, day_matches: list[dict], context_fn, recent_fn, notes: 
     packages = {}
     for pk in PACKAGES:
         raw = (j or {}).get(pk) or {}
-        legs = validate_package(pk, raw, cands)
-        mantik = _clean(raw.get("mantik")) if legs else None
-        source = "yapay_zeka"
-        if j is not None and not legs:
-            log(f"kombinasyon {day} {pk}: model seçimi geçersiz {raw.get('secimler')}")
-        elif legs and not mantik:
+        ai_legs = validate_package(pk, raw, cands) if j is not None else []
+        n = PACKAGES[pk]["n"]
+        source = "yapay_zeka" if len(ai_legs) >= n else ("yapay_zeka+kural" if ai_legs else "kural")
+        if j is not None and len(ai_legs) < n:
+            log(f"kombinasyon {day} {pk}: modelin {len(ai_legs)}/{n} seçimi geçerli {raw.get('secimler')}")
+        legs = fill_package(pk, ai_legs, cands)
+        # Mantık cümlesi yalnız paketin tamamı modelin seçimiyse gösterilir (aksi halde seçimle çelişebilir).
+        mantik = _clean(raw.get("mantik")) if source == "yapay_zeka" else None
+        if source == "yapay_zeka" and not mantik:
             log(f"kombinasyon {day} {pk}: mantık cümlesi reddedildi: {str(raw.get('mantik'))[:120]}")
-        if not legs:
-            legs, mantik, source = rule_package(pk, cands), None, "kural"
         if not legs:
             continue
         sel = []

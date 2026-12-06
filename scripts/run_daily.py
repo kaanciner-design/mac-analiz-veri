@@ -1657,7 +1657,8 @@ def combinations(matches: list[dict], visible_until: datetime, cfg: dict) -> dic
         use_ai = bool(ac.get("acik") and OPENROUTER_API_KEY and ai_budget_ok(cfg))
         notes = (trio_store.get(day) or {}).get("arastirma") or {}
         rec = kombinasyon.choose_day(day, ms, context_and_decision, recent_games, notes, stats, feedback,
-                                     ac.get("model", ""), OPENROUTER_API_KEY if use_ai else "", log)
+                                     ac.get("kombinasyon_model") or ac.get("model", ""),
+                                     OPENROUTER_API_KEY if use_ai else "", log)
         if rec:
             store[day] = rec
             HEALTH["sayilar"]["ai_maliyet_usd"] = round(HEALTH["sayilar"].get("ai_maliyet_usd", 0)
