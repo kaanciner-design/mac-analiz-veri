@@ -1,6 +1,6 @@
 {
   "tarih": "2026-12-06",
-  "zaman_utc": "2026-12-06T20:30:42Z",
+  "zaman_utc": "2026-12-06T21:30:41Z",
   "hatalar": [],
   "uyarilar": [
     "1 AI çevirisi yapılamadı"
@@ -33,7 +33,7 @@
       "soccer_epl",
       "soccer_france_ligue_one"
     ],
-    "espn_sonuc": 2,
+    "espn_sonuc": 0,
     "skor_ligleri": [
       "soccer_epl"
     ],
@@ -57,12 +57,12 @@
       "aktif": "en_olasi",
       "skorlar": {
         "en_olasi": {
-          "gun": 22,
-          "tutan": 19
+          "gun": 21,
+          "tutan": 18
         },
         "en_guvenli": {
-          "gun": 22,
-          "tutan": 19
+          "gun": 21,
+          "tutan": 18
         },
         "bant_50_75": {
           "gun": 22,
@@ -71,10 +71,16 @@
       }
     },
     "kombinasyon_ogrenme": {
+      "1": {
+        "n": 7,
+        "tutan": 6,
+        "beklenen": 5.0,
+        "katsayi": 1.0
+      },
       "kg_var": {
-        "n": 6,
-        "tutan": 5,
-        "beklenen": 3.7,
+        "n": 8,
+        "tutan": 7,
+        "beklenen": 4.9,
         "katsayi": 1.0
       }
     }

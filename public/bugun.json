@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-06T20:30:42Z",
+  "guncelleme_utc": "2026-12-06T21:30:41Z",
   "mac_sayisi": 14,
   "maclar": [
     {
@@ -2557,49 +2557,6 @@
   "en_guclu_3": {
     "gunler": [
       {
-        "tarih": "2026-12-06",
-        "maclar": [
-          {
-            "mac_id": "0dc487aae976fbb79c150de91847dfad",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Trabzonspor",
-            "deplasman": "Çorum FK",
-            "baslama_utc": "2026-12-06T16:00:00Z",
-            "tahmin": "1",
-            "olasilik": 0.6915,
-            "guven": 0.511,
-            "skor": "3-0",
-            "tuttu": true
-          },
-          {
-            "mac_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Juventus",
-            "deplasman": "Udinese",
-            "baslama_utc": "2026-12-06T17:00:00Z",
-            "tahmin": "1",
-            "olasilik": 0.6791,
-            "guven": 0.4763,
-            "skor": "4-0",
-            "tuttu": true
-          },
-          {
-            "mac_id": "53c7c293706d99a7332c13f186ace321",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Genclerbirligi SK",
-            "deplasman": "Eyüpspor",
-            "baslama_utc": "2026-12-06T13:00:00Z",
-            "tahmin": "1",
-            "olasilik": 0.6642,
-            "guven": 0.4519,
-            "skor": "0-0",
-            "tuttu": false
-          }
-        ],
-        "tutan": 2,
-        "sonuclanan": 3
-      },
-      {
         "tarih": "2026-12-07",
         "maclar": [
           {
@@ -2644,286 +2601,168 @@
       }
     ],
     "dun": {
-      "tarih": "2026-12-05",
+      "tarih": "2026-12-06",
       "maclar": [
         {
-          "mac_id": "7d32e6e9bbd769e7d505467971c4d7ca",
+          "mac_id": "0dc487aae976fbb79c150de91847dfad",
+          "lig": "soccer_turkey_super_league",
+          "ev_sahibi": "Trabzonspor",
+          "deplasman": "Çorum FK",
+          "baslama_utc": "2026-12-06T16:00:00Z",
+          "tahmin": "1",
+          "olasilik": 0.6915,
+          "guven": 0.511,
+          "skor": "3-0",
+          "tuttu": true
+        },
+        {
+          "mac_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
           "lig": "soccer_italy_serie_a",
-          "ev_sahibi": "Napoli",
-          "deplasman": "Lecce",
-          "baslama_utc": "2026-12-05T19:45:00Z",
+          "ev_sahibi": "Juventus",
+          "deplasman": "Udinese",
+          "baslama_utc": "2026-12-06T17:00:00Z",
           "tahmin": "1",
-          "olasilik": 0.733,
-          "guven": 0.5646,
-          "skor": "0-1",
-          "tuttu": false
+          "olasilik": 0.6791,
+          "guven": 0.4763,
+          "skor": "4-0",
+          "tuttu": true
         },
         {
-          "mac_id": "162927041eba2297840966c6f7955053",
-          "lig": "soccer_france_ligue_one",
-          "ev_sahibi": "RC Lens",
-          "deplasman": "Le Havre",
-          "baslama_utc": "2026-12-05T19:45:00Z",
+          "mac_id": "53c7c293706d99a7332c13f186ace321",
+          "lig": "soccer_turkey_super_league",
+          "ev_sahibi": "Genclerbirligi SK",
+          "deplasman": "Eyüpspor",
+          "baslama_utc": "2026-12-06T13:00:00Z",
           "tahmin": "1",
-          "olasilik": 0.7271,
-          "guven": 0.5588,
-          "skor": "0-1",
-          "tuttu": false
-        },
-        {
-          "mac_id": "88d35821624d281c227d9e8d6aa4e2b8",
-          "lig": "soccer_epl",
-          "ev_sahibi": "Bournemouth",
-          "deplasman": "Hull City",
-          "baslama_utc": "2026-12-05T15:00:00Z",
-          "tahmin": "1",
-          "olasilik": 0.7016,
-          "guven": 0.5167,
-          "skor": "0-2",
+          "olasilik": 0.6642,
+          "guven": 0.4519,
+          "skor": "0-0",
           "tuttu": false
         }
       ],
-      "tutan": 0,
+      "tutan": 2,
       "sonuclanan": 3
     },
     "genel": {
-      "gun": 20,
+      "gun": 21,
       "tam_isabet_gun": 12,
-      "tahmin": 60,
-      "tutan": 48
+      "tahmin": 63,
+      "tutan": 50
     }
   },
   "analiz_uclu": {
-    "gunler": [
-      {
-        "tarih": "2026-12-06",
-        "secimler": [
-          {
-            "mac_id": "0dc487aae976fbb79c150de91847dfad",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Trabzonspor",
-            "deplasman": "Çorum FK",
-            "baslama_utc": "2026-12-06T16:00:00Z",
-            "kod": "1",
-            "olasilik": 0.6915,
-            "gerekce": "Trabzonspor'un ligdeki üstün formu ve rakibine kıyasla daha yüksek motivasyonu, ev sahibi galibiyeti olasılığını güçlendiriyor.",
-            "gerekce_ceviri": {
-              "en": "Trabzonspor's superior form in the league and higher motivation compared to its opponent strengthen the probability of a home win.",
-              "es": "El rendimiento superior del Trabzonspor en la liga y su mayor motivación en comparación con su rival refuerzan la probabilidad de victoria del equipo local.",
-              "de": "Trabzonspors überlegene Form in der Liga und ihre im Vergleich zum Gegner höhere Motivation stärken die Wahrscheinlichkeit eines Heimsieges.",
-              "fr": "La forme supérieure de Trabzonspor en championnat et sa motivation plus élevée que celle de son adversaire renforcent la probabilité d'une victoire à domicile.",
-              "it": "La solida forma di Trabzonspor in campionato e la sua motivazione superiore rispetto all'avversario rafforzano la probabilità di una vittoria interna.",
-              "pt": "O excelente momento do Trabzonspor no campeonato e sua motivação superior em relação ao adversário fortalecem a probabilidade de vitória do time da casa."
-            },
-            "skor": "3-0",
-            "tuttu": true
-          },
-          {
-            "mac_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Juventus",
-            "deplasman": "Udinese",
-            "baslama_utc": "2026-12-06T17:00:00Z",
-            "kod": "1",
-            "olasilik": 0.6791,
-            "gerekce": "Juventus'un evindeki güçlü performansı ve Udinese'nin ligdeki kötü durumu, ev sahibi galibiyeti olasılığını artırıyor.",
-            "gerekce_ceviri": {
-              "en": "Juventus's strong home form and Udinese's poor run in the league increase the probability of a home win.",
-              "es": "El rendimiento sólido de la Juventus como local y la mala situación de la Udinese en la liga aumentan la probabilidad de victoria del equipo local.",
-              "de": "Juventus' starke Heimbilanz und Udineses schwache Lage in der Liga erhöhen die Wahrscheinlichkeit für einen Heimsieg.",
-              "fr": "La solide performance de la Juventus à domicile et la mauvaise situation de l'Udinese en championnat augmentent la probabilité d'une victoire de l'équipe à domicile.",
-              "it": "La forte prestazione casalinga della Juventus e la difficile situazione dell'Udinese in campionato aumentano la probabilità di una vittoria dei padroni di casa.",
-              "pt": "A forte atuação da Juventus em casa e a má fase do Udinese no campeonato aumentam a probabilidade de vitória da equipe da casa."
-            },
-            "skor": "4-0",
-            "tuttu": true
-          },
-          {
-            "mac_id": "59e9722830fbf906910c1526eddf110c",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Athletic Bilbao",
-            "deplasman": "Real Madrid",
-            "baslama_utc": "2026-12-06T15:15:00Z",
-            "kod": "2",
-            "olasilik": 0.6266,
-            "gerekce": "Real Madrid'in genel gücü ve ligdeki konumu, Athletic Bilbao'nun eksiklerine rağmen deplasmanda galibiyet olasılığını yükseltiyor.",
-            "gerekce_ceviri": {
-              "en": "Real Madrid's overall strength and position in the league raise their probability of winning away at Athletic Bilbao, despite Bilbao's absences.",
-              "es": "El poder general del Real Madrid y su posición en la liga elevan la probabilidad de victoria a domicilio, a pesar de las bajas del Athletic Bilbao.",
-              "de": "Die allgemeine Stärke von Real Madrid und ihre Position in der Liga erhöhen trotz der Ausfälle bei Athletic Bilbao die Wahrscheinlichkeit eines Auswärtssiegs.",
-              "fr": "Le niveau global du Real Madrid et sa position en championnat augmentent la probabilité d'une victoire à l'extérieur, malgré les absences de l'Athletic Bilbao.",
-              "it": "Il potenziale complessivo del Real Madrid e la sua posizione in campionato aumentano la probabilità di vittoria in trasferta, nonostante le assenze dell'Athletic Bilbao.",
-              "pt": "O poder geral do Real Madrid e sua posição na liga aumentam a probabilidade de vitória fora de casa, apesar das ausências do Athletic Bilbao."
-            },
-            "skor": "1-1",
-            "tuttu": false
-          }
-        ],
-        "elenenler": [
-          {
-            "mac_id": "93deed2cc6f80d75270abbb13437c51c",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Getafe",
-            "deplasman": "Valencia",
-            "baslama_utc": "2026-12-06T17:30:00Z",
-            "neden": "İki takımın da küme hattında olması ve form durumlarının birbirine yakınlığı, belirsizliği artırıyor.",
-            "neden_ceviri": {
-              "en": "Both teams being in the relegation zone and the closeness of their recent form make the outcome more uncertain.",
-              "es": "Que ambos equipos estén en la zona de descenso y que su forma sea muy parecida aumenta la incertidumbre.",
-              "de": "Die Tatsache, dass beide Mannschaften im Abstiegskampf stehen und ihre Formkurven einander sehr ähnlich sind, erhöht die Ungewissheit.",
-              "fr": "Le fait que les deux équipes jouent pour le maintien et que leurs formes actuelles soient proches renforce l'incertitude.",
-              "it": "Il fatto che entrambe le squadre siano in zona retrocessione e che la loro forma recente sia molto simile aumenta l'incertezza del match.",
-              "pt": "Ter as duas equipes na zona de rebaixamento e a proximidade de forma entre elas aumenta a incerteza."
-            }
-          },
-          {
-            "mac_id": "53c7c293706d99a7332c13f186ace321",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Genclerbirligi SK",
-            "deplasman": "Eyüpspor",
-            "baslama_utc": "2026-12-06T13:00:00Z",
-            "neden": "Gençlerbirliği'nin evindeki olumlu sonuçlarına rağmen, Eyüpspor'un motivasyonu ve Gençlerbirliği'ndeki eksikler maçı öngörülemez kılıyor.",
-            "neden_ceviri": {
-              "en": "Despite Gençlerbirliği's positive results at home, Eyüpspor's motivation and Gençlerbirliği's absences make the match hard to predict.",
-              "es": "A pesar de los buenos resultados de Gençlerbirliği como local, la motivación del Eyüpspor y las bajas en Gençlerbirliği hacen que el partido sea impredecible.",
-              "de": "Trotz der positiven Heimergebnisse von Gençlerbirliği machen die Motivation von Eyüpspor und die Ausfälle bei Gençlerbirliği das Spiel schwer vorhersehbar.",
-              "fr": "Malgré les bons résultats de Gençlerbirliği à domicile, la motivation d'Eyüpspor et les absences à Gençlerbirliği rendent le match imprévisible.",
-              "it": "Nonostante i buoni risultati del Gençlerbirliği in casa, la motivazione dell'Eyüpspor e le assenze nel Gençlerbirliği rendono la partita imprevedibile.",
-              "pt": "Apesar dos bons resultados do Gençlerbirliği em casa, a motivação do Eyüpspor e as ausências no Gençlerbirliği tornam a partida imprevisível."
-            }
-          },
-          {
-            "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Besiktas JK",
-            "deplasman": "Samsunspor",
-            "baslama_utc": "2026-12-06T13:00:00Z",
-            "neden": "Beşiktaş'ın evindeki namağlup serisi ve Avrupa maçı yorgunluğu, Samsunspor'un küme hattından uzaklaşma isteğiyle birleşince belirsizlik yaratıyor.",
-            "neden_ceviri": {
-              "en": "Beşiktaş's unbeaten home run and the fatigue from its European match, combined with Samsunspor's drive to move away from the relegation zone, create uncertainty.",
-              "es": "La racha sin derrotas de Beşiktaş en casa y el cansancio por el partido europeo, combinados con las ganas de Samsunspor de alejarse de la zona de descenso, generan incertidumbre.",
-              "de": "Beşiktaşs unbesiegte Heimserie und die Müdigkeit nach dem Europapokalspiel treffen auf Samsunspors Wunsch, sich vom Abstiegskampf zu entfernen, und sorgen so für Ungewissheit.\n\nCorrection for accuracy: the team name should remain unchanged, so the correct rendering is:\n\nDie unbesiegte Heimserie von Beşiktaş und die Müdigkeit nach dem Europapokalspiel treffen auf den Wunsch von Samsunspor, sich vom Abstiegskampf zu entfernen, und sorgen so für Ungewissheit.",
-              "fr": "La série de Beşiktaş à domicile sans défaite et la fatigue liée au match européen, combinées à la volonté de Samsunspor de s'éloigner de la zone de relégation, créent une incertitude.",
-              "it": "La serie di imbattibilità in casa del Beşiktaş e la stanchezza dopo la partita europea, combinate con la voglia dello Samsunspor di allontanarsi dalla zona retrocessione, creano incertezza.",
-              "pt": "A sequência de Beşiktaş sem derrotas em casa e o cansaço de jogos europeus, somados à vontade do Samsunspor de se afastar da zona de rebaixamento, criam um cenário de incerteza."
-            }
-          }
-        ],
-        "tutan": 2,
-        "sonuclanan": 3
-      }
-    ],
+    "gunler": [],
     "dun": {
-      "tarih": "2026-12-05",
+      "tarih": "2026-12-06",
       "secimler": [
         {
-          "mac_id": "11e1b8546651036ec5c70eb8e91bb622",
-          "lig": "soccer_italy_serie_a",
-          "ev_sahibi": "Frosinone",
-          "deplasman": "Inter Milan",
-          "baslama_utc": "2026-12-05T17:00:00Z",
-          "kod": "ust",
-          "olasilik": 0.7545,
-          "gerekce": "Inter'in yüksek gol ortalaması ve Frosinone'nin son maçlarındaki gollü sonuçları, bu maçta 3 veya daha fazla gol olma olasılığını artırıyor.",
-          "gerekce_ceviri": {
-            "en": "Inter's high goal average and Frosinone's goal-filled results in recent matches increase the probability of 3 or more goals being scored in this match.",
-            "es": "La alta media de goles del Inter y los resultados con goles en los últimos partidos del Frosinone aumentan la probabilidad de que haya 3 o más goles en este encuentro.",
-            "de": "Die hohe Torquote von Inter und die torreichen Ergebnisse der letzten Spiele von Frosinone erhöhen die Wahrscheinlichkeit, dass in dieser Partie 3 oder mehr Tore fallen.",
-            "fr": "La moyenne de buts élevée de l'Inter et les résultats riches en buts du Frosinone lors de leurs derniers matchs augmentent la probabilité de voir 3 buts ou plus dans cette rencontre.",
-            "it": "L'alta media gol di Inter e i risultati ricchi di reti del Frosinone nelle ultime partite aumentano la probabilità di 3 o più gol in questa partita.",
-            "pt": "A alta média de gols do Inter e os resultados com muitos gols do Frosinone em suas últimas partidas aumentam a probabilidade de haver 3 ou mais gols neste jogo."
-          },
-          "skor": "4-4",
-          "tuttu": true
-        },
-        {
-          "mac_id": "a6378d2226c38068085412dcfe6ed2c9",
-          "lig": "soccer_spain_la_liga",
-          "ev_sahibi": "Barcelona",
-          "deplasman": "Celta Vigo",
-          "baslama_utc": "2026-12-05T20:00:00Z",
-          "kod": "kg_var",
-          "olasilik": 0.5902,
-          "gerekce": "Barcelona'nın yüksek gol ortalaması ve Celta Vigo'nun son maçlarındaki gol yeme eğilimi, iki takımın da gol atma olasılığını yükseltiyor.",
-          "gerekce_ceviri": {
-            "en": "Barcelona's high goal average and Celta Vigo's tendency to concede goals in their recent matches raise the probability that both teams will score.",
-            "es": "La alta media goleadora del Barcelona y la tendencia del Celta de Vigo a encajar goles en sus últimos partidos aumentan la probabilidad de que ambos equipos marquen.",
-            "de": "Die hohe Torquote des FC Barcelona und die Neigung von Celta Vigo, in den letzten Spielen Gegentore zu kassieren, erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen.",
-            "fr": "La moyenne de buts élevée du Barcelone et la tendance du Celta Vigo à encaisser des buts lors de ses derniers matchs augmentent la probabilité que les deux équipes marquent.",
-            "it": "La elevata media gol del Barcellona e la tendenza del Celta Vigo a subire gol nelle ultime partite aumentano la probabilità che entrambe le squadre segnino.",
-            "pt": "O alto índice de gols do Barcelona e a tendência do Celta de Vigo de sofrer gols nas últimas partidas aumentam a probabilidade de que ambas as equipes marquem."
-          },
-          "skor": "4-1",
-          "tuttu": true
-        },
-        {
-          "mac_id": "7d32e6e9bbd769e7d505467971c4d7ca",
-          "lig": "soccer_italy_serie_a",
-          "ev_sahibi": "Napoli",
-          "deplasman": "Lecce",
-          "baslama_utc": "2026-12-05T19:45:00Z",
+          "mac_id": "0dc487aae976fbb79c150de91847dfad",
+          "lig": "soccer_turkey_super_league",
+          "ev_sahibi": "Trabzonspor",
+          "deplasman": "Çorum FK",
+          "baslama_utc": "2026-12-06T16:00:00Z",
           "kod": "1",
-          "olasilik": 0.733,
-          "gerekce": "Napoli'nin evindeki güçlü performansı, Lecce'nin ligdeki kötü formu ve küme düşme hattında olması, Napoli'nin galibiyet olasılığını güçlendiriyor.",
+          "olasilik": 0.6915,
+          "gerekce": "Trabzonspor'un ligdeki üstün formu ve rakibine kıyasla daha yüksek motivasyonu, ev sahibi galibiyeti olasılığını güçlendiriyor.",
           "gerekce_ceviri": {
-            "en": "Napoli's strong home performance and Lecce's poor league form, with them sitting in the relegation zone, strengthen Napoli's probability of winning.",
-            "es": "El fuerte rendimiento del Nápoli en casa, junto con la mala forma del Lecce en la liga y el hecho de que esté en la zona de descenso, refuerza la probabilidad de victoria del Nápoli.",
-            "de": "Napolis starke Heimbilanz und Lecces schwache Form in der Liga sowie die Tatsache, dass Lecce in der Abstiegszone steht, stärken die Siegwahrscheinlichkeit für Napoli.",
-            "fr": "La solide performance de Naples à domicile, ainsi que la mauvaise forme de Lecce en championnat et sa position sur la zone de relégation, renforcent la probabilité de victoire de Naples.",
-            "it": "La forte prestazione del Napoli in casa e la cattiva forma del Lecce in campionato, che si trova nella zona retrocessione, rafforzano la probabilità di vittoria del Napoli.",
-            "pt": "A forte atuação do Napoli em casa, somada à fraca fase do Lecce no campeonato e à sua posição na zona de rebaixamento, fortalece a probabilidade de vitória do Napoli."
+            "en": "Trabzonspor's superior form in the league and higher motivation compared to its opponent strengthen the probability of a home win.",
+            "es": "El rendimiento superior del Trabzonspor en la liga y su mayor motivación en comparación con su rival refuerzan la probabilidad de victoria del equipo local.",
+            "de": "Trabzonspors überlegene Form in der Liga und ihre im Vergleich zum Gegner höhere Motivation stärken die Wahrscheinlichkeit eines Heimsieges.",
+            "fr": "La forme supérieure de Trabzonspor en championnat et sa motivation plus élevée que celle de son adversaire renforcent la probabilité d'une victoire à domicile.",
+            "it": "La solida forma di Trabzonspor in campionato e la sua motivazione superiore rispetto all'avversario rafforzano la probabilità di una vittoria interna.",
+            "pt": "O excelente momento do Trabzonspor no campeonato e sua motivação superior em relação ao adversário fortalecem a probabilidade de vitória do time da casa."
           },
-          "skor": "0-1",
+          "skor": "3-0",
+          "tuttu": true
+        },
+        {
+          "mac_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+          "lig": "soccer_italy_serie_a",
+          "ev_sahibi": "Juventus",
+          "deplasman": "Udinese",
+          "baslama_utc": "2026-12-06T17:00:00Z",
+          "kod": "1",
+          "olasilik": 0.6791,
+          "gerekce": "Juventus'un evindeki güçlü performansı ve Udinese'nin ligdeki kötü durumu, ev sahibi galibiyeti olasılığını artırıyor.",
+          "gerekce_ceviri": {
+            "en": "Juventus's strong home form and Udinese's poor run in the league increase the probability of a home win.",
+            "es": "El rendimiento sólido de la Juventus como local y la mala situación de la Udinese en la liga aumentan la probabilidad de victoria del equipo local.",
+            "de": "Juventus' starke Heimbilanz und Udineses schwache Lage in der Liga erhöhen die Wahrscheinlichkeit für einen Heimsieg.",
+            "fr": "La solide performance de la Juventus à domicile et la mauvaise situation de l'Udinese en championnat augmentent la probabilité d'une victoire de l'équipe à domicile.",
+            "it": "La forte prestazione casalinga della Juventus e la difficile situazione dell'Udinese in campionato aumentano la probabilità di una vittoria dei padroni di casa.",
+            "pt": "A forte atuação da Juventus em casa e a má fase do Udinese no campeonato aumentam a probabilidade de vitória da equipe da casa."
+          },
+          "skor": "4-0",
+          "tuttu": true
+        },
+        {
+          "mac_id": "59e9722830fbf906910c1526eddf110c",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Athletic Bilbao",
+          "deplasman": "Real Madrid",
+          "baslama_utc": "2026-12-06T15:15:00Z",
+          "kod": "2",
+          "olasilik": 0.6266,
+          "gerekce": "Real Madrid'in genel gücü ve ligdeki konumu, Athletic Bilbao'nun eksiklerine rağmen deplasmanda galibiyet olasılığını yükseltiyor.",
+          "gerekce_ceviri": {
+            "en": "Real Madrid's overall strength and position in the league raise their probability of winning away at Athletic Bilbao, despite Bilbao's absences.",
+            "es": "El poder general del Real Madrid y su posición en la liga elevan la probabilidad de victoria a domicilio, a pesar de las bajas del Athletic Bilbao.",
+            "de": "Die allgemeine Stärke von Real Madrid und ihre Position in der Liga erhöhen trotz der Ausfälle bei Athletic Bilbao die Wahrscheinlichkeit eines Auswärtssiegs.",
+            "fr": "Le niveau global du Real Madrid et sa position en championnat augmentent la probabilité d'une victoire à l'extérieur, malgré les absences de l'Athletic Bilbao.",
+            "it": "Il potenziale complessivo del Real Madrid e la sua posizione in campionato aumentano la probabilità di vittoria in trasferta, nonostante le assenze dell'Athletic Bilbao.",
+            "pt": "O poder geral do Real Madrid e sua posição na liga aumentam a probabilidade de vitória fora de casa, apesar das ausências do Athletic Bilbao."
+          },
+          "skor": "1-1",
           "tuttu": false
         }
       ],
       "elenenler": [
         {
-          "mac_id": "88d35821624d281c227d9e8d6aa4e2b8",
-          "lig": "soccer_epl",
-          "ev_sahibi": "Bournemouth",
-          "deplasman": "Hull City",
-          "baslama_utc": "2026-12-05T15:00:00Z",
-          "neden": "Hull City'nin önemli eksikleri ve Bournemouth'un evindeki gücü, Hull City'nin galibiyet olasılığını düşürüyor.",
-          "neden_ceviri": {
-            "en": "Hull City's key absences and Bournemouth's strength at home reduce Hull City's probability of winning.",
-            "es": "Las importantes bajas de Hull City y la fuerza de Bournemouth en su estadio reducen la probabilidad de victoria de Hull City.",
-            "de": "Hull City hat wichtige Ausfälle, und Bournemouths Stärke auf eigenem Platz verringert die Wahrscheinlichkeit eines Sieges für Hull City.",
-            "fr": "Les absences importantes de Hull City et la force de Bournemouth à domicile réduisent la probabilité de victoire de Hull City.",
-            "it": "L'assenza di giocatori importanti dell'Hull City e la forza del Bournemouth in casa riducono la probabilità di vittoria dell'Hull City.",
-            "pt": "O Hull City tem desfalques importantes, e a força do Bournemouth em seus domínios reduz a probabilidade de vitória do Hull City."
-          }
-        },
-        {
-          "mac_id": "fead8c029f933d58e55e0bd36236e87e",
-          "lig": "soccer_epl",
-          "ev_sahibi": "Manchester United",
-          "deplasman": "Coventry City",
-          "baslama_utc": "2026-12-05T15:00:00Z",
-          "neden": "Manchester United'ın ligdeki kötü formu ve ciddi eksikleri, Coventry'nin motivasyonu ve formda olması, Manchester United'ın galibiyet olasılığını düşürüyor.",
-          "neden_ceviri": {
-            "en": "Manchester United's poor league form and serious absences, together with Coventry's motivation and good current form, are lowering Manchester United's probability of winning.",
-            "es": "El mal momento de forma del Manchester United en la liga y sus importantes bajas, junto con la motivación y la buena forma del Coventry, reducen la probabilidad de victoria del Manchester United.",
-            "de": "Manchester United, Ligdeki kötü formu und die schwerwiegenden Ausfälle sowie die Motivation und gute Form von Coventry senken die Wahrscheinlichkeit eines Sieges für Manchester United.",
-            "fr": "La mauvaise forme de Manchester United en championnat et ses absences importantes, ainsi que la motivation et la bonne forme de Coventry, font baisser la probabilité de victoire de Manchester United.",
-            "it": "Il cattivo stato di forma di Manchester United in campionato e le gravi assenze, insieme alla motivazione e alla buona forma del Coventry, abbassano la probabilità di vittoria del Manchester United.",
-            "pt": "O desempenho ruim do Manchester United no campeonato e as suas ausências importantes, somados à motivação e à boa fase do Coventry, reduzem a probabilidade de vitória do Manchester United."
-          }
-        },
-        {
-          "mac_id": "378d4432ce400c83859123281c1189de",
+          "mac_id": "93deed2cc6f80d75270abbb13437c51c",
           "lig": "soccer_spain_la_liga",
-          "ev_sahibi": "Villarreal",
-          "deplasman": "Real Sociedad",
-          "baslama_utc": "2026-12-05T17:30:00Z",
-          "neden": "Real Sociedad'ın son maçlardaki formsuzluğu ve Villarreal'in genel olarak daha iyi performansı, bu maçta Real Sociedad'ın galibiyet olasılığını düşürüyor.",
+          "ev_sahibi": "Getafe",
+          "deplasman": "Valencia",
+          "baslama_utc": "2026-12-06T17:30:00Z",
+          "neden": "İki takımın da küme hattında olması ve form durumlarının birbirine yakınlığı, belirsizliği artırıyor.",
           "neden_ceviri": {
-            "en": "Real Sociedad's poor form in recent matches and Villarreal's generally stronger performance reduce Real Sociedad's probability of winning this match.",
-            "es": "La mala racha reciente de la Real Sociedad y el mejor rendimiento general del Villarreal reducen la probabilidad de victoria de la Real Sociedad en este partido.",
-            "de": "Die schwache Form von Real Sociedad in den letzten Spielen und die insgesamt bessere Leistung von Villarreal senken die Wahrscheinlichkeit eines Sieges für Real Sociedad in diesem Spiel.",
-            "fr": "La forme médiocre récente de la Real Sociedad et la meilleure performance générale du Villarreal réduisent la probabilité de victoire de la Real Sociedad dans ce match.",
-            "it": "La scarsa forma recente della Real Sociedad e il rendimento complessivamente migliore del Villarreal riducono la probabilità di vittoria della Real Sociedad in questa partita.",
-            "pt": "A forma irregular da Real Sociedad nas últimas partidas e o melhor desempenho geral do Villarreal reduzem a probabilidade de vitória da Real Sociedad nesta partida."
+            "en": "Both teams being in the relegation zone and the closeness of their recent form make the outcome more uncertain.",
+            "es": "Que ambos equipos estén en la zona de descenso y que su forma sea muy parecida aumenta la incertidumbre.",
+            "de": "Die Tatsache, dass beide Mannschaften im Abstiegskampf stehen und ihre Formkurven einander sehr ähnlich sind, erhöht die Ungewissheit.",
+            "fr": "Le fait que les deux équipes jouent pour le maintien et que leurs formes actuelles soient proches renforce l'incertitude.",
+            "it": "Il fatto che entrambe le squadre siano in zona retrocessione e che la loro forma recente sia molto simile aumenta l'incertezza del match.",
+            "pt": "Ter as duas equipes na zona de rebaixamento e a proximidade de forma entre elas aumenta a incerteza."
+          }
+        },
+        {
+          "mac_id": "53c7c293706d99a7332c13f186ace321",
+          "lig": "soccer_turkey_super_league",
+          "ev_sahibi": "Genclerbirligi SK",
+          "deplasman": "Eyüpspor",
+          "baslama_utc": "2026-12-06T13:00:00Z",
+          "neden": "Gençlerbirliği'nin evindeki olumlu sonuçlarına rağmen, Eyüpspor'un motivasyonu ve Gençlerbirliği'ndeki eksikler maçı öngörülemez kılıyor.",
+          "neden_ceviri": {
+            "en": "Despite Gençlerbirliği's positive results at home, Eyüpspor's motivation and Gençlerbirliği's absences make the match hard to predict.",
+            "es": "A pesar de los buenos resultados de Gençlerbirliği como local, la motivación del Eyüpspor y las bajas en Gençlerbirliği hacen que el partido sea impredecible.",
+            "de": "Trotz der positiven Heimergebnisse von Gençlerbirliği machen die Motivation von Eyüpspor und die Ausfälle bei Gençlerbirliği das Spiel schwer vorhersehbar.",
+            "fr": "Malgré les bons résultats de Gençlerbirliği à domicile, la motivation d'Eyüpspor et les absences à Gençlerbirliği rendent le match imprévisible.",
+            "it": "Nonostante i buoni risultati del Gençlerbirliği in casa, la motivazione dell'Eyüpspor e le assenze nel Gençlerbirliği rendono la partita imprevedibile.",
+            "pt": "Apesar dos bons resultados do Gençlerbirliği em casa, a motivação do Eyüpspor e as ausências no Gençlerbirliği tornam a partida imprevisível."
+          }
+        },
+        {
+          "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
+          "lig": "soccer_turkey_super_league",
+          "ev_sahibi": "Besiktas JK",
+          "deplasman": "Samsunspor",
+          "baslama_utc": "2026-12-06T13:00:00Z",
+          "neden": "Beşiktaş'ın evindeki namağlup serisi ve Avrupa maçı yorgunluğu, Samsunspor'un küme hattından uzaklaşma isteğiyle birleşince belirsizlik yaratıyor.",
+          "neden_ceviri": {
+            "en": "Beşiktaş's unbeaten home run and the fatigue from its European match, combined with Samsunspor's drive to move away from the relegation zone, create uncertainty.",
+            "es": "La racha sin derrotas de Beşiktaş en casa y el cansancio por el partido europeo, combinados con las ganas de Samsunspor de alejarse de la zona de descenso, generan incertidumbre.",
+            "de": "Beşiktaşs unbesiegte Heimserie und die Müdigkeit nach dem Europapokalspiel treffen auf Samsunspors Wunsch, sich vom Abstiegskampf zu entfernen, und sorgen so für Ungewissheit.\n\nCorrection for accuracy: the team name should remain unchanged, so the correct rendering is:\n\nDie unbesiegte Heimserie von Beşiktaş und die Müdigkeit nach dem Europapokalspiel treffen auf den Wunsch von Samsunspor, sich vom Abstiegskampf zu entfernen, und sorgen so für Ungewissheit.",
+            "fr": "La série de Beşiktaş à domicile sans défaite et la fatigue liée au match européen, combinées à la volonté de Samsunspor de s'éloigner de la zone de relégation, créent une incertitude.",
+            "it": "La serie di imbattibilità in casa del Beşiktaş e la stanchezza dopo la partita europea, combinate con la voglia dello Samsunspor di allontanarsi dalla zona retrocessione, creano incertezza.",
+            "pt": "A sequência de Beşiktaş sem derrotas em casa e o cansaço de jogos europeus, somados à vontade do Samsunspor de se afastar da zona de rebaixamento, criam um cenário de incerteza."
           }
         }
       ],
@@ -2931,201 +2770,14 @@
       "sonuclanan": 3
     },
     "genel": {
-      "gun": 6,
+      "gun": 7,
       "tam_isabet_gun": 2,
-      "tahmin": 18,
-      "tutan": 14
+      "tahmin": 21,
+      "tutan": 16
     }
   },
   "kombinasyonlar": {
     "gunler": [
-      {
-        "tarih": "2026-12-06",
-        "paketler": {
-          "saglam": {
-            "ad": "Sağlam",
-            "olasilik": 0.7391,
-            "mantik": null,
-            "kaynak": "kural",
-            "secimler": [
-              {
-                "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Besiktas JK",
-                "deplasman": "Samsunspor",
-                "baslama_utc": "2026-12-06T13:00:00Z",
-                "kod": "1X",
-                "etiket": "Besiktas JK kaybetmez",
-                "olasilik": 0.9194,
-                "skor": "6-2",
-                "tuttu": true
-              },
-              {
-                "mac_id": "93deed2cc6f80d75270abbb13437c51c",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Getafe",
-                "deplasman": "Valencia",
-                "baslama_utc": "2026-12-06T17:30:00Z",
-                "kod": "alt35",
-                "etiket": "En fazla 3 gol",
-                "olasilik": 0.8972,
-                "skor": "0-3",
-                "tuttu": true
-              },
-              {
-                "mac_id": "0dc487aae976fbb79c150de91847dfad",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Trabzonspor",
-                "deplasman": "Çorum FK",
-                "baslama_utc": "2026-12-06T16:00:00Z",
-                "kod": "ev_gol",
-                "etiket": "Trabzonspor gol atar",
-                "olasilik": 0.8959,
-                "skor": "3-0",
-                "tuttu": true
-              }
-            ],
-            "tuttu": true,
-            "tutan": 3
-          },
-          "dengeli": {
-            "ad": "Dengeli",
-            "olasilik": 0.3643,
-            "mantik": null,
-            "kaynak": "kural",
-            "secimler": [
-              {
-                "mac_id": "a1b1684ab8d51cc6692d6337106459ce",
-                "lig": "soccer_germany_bundesliga",
-                "ev_sahibi": "Elversberg",
-                "deplasman": "VfB Stuttgart",
-                "baslama_utc": "2026-12-06T16:30:00Z",
-                "kod": "12",
-                "etiket": "Beraberlik olmaz",
-                "olasilik": 0.7785,
-                "skor": "5-2",
-                "tuttu": true
-              },
-              {
-                "mac_id": "b3ecf4f05571a5c613459857c9b3f7b0",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "CA Osasuna",
-                "deplasman": "Elche CF",
-                "baslama_utc": "2026-12-06T13:00:00Z",
-                "kod": "ev_gol",
-                "etiket": "CA Osasuna gol atar",
-                "olasilik": 0.7769,
-                "skor": "2-0",
-                "tuttu": true
-              },
-              {
-                "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Besiktas JK",
-                "deplasman": "Samsunspor",
-                "baslama_utc": "2026-12-06T13:00:00Z",
-                "kod": "1",
-                "etiket": "Besiktas JK kazanır",
-                "olasilik": 0.7768,
-                "skor": "6-2",
-                "tuttu": true
-              },
-              {
-                "mac_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
-                "lig": "soccer_germany_bundesliga",
-                "ev_sahibi": "FC Schalke 04",
-                "deplasman": "Borussia Dortmund",
-                "baslama_utc": "2026-12-06T14:30:00Z",
-                "kod": "12",
-                "etiket": "Beraberlik olmaz",
-                "olasilik": 0.7755,
-                "skor": "0-1",
-                "tuttu": true
-              }
-            ],
-            "tuttu": true,
-            "tutan": 4
-          },
-          "cesur": {
-            "ad": "Cesur",
-            "olasilik": 0.0535,
-            "mantik": "Riskli ama gerçekçi tercihler için, en az bir takım gol atamaz, en fazla 2 gol, iki takım da gol atar, iki takım da gol atar, en az 3 gol.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "For risk-aware but realistic picks: at least one team fails to score, at most 2 goals, both teams score, both teams score, at least 3 goals.",
-              "es": "Para preferencias arriesgadas pero realistas, al menos un equipo no marca, como máximo 2 goles, ambos equipos marcan, ambos equipos marcan, al menos 3 goles.",
-              "de": "Für riskante, aber realistische Tendenzen: Mindestens ein Team erzielt kein Tor, insgesamt höchstens 2 Tore, beide Teams erzielen ein Tor, beide Teams erzielen ein Tor, insgesamt 3 oder mehr Tore.",
-              "fr": "Pour des choix risqués mais réalistes : au moins une équipe ne marque pas, au plus 2 buts, les deux équipes marquent, les deux équipes marquent, au moins 3 buts.",
-              "it": "Per scelte rischiose ma realistiche: almeno una squadra non segna, al massimo 2 gol, entrambe le squadre segnano, entrambe le squadre segnano, almeno 3 gol.",
-              "pt": "Para preferências arriscadas, mas realistas, pelo menos uma equipe não marca gol, no máximo 2 gols, as duas equipes marcam gol, as duas equipes marcam gol, pelo menos 3 gols."
-            },
-            "secimler": [
-              {
-                "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Besiktas JK",
-                "deplasman": "Samsunspor",
-                "baslama_utc": "2026-12-06T13:00:00Z",
-                "kod": "kg_yok",
-                "etiket": "En az bir takım gol atamaz",
-                "olasilik": 0.5618,
-                "skor": "6-2",
-                "tuttu": false
-              },
-              {
-                "mac_id": "b3ecf4f05571a5c613459857c9b3f7b0",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "CA Osasuna",
-                "deplasman": "Elche CF",
-                "baslama_utc": "2026-12-06T13:00:00Z",
-                "kod": "alt",
-                "etiket": "En fazla 2 gol",
-                "olasilik": 0.541,
-                "skor": "2-0",
-                "tuttu": true
-              },
-              {
-                "mac_id": "59e9722830fbf906910c1526eddf110c",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Athletic Bilbao",
-                "deplasman": "Real Madrid",
-                "baslama_utc": "2026-12-06T15:15:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da gol atar",
-                "olasilik": 0.5904,
-                "skor": "1-1",
-                "tuttu": true
-              },
-              {
-                "mac_id": "cd691e8b28d5b604d02299341205b52c",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Tottenham Hotspur",
-                "deplasman": "Arsenal",
-                "baslama_utc": "2026-12-06T16:30:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da gol atar",
-                "olasilik": 0.5223,
-                "skor": "1-1",
-                "tuttu": true
-              },
-              {
-                "mac_id": "24d5861f7f820bd4e070deaaa063fac9",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Atlético Madrid",
-                "deplasman": "Real Betis",
-                "baslama_utc": "2026-12-06T20:00:00Z",
-                "kod": "ust",
-                "etiket": "En az 3 gol",
-                "olasilik": 0.5712,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 3
-          }
-        }
-      },
       {
         "tarih": "2026-12-07",
         "paketler": {
@@ -3330,15 +2982,201 @@
         }
       }
     ],
-    "dun": null,
+    "dun": {
+      "tarih": "2026-12-06",
+      "paketler": {
+        "saglam": {
+          "ad": "Sağlam",
+          "olasilik": 0.7391,
+          "mantik": null,
+          "kaynak": "kural",
+          "secimler": [
+            {
+              "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Besiktas JK",
+              "deplasman": "Samsunspor",
+              "baslama_utc": "2026-12-06T13:00:00Z",
+              "kod": "1X",
+              "etiket": "Besiktas JK kaybetmez",
+              "olasilik": 0.9194,
+              "skor": "6-2",
+              "tuttu": true
+            },
+            {
+              "mac_id": "93deed2cc6f80d75270abbb13437c51c",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Getafe",
+              "deplasman": "Valencia",
+              "baslama_utc": "2026-12-06T17:30:00Z",
+              "kod": "alt35",
+              "etiket": "En fazla 3 gol",
+              "olasilik": 0.8972,
+              "skor": "0-3",
+              "tuttu": true
+            },
+            {
+              "mac_id": "0dc487aae976fbb79c150de91847dfad",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Trabzonspor",
+              "deplasman": "Çorum FK",
+              "baslama_utc": "2026-12-06T16:00:00Z",
+              "kod": "ev_gol",
+              "etiket": "Trabzonspor gol atar",
+              "olasilik": 0.8959,
+              "skor": "3-0",
+              "tuttu": true
+            }
+          ],
+          "tuttu": true,
+          "tutan": 3
+        },
+        "dengeli": {
+          "ad": "Dengeli",
+          "olasilik": 0.3643,
+          "mantik": null,
+          "kaynak": "kural",
+          "secimler": [
+            {
+              "mac_id": "a1b1684ab8d51cc6692d6337106459ce",
+              "lig": "soccer_germany_bundesliga",
+              "ev_sahibi": "Elversberg",
+              "deplasman": "VfB Stuttgart",
+              "baslama_utc": "2026-12-06T16:30:00Z",
+              "kod": "12",
+              "etiket": "Beraberlik olmaz",
+              "olasilik": 0.7785,
+              "skor": "5-2",
+              "tuttu": true
+            },
+            {
+              "mac_id": "b3ecf4f05571a5c613459857c9b3f7b0",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "CA Osasuna",
+              "deplasman": "Elche CF",
+              "baslama_utc": "2026-12-06T13:00:00Z",
+              "kod": "ev_gol",
+              "etiket": "CA Osasuna gol atar",
+              "olasilik": 0.7769,
+              "skor": "2-0",
+              "tuttu": true
+            },
+            {
+              "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Besiktas JK",
+              "deplasman": "Samsunspor",
+              "baslama_utc": "2026-12-06T13:00:00Z",
+              "kod": "1",
+              "etiket": "Besiktas JK kazanır",
+              "olasilik": 0.7768,
+              "skor": "6-2",
+              "tuttu": true
+            },
+            {
+              "mac_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
+              "lig": "soccer_germany_bundesliga",
+              "ev_sahibi": "FC Schalke 04",
+              "deplasman": "Borussia Dortmund",
+              "baslama_utc": "2026-12-06T14:30:00Z",
+              "kod": "12",
+              "etiket": "Beraberlik olmaz",
+              "olasilik": 0.7755,
+              "skor": "0-1",
+              "tuttu": true
+            }
+          ],
+          "tuttu": true,
+          "tutan": 4
+        },
+        "cesur": {
+          "ad": "Cesur",
+          "olasilik": 0.0535,
+          "mantik": "Riskli ama gerçekçi tercihler için, en az bir takım gol atamaz, en fazla 2 gol, iki takım da gol atar, iki takım da gol atar, en az 3 gol.",
+          "kaynak": "yapay_zeka",
+          "mantik_ceviri": {
+            "en": "For risk-aware but realistic picks: at least one team fails to score, at most 2 goals, both teams score, both teams score, at least 3 goals.",
+            "es": "Para preferencias arriesgadas pero realistas, al menos un equipo no marca, como máximo 2 goles, ambos equipos marcan, ambos equipos marcan, al menos 3 goles.",
+            "de": "Für riskante, aber realistische Tendenzen: Mindestens ein Team erzielt kein Tor, insgesamt höchstens 2 Tore, beide Teams erzielen ein Tor, beide Teams erzielen ein Tor, insgesamt 3 oder mehr Tore.",
+            "fr": "Pour des choix risqués mais réalistes : au moins une équipe ne marque pas, au plus 2 buts, les deux équipes marquent, les deux équipes marquent, au moins 3 buts.",
+            "it": "Per scelte rischiose ma realistiche: almeno una squadra non segna, al massimo 2 gol, entrambe le squadre segnano, entrambe le squadre segnano, almeno 3 gol.",
+            "pt": "Para preferências arriscadas, mas realistas, pelo menos uma equipe não marca gol, no máximo 2 gols, as duas equipes marcam gol, as duas equipes marcam gol, pelo menos 3 gols."
+          },
+          "secimler": [
+            {
+              "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Besiktas JK",
+              "deplasman": "Samsunspor",
+              "baslama_utc": "2026-12-06T13:00:00Z",
+              "kod": "kg_yok",
+              "etiket": "En az bir takım gol atamaz",
+              "olasilik": 0.5618,
+              "skor": "6-2",
+              "tuttu": false
+            },
+            {
+              "mac_id": "b3ecf4f05571a5c613459857c9b3f7b0",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "CA Osasuna",
+              "deplasman": "Elche CF",
+              "baslama_utc": "2026-12-06T13:00:00Z",
+              "kod": "alt",
+              "etiket": "En fazla 2 gol",
+              "olasilik": 0.541,
+              "skor": "2-0",
+              "tuttu": true
+            },
+            {
+              "mac_id": "59e9722830fbf906910c1526eddf110c",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Athletic Bilbao",
+              "deplasman": "Real Madrid",
+              "baslama_utc": "2026-12-06T15:15:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da gol atar",
+              "olasilik": 0.5904,
+              "skor": "1-1",
+              "tuttu": true
+            },
+            {
+              "mac_id": "cd691e8b28d5b604d02299341205b52c",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Tottenham Hotspur",
+              "deplasman": "Arsenal",
+              "baslama_utc": "2026-12-06T16:30:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da gol atar",
+              "olasilik": 0.5223,
+              "skor": "1-1",
+              "tuttu": true
+            },
+            {
+              "mac_id": "24d5861f7f820bd4e070deaaa063fac9",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Atlético Madrid",
+              "deplasman": "Real Betis",
+              "baslama_utc": "2026-12-06T20:00:00Z",
+              "kod": "ust",
+              "etiket": "En az 3 gol",
+              "olasilik": 0.5712,
+              "skor": null,
+              "tuttu": null
+            }
+          ],
+          "tuttu": null,
+          "tutan": 3
+        }
+      }
+    },
     "genel": {
       "saglam": {
-        "gun": 0,
-        "tuttu": 0
+        "gun": 1,
+        "tuttu": 1
       },
       "dengeli": {
-        "gun": 0,
-        "tuttu": 0
+        "gun": 1,
+        "tuttu": 1
       },
       "cesur": {
         "gun": 0,
