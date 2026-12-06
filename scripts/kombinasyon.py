@@ -225,20 +225,25 @@ def prompt(cands, contexts, notes, feedback) -> str:
     return "\n".join(L)
 
 
-def ask(text: str, model: str, key: str) -> tuple[dict | None, float]:
-    for _ in range(3):
+def ask(text: str, model: str, key: str, log=print) -> tuple[dict | None, float]:
+    cost = 0.0
+    for attempt in range(3):
         try:
             r = requests.post(OPENROUTER_URL, headers={"Authorization": f"Bearer {key}"},
                               json={"model": model, "messages": [{"role": "user", "content": text}],
-                                    "temperature": 0.2, "max_tokens": 900, "usage": {"include": True}}, timeout=90)
+                                    "temperature": 0.2, "max_tokens": 1500, "reasoning": {"enabled": False},
+                                    "usage": {"include": True}}, timeout=120)
             if r.status_code != 200:
+                log(f"kombinasyon modeli HTTP {r.status_code}: {r.text[:200]}")
                 continue
             b = r.json()
+            cost += float((b.get("usage") or {}).get("cost") or 0)
             c = b["choices"][0]["message"]["content"] or ""
-            return json.loads(re.search(r"\{.*\}", c, re.S).group(0)), float((b.get("usage") or {}).get("cost") or 0)
-        except Exception:
+            return json.loads(re.search(r"\{.*\}", c, re.S).group(0)), cost
+        except Exception as e:
+            log(f"kombinasyon modeli yanıtı okunamadı (deneme {attempt + 1}): {type(e).__name__}")
             continue
-    return None, 0.0
+    return None, cost
 
 
 def _clean(text: str) -> str | None:
@@ -341,7 +346,9 @@ def choose_day(day: str, day_matches: list[dict], context_fn, recent_fn, notes: 
         except Exception:
             recent = {}
         contexts[c["m"]["mac_id"]] = au._ctx_lines(c["m"], ctx, recent)
-    j, cost = ask(prompt(cands, contexts, notes, feedback), model, key) if key else (None, 0.0)
+    j, cost = ask(prompt(cands, contexts, notes, feedback), model, key, log) if key else (None, 0.0)
+    if key and j is None:
+        log(f"kombinasyon {day}: model yanıt vermedi, kural tabanlı seçim")
     packages = {}
     for pk in PACKAGES:
         raw = (j or {}).get(pk) or {}

@@ -1,340 +1,175 @@
 {
-  "2026-12-06": {
-    "paketler": {
-      "saglam": {
-        "ad": "Sağlam",
-        "secimler": [
-          {
-            "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Besiktas JK",
-            "deplasman": "Samsunspor",
-            "baslama_utc": "2026-12-06T13:00:00Z",
-            "kod": "1X",
-            "etiket": "Besiktas JK kaybetmez",
-            "olasilik": 0.9194,
-            "olasilik_ham": 0.9194
-          },
-          {
-            "mac_id": "93deed2cc6f80d75270abbb13437c51c",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Getafe",
-            "deplasman": "Valencia",
-            "baslama_utc": "2026-12-06T17:30:00Z",
-            "kod": "alt35",
-            "etiket": "En fazla 3 gol",
-            "olasilik": 0.8972,
-            "olasilik_ham": 0.8972
-          },
-          {
-            "mac_id": "0dc487aae976fbb79c150de91847dfad",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Trabzonspor",
-            "deplasman": "Çorum FK",
-            "baslama_utc": "2026-12-06T16:00:00Z",
-            "kod": "ev_gol",
-            "etiket": "Trabzonspor gol atar",
-            "olasilik": 0.8959,
-            "olasilik_ham": 0.8959
-          }
-        ],
-        "olasilik": 0.7391,
-        "mantik": null,
-        "kaynak": "kural"
-      },
-      "dengeli": {
-        "ad": "Dengeli",
-        "secimler": [
-          {
-            "mac_id": "a1b1684ab8d51cc6692d6337106459ce",
-            "lig": "soccer_germany_bundesliga",
-            "ev_sahibi": "Elversberg",
-            "deplasman": "VfB Stuttgart",
-            "baslama_utc": "2026-12-06T16:30:00Z",
-            "kod": "12",
-            "etiket": "Beraberlik olmaz",
-            "olasilik": 0.7785,
-            "olasilik_ham": 0.7785
-          },
-          {
-            "mac_id": "b3ecf4f05571a5c613459857c9b3f7b0",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "CA Osasuna",
-            "deplasman": "Elche CF",
-            "baslama_utc": "2026-12-06T13:00:00Z",
-            "kod": "ev_gol",
-            "etiket": "CA Osasuna gol atar",
-            "olasilik": 0.7769,
-            "olasilik_ham": 0.7769
-          },
-          {
-            "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Besiktas JK",
-            "deplasman": "Samsunspor",
-            "baslama_utc": "2026-12-06T13:00:00Z",
-            "kod": "1",
-            "etiket": "Besiktas JK kazanır",
-            "olasilik": 0.7768,
-            "olasilik_ham": 0.7768
-          },
-          {
-            "mac_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
-            "lig": "soccer_germany_bundesliga",
-            "ev_sahibi": "FC Schalke 04",
-            "deplasman": "Borussia Dortmund",
-            "baslama_utc": "2026-12-06T14:30:00Z",
-            "kod": "12",
-            "etiket": "Beraberlik olmaz",
-            "olasilik": 0.7755,
-            "olasilik_ham": 0.7755
-          }
-        ],
-        "olasilik": 0.3643,
-        "mantik": null,
-        "kaynak": "kural"
-      },
-      "cesur": {
-        "ad": "Cesur",
-        "secimler": [
-          {
-            "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Besiktas JK",
-            "deplasman": "Samsunspor",
-            "baslama_utc": "2026-12-06T13:00:00Z",
-            "kod": "kg_yok",
-            "etiket": "En az bir takım gol atamaz",
-            "olasilik": 0.5618,
-            "olasilik_ham": 0.5618
-          },
-          {
-            "mac_id": "b3ecf4f05571a5c613459857c9b3f7b0",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "CA Osasuna",
-            "deplasman": "Elche CF",
-            "baslama_utc": "2026-12-06T13:00:00Z",
-            "kod": "alt",
-            "etiket": "En fazla 2 gol",
-            "olasilik": 0.541,
-            "olasilik_ham": 0.541
-          },
-          {
-            "mac_id": "59e9722830fbf906910c1526eddf110c",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Athletic Bilbao",
-            "deplasman": "Real Madrid",
-            "baslama_utc": "2026-12-06T15:15:00Z",
-            "kod": "kg_var",
-            "etiket": "İki takım da gol atar",
-            "olasilik": 0.5904,
-            "olasilik_ham": 0.5904
-          },
-          {
-            "mac_id": "cd691e8b28d5b604d02299341205b52c",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Tottenham Hotspur",
-            "deplasman": "Arsenal",
-            "baslama_utc": "2026-12-06T16:30:00Z",
-            "kod": "kg_var",
-            "etiket": "İki takım da gol atar",
-            "olasilik": 0.5223,
-            "olasilik_ham": 0.5223
-          },
-          {
-            "mac_id": "24d5861f7f820bd4e070deaaa063fac9",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Atlético Madrid",
-            "deplasman": "Real Betis",
-            "baslama_utc": "2026-12-06T20:00:00Z",
-            "kod": "ust",
-            "etiket": "En az 3 gol",
-            "olasilik": 0.5712,
-            "olasilik_ham": 0.5712
-          }
-        ],
-        "olasilik": 0.0535,
-        "mantik": "Riskli ama gerçekçi tercihler için, en az bir takım gol atamaz, en fazla 2 gol, iki takım da gol atar, iki takım da gol atar, en az 3 gol.",
-        "kaynak": "yapay_zeka",
-        "mantik_ceviri": {
-          "en": "For risk-aware but realistic picks: at least one team fails to score, at most 2 goals, both teams score, both teams score, at least 3 goals.",
-          "es": "Para preferencias arriesgadas pero realistas, al menos un equipo no marca, como máximo 2 goles, ambos equipos marcan, ambos equipos marcan, al menos 3 goles.",
-          "de": "Für riskante, aber realistische Tendenzen: Mindestens ein Team erzielt kein Tor, insgesamt höchstens 2 Tore, beide Teams erzielen ein Tor, beide Teams erzielen ein Tor, insgesamt 3 oder mehr Tore.",
-          "fr": "Pour des choix risqués mais réalistes : au moins une équipe ne marque pas, au plus 2 buts, les deux équipes marquent, les deux équipes marquent, au moins 3 buts.",
-          "it": "Per scelte rischiose ma realistiche: almeno una squadra non segna, al massimo 2 gol, entrambe le squadre segnano, entrambe le squadre segnano, almeno 3 gol.",
-          "pt": "Para preferências arriscadas, mas realistas, pelo menos uma equipe não marca gol, no máximo 2 gols, as duas equipes marcam gol, as duas equipes marcam gol, pelo menos 3 gols."
-        }
-      }
-    },
-    "aday_mac": 14,
-    "model": "google/gemini-2.5-flash-lite",
-    "maliyet_usd": 0.00114,
-    "ogrenme": {},
-    "kayit_utc": "2026-12-06T11:26:36Z"
+ "2026-12-06": {
+  "paketler": {
+   "saglam": {
+    "ad": "Sağlam",
+    "secimler": [
+     {
+      "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
+      "lig": "soccer_turkey_super_league",
+      "ev_sahibi": "Besiktas JK",
+      "deplasman": "Samsunspor",
+      "baslama_utc": "2026-12-06T13:00:00Z",
+      "kod": "1X",
+      "etiket": "Besiktas JK kaybetmez",
+      "olasilik": 0.9194,
+      "olasilik_ham": 0.9194
+     },
+     {
+      "mac_id": "93deed2cc6f80d75270abbb13437c51c",
+      "lig": "soccer_spain_la_liga",
+      "ev_sahibi": "Getafe",
+      "deplasman": "Valencia",
+      "baslama_utc": "2026-12-06T17:30:00Z",
+      "kod": "alt35",
+      "etiket": "En fazla 3 gol",
+      "olasilik": 0.8972,
+      "olasilik_ham": 0.8972
+     },
+     {
+      "mac_id": "0dc487aae976fbb79c150de91847dfad",
+      "lig": "soccer_turkey_super_league",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Çorum FK",
+      "baslama_utc": "2026-12-06T16:00:00Z",
+      "kod": "ev_gol",
+      "etiket": "Trabzonspor gol atar",
+      "olasilik": 0.8959,
+      "olasilik_ham": 0.8959
+     }
+    ],
+    "olasilik": 0.7391,
+    "mantik": null,
+    "kaynak": "kural"
+   },
+   "dengeli": {
+    "ad": "Dengeli",
+    "secimler": [
+     {
+      "mac_id": "a1b1684ab8d51cc6692d6337106459ce",
+      "lig": "soccer_germany_bundesliga",
+      "ev_sahibi": "Elversberg",
+      "deplasman": "VfB Stuttgart",
+      "baslama_utc": "2026-12-06T16:30:00Z",
+      "kod": "12",
+      "etiket": "Beraberlik olmaz",
+      "olasilik": 0.7785,
+      "olasilik_ham": 0.7785
+     },
+     {
+      "mac_id": "b3ecf4f05571a5c613459857c9b3f7b0",
+      "lig": "soccer_spain_la_liga",
+      "ev_sahibi": "CA Osasuna",
+      "deplasman": "Elche CF",
+      "baslama_utc": "2026-12-06T13:00:00Z",
+      "kod": "ev_gol",
+      "etiket": "CA Osasuna gol atar",
+      "olasilik": 0.7769,
+      "olasilik_ham": 0.7769
+     },
+     {
+      "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
+      "lig": "soccer_turkey_super_league",
+      "ev_sahibi": "Besiktas JK",
+      "deplasman": "Samsunspor",
+      "baslama_utc": "2026-12-06T13:00:00Z",
+      "kod": "1",
+      "etiket": "Besiktas JK kazanır",
+      "olasilik": 0.7768,
+      "olasilik_ham": 0.7768
+     },
+     {
+      "mac_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
+      "lig": "soccer_germany_bundesliga",
+      "ev_sahibi": "FC Schalke 04",
+      "deplasman": "Borussia Dortmund",
+      "baslama_utc": "2026-12-06T14:30:00Z",
+      "kod": "12",
+      "etiket": "Beraberlik olmaz",
+      "olasilik": 0.7755,
+      "olasilik_ham": 0.7755
+     }
+    ],
+    "olasilik": 0.3643,
+    "mantik": null,
+    "kaynak": "kural"
+   },
+   "cesur": {
+    "ad": "Cesur",
+    "secimler": [
+     {
+      "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
+      "lig": "soccer_turkey_super_league",
+      "ev_sahibi": "Besiktas JK",
+      "deplasman": "Samsunspor",
+      "baslama_utc": "2026-12-06T13:00:00Z",
+      "kod": "kg_yok",
+      "etiket": "En az bir takım gol atamaz",
+      "olasilik": 0.5618,
+      "olasilik_ham": 0.5618
+     },
+     {
+      "mac_id": "b3ecf4f05571a5c613459857c9b3f7b0",
+      "lig": "soccer_spain_la_liga",
+      "ev_sahibi": "CA Osasuna",
+      "deplasman": "Elche CF",
+      "baslama_utc": "2026-12-06T13:00:00Z",
+      "kod": "alt",
+      "etiket": "En fazla 2 gol",
+      "olasilik": 0.541,
+      "olasilik_ham": 0.541
+     },
+     {
+      "mac_id": "59e9722830fbf906910c1526eddf110c",
+      "lig": "soccer_spain_la_liga",
+      "ev_sahibi": "Athletic Bilbao",
+      "deplasman": "Real Madrid",
+      "baslama_utc": "2026-12-06T15:15:00Z",
+      "kod": "kg_var",
+      "etiket": "İki takım da gol atar",
+      "olasilik": 0.5904,
+      "olasilik_ham": 0.5904
+     },
+     {
+      "mac_id": "cd691e8b28d5b604d02299341205b52c",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Tottenham Hotspur",
+      "deplasman": "Arsenal",
+      "baslama_utc": "2026-12-06T16:30:00Z",
+      "kod": "kg_var",
+      "etiket": "İki takım da gol atar",
+      "olasilik": 0.5223,
+      "olasilik_ham": 0.5223
+     },
+     {
+      "mac_id": "24d5861f7f820bd4e070deaaa063fac9",
+      "lig": "soccer_spain_la_liga",
+      "ev_sahibi": "Atlético Madrid",
+      "deplasman": "Real Betis",
+      "baslama_utc": "2026-12-06T20:00:00Z",
+      "kod": "ust",
+      "etiket": "En az 3 gol",
+      "olasilik": 0.5712,
+      "olasilik_ham": 0.5712
+     }
+    ],
+    "olasilik": 0.0535,
+    "mantik": "Riskli ama gerçekçi tercihler için, en az bir takım gol atamaz, en fazla 2 gol, iki takım da gol atar, iki takım da gol atar, en az 3 gol.",
+    "kaynak": "yapay_zeka",
+    "mantik_ceviri": {
+     "en": "For risk-aware but realistic picks: at least one team fails to score, at most 2 goals, both teams score, both teams score, at least 3 goals.",
+     "es": "Para preferencias arriesgadas pero realistas, al menos un equipo no marca, como máximo 2 goles, ambos equipos marcan, ambos equipos marcan, al menos 3 goles.",
+     "de": "Für riskante, aber realistische Tendenzen: Mindestens ein Team erzielt kein Tor, insgesamt höchstens 2 Tore, beide Teams erzielen ein Tor, beide Teams erzielen ein Tor, insgesamt 3 oder mehr Tore.",
+     "fr": "Pour des choix risqués mais réalistes : au moins une équipe ne marque pas, au plus 2 buts, les deux équipes marquent, les deux équipes marquent, au moins 3 buts.",
+     "it": "Per scelte rischiose ma realistiche: almeno una squadra non segna, al massimo 2 gol, entrambe le squadre segnano, entrambe le squadre segnano, almeno 3 gol.",
+     "pt": "Para preferências arriscadas, mas realistas, pelo menos uma equipe não marca gol, no máximo 2 gols, as duas equipes marcam gol, as duas equipes marcam gol, pelo menos 3 gols."
+    }
+   }
   },
-  "2026-12-07": {
-    "paketler": {
-      "saglam": {
-        "ad": "Sağlam",
-        "secimler": [
-          {
-            "mac_id": "dce7c3c907eb304c1884dc9f87ecda2f",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Sevilla",
-            "deplasman": "Málaga",
-            "baslama_utc": "2026-12-07T20:00:00Z",
-            "kod": "1X",
-            "etiket": "Sevilla kaybetmez",
-            "olasilik": 0.8788,
-            "olasilik_ham": 0.8788
-          },
-          {
-            "mac_id": "65dc4828cb292f311e5252ec86277cf3",
-            "lig": "soccer_fa_cup",
-            "ev_sahibi": "Guiseley AFC",
-            "deplasman": "Notts County FC",
-            "baslama_utc": "2026-12-07T19:30:00Z",
-            "kod": "dep_gol",
-            "etiket": "Notts County FC gol atar",
-            "olasilik": 0.876,
-            "olasilik_ham": 0.876
-          },
-          {
-            "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Fiorentina",
-            "deplasman": "Cagliari",
-            "baslama_utc": "2026-12-07T19:45:00Z",
-            "kod": "ev_gol",
-            "etiket": "Fiorentina gol atar",
-            "olasilik": 0.8485,
-            "olasilik_ham": 0.8485
-          }
-        ],
-        "olasilik": 0.6532,
-        "mantik": null,
-        "kaynak": "kural"
-      },
-      "dengeli": {
-        "ad": "Dengeli",
-        "secimler": [
-          {
-            "mac_id": "dce7c3c907eb304c1884dc9f87ecda2f",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Sevilla",
-            "deplasman": "Málaga",
-            "baslama_utc": "2026-12-07T20:00:00Z",
-            "kod": "ust15",
-            "etiket": "Maçta en az 2 gol",
-            "olasilik": 0.7793,
-            "olasilik_ham": 0.7793
-          },
-          {
-            "mac_id": "b179b898dfd55412a2e75dfe42752adc",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Venezia",
-            "deplasman": "Sassuolo",
-            "baslama_utc": "2026-12-07T17:30:00Z",
-            "kod": "ust15",
-            "etiket": "Maçta en az 2 gol",
-            "olasilik": 0.7731,
-            "olasilik_ham": 0.7731
-          },
-          {
-            "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Fiorentina",
-            "deplasman": "Cagliari",
-            "baslama_utc": "2026-12-07T19:45:00Z",
-            "kod": "12",
-            "etiket": "Beraberlik olmaz",
-            "olasilik": 0.7608,
-            "olasilik_ham": 0.7608
-          },
-          {
-            "mac_id": "151b28716c53b3d5493e572e3825abb9",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Kasimpasa SK",
-            "deplasman": "Goztepe",
-            "baslama_utc": "2026-12-07T17:00:00Z",
-            "kod": "ust15",
-            "etiket": "Maçta en az 2 gol",
-            "olasilik": 0.7603,
-            "olasilik_ham": 0.7603
-          }
-        ],
-        "olasilik": 0.3485,
-        "mantik": null,
-        "kaynak": "kural"
-      },
-      "cesur": {
-        "ad": "Cesur",
-        "secimler": [
-          {
-            "mac_id": "65dc4828cb292f311e5252ec86277cf3",
-            "lig": "soccer_fa_cup",
-            "ev_sahibi": "Guiseley AFC",
-            "deplasman": "Notts County FC",
-            "baslama_utc": "2026-12-07T19:30:00Z",
-            "kod": "ust",
-            "etiket": "Maçta en az 3 gol",
-            "olasilik": 0.5923,
-            "olasilik_ham": 0.5923
-          },
-          {
-            "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Fiorentina",
-            "deplasman": "Cagliari",
-            "baslama_utc": "2026-12-07T19:45:00Z",
-            "kod": "1",
-            "etiket": "Fiorentina kazanır",
-            "olasilik": 0.5781,
-            "olasilik_ham": 0.5781
-          },
-          {
-            "mac_id": "b179b898dfd55412a2e75dfe42752adc",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Venezia",
-            "deplasman": "Sassuolo",
-            "baslama_utc": "2026-12-07T17:30:00Z",
-            "kod": "kg_var",
-            "etiket": "İki takım da gol atar",
-            "olasilik": 0.5658,
-            "olasilik_ham": 0.5658
-          },
-          {
-            "mac_id": "dce7c3c907eb304c1884dc9f87ecda2f",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Sevilla",
-            "deplasman": "Málaga",
-            "baslama_utc": "2026-12-07T20:00:00Z",
-            "kod": "1_ust15",
-            "etiket": "Sevilla kazanır ve maçta en az 2 gol",
-            "olasilik": 0.5588,
-            "olasilik_ham": 0.5588
-          },
-          {
-            "mac_id": "151b28716c53b3d5493e572e3825abb9",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Kasimpasa SK",
-            "deplasman": "Goztepe",
-            "baslama_utc": "2026-12-07T17:00:00Z",
-            "kod": "kg_var",
-            "etiket": "İki takım da gol atar",
-            "olasilik": 0.5581,
-            "olasilik_ham": 0.5581
-          }
-        ],
-        "olasilik": 0.0604,
-        "mantik": null,
-        "kaynak": "kural"
-      }
-    },
-    "aday_mac": 5,
-    "model": "google/gemini-2.5-flash",
-    "maliyet_usd": 0.0,
-    "ogrenme": {},
-    "kayit_utc": "2026-12-06T11:37:04Z"
-  }
+  "aday_mac": 14,
+  "model": "google/gemini-2.5-flash-lite",
+  "maliyet_usd": 0.00114,
+  "ogrenme": {},
+  "kayit_utc": "2026-12-06T11:26:36Z"
+ }
 }
