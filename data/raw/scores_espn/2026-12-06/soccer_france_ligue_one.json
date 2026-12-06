@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-06T19:30:46Z",
+  "fetched_at_utc": "2026-12-06T22:30:43Z",
   "league": "soccer_france_ligue_one",
   "endpoint": "espn/fra.1/scoreboard",
   "params": {
@@ -51,6 +51,28 @@
       "espn_id": "401876380",
       "espn_mac": "Stade Rennais - Brest",
       "espn_benzerlik": 0.76
+    },
+    {
+      "id": "2c07c0c3ca22cd045e140f4054b91323",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-06T19:45:00Z",
+      "completed": true,
+      "home_team": "Marseille",
+      "away_team": "Nice",
+      "scores": [
+        {
+          "name": "Marseille",
+          "score": "1"
+        },
+        {
+          "name": "Nice",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876383",
+      "espn_mac": "Marseille - Nice",
+      "espn_benzerlik": 1.0
     }
   ]
 }

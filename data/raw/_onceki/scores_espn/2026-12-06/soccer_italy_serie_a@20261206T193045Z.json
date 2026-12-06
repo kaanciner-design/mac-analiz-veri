@@ -1,0 +1,78 @@
+{
+  "fetched_at_utc": "2026-12-06T19:30:45Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-06"
+    ]
+  },
+  "response": [
+    {
+      "id": "388c70bbc3bc49af4a2245b4caebd730",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-06T11:30:00Z",
+      "completed": true,
+      "home_team": "Genoa",
+      "away_team": "Torino",
+      "scores": [
+        {
+          "name": "Genoa",
+          "score": "2"
+        },
+        {
+          "name": "Torino",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875017",
+      "espn_mac": "Genoa - Torino",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "7b643abf36a551631acaae1f1a8e01f6",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-06T14:00:00Z",
+      "completed": true,
+      "home_team": "Lazio",
+      "away_team": "Atalanta BC",
+      "scores": [
+        {
+          "name": "Lazio",
+          "score": "2"
+        },
+        {
+          "name": "Atalanta BC",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875029",
+      "espn_mac": "Lazio - Atalanta",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-06T17:00:00Z",
+      "completed": true,
+      "home_team": "Juventus",
+      "away_team": "Udinese",
+      "scores": [
+        {
+          "name": "Juventus",
+          "score": "4"
+        },
+        {
+          "name": "Udinese",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875006",
+      "espn_mac": "Juventus - Udinese",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

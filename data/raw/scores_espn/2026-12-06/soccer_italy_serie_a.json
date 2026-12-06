@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-06T19:30:45Z",
+  "fetched_at_utc": "2026-12-06T22:30:43Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401875006",
       "espn_mac": "Juventus - Udinese",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "c392b1fa1b32963c5daf3a415a0dfc2a",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-06T19:45:00Z",
+      "completed": true,
+      "home_team": "AC Milan",
+      "away_team": "Parma",
+      "scores": [
+        {
+          "name": "AC Milan",
+          "score": "1"
+        },
+        {
+          "name": "Parma",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874995",
+      "espn_mac": "AC Milan - Parma",
       "espn_benzerlik": 1.0
     }
   ]

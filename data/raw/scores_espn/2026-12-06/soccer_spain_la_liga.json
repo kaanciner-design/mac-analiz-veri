@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-06T20:30:42Z",
+  "fetched_at_utc": "2026-12-06T22:30:43Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401882782",
       "espn_mac": "Getafe - Valencia",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "24d5861f7f820bd4e070deaaa063fac9",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-06T20:00:00Z",
+      "completed": true,
+      "home_team": "Atlético Madrid",
+      "away_team": "Real Betis",
+      "scores": [
+        {
+          "name": "Atlético Madrid",
+          "score": "5"
+        },
+        {
+          "name": "Real Betis",
+          "score": "6"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882784",
+      "espn_mac": "Atlético Madrid - Real Betis",
       "espn_benzerlik": 1.0
     }
   ]
