@@ -25,6 +25,8 @@ import unicodedata
 import requests
 
 import analiz_uclu
+import kombinasyon
+import kural_yarisi
 import baglam
 import xg_model
 
@@ -1513,11 +1515,14 @@ def write_public(computed: list[dict], cfg: dict) -> None:
             continue
         ctx, dec = context_and_decision(item)
         item["baglam"] = baglam.public_context(ctx)
-        item["secim"] = {"guclu": dec["aday"], "net_favori": dec["net_favori"], "secildi": False,
+        # Güçlü (Premium) tahmin: güven puanı eşiği. 26 Kas-6 Ara'daki %50-75 bant kuralı isabeti düşürdü
+        # (ücretsiz 10/10 -> 3/5, güçlü %74 -> %56); bağlam yalnız gösterilir ve kaydedilir, seçimi daraltmaz.
+        strong = (item.get("guven") or 0) >= HIGH_CONFIDENCE
+        item["secim"] = {"guclu": strong, "net_favori": dec["net_favori"], "secildi": False,
                          "elenme": dec["elenme"] or None, "elenme_nedeni": dec["elenme_nedeni"],
                          "surpriz_ihtimali": dec["surpriz_ihtimali"]}
         baglam.record_selection(item, ctx, dec, NOW, sel_log)
-        counts["guclu"] += dec["aday"]
+        counts["guclu"] += strong
         counts["net_favori"] += dec["net_favori"]
         counts["elenen"] += bool(dec["elenme"])
         counts["surpriz"] += bool(dec["surpriz_ihtimali"])
@@ -1542,8 +1547,13 @@ def write_public(computed: list[dict], cfg: dict) -> None:
     except Exception as e:  # ek özellik; çökerse yayın yine çıkar
         warn(f"analiz üçlüsü hazırlanamadı: {type(e).__name__}: {e}")
         uclu = None
+    try:
+        kombo = combinations(matches, end, cfg)
+    except Exception as e:  # ek özellik; çökerse yayın yine çıkar
+        warn(f"kombinasyonlar hazırlanamadı: {type(e).__name__}: {e}")
+        kombo = None
     write_json(PUBLIC_TODAY, {"guncelleme_utc": iso(NOW), "mac_sayisi": len(matches), "maclar": matches,
-                              "en_guclu_3": top, "analiz_uclu": uclu})
+                              "en_guclu_3": top, "analiz_uclu": uclu, "kombinasyonlar": kombo})
     log(f"public/bugun.json: {len(matches)} maç")
     HEALTH["sayilar"]["bugun_mac"] = len(matches)
 
@@ -1575,6 +1585,11 @@ def analysis_trio(matches: list[dict], visible_until: datetime, cfg: dict) -> di
     """Günün Analiz Üçlüsü: gün tamamen yayın penceresine girince bir kez seçilir, sonra değişmez."""
     ac = cfg.get("analiz_uclu") or {}
     store = read_json(analiz_uclu.STORE, {})
+    today_s = NOW.astimezone(LOCAL_TZ).date().isoformat()
+    # Öğrenme: üçlü ve kombinasyon karnesi (tercih türü başına) modele geri bildirim olarak verilir.
+    fb_stats = kombinasyon.learn(kombinasyon.graded_legs(
+        [(store, "uclu"), (read_json(kombinasyon.STORE, {}), "kombo")], load_final_scores(), today_s))
+    trio_feedback = kombinasyon.feedback_lines(fb_stats, [])
     if ac.get("acik") and OPENROUTER_API_KEY:
         by_day: dict[str, list[dict]] = {}
         for m in matches:
@@ -1585,7 +1600,7 @@ def analysis_trio(matches: list[dict], visible_until: datetime, cfg: dict) -> di
             if day in store or day_end > visible_until or not ai_budget_ok(cfg):
                 continue
             rec = analiz_uclu.choose_day(day, ms, context_and_decision, recent_games, ac["model"],
-                                         OPENROUTER_API_KEY, log, today=NOW.astimezone(LOCAL_TZ).date().isoformat())
+                                         OPENROUTER_API_KEY, log, today=today_s, feedback=trio_feedback)
             if rec:
                 store[day] = rec
                 HEALTH["sayilar"]["ai_maliyet_usd"] = round(HEALTH["sayilar"].get("ai_maliyet_usd", 0)
@@ -1619,10 +1634,72 @@ def analysis_trio(matches: list[dict], visible_until: datetime, cfg: dict) -> di
     return analiz_uclu.public(store, load_final_scores(), today.isoformat(), (today - timedelta(days=1)).isoformat())
 
 
+def combinations(matches: list[dict], visible_until: datetime, cfg: dict) -> dict | None:
+    """Günün Kombinasyonları (Sağlam/Dengeli/Cesur): gün tamamen yayın penceresine girince bir kez seçilir.
+    Öğrenme: kendi karnemizden tercih türü başına olasılık düzeltmesi + yapay zekaya geri bildirim."""
+    ac = cfg.get("analiz_uclu") or {}
+    store = read_json(kombinasyon.STORE, {})
+    results = load_final_scores()
+    today = NOW.astimezone(LOCAL_TZ).date().isoformat()
+    trio_store = read_json(analiz_uclu.STORE, {})
+    legs = kombinasyon.graded_legs([(store, "kombo"), (trio_store, "uclu")], results, today)
+    stats = kombinasyon.learn(legs)
+    HEALTH["sayilar"]["kombinasyon_ogrenme"] = {k: v for k, v in stats.items() if v["n"] >= 5}
+    feedback = kombinasyon.feedback_lines(stats, kombinasyon.package_history(store, results, today))
+    by_day: dict[str, list[dict]] = {}
+    for m in matches:
+        if m["durum"] == "ok" and parse_time(m["baslama_utc"]) > NOW:
+            by_day.setdefault(local_day(m["baslama_utc"]), []).append(m)
+    for day, ms in sorted(by_day.items()):
+        day_end = datetime.combine(date.fromisoformat(day) + timedelta(days=1), datetime.min.time(), LOCAL_TZ)
+        if day in store or day_end > visible_until:
+            continue
+        use_ai = bool(ac.get("acik") and OPENROUTER_API_KEY and ai_budget_ok(cfg))
+        notes = (trio_store.get(day) or {}).get("arastirma") or {}
+        rec = kombinasyon.choose_day(day, ms, context_and_decision, recent_games, notes, stats, feedback,
+                                     ac.get("model", ""), OPENROUTER_API_KEY if use_ai else "", log)
+        if rec:
+            store[day] = rec
+            HEALTH["sayilar"]["ai_maliyet_usd"] = round(HEALTH["sayilar"].get("ai_maliyet_usd", 0)
+                                                        + rec["maliyet_usd"], 5)
+            write_json(kombinasyon.STORE, dict(sorted(store.items())))
+    # Paket mantık cümlelerinin çevirileri (Analiz Üçlüsü ile aynı yöntem)
+    langs = [l for l in cfg["openrouter"].get("ceviri_dilleri", []) if l in TRANSLATION_LANGS]
+    changed = False
+    for day, rec in store.items():
+        if day < today:
+            continue
+        for pk in (rec.get("paketler") or {}).values():
+            if not pk.get("mantik"):
+                continue
+            tr = pk.setdefault("mantik_ceviri", {})
+            for lang in langs:
+                if lang in tr or not ai_budget_ok(cfg):
+                    continue
+                t = translate_ai(pk["mantik"], lang, cfg, pk["secimler"][0]["mac_id"])
+                if t:
+                    tr[lang] = t
+                    changed = True
+    if changed:
+        write_json(kombinasyon.STORE, dict(sorted(store.items())))
+    if not store:
+        return None
+    return kombinasyon.public(store, results, today,
+                              (date.fromisoformat(today) - timedelta(days=1)).isoformat())
+
+
 def choose_free_picks(matches: list[dict], per_day: int, visible_until: datetime) -> set[str]:
-    """Her gün (TR saati, maç günü) en güçlü N yüksek güvenli tahmini herkese açar.
+    """Her gün (TR saati, maç günü) güçlü tahminlerden N tanesini herkese açar.
+    Hangisinin açılacağını kural yarışı belirler: kurallar yan yana çalışır, son 30 günde en çok tutan yayına geçer.
     Seçim kaydedilir ve değişmez: bir kez ücretsiz gösterilen tahmin ertesi gün kilitlenmez."""
     picks: dict[str, list[str]] = read_json(FREE_PICKS, {})
+    race = read_json(kural_yarisi.STORE, {})
+    today = NOW.astimezone(LOCAL_TZ).date().isoformat()
+    rule, race_scores = kural_yarisi.active_rule(race, load_final_scores(), today, race.get("_aktif"))
+    if rule != race.get("_aktif"):
+        log(f"kural yarışı: ücretsiz tahmin kuralı {race.get('_aktif')} -> {rule} ({race_scores})")
+    race["_aktif"] = rule
+    HEALTH["sayilar"]["kural_yarisi"] = {"aktif": rule, "skorlar": race_scores}
     by_day: dict[str, list[dict]] = {}
     for m in matches:
         if m["durum"] == "ok" and (m.get("secim") or {}).get("guclu"):
@@ -1633,13 +1710,17 @@ def choose_free_picks(matches: list[dict], per_day: int, visible_until: datetime
         day_end = datetime.combine(date.fromisoformat(day) + timedelta(days=1), datetime.min.time(), LOCAL_TZ)
         if day not in picks and day_end > visible_until:
             continue
+        kural_yarisi.record(day, candidates, race)
         chosen = picks.setdefault(day, [])
-        for m in sorted(candidates, key=lambda x: x["guven"], reverse=True):
+        first = kural_yarisi.RULES[rule](candidates)
+        order = ([first] if first else []) + sorted(candidates, key=lambda x: x["guven"], reverse=True)
+        for m in order:
             if len(chosen) >= per_day:
                 break
             if m["mac_id"] not in chosen:
                 chosen.append(m["mac_id"])
     write_json(FREE_PICKS, dict(sorted(picks.items())))
+    write_json(kural_yarisi.STORE, dict(sorted(race.items())))
     return {mid for ids in picks.values() for mid in ids}
 
 

@@ -188,7 +188,8 @@ def research(m: dict, today: str, model: str, key: str) -> tuple[str | None, flo
     return None, 0.0
 
 
-def prompt(cands: list[dict], contexts: dict[str, list[str]], research_notes: dict[str, str] | None = None) -> str:
+def prompt(cands: list[dict], contexts: dict[str, list[str]], research_notes: dict[str, str] | None = None,
+           feedback: list[str] | None = None) -> str:
     research_notes = research_notes or {}
     L = ["Bugünün en çok takip edilen maçları ve her maç için hesapladığımız tercih olasılıkları aşağıda. "
          "İlk maçlar için internetten güncel araştırma da var.", ""]
@@ -204,6 +205,9 @@ def prompt(cands: list[dict], contexts: dict[str, list[str]], research_notes: di
         if note:
             L.append("   Güncel araştırma (internet):")
             L += [f"     {ln.strip()}" for ln in note.splitlines() if ln.strip()]
+    if feedback:
+        L += ["", "Kendi geçmiş karnen (son 60 gün; bundan ders çıkar, tutmayan tercih türlerinde daha seçici ol):"]
+        L += feedback
     L += ["",
           "Sen deneyimli bir futbol analistisin. Görevin bu seçeneklerden gerçekleşme ihtimali EN YÜKSEK 3 tanesini, "
           "FARKLI maçlardan seçmek.",
@@ -282,7 +286,7 @@ def validate(j: dict, cands: list[dict]) -> tuple[list[dict], list[dict]] | None
 
 
 def choose_day(day: str, day_matches: list[dict], context_fn, recent_fn, model: str, key: str, log,
-               today: str | None = None) -> dict | None:
+               today: str | None = None, feedback: list[str] | None = None) -> dict | None:
     cands = candidates(day_matches)[:RESEARCH_N + EXTRA_N]
     if len(cands) < PICKS:
         log(f"analiz üçlüsü {day}: yeterli aday yok ({len(cands)})")
@@ -301,7 +305,7 @@ def choose_day(day: str, day_matches: list[dict], context_fn, recent_fn, model: 
         found = list(ex.map(lambda c: research(c["m"], today, model, key), cands[:RESEARCH_N]))
     notes = {c["m"]["mac_id"]: t for c, (t, _) in zip(cands, found) if t}
     research_cost = sum(c_ for _, c_ in found)
-    j, cost = ask_model(prompt(cands, contexts, notes), model, key)
+    j, cost = ask_model(prompt(cands, contexts, notes, feedback), model, key)
     cost += research_cost
     res = validate(j or {}, cands)
     if not res:
