@@ -1,6 +1,6 @@
 {
-  "guncelleme_utc": "2026-12-05T22:30:43Z",
-  "mac_sayisi": 24,
+  "guncelleme_utc": "2026-12-06T05:37:18Z",
+  "mac_sayisi": 29,
   "maclar": [
     {
       "mac_id": "238dc538071aa9842fa51ade280e27f7",
@@ -191,16 +191,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-05T05:37:22Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
           "1": 0.3824,
           "X": 0.3095,
           "2": 0.3081
         },
         "son": {
-          "1": 0.3558,
-          "X": 0.3094,
-          "2": 0.3348
+          "1": 0.3421,
+          "X": 0.311,
+          "2": 0.3469
         }
       },
       "baglam": {
@@ -415,17 +415,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "ilk_utc": "2026-11-29T05:37:19Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
-          "1": 0.4214,
-          "X": 0.3043,
-          "2": 0.2743
+          "1": 0.4208,
+          "X": 0.3044,
+          "2": 0.2749
         },
         "son": {
-          "1": 0.4218,
-          "X": 0.3081,
-          "2": 0.2701
+          "1": 0.4195,
+          "X": 0.3111,
+          "2": 0.2694
         }
       },
       "baglam": {
@@ -444,6 +444,103 @@
       },
       "secim": {
         "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "2340b9cd6f5d4642539e1649205d9845",
+      "lig": "soccer_fa_cup",
+      "ev_sahibi": "Salisbury FC",
+      "deplasman": "Blackpool",
+      "baslama_utc": "2026-12-06T12:15:00Z",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2077,
+        "X": 0.2299,
+        "2": 0.5624
+      },
+      "tahmin": "2",
+      "guven": 0.3325,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5901,
+          "alt": 0.4099
+        },
+        "tahmin": "ust",
+        "guven": 0.1802,
+        "kaynak_sayisi": 7
+      },
+      "ai_metin": "Blackpool'un deplasmanda %56 olasılıkla belirgin favori olduğu bu FA Cup maçında, Salisbury'nin ev sahibi olarak %21 kazanma ihtimali var. Toplam gol tarafında 3 veya daha fazla gol %59 ile önde. Bu maç güçlü tahmin listesinde yer alıyor; olasılık seçim aralığında ve eleme koşullarından hiçbiri geçerli değil, bu yüzden listeye alınmış durumda.",
+      "ai_metinler": {
+        "en": "Blackpool, away from home in this FA Cup match, is the clear favorite with a 56% probability, while Salisbury, as the home side, has a 21% probability of winning. On total goals, 3 or more goals leads at 59%. This match is on the strong picks list; the probability falls within the selection range and none of the elimination criteria apply, which is why it has been included.",
+        "es": "En esta eliminatoria de la FA Cup, donde Blackpool es claramente el favorito con una probabilidad del 56% como visitante, Salisbury tiene un 21% de probabilidad de ganar como anfitrión. En cuanto a los goles totales, 3 goles o más tiene la delantera con un 59%. Este partido aparece en la lista de pronósticos destacados; la probabilidad está dentro del rango de selección y ninguna de las condiciones de exclusión se aplica, por lo que ha sido incluido.",
+        "de": "Im FA-Cup-Spiel, in dem Blackpool auswärts mit 56% Wahrscheinlichkeit klar als Favorit gilt, hat Salisbury als Gastgeber eine Siegwahrscheinlichkeit von 21%. Bei der Gesamtzahl der Tore liegt 3 oder mehr Tore mit 59% vorne. Diese Partie steht auf der Liste der starken Einschätzungen; die Wahrscheinlichkeit liegt im Auswahlbereich, und keine der Ausschlussbedingungen trifft zu, weshalb sie in die Liste aufgenommen wurde.",
+        "fr": "Dans ce match de FA Cup où Blackpool est nettement favori à l'extérieur avec une probabilité de 56 %, Salisbury, à domicile, a 21 % de chances de l'emporter. Côté total de buts, 3 buts ou plus ressortent à 59 %. Cette rencontre figure sur la liste des pronostics forts ; la probabilité se situe dans la fourchette de sélection et aucune des conditions d'exclusion ne s'applique, c'est pourquoi elle a été retenue.",
+        "it": "Questa partita di FA Cup, in cui il Blackpool in trasferta è il favorito nettamente con una probabilità del 56%, vede il Salisbury in casa con una probabilità di vittoria del 21%. Per quanto riguarda il totale gol, la probabilità di 3 o più gol è in testa con il 59%. Questa partita rientra nell'elenco dei pronostici forti: la probabilità rientra nell'intervallo di selezione e nessuna delle condizioni di esclusione si applica, per cui è stata inserita nell'elenco.",
+        "pt": "Nesta partida da FA Cup, em que o Blackpool é nitidamente o favorito como visitante com probabilidade de 56%, o Salisbury tem probabilidade de 21% de vencer jogando em casa. No quesito total de gols, 3 ou mais gols lideram com 59%. Esta partida está na lista de previsões fortes; a probabilidade está dentro da faixa de seleção e nenhuma das condições de eliminação se aplica, por isso ela foi incluída na lista."
+      },
+      "form": {
+        "ev_sahibi": null,
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_england_league1",
+              "rakip": "Wigan Athletic",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-14",
+              "lig": "soccer_england_league1",
+              "rakip": "Wimbledon",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 1,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 1,
+            "yenilen": 3,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 1,
+            "yenilen": 2,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 0,
+            "yenilen": 1,
+            "ust25": 0
+          }
+        }
+      },
+      "hareket": null,
+      "baglam": null,
+      "secim": {
+        "guclu": true,
         "net_favori": false,
         "secildi": false,
         "elenme": null,
@@ -632,16 +729,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-05T05:37:22Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
           "1": 0.7729,
           "X": 0.1376,
           "2": 0.0895
         },
         "son": {
-          "1": 0.7768,
-          "X": 0.1426,
-          "2": 0.0806
+          "1": 0.782,
+          "X": 0.1384,
+          "2": 0.0797
         }
       },
       "baglam": {
@@ -857,16 +954,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-05T05:37:22Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
           "1": 0.6569,
           "X": 0.213,
           "2": 0.1301
         },
         "son": {
-          "1": 0.6642,
-          "X": 0.2123,
-          "2": 0.1235
+          "1": 0.6537,
+          "X": 0.216,
+          "2": 0.1303
         }
       },
       "baglam": {
@@ -1081,17 +1178,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "ilk_utc": "2026-11-29T05:37:18Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
-          "1": 0.4623,
-          "X": 0.2711,
-          "2": 0.2666
+          "1": 0.4631,
+          "X": 0.2705,
+          "2": 0.2664
         },
         "son": {
-          "1": 0.48,
-          "X": 0.2764,
-          "2": 0.2436
+          "1": 0.4795,
+          "X": 0.2799,
+          "2": 0.2406
         }
       },
       "baglam": {
@@ -1307,16 +1404,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
           "1": 0.4062,
           "X": 0.2875,
           "2": 0.3064
         },
         "son": {
-          "1": 0.4079,
-          "X": 0.2866,
-          "2": 0.3055
+          "1": 0.4068,
+          "X": 0.2879,
+          "2": 0.3053
         }
       },
       "baglam": {
@@ -1530,16 +1627,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
           "1": 0.4968,
           "X": 0.2636,
           "2": 0.2396
         },
         "son": {
-          "1": 0.5396,
-          "X": 0.2571,
-          "2": 0.2033
+          "1": 0.5471,
+          "X": 0.2583,
+          "2": 0.1946
         }
       },
       "baglam": {
@@ -1745,17 +1842,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "ilk_utc": "2026-11-29T05:37:19Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
-          "1": 0.4988,
-          "X": 0.2487,
-          "2": 0.2526
+          "1": 0.4984,
+          "X": 0.2482,
+          "2": 0.2534
         },
         "son": {
-          "1": 0.4818,
-          "X": 0.2471,
-          "2": 0.2711
+          "1": 0.4819,
+          "X": 0.2482,
+          "2": 0.2699
         }
       },
       "baglam": {
@@ -1969,17 +2066,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:24Z",
+        "ilk_utc": "2026-11-29T05:37:19Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
-          "1": 0.231,
-          "X": 0.2605,
-          "2": 0.5085
+          "1": 0.2288,
+          "X": 0.262,
+          "2": 0.5093
         },
         "son": {
-          "1": 0.2446,
-          "X": 0.2637,
-          "2": 0.4918
+          "1": 0.2415,
+          "X": 0.2643,
+          "2": 0.4942
         }
       },
       "baglam": {
@@ -2194,12 +2291,12 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
+        "ilk_utc": "2026-11-29T05:37:19Z",
         "son_utc": "2026-12-05T05:37:23Z",
         "ilk": {
-          "1": 0.2052,
-          "X": 0.2355,
-          "2": 0.5593
+          "1": 0.195,
+          "X": 0.2298,
+          "2": 0.5751
         },
         "son": {
           "1": 0.1802,
@@ -2221,6 +2318,46 @@
           "durum": "sampiyonluk_yarisi"
         }
       },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "9101e7a827a89f6e1deed9c9c59615bd",
+      "lig": "soccer_fa_cup",
+      "ev_sahibi": "AFC Fylde",
+      "deplasman": "Luton Town",
+      "baslama_utc": "2026-12-06T14:30:00Z",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.1603,
+        "X": 0.1938,
+        "2": 0.6458
+      },
+      "tahmin": "2",
+      "guven": 0.452,
+      "alt_ust": null,
+      "ai_metin": "Luton Town, AFC Fylde karşısında belirgin favori: deplasman takımının kazanma olasılığı %65, ev sahibinin %16 ve beraberliğin %19. Maç güçlü tahmin listesine alındı çünkü olasılık seçim aralığında ve eleme koşullarının hiçbiri geçerli değil. Kaynaklar arasında görüş farkı belirgin olduğundan belirsizlik normalden yüksek.",
+      "ai_metinler": {
+        "en": "Luton Town is the clear favourite against AFC Fylde: the probability that the away side wins is 65%, the probability of a home win is 16%, and the probability of a draw is 19%. The match has been placed on the strong prediction list because the probability falls within the selection range and none of the exclusion conditions apply. Since there is a notable disagreement between sources, the uncertainty is higher than usual.",
+        "es": "Luton Town, AFC Fylde karşısında belirgin favori: deplasman takımının kazanma probabilidad es del 65%, ev sahibinin 16% y el empate 19%. El partido fue incluido en la lista de pronósticos sólidos porque la probabilidad se encuentra dentro del rango de selección y ninguna de las condiciones de eliminación es aplicable. Dado que existe una diferencia notable de opiniones entre las fuentes, la incertidumbre es mayor de lo habitual.",
+        "de": "Luton Town ist gegen AFC Fylde der klare Favorit: Die Wahrscheinlichkeit für einen Auswärtssieg liegt bei 65%, für einen Heimsieg bei 16% und für ein Unentschieden bei 19%. Die Partie wurde in die Liste der starken Prognosen aufgenommen, weil die Wahrscheinlichkeit im Auswahlbereich liegt und keine der Ausschlussbedingungen zutrifft. Da die Quellen deutlich auseinandergehen, ist die Unsicherheit höher als üblich.",
+        "fr": "Luton Town est nettement favori face à AFC Fylde : la probabilité de victoire de l'équipe visiteuse est de 65 %, celle de l'équipe à domicile de 16 %, et celle du match nul de 19 %. Le match a été placé dans la liste des pronostics forts, car la probabilité se situe dans la plage de sélection et aucune des conditions d'élimination n'est remplie. L'incertitude est nettement supérieure à la normale, car les sources divergent de façon marquée sur leur évaluation.",
+        "it": "Luton Town è nettamente favorito contro AFC Fylde: la probabilità di vittoria della squadra in trasferta è del 65%, quella del padrone di casa del 16% e quella del pareggio del 19%. La partita è stata inserita nell'elenco delle previsioni forti perché la probabilità rientra nell'intervallo di selezione e nessuna delle condizioni di esclusione si applica. Poiché le fonti divergono in modo evidente nelle loro valutazioni, l'incertezza è più alta del normale.",
+        "pt": "Luton Town, AFC Fylde karşısında belirgin favori: deplasman takımının kazanma probabilidade %65, ev sahibinin %16 ve empate %19. Maç forte lista de previsões foi incluído porque a probabilidade está dentro da faixa de seleção e nenhuma das condições de eliminação se aplica. Como há diferença significativa de opinião entre as fontes, a incerteza está acima do normal."
+      },
+      "form": {
+        "ev_sahibi": null,
+        "deplasman": null
+      },
+      "hareket": null,
+      "baglam": null,
       "secim": {
         "guclu": true,
         "net_favori": false,
@@ -2410,17 +2547,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "ilk_utc": "2026-11-29T05:37:18Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
           "1": 0.1892,
-          "X": 0.2201,
-          "2": 0.5907
+          "X": 0.2203,
+          "2": 0.5905
         },
         "son": {
-          "1": 0.1698,
-          "X": 0.2036,
-          "2": 0.6266
+          "1": 0.1645,
+          "X": 0.1995,
+          "2": 0.6359
         }
       },
       "baglam": {
@@ -2437,6 +2574,151 @@
           "durum": null
         }
       },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "ae7b345fdd4831586d7a2adb95bde2e7",
+      "lig": "soccer_fa_cup",
+      "ev_sahibi": "Crewe Alexandra",
+      "deplasman": "Plymouth Argyle",
+      "baslama_utc": "2026-12-06T15:15:00Z",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2432,
+        "X": 0.2504,
+        "2": 0.5064
+      },
+      "tahmin": "2",
+      "guven": 0.256,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5852,
+          "alt": 0.4148
+        },
+        "tahmin": "ust",
+        "guven": 0.1704,
+        "kaynak_sayisi": 8
+      },
+      "ai_metin": "Plymouth Argyle, olasılıklara göre %51 ile deplasmanda belirgin biçimde önde; Crewe Alexandra'nın kazanma ihtimali %24, beraberlik ise %25. Maçın asıl hikâyesi, 3 veya daha fazla golün %59 olasılıkla gerçekleşmesi. Bu maç güçlü tahmin listesine, olasılık seçim aralığında olması ve eleme koşullarının hiçbirini taşımaması nedeniyle alındı.",
+      "ai_metinler": {
+        "en": "Plymouth Argyle, according to the probabilities, clearly leads on the road with 51%; Crewe Alexandra's chance of winning is 24%, while the probability of a draw is 25%. The real story of the match is the 59% probability of 3 or more goals being scored. This match was included in the strong prediction list because its probability falls within the selection range and it meets none of the exclusion conditions.",
+        "es": "Plymouth Argyle, las probabilidades lo sitúan claramente por delante como visitante, con un 51%; la probabilidad de victoria de Crewe Alexandra es del 24%, y el empate, del 25%. La verdadera historia del partido es que la probabilidad de que se marquen 3 goles o más es del 59%. Este partido fue incluido en la lista de pronósticos destacados porque su probabilidad está dentro del rango de selección y no cumple ninguna de las condiciones de exclusión.",
+        "de": "Plymouth Argyle liegt laut Wahrscheinlichkeiten mit 51% deutlich vorn, und zwar auswärts; die Wahrscheinlichkeit für einen Sieg von Crewe Alexandra beträgt 24%, für ein Unentschieden 25%. Die eigentliche Geschichte des Spiels ist, dass mit einer Wahrscheinlichkeit von 59% 3 oder mehr Tore fallen. Diese Partie wurde in die Liste der starken Einschätzungen aufgenommen, weil sie im Auswahlbereich der Wahrscheinlichkeiten liegt und keine der Ausschlussbedingungen erfüllt.",
+        "fr": "Plymouth Argyle, selon les probabilités, est nettement favori à l'extérieur avec 51 %; la probabilité de victoire de Crewe Alexandra est de 24 %, et celle d'un match nul de 25 %. L'élément central de cette rencontre est la probabilité de 59 % que 3 buts ou plus soient marqués. Ce match a été retenu dans la liste des pronostics forts, car sa probabilité se situe dans la fourchette de sélection et qu'il ne présente aucune des conditions d'exclusion.",
+        "it": "Il Plymouth Argyle è nettamente favorito in trasferta secondo le probabilità, con il 51%; la probabilità di vittoria del Crewe Alexandra è del 24%, mentre il pareggio ha una probabilità del 25%. Il punto centrale della partita è la probabilità del 59% che si segnino 3 o più gol. Questo incontro è stato inserito nell'elenco delle previsioni forti perché la probabilità rientra nell'intervallo di selezione e non presenta alcuna delle condizioni di esclusione.",
+        "pt": "Plymouth Argyle, de acordo com as probabilidades, está em clara vantagem como visitante, com 51%; a probabilidade de vitória do Crewe Alexandra é de 24%, e a de empate é de 25%. A verdadeira história da partida é a probabilidade de 59% de que ocorram 3 ou mais gols. Este jogo entrou na lista de destaques fortes porque sua probabilidade está dentro da faixa de seleção e because não atende a nenhuma das condições de exclusão."
+      },
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_england_league2",
+              "rakip": "Gillingham",
+              "ic_saha": false,
+              "atilan": 3,
+              "yenilen": 3,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-14",
+              "lig": "soccer_england_league2",
+              "rakip": "Newport County",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 0,
+            "beraberlik": 2,
+            "maglubiyet": 0,
+            "atilan": 5,
+            "yenilen": 5,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 2,
+            "yenilen": 2,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 3,
+            "yenilen": 3,
+            "ust25": 1
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_england_league1",
+              "rakip": "Peterborough United",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-14",
+              "lig": "soccer_england_league1",
+              "rakip": "Sheffield Wednesday",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 3,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 0,
+            "yenilen": 5,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 0,
+            "yenilen": 2,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 0,
+            "yenilen": 3,
+            "ust25": 1
+          }
+        }
+      },
+      "hareket": null,
+      "baglam": null,
       "secim": {
         "guclu": true,
         "net_favori": false,
@@ -2626,16 +2908,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-05T05:37:22Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
           "1": 0.6507,
           "X": 0.2019,
           "2": 0.1474
         },
         "son": {
-          "1": 0.6915,
-          "X": 0.1805,
-          "2": 0.128
+          "1": 0.7209,
+          "X": 0.1666,
+          "2": 0.1125
         }
       },
       "baglam": {
@@ -2850,17 +3132,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:24Z",
+        "ilk_utc": "2026-11-29T05:37:19Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
-          "1": 0.5317,
-          "X": 0.2461,
-          "2": 0.2221
+          "1": 0.5247,
+          "X": 0.2502,
+          "2": 0.2251
         },
         "son": {
-          "1": 0.4745,
-          "X": 0.2566,
-          "2": 0.2689
+          "1": 0.4717,
+          "X": 0.2596,
+          "2": 0.2687
         }
       },
       "baglam": {
@@ -3076,16 +3358,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-11-30T05:37:19Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
           "1": 0.255,
           "X": 0.2732,
           "2": 0.4718
         },
         "son": {
-          "1": 0.2355,
-          "X": 0.2756,
-          "2": 0.489
+          "1": 0.232,
+          "X": 0.2734,
+          "2": 0.4946
         }
       },
       "baglam": {
@@ -3291,12 +3573,12 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
+        "ilk_utc": "2026-11-29T05:37:19Z",
         "son_utc": "2026-12-05T05:37:23Z",
         "ilk": {
-          "1": 0.2522,
-          "X": 0.2223,
-          "2": 0.5255
+          "1": 0.2509,
+          "X": 0.2215,
+          "2": 0.5275
         },
         "son": {
           "1": 0.2566,
@@ -3516,17 +3798,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "ilk_utc": "2026-11-29T05:37:19Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
-          "1": 0.7031,
+          "1": 0.7038,
           "X": 0.1895,
-          "2": 0.1074
+          "2": 0.1067
         },
         "son": {
-          "1": 0.6791,
-          "X": 0.2028,
-          "2": 0.118
+          "1": 0.6636,
+          "X": 0.2155,
+          "2": 0.1209
         }
       },
       "baglam": {
@@ -3732,17 +4014,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "ilk_utc": "2026-11-29T05:37:18Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
-          "1": 0.3947,
-          "X": 0.3214,
-          "2": 0.2839
+          "1": 0.3956,
+          "X": 0.3213,
+          "2": 0.2832
         },
         "son": {
-          "1": 0.3791,
-          "X": 0.3313,
-          "2": 0.2896
+          "1": 0.3564,
+          "X": 0.3362,
+          "2": 0.3074
         }
       },
       "baglam": {
@@ -3761,6 +4043,46 @@
       },
       "secim": {
         "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "33d9b7130a77cff449f37c5b9251d37c",
+      "lig": "soccer_fa_cup",
+      "ev_sahibi": "Plymouth Parkway FC",
+      "deplasman": "Barnet FC",
+      "baslama_utc": "2026-12-06T17:30:00Z",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.1206,
+        "X": 0.1865,
+        "2": 0.6929
+      },
+      "tahmin": "2",
+      "guven": 0.5064,
+      "alt_ust": null,
+      "ai_metin": "Barnet FC, Plymouth Parkway FC karşısında belirgin biçimde önde; deplasman takımının kazanma olasılığı %69, ev sahibinin %12, beraberliğin %19. Bağlamda başka bir bilgi bulunmadığından değerlendirme yalnızca bu olasılıklara dayanıyor. Maç, olasılığın seçim aralığında olması ve eleme koşullarından hiçbirinin bulunmaması nedeniyle güçlü tahmin listesine alındı.",
+      "ai_metinler": {
+        "en": "Barnet FC is clearly ahead of Plymouth Parkway FC; the probability that the away side wins is 69%, the home side's is 12%, and a draw's is 19%. Since no other information is available in the context, this assessment is based solely on these probabilities. The match has been placed on the strong selection list because the probability falls within the selection range and none of the elimination conditions apply.",
+        "es": "Barnet FC tiene una ventaja clara frente a Plymouth Parkway FC; la probabilidad de victoria del equipo visitante es del 69%, la del local del 12% y la del empate del 19%. Como el contexto no incluye ninguna otra información, la valoración se basa únicamente en estas probabilidades. El partido fue incluido en la lista de pronósticos destacados porque la probabilidad está dentro del rango seleccionado y no se cumple ninguna de las condiciones de exclusión.",
+        "de": "Barnet FC liegt gegenüber Plymouth Parkway FC deutlich vorn; die Wahrscheinlichkeit für einen Sieg der Auswärtsmannschaft beträgt 69%, für den Heimsieg 12% und für ein Unentschieden 19%. Da im Kontext keine weiteren Informationen vorliegen, stützt sich die Einschätzung ausschließlich auf diese Wahrscheinlichkeiten. Das Spiel wurde in die Liste der starken Einschätzungen aufgenommen, weil die Wahrscheinlichkeit im ausgewählten Bereich liegt und keine der Ausschlussbedingungen zutrifft.",
+        "fr": "Barnet FC est nettement favori face à Plymouth Parkway FC ; la probabilité de victoire de l'équipe visiteuse est de 69 %, celle de l'équipe à domicile de 12 %, et celle du match nul de 19 %. Faute d'autre information dans le contexte, cette évaluation repose uniquement sur ces probabilités. La rencontre a été retenue dans la liste des pronostics solides, car la probabilité se situe dans la plage de sélection et aucune des conditions d'exclusion n'est remplie.",
+        "it": "Barnet FC è nettamente favorita contro il Plymouth Parkway FC; la probabilità di vittoria della squadra ospite è del 69%, quella del padrone di casa del 12% e quella del pareggio del 19%. Poiché il contesto non contiene altre informazioni, la valutazione si basa esclusivamente su queste probabilità. La partita è stata inserita nell'elenco delle previsioni forti perché la probabilità rientra nell'intervallo selezionato e non ricorre alcuna delle condizioni di esclusione.",
+        "pt": "Barnet FC está claramente em vantagem sobre o Plymouth Parkway FC; a probabilidade de vitória do time visitante é de 69%, a do mandante é de 12% e a de empate é de 19%. Como não há outras informações no contexto, a avaliação se baseia somente nessas probabilidades. A partida foi incluída na lista de destaques porque a probabilidade está dentro da faixa selecionada e nenhuma das condições de exclusão se aplica."
+      },
+      "form": {
+        "ev_sahibi": null,
+        "deplasman": null
+      },
+      "hareket": null,
+      "baglam": null,
+      "secim": {
+        "guclu": true,
         "net_favori": false,
         "secildi": false,
         "elenme": null,
@@ -3955,17 +4277,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "ilk_utc": "2026-11-29T05:37:19Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
-          "1": 0.7797,
-          "X": 0.1505,
-          "2": 0.0698
+          "1": 0.7801,
+          "X": 0.15,
+          "2": 0.0699
         },
         "son": {
-          "1": 0.8021,
-          "X": 0.135,
-          "2": 0.0629
+          "1": 0.7914,
+          "X": 0.1417,
+          "2": 0.0669
         }
       },
       "baglam": {
@@ -4171,17 +4493,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:24Z",
+        "ilk_utc": "2026-11-29T05:37:19Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
-          "1": 0.5011,
-          "X": 0.244,
-          "2": 0.255
+          "1": 0.5003,
+          "X": 0.2446,
+          "2": 0.2551
         },
         "son": {
-          "1": 0.4898,
-          "X": 0.2475,
-          "2": 0.2627
+          "1": 0.4812,
+          "X": 0.2569,
+          "2": 0.2618
         }
       },
       "baglam": {
@@ -4387,17 +4709,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "ilk_utc": "2026-11-29T05:37:18Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
-          "1": 0.5973,
-          "X": 0.2174,
-          "2": 0.1852
+          "1": 0.5985,
+          "X": 0.2175,
+          "2": 0.184
         },
         "son": {
-          "1": 0.6063,
-          "X": 0.2129,
-          "2": 0.1809
+          "1": 0.6135,
+          "X": 0.2171,
+          "2": 0.1694
         }
       },
       "baglam": {
@@ -4430,13 +4752,33 @@
       "ev_sahibi": "Kasimpasa SK",
       "deplasman": "Goztepe",
       "baslama_utc": "2026-12-07T17:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.371,
+        "X": 0.2814,
+        "2": 0.3475
+      },
+      "tahmin": "1",
+      "guven": 0.0235,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5217,
+          "alt": 0.4783
+        },
+        "tahmin": "ust",
+        "guven": 0.0434,
+        "kaynak_sayisi": 13
+      },
+      "ai_metin": "Kasımpaşa ev sahibi olarak hafif öne çıkıyor, ancak %37'lik olasılığı ve Göztepe'nin deplasmandaki %35'lik şansı nedeniyle maç büyük ölçüde açık. Göztepe'nin son dört deplasman maçındaki dört galibiyeti ve Kasımpaşa'nın iç sahadaki istikrarı birbirini dengeliyor. Her iki takımın da gol üretme eğilimi, 3 veya daha fazla golün %52 olasılıkla gerçekleşeceğini düşündürüyor. Bu tahmin, geçmiş tahminlerde güçlü bulunan bir seviyede olsa da, bu maç güçlü tahmin listesine alınmamış durumda; bu yüzden değerlendirmeyi temkinli okumak gerekir.",
+      "ai_metinler": {
+        "en": "Kasımpaşa has a slight edge as the home side, but with a 37% probability for them and Göztepe's 35% chance on the road, the match remains largely open. Göztepe's four wins in their last four away matches and Kasımpaşa's consistency at home balance each other out. The tendency of both teams to score suggests a 52% probability of 3 or more goals. Although this prediction has been rated strongly in past forecasts, this match has not been placed on the strong prediction list, so the assessment should be read with caution.",
+        "es": "Kasımpaşa como local se destaca levemente, pero con una probabilidad del 37% y la del Göztepe de jugar fuera de casa del 35%, el partido permanece en gran medida abierto. Las cuatro victorias de Göztepe en sus últimos cuatro partidos como visitante y la estabilidad de Kasımpaşa en su campo se equilibran entre sí. La tendencia de ambos equipos a marcar goles sugiere que 3 goles o más ocurrirán con una probabilidad del 52%. Aunque esta predicción ha sido sólida en pronósticos anteriores, este partido no ha sido incluido en la lista de pronósticos destacados, por lo que la evaluación debe leerse con cautela.",
+        "de": "Kasımpaşa ist als Gastgeber leicht im Vorteil, doch die Partie ist aufgrund der Wahrscheinlichkeit von 37 % für Kasımpaşa und der 35 %-Chance für Göztepe auswärts weitgehend offen. Die vier Siege Göztepes in den letzten vier Auswärtsspielen und die Beständigkeit Kasımpaşas auf eigenem Platz halten sich die Waage. Die Torneigung beider Mannschaften deutet darauf hin, dass mit einer Wahrscheinlichkeit von 52 % 3 oder mehr Tore fallen. Diese Einschätzung liegt zwar auf einem Niveau, das in früheren Einschätzungen als stark galt, doch diese Partie wurde nicht in die Liste der starken Einschätzungen aufgenommen; deshalb sollte die Bewertung mit Vorsicht gelesen werden.",
+        "fr": "Kasımpaşa est légèrement favori en tant qu'équipe à domicile, mais le match reste largement ouvert en raison de sa probabilité de 37 % et de la chance de 35 % de Göztepe à l'extérieur. Les quatre victoires consécutives de Göztepe lors de ses quatre derniers déplacements et la régularité de Kasımpaşa à domicile s'équilibrent. La tendance des deux équipes à marquer des buts laisse penser que la probabilité de 3 buts ou plus est de 52 %. Cette estimation a été jugée solide par le passé, mais ce match n'a pas été retenu dans la liste des pronostics forts ; cette évaluation doit donc être lue avec prudence.",
+        "it": "Kasımpaşa ev sahibi olarak hafif öne çıkıyor, ancak %37'lik olasılığı ve Göztepe'nin deplasmandaki %35'lik şansı nedeniyle maç büyük ölçüde açık. Göztepe'nin son dört deplasman maçındaki dört galibiyeti ve Kasımpaşa'nın iç sahadaki istikrarı birbirini dengeliyor. Her iki takımın da gol üretme eğilimi, 3 veya daha fazla golün %52 olasılıkla gerçekleşeceğini düşündürüyor. Bu tahmin, geçmiş tahminlerde güçlü bulunan bir seviyede olsa da, bu maç güçlü tahmin listesine alınmamış durumda; bu yüzden değerlendirmeyi temkinli okumak gerekir.",
+        "pt": "Kasımpaşa ev sahibi olarak hafif öne çıkıyor, ancak %37'lik olasılığı ve Göztepe'nin deplasmandaki %35'lik şansı nedeniyle maç büyük ölçüde açık. Göztepe'nin son dört deplasman maçındaki dört galibiyeti ve Kasımpaşa'nın iç sahadaki istikrarı birbirini dengeliyor. Her iki takımın da gol üretme eğilimi, 3 veya daha fazla golün %52 olasılıkla gerçekleşeceğini düşündürüyor. Bu tahmin, geçmiş tahminlerde güçlü bulunan bir seviyede olsa da, bu maç güçlü tahmin listesine alınmamış durumda; bu yüzden değerlendirmeyi temkinli okumak gerekir."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -4593,20 +4935,40 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-03T05:29:51Z",
-        "son_utc": "2026-12-05T05:37:22Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
           "1": 0.3685,
           "X": 0.285,
           "2": 0.3465
         },
         "son": {
-          "1": 0.3703,
-          "X": 0.2817,
-          "2": 0.3479
+          "1": 0.371,
+          "X": 0.2814,
+          "2": 0.3475
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 7,
+          "puan": 23,
+          "kalan_mac": 21,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 10,
+          "puan": 18,
+          "kalan_mac": 21,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -4615,13 +4977,33 @@
       "ev_sahibi": "Venezia",
       "deplasman": "Sassuolo",
       "baslama_utc": "2026-12-07T17:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4371,
+        "X": 0.2765,
+        "2": 0.2865
+      },
+      "tahmin": "1",
+      "guven": 0.1506,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5448,
+          "alt": 0.4552
+        },
+        "tahmin": "ust",
+        "guven": 0.0896,
+        "kaynak_sayisi": 15
+      },
+      "ai_metin": "Venezia ev sahibi olarak belirgin biçimde önde görünüyor (%44), ancak iki takımın da küme düşme hattında olması ve son maçlarındaki zayıf performansları bu farkı sınırlıyor. Venezia'nın iç sahadaki görece iyi form ile Sassuolo'nun deplasmanda son üç maçta tek puan alamaması, ev sahibine avantaj sağlıyor. Maçın 3 veya daha fazla gol içermesi ihtimali (%54) hem Sassuolo'nun son maçlarda çok gol yemesiyle hem de bu seviyedeki geçmiş tahminlerin isabetiyle destekleniyor; bu nedenle maç güçlü tahmin listesinde yer alıyor.",
+      "ai_metinler": {
+        "en": "Venezia is clearly ahead as the home side (44%), but both teams are in the relegation zone and their weak recent performances limit that advantage. Venezia's relatively good form at home and Sassuolo's failure to pick up a single point in their last three away matches give the home side an edge. The probability of 3 or more goals in the match (54%) is supported both by Sassuolo conceding many goals in recent games and by the accuracy of past predictions at this level; for this reason the match appears on the strong prediction list.",
+        "es": "Venecia aparece claramente como favorito local (44%), aunque el hecho de que ambos equipos estén en la zona de descenso y su flojo rendimiento en los últimos partidos limitan esa ventaja. La buena forma reciente del Venecia en casa y el hecho de que el Sassuolo no haya sumado ni un punto en sus últimos tres partidos fuera de casa dan una ligera ventaja al anfitrión. La probabilidad de que el partido tenga 3 goles o más (54%) se apoya tanto en la cantidad de goles que ha encajado el Sassuolo en sus últimos encuentros como en la precisión de las predicciones anteriores con este nivel de probabilidad; por eso el partido figura en la lista de predicciones más sólidas.",
+        "de": "Venezia erscheint als Gastgeber deutlich im Vorteil (44%), doch dass beide Mannschaften im Abstiegskampf stecken und in den letzten Spielen schwach aufgetreten sind, schmälert diesen Vorsprung. Die vergleichsweise gute Heimform von Venezia und die Tatsache, dass Sassuolo in den letzten drei Auswärtsspielen keinen einzigen Punkt holen konnte, verschaffen dem Gastgeber einen Vorteil. Die Wahrscheinlichkeit, dass das Spiel 3 oder mehr Tore umfasst (54%), wird sowohl durch die vielen Gegentreffer Sassuolos in jüngsten Partien als auch durch die Treffsicherheit früherer Einschätzungen auf diesem Niveau gestützt; deshalb steht die Partie auf der Liste der stark eingeschätzten Vorhersagen.",
+        "fr": "Venezia apparaît nettement favori à domicile (44 %), mais le fait que les deux équipes soient menacées par la relégation et leurs récentes performances médiocres limitent cet écart. La bonne forme relative de Venezia à domicile et le fait que Sassuolo n'ait pas récolté le moindre point lors de ses trois derniers déplacements avantagent l'équipe locale. La probabilité que la rencontre compte 3 buts ou plus (54 %) est soutenue à la fois par le nombre élevé de buts encaissés par Sassuolo lors de ses derniers matchs et par la précision des prévisions passées à ce niveau ; cette rencontre figure donc dans la liste des pronostics solides.",
+        "it": "Venezia appare chiaramente favorita in casa (44%), ma il fatto che entrambe le squadre si trovino nella zona retrocessione e le loro recenti prestazioni deludenti limitano questo vantaggio. Il buon rendimento interno del Venezia e il fatto che il Sassuolo non sia riuscito a conquistare nemmeno un punto nelle ultime tre trasferte favoriscono la squadra di casa. La probabilità che la partita registri 3 o più gol (54%) è sostenuta sia dalle molte reti subite dal Sassuolo nelle ultime gare sia dall'accuratezza delle previsioni simili fatte in passato; per questo motivo la partita figura nell'elenco delle previsioni più solide.",
+        "pt": "Venezia aparece claramente à frente como equipe da casa (44%), mas o fato de as duas equipes estarem na zona de rebaixamento e o desempenho fraco nas últimas partidas limitam essa vantagem. A boa fase recente do Venezia em casa e o fato de o Sassuolo não ter conquistado nenhum ponto nas últimas três partidas fora de casa dão vantagem ao mandante. A probabilidade de a partida ter 3 ou mais gols (54%) é sustentada tanto pelo fato de o Sassuolo ter sofrido muitos gols nas últimas partidas quanto pelo histórico de acertos em previsões nesse nível; por isso, a partida está entre as de maior destaque na lista de previsões fortes."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -4777,21 +5159,90 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "ilk_utc": "2026-11-29T05:37:19Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
-          "1": 0.4326,
-          "X": 0.2683,
-          "2": 0.2991
+          "1": 0.4323,
+          "X": 0.2684,
+          "2": 0.2993
         },
         "son": {
-          "1": 0.4324,
-          "X": 0.278,
-          "2": 0.2896
+          "1": 0.4371,
+          "X": 0.2765,
+          "2": 0.2865
         }
       },
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 20,
+          "puan": 7,
+          "kalan_mac": 25,
+          "durum": "kume_baskisi"
+        },
+        "deplasman": {
+          "sira": 18,
+          "puan": 9,
+          "kalan_mac": 25,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "65dc4828cb292f311e5252ec86277cf3",
+      "lig": "soccer_fa_cup",
+      "ev_sahibi": "Guiseley AFC",
+      "deplasman": "Notts County FC",
+      "baslama_utc": "2026-12-07T19:30:00Z",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.1584,
+        "X": 0.212,
+        "2": 0.6296
+      },
+      "tahmin": "2",
+      "guven": 0.4176,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5923,
+          "alt": 0.4077
+        },
+        "tahmin": "ust",
+        "guven": 0.1846,
+        "kaynak_sayisi": 5
+      },
+      "ai_metin": "Notts County, Guiseley deplasmanında belirgin favori: deplasman galibiyeti %63, ev sahibi galibiyeti %16 ve beraberlik %21 olasılığında görünüyor. Toplam gol tarafında 3 veya daha fazla gol ihtimali %59 ile öne çıkıyor. Bu maç, olasılık aralığı ve eleme koşulları nedeniyle güçlü tahmin listesinde yer alıyor. Geçmiş tahminlerde bu güven seviyesinde 247 maçta %72 isabet oranı görülmüş; bu, beklenen değere yakın bir sonuç.",
+      "ai_metinler": {
+        "en": "Notts County is the clear favorite away at Guiseley: an away win is shown with a 63% probability, a home win with 16%, and a draw with 21%. On total goals, 3 or more goals stands out with a 59% probability. This match appears on the strong prediction list because of its probability range and elimination criteria. In past predictions at this confidence level, a 72% hit rate was observed across 247 matches, which is close to the expected value.",
+        "es": "Notts County, Guiseley deplasmanında belirgin favori: deplasman galibiyeti %63, ev sahibi galibiyeti %16 ve beraberlik %21 olasılığında görünüyor. Toplam gol tarafında 3 veya daha fazla gol ihtimali %59 ile öne çıkıyor. Bu maç, olasılık aralığı ve eleme koşulları nedeniyle güçlü tahmin listesinde yer alıyor. Geçmiş tahminlerde bu güven seviyesinde 247 maçta %72 isabet oranı görülmüş; bu, beklenen değere yakın bir sonuç.",
+        "de": "Notts County zählt auf fremdem Platz bei Guiseley klar zu den Favoriten: Ein Auswärtssieg zeichnet sich mit einer Wahrscheinlichkeit von 63% ab, ein Heimsieg mit 16% und ein Unentschieden mit 21%. Bei den Toren hebt sich die Wahrscheinlichkeit für 3 oder mehr Tore mit 59% hervor. Diese Partie steht aufgrund der Wahrscheinlichkeitsspanne und der Ausschlusskriterien auf der Liste der starken Einschätzungen. Bei früheren Einschätzungen mit diesem Vertrauensniveau lag die Trefferquote bei 247 Spielen bei 72%, was nahe am erwarteten Wert liegt.",
+        "fr": "Notts County, Guiseley deplasmanında belirgin favori : victoire à l'extérieur de Notts County ... \n\nLet me restate carefully, following the rules.\n\nNotts County, Guiseley deplasmanında belirgin favori: deplasman galibiyeti %63, ev sahibi galibiyeti %16 ve beraberlik %21 olasılığında görünüyor.\n\nFrench translation:\n\nNotts County est nettement favori à l'extérieur contre Guiseley : la probabilité de victoire en déplacement est de 63 %, celle d'une victoire à domicile de 16 % et celle d'un match nul de 21 %. Pour le nombre total de buts, la probabilité de 3 buts ou plus ressort à 59 %. Ce match figure dans la liste des pronostics les plus solides, en raison de la plage de probabilité et des conditions d'élimination. Lors des pronostics passés, avec ce niveau de confiance, on a observé un taux de réussite de 72 % sur 247 matchs, ce qui correspond à un résultat proche de la valeur attendue.",
+        "it": "Notts County è nettamente favorita in trasferta contro il Guiseley: la vittoria in trasferta ha una probabilità del 63%, la vittoria della squadra di casa del 16% e il pareggio del 21%. Per il totale gol, la probabilità di 3 o più gol è del 59%, il dato più rilevante. Questa partita rientra nell'elenco delle previsioni più solide, in base all'intervallo di probabilità e alle condizioni di esclusione. Nelle previsioni passate, con questo livello di fiducia, si è registrata una percentuale di successo del 72% su 247 partite, un risultato vicino al valore atteso.",
+        "pt": "Notts County, Guiseley deplasmanında belirgin favori: deplasman galibiyeti %63, ev sahibi galibiyeti %16 ve beraberlik %21 olasılığında görünüyor. Gol sayısı tarafında 3 veya daha fazla gol ihtimali %59 ile öne çıkıyor. Bu maç, olasılık aralığı ve eleme koşulları nedeniyle güçlü öngörü listesinde yer alıyor. Geçmiş öngörülerde bu güven seviyesinde 247 maçta %72 isabet oranı görülmüş; bu, beklenen değere yakın bir sonuç."
+      },
+      "form": {
+        "ev_sahibi": null,
+        "deplasman": null
+      },
+      "hareket": null,
       "baglam": null,
-      "secim": null,
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -4800,13 +5251,32 @@
       "ev_sahibi": "Fiorentina",
       "deplasman": "Cagliari",
       "baslama_utc": "2026-12-07T19:45:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5781,
+        "X": 0.2393,
+        "2": 0.1827
+      },
+      "tahmin": "1",
+      "guven": 0.3388,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5498,
+          "alt": 0.4502
+        },
+        "tahmin": "ust",
+        "guven": 0.0996,
+        "kaynak_sayisi": 16
+      },
+      "ai_metin": "Fiorentina, ev sahibi olarak belirgin biçimde önde: %58 galibiyet olasılığı, Cagliari için %18. Ancak Fiorentina'nın son 5 maçta yalnızca bir galibiyeti var ve iç sahada son 3 maçında kazanamadı, bu da ev avantajını zayıflatıyor. Cagliari'nin deplasmandaki son 4 maçta 12 gol yemesi ise rakibin ofansif baskısıyla gol beklentisini yükseltiyor; bu maç 3 veya daha fazla golle sonuçlanma ihtimali %55 olarak görülüyor. Bağlamdaki veriler maçın güçlü tahmin adayı olduğunu gösteriyor, çünkü olasılıklar seçim aralığında ve eleme koşullarından hiçbiri oluşmamış.",
+      "ai_metinler": {
+        "en": "Fiorentina holds a clear advantage as the home side: a 58% win probability, compared with 18% for Cagliari. However, Fiorentina has won only one of its last 5 matches and has not won any of its last 3 home games, which weakens the home advantage. Cagliari, meanwhile, has conceded 12 goals in its last 4 away matches, and the opponent's attacking pressure raises the expected goal count; the probability of 3 or more goals in this match is seen as 55%. The data in context indicates this match is a strong candidate for selection, since the probabilities fall within the selection range and none of the elimination conditions have been met.",
+        "de": "Fiorentina ist als Gastgeber deutlich favorisiert: 58% Siegwahrscheinlichkeit, für Cagliari 18%. Allerdings hat Fiorentina in den letzten 5 Spielen nur einen Sieg geholt und in den letzten 3 Heimspielen nicht gewonnen, was den Heimvorteil schwächt. Dass Cagliari in den letzten 4 Auswärtsspielen 12 Gegentore kassiert hat, erhöht die erwartete Torzahl durch den offensiven Druck des Gegners; für diese Partie wird die Wahrscheinlichkeit, dass 3 oder mehr Tore fallen, mit 55% angesetzt. Die Daten im Kontext zeigen, dass das Spiel ein aussichtsreicher Kandidat für eine starke Vorhersage ist, da die Wahrscheinlichkeiten im Auswahlbereich liegen und keine der Ausschlussbedingungen zutrifft.",
+        "fr": "Fiorentina, à domicile, est nettement favorite : probabilité de victoire de 58 %, contre 18 % pour Cagliari. Toutefois, Fiorentina n'a remporté qu'un seul de ses 5 derniers matchs et n'a pas gagné lors de ses 3 derniers matchs à domicile, ce qui affaiblit l'avantage du terrain. De son côté, Cagliari a encaissé 12 buts lors de ses 4 derniers déplacements, ce qui, face à la pression offensive de l'adversaire, fait monter l'attente de buts ; la probabilité que cette rencontre se termine avec 3 buts ou plus est estimée à 55 %. Les données du contexte indiquent que ce match constitue une option forte à considérer, car les probabilités se situent dans la fourchette retenue et aucune des conditions d'exclusion n'est réunie.",
+        "it": "Fiorentina, squadra di casa, è nettamente favorita: probabilità di vittoria del 58%, contro il 18% del Cagliari. Tuttavia, la Fiorentina ha vinto una sola delle ultime 5 partite e non ha vinto nelle ultime 3 gare casalinghe, il che indebolisce il vantaggio del fattore campo. La difesa del Cagliari in trasferta, che ha subito 12 gol nelle ultime 4 partite, aumenta invece l'aspettativa di gol a causa della pressione offensiva dell'avversario; la probabilità che la partita finisca con 3 o più gol è stimata al 55%. I dati disponibili indicano che la partita è un forte candidato alla previsione, poiché le probabilità rientrano nell'intervallo di selezione e non si è verificata nessuna delle condizioni di esclusione.",
+        "pt": "Fiorentina, como mandante, aparece claramente à frente: 58% de probabilidade de vitória, contra 18% para o Cagliari. No entanto, a Fiorentina venceu apenas uma das últimas 5 partidas e não ganhou nenhuma das últimas 3 jogadas em casa, o que enfraquece a vantagem de jogar em seu campo. Já o Cagliari sofreu 12 gols nas últimas 4 partidas fora de casa, e a pressão ofensiva do adversário eleva a expectativa de gols; a probabilidade de a partida terminar com 3 ou mais gols é vista em 55%. Os dados do contexto indicam que o jogo é uma forte opção de previsão, pois as probabilidades estão dentro da faixa de seleção e nenhuma das condições de exclusão se confirmou."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -4962,21 +5432,41 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "ilk_utc": "2026-11-29T05:37:19Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
-          "1": 0.5912,
-          "X": 0.2342,
-          "2": 0.1745
+          "1": 0.5908,
+          "X": 0.2343,
+          "2": 0.1749
         },
         "son": {
-          "1": 0.5836,
-          "X": 0.2371,
-          "2": 0.1793
+          "1": 0.5781,
+          "X": 0.2393,
+          "2": 0.1827
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 16,
+          "puan": 9,
+          "kalan_mac": 25,
+          "durum": "kume_baskisi"
+        },
+        "deplasman": {
+          "sira": 12,
+          "puan": 16,
+          "kalan_mac": 25,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -4985,13 +5475,33 @@
       "ev_sahibi": "Sevilla",
       "deplasman": "Málaga",
       "baslama_utc": "2026-12-07T20:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6758,
+        "X": 0.203,
+        "2": 0.1212
+      },
+      "tahmin": "1",
+      "guven": 0.4728,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5459,
+          "alt": 0.4541
+        },
+        "tahmin": "ust",
+        "guven": 0.0918,
+        "kaynak_sayisi": 14
+      },
+      "ai_metin": "Sevilla, ev sahibi avantajı ve puan farkıyla belirgin favori; Málaga ise son beş maçta dört mağlubiyetle küme düşme hattında ciddi bir baskı altında. Sevilla'nın iç sahadaki son üç maçta yenilmemesi ve Málaga'nın deplasmanda gol yemesi, maçın büyük ihtimalle Sevilla'nın kontrolünde geçeceğini gösteriyor. Sevilla'nın %68 olasılıkla kazanması, bu tabloyla uyumlu; maç güçlü tahmin listesine de bu yüksek olasılık ve geçmiş isabet oranı nedeniyle alındı.",
+      "ai_metinler": {
+        "en": "Sevilla, home advantage and a points gap make them the clear favourite, while Málaga are under serious pressure in the relegation zone after four defeats in their last five matches. Sevilla's unbeaten run of three home matches and Málaga's conceding goals away suggest the match will most likely be controlled by Sevilla. Sevilla's 68% probability of winning fits this picture, and the match was included in the strong prediction list due to this high probability and the past hit rate.",
+        "es": "Sevilla, ser local y con una ventaja de puntos, es el claro favorito; mientras que el Málaga, con cuatro derrotas en sus últimos cinco partidos, se encuentra bajo una presión seria en la zona de descenso. El hecho de que el Sevilla no haya perdido en sus últimos tres partidos en casa y que el Málaga haya recibido goles como visitante indica que el partido probablemente estará bajo control del Sevilla. La probabilidad de victoria del Sevilla, del 68%, encaja con este panorama; el partido también fue incluido en la lista de pronósticos destacados debido a esta alta probabilidad y a su historial de acierto.",
+        "de": "Sevilla ist aufgrund des Heimvorteils und des Punkteabstands der klare Favorit; Málaga dagegen steht unter erheblichem Druck im Abstiegskampf, nachdem es in den letzten fünf Spielen vier Niederlagen kassiert hat. Dass Sevilla in den letzten drei Heimspielen ungeschlagen blieb und Málaga auswärts Gegentore kassiert, deutet darauf hin, dass die Partie aller Wahrscheinlichkeit nach unter der Kontrolle Sevillas verlaufen wird. Die Wahrscheinlichkeit eines Sevilla-Sieges von 68% passt zu diesem Bild; die Partie wurde wegen dieser hohen Wahrscheinlichkeit und der bisherigen Trefferquote auch in die Liste der starken Prognosen aufgenommen.",
+        "fr": "Séville, avec l'avantage du terrain et un écart au classement, est nettement favori ; Málaga, quant à lui, est sous une forte pression dans la zone de relégation après quatre défaites lors des cinq derniers matchs. L'absence de défaite de Séville lors de ses trois derniers matchs à domicile et les buts encaissés par Málaga à l'extérieur indiquent que la rencontre devrait très probablement être contrôlée par Séville. La probabilité de victoire de Séville, estimée à 68 %, est cohérente avec ce tableau ; le match a également été retenu dans la liste des pronostics solides en raison de cette probabilité élevée et de son taux de réussite passé.",
+        "it": "Siviglia, il vantaggio di giocare in casa e il divario in classifica ne fanno nettamente la favorita; il Málaga, invece, è sotto forte pressione nella zona retrocessione, con quattro sconfitte nelle ultime cinque partite. Il fatto che il Siviglia non abbia perso nelle ultime tre partite casalinghe e che il Málaga subisca gol in trasferta indica che la partita sarà con ogni probabilità sotto il controllo del Siviglia. La probabilità del 68% di vittoria del Siviglia è coerente con questo quadro; la partita è stata inserita nell'elenco delle previsioni più solide anche per questa elevata probabilità e per il tasso di precisione storico.",
+        "pt": "Sevilla, mandante e com vantagem clara na classificação, é o grande favorito; já o Málaga, com quatro derrotas nos últimos cinco jogos, está sob forte pressão na zona de rebaixamento. A ausência de derrotas do Sevilla nos últimos três jogos em casa e os gols sofridos pelo Málaga fora de casa indicam que a partida deve ficar sob controle do Sevilla. A probabilidade de vitória do Sevilla, de 68%, é compatível com esse cenário, e o jogo foi incluído na lista de previsões fortes também por causa dessa alta probabilidade e do histórico de acertos."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -5147,22 +5657,42 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-28T05:37:20Z",
-        "son_utc": "2026-12-05T05:37:23Z",
+        "ilk_utc": "2026-11-29T05:37:18Z",
+        "son_utc": "2026-12-06T05:37:19Z",
         "ilk": {
-          "1": 0.6617,
-          "X": 0.2072,
-          "2": 0.131
+          "1": 0.6625,
+          "X": 0.2084,
+          "2": 0.1291
         },
         "son": {
-          "1": 0.6741,
-          "X": 0.2036,
-          "2": 0.1223
+          "1": 0.6758,
+          "X": 0.203,
+          "2": 0.1212
         }
       },
-      "baglam": null,
-      "secim": null,
-      "ucretsiz": false
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 5,
+          "puan": 22,
+          "kalan_mac": 24,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 20,
+          "puan": 5,
+          "kalan_mac": 24,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": true
     }
   ],
   "en_guclu_3": {
@@ -5203,6 +5733,49 @@
             "tahmin": "1",
             "olasilik": 0.6642,
             "guven": 0.4519,
+            "skor": null,
+            "tuttu": null
+          }
+        ],
+        "tutan": 0,
+        "sonuclanan": 0
+      },
+      {
+        "tarih": "2026-12-07",
+        "maclar": [
+          {
+            "mac_id": "dce7c3c907eb304c1884dc9f87ecda2f",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Sevilla",
+            "deplasman": "Málaga",
+            "baslama_utc": "2026-12-07T20:00:00Z",
+            "tahmin": "1",
+            "olasilik": 0.6758,
+            "guven": 0.4728,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "65dc4828cb292f311e5252ec86277cf3",
+            "lig": "soccer_fa_cup",
+            "ev_sahibi": "Guiseley AFC",
+            "deplasman": "Notts County FC",
+            "baslama_utc": "2026-12-07T19:30:00Z",
+            "tahmin": "2",
+            "olasilik": 0.6296,
+            "guven": 0.4176,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Fiorentina",
+            "deplasman": "Cagliari",
+            "baslama_utc": "2026-12-07T19:45:00Z",
+            "tahmin": "1",
+            "olasilik": 0.5781,
+            "guven": 0.3388,
             "skor": null,
             "tuttu": null
           }
