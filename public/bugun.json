@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-06T11:38:11Z",
+  "guncelleme_utc": "2026-12-06T11:42:02Z",
   "mac_sayisi": 27,
   "maclar": [
     {
@@ -5824,8 +5824,16 @@
           "saglam": {
             "ad": "Sağlam",
             "olasilik": 0.6532,
-            "mantik": null,
-            "kaynak": "kural",
+            "mantik": "Sevilla son sıradaki Málaga karşısında saha avantajına sahip; Fiorentina evinde gol üretirken Notts County deplasmanda skor bulmakta zorlanmıyor.",
+            "kaynak": "yapay_zeka",
+            "mantik_ceviri": {
+              "en": "Sevilla has home advantage against last-placed Málaga; Fiorentina produces goals at home while Notts County struggles to find the net away.",
+              "es": "Sevilla tiene la ventaja de jugar en casa frente al Málaga, que ocupa el último lugar; la Fiorentina genera goles en su estadio, y el Notts County no tiene problemas para encontrar el gol como visitante.",
+              "de": "Sevilla hat im nächsten Spiel gegen Málaga den Heimvorteil auf seiner Seite; Fiorentina erzielt zu Hause Tore, und Notts County tut sich auswärts nicht schwer, Treffer zu finden.",
+              "fr": "Séville affronte le Málaga en étant avantagé par le terrain, tandis que la Fiorentina, à domicile, produit du jeu offensif et que Notts County, en déplacement, ne peine pas à trouver le chemin des filets.",
+              "it": "Il Siviglia ha il vantaggio del campo contro il Málaga, ultimo in classifica; la Fiorentina segna con regolarità in casa, mentre il Notts County non fatica a trovare il gol in trasferta.",
+              "pt": "O Sevilla tem a vantagem de jogar em casa contra o Málaga na próxima partida; enquanto a Fiorentina cria gols em seu campo, o Notts County não tem dificuldade para marcar fora de casa."
+            },
             "secimler": [
               {
                 "mac_id": "dce7c3c907eb304c1884dc9f87ecda2f",
@@ -5840,18 +5848,6 @@
                 "tuttu": null
               },
               {
-                "mac_id": "65dc4828cb292f311e5252ec86277cf3",
-                "lig": "soccer_fa_cup",
-                "ev_sahibi": "Guiseley AFC",
-                "deplasman": "Notts County FC",
-                "baslama_utc": "2026-12-07T19:30:00Z",
-                "kod": "dep_gol",
-                "etiket": "Notts County FC gol atar",
-                "olasilik": 0.876,
-                "skor": null,
-                "tuttu": null
-              },
-              {
                 "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
                 "lig": "soccer_italy_serie_a",
                 "ev_sahibi": "Fiorentina",
@@ -5862,6 +5858,18 @@
                 "olasilik": 0.8485,
                 "skor": null,
                 "tuttu": null
+              },
+              {
+                "mac_id": "65dc4828cb292f311e5252ec86277cf3",
+                "lig": "soccer_fa_cup",
+                "ev_sahibi": "Guiseley AFC",
+                "deplasman": "Notts County FC",
+                "baslama_utc": "2026-12-07T19:30:00Z",
+                "kod": "dep_gol",
+                "etiket": "Notts County FC gol atar",
+                "olasilik": 0.876,
+                "skor": null,
+                "tuttu": null
               }
             ],
             "tuttu": null,
@@ -5869,46 +5877,18 @@
           },
           "dengeli": {
             "ad": "Dengeli",
-            "olasilik": 0.3485,
-            "mantik": null,
-            "kaynak": "kural",
+            "olasilik": 0.2638,
+            "mantik": "Kasımpaşa ve Göztepe'nin son maçları tempolu geçerken Sevilla ile Notts County form durumlarıyla rakiplerine üstünlük kurarak gollü maçlar vadediyor.",
+            "kaynak": "yapay_zeka",
+            "mantik_ceviri": {
+              "en": "Kasımpaşa and Göztepe's recent matches have been played at a fast tempo, while Sevilla and Notts County, with their current form, appear set to hold the edge over their opponents and promise goal-filled games.",
+              "es": "Los últimos partidos de Kasımpaşa y Göztepe han transcurrido a un ritmo intenso, mientras que Sevilla y Notts County, con su forma reciente, se imponen a sus rivales y prometen encuentros con goles.",
+              "de": "Kasımpaşa und Göztepe haben in ihren letzten Spielen ein hohes Tempo gezeigt, während Sevilla und Notts County mit ihrer aktuellen Form gegenüber ihren Gegnern Vorteile verschaffen und damit torreiche Partien versprechen.",
+              "fr": "Les derniers matchs de Kasımpaşa et Göztepe se sont déroulés à un rythme soutenu, tandis que Sevilla et Notts County, grâce à leur forme actuelle, semblent prendre l'avantage sur leurs adversaires et promettent des rencontres riches en buts.",
+              "it": "Mentre le ultime partite di Kasımpaşa e Göztepe si sono svolte a ritmo elevato, Sevilla e Notts County, forti della loro forma, si preparano a imporsi sugli avversari, promettendo partite ricche di gol.",
+              "pt": "Enquanto os últimos jogos de Kasımpaşa e Göztepe transcorreram em ritmo intenso, Sevilla e Notts County, com seu momento de forma, se impõem sobre os adversários e prometem partidas com muitos gols."
+            },
             "secimler": [
-              {
-                "mac_id": "dce7c3c907eb304c1884dc9f87ecda2f",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Sevilla",
-                "deplasman": "Málaga",
-                "baslama_utc": "2026-12-07T20:00:00Z",
-                "kod": "ust15",
-                "etiket": "Maçta en az 2 gol",
-                "olasilik": 0.7793,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "b179b898dfd55412a2e75dfe42752adc",
-                "lig": "soccer_italy_serie_a",
-                "ev_sahibi": "Venezia",
-                "deplasman": "Sassuolo",
-                "baslama_utc": "2026-12-07T17:30:00Z",
-                "kod": "ust15",
-                "etiket": "Maçta en az 2 gol",
-                "olasilik": 0.7731,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
-                "lig": "soccer_italy_serie_a",
-                "ev_sahibi": "Fiorentina",
-                "deplasman": "Cagliari",
-                "baslama_utc": "2026-12-07T19:45:00Z",
-                "kod": "12",
-                "etiket": "Beraberlik olmaz",
-                "olasilik": 0.7608,
-                "skor": null,
-                "tuttu": null
-              },
               {
                 "mac_id": "151b28716c53b3d5493e572e3825abb9",
                 "lig": "soccer_turkey_super_league",
@@ -5920,38 +5900,16 @@
                 "olasilik": 0.7603,
                 "skor": null,
                 "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 0
-          },
-          "cesur": {
-            "ad": "Cesur",
-            "olasilik": 0.0604,
-            "mantik": null,
-            "kaynak": "kural",
-            "secimler": [
-              {
-                "mac_id": "65dc4828cb292f311e5252ec86277cf3",
-                "lig": "soccer_fa_cup",
-                "ev_sahibi": "Guiseley AFC",
-                "deplasman": "Notts County FC",
-                "baslama_utc": "2026-12-07T19:30:00Z",
-                "kod": "ust",
-                "etiket": "Maçta en az 3 gol",
-                "olasilik": 0.5923,
-                "skor": null,
-                "tuttu": null
               },
               {
-                "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
-                "lig": "soccer_italy_serie_a",
-                "ev_sahibi": "Fiorentina",
-                "deplasman": "Cagliari",
-                "baslama_utc": "2026-12-07T19:45:00Z",
-                "kod": "1",
-                "etiket": "Fiorentina kazanır",
-                "olasilik": 0.5781,
+                "mac_id": "dce7c3c907eb304c1884dc9f87ecda2f",
+                "lig": "soccer_spain_la_liga",
+                "ev_sahibi": "Sevilla",
+                "deplasman": "Málaga",
+                "baslama_utc": "2026-12-07T20:00:00Z",
+                "kod": "1X_ust15",
+                "etiket": "Sevilla kaybetmez ve maçta en az 2 gol",
+                "olasilik": 0.6961,
                 "skor": null,
                 "tuttu": null
               },
@@ -5961,9 +5919,51 @@
                 "ev_sahibi": "Venezia",
                 "deplasman": "Sassuolo",
                 "baslama_utc": "2026-12-07T17:30:00Z",
+                "kod": "12",
+                "etiket": "Beraberlik olmaz",
+                "olasilik": 0.7236,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "65dc4828cb292f311e5252ec86277cf3",
+                "lig": "soccer_fa_cup",
+                "ev_sahibi": "Guiseley AFC",
+                "deplasman": "Notts County FC",
+                "baslama_utc": "2026-12-07T19:30:00Z",
+                "kod": "X2_ust15",
+                "etiket": "Notts County FC kaybetmez ve maçta en az 2 gol",
+                "olasilik": 0.689,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          },
+          "cesur": {
+            "ad": "Cesur",
+            "olasilik": 0.0604,
+            "mantik": "Kasımpaşa-Göztepe ve küme hattındaki Venezia-Sassuolo maçlarında karşılıklı goller beklenirken Sevilla ve Fiorentina galibiyetleriyle öne çıkıyor.",
+            "kaynak": "yapay_zeka",
+            "mantik_ceviri": {
+              "en": "Kasımpaşa-Göztepe and Venezia-Sassuolo matches are expected to feature both teams scoring, while Sevilla and Fiorentina stand out with their winning prospects.",
+              "es": "Se espera que ambos equipos marquen en los partidos Kasımpaşa-Göztepe y Venezia-Sassuolo, mientras que Sevilla y Fiorentina destacan con sus victorias.",
+              "de": "Bei den Partien Kasımpaşa–Göztepe und Venezia–Sassuolo aus der Kellerzone wird mit Toren auf beiden Seiten gerechnet, während Sevilla und Fiorentina mit ihren Siegen besonders hervorstechen.",
+              "fr": "Kasımpaşa-Göztepe et les matchs Venezia-Sassuolo de la même série devraient voir les deux équipes marquer, tandis que les victoires de Séville et de la Fiorentina se distinguent.",
+              "it": "Kasımpasa-Göztepe e le partite Venezia-Sassuolo della stessa giornata presentano entrambe un'alta probabilità di gol reciproci, mentre le vittorie di Siviglia e Fiorentina emergono come i risultati più probabili.",
+              "pt": "Kasimpasa-Goztepe e as partidas da mesma rodada Venezia-Sassuolo, espera-se que ambas as equipes marquem, enquanto as vitórias do Sevilla e da Fiorentina se destacam."
+            },
+            "secimler": [
+              {
+                "mac_id": "151b28716c53b3d5493e572e3825abb9",
+                "lig": "soccer_turkey_super_league",
+                "ev_sahibi": "Kasimpasa SK",
+                "deplasman": "Goztepe",
+                "baslama_utc": "2026-12-07T17:00:00Z",
                 "kod": "kg_var",
                 "etiket": "İki takım da gol atar",
-                "olasilik": 0.5658,
+                "olasilik": 0.5581,
                 "skor": null,
                 "tuttu": null
               },
@@ -5980,14 +5980,38 @@
                 "tuttu": null
               },
               {
-                "mac_id": "151b28716c53b3d5493e572e3825abb9",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Kasimpasa SK",
-                "deplasman": "Goztepe",
-                "baslama_utc": "2026-12-07T17:00:00Z",
+                "mac_id": "b179b898dfd55412a2e75dfe42752adc",
+                "lig": "soccer_italy_serie_a",
+                "ev_sahibi": "Venezia",
+                "deplasman": "Sassuolo",
+                "baslama_utc": "2026-12-07T17:30:00Z",
                 "kod": "kg_var",
                 "etiket": "İki takım da gol atar",
-                "olasilik": 0.5581,
+                "olasilik": 0.5658,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
+                "lig": "soccer_italy_serie_a",
+                "ev_sahibi": "Fiorentina",
+                "deplasman": "Cagliari",
+                "baslama_utc": "2026-12-07T19:45:00Z",
+                "kod": "1",
+                "etiket": "Fiorentina kazanır",
+                "olasilik": 0.5781,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "65dc4828cb292f311e5252ec86277cf3",
+                "lig": "soccer_fa_cup",
+                "ev_sahibi": "Guiseley AFC",
+                "deplasman": "Notts County FC",
+                "baslama_utc": "2026-12-07T19:30:00Z",
+                "kod": "ust",
+                "etiket": "Maçta en az 3 gol",
+                "olasilik": 0.5923,
                 "skor": null,
                 "tuttu": null
               }
