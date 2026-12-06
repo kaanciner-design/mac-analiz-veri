@@ -1,6 +1,6 @@
 {
-  "guncelleme_utc": "2026-12-06T17:30:44Z",
-  "mac_sayisi": 8,
+  "guncelleme_utc": "2026-12-06T19:30:45Z",
+  "mac_sayisi": 10,
   "maclar": [
     {
       "mac_id": "c392b1fa1b32963c5daf3a415a0dfc2a",
@@ -1091,7 +1091,7 @@
           "durum": "kume_baskisi"
         },
         "deplasman": {
-          "sira": 18,
+          "sira": 17,
           "puan": 9,
           "kalan_mac": 25,
           "durum": "kume_baskisi"
@@ -1605,6 +1605,349 @@
         "surpriz_ihtimali": null
       },
       "ucretsiz": true
+    },
+    {
+      "mac_id": "85c1782488b30523109ebc391efbd6b0",
+      "lig": "soccer_uefa_champs_league",
+      "ev_sahibi": "Viking FK",
+      "deplasman": "Feyenoord",
+      "baslama_utc": "2026-12-08T17:45:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-25",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Atlético Madrid",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-04",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Sabah FK",
+              "ic_saha": true,
+              "atilan": 4,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-10-21",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Aston Villa",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-10-13",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Bayern Munich",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 3,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 4,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 2,
+            "atilan": 8,
+            "yenilen": 9,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 7,
+            "yenilen": 4,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 2,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 1,
+            "yenilen": 5,
+            "ust25": 1
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-24",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Porto",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 1,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-03",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Inter Milan",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-10-21",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Real Betis",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 1,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-10-14",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Como",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 2,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 4,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 3,
+            "atilan": 3,
+            "yenilen": 7,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 3,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 3,
+            "yenilen": 6,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 0,
+            "yenilen": 1,
+            "ust25": 0
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-01T05:37:20Z",
+        "son_utc": "2026-12-04T05:37:20Z",
+        "ilk": {
+          "1": 0.3505,
+          "X": 0.2461,
+          "2": 0.4034
+        },
+        "son": {
+          "1": 0.3609,
+          "X": 0.2455,
+          "2": 0.3936
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+      "lig": "soccer_uefa_champs_league",
+      "ev_sahibi": "Villarreal",
+      "deplasman": "Sabah FK",
+      "baslama_utc": "2026-12-08T17:45:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Real Sociedad",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Celta Vigo",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Slavia Praha",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-22",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Barcelona",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-08",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Getafe",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 10,
+            "yenilen": 5,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 1,
+            "maglubiyet": 2,
+            "atilan": 5,
+            "yenilen": 8,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 10,
+            "yenilen": 9,
+            "ust25": 4
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-25",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Barcelona",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 4,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-04",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Viking FK",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 4,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-10-20",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Borussia Dortmund",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-10-13",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Slavia Praha",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 4,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 3,
+            "atilan": 5,
+            "yenilen": 10,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 3,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 4,
+            "yenilen": 6,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 1,
+            "yenilen": 4,
+            "ust25": 1
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-01T05:37:20Z",
+        "son_utc": "2026-12-04T05:37:20Z",
+        "ilk": {
+          "1": 0.8103,
+          "X": 0.118,
+          "2": 0.0717
+        },
+        "son": {
+          "1": 0.8216,
+          "X": 0.1115,
+          "2": 0.0668
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
@@ -1621,8 +1964,8 @@
             "tahmin": "1",
             "olasilik": 0.6915,
             "guven": 0.511,
-            "skor": null,
-            "tuttu": null
+            "skor": "3-0",
+            "tuttu": true
           },
           {
             "mac_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
@@ -1633,8 +1976,8 @@
             "tahmin": "1",
             "olasilik": 0.6791,
             "guven": 0.4763,
-            "skor": null,
-            "tuttu": null
+            "skor": "4-0",
+            "tuttu": true
           },
           {
             "mac_id": "53c7c293706d99a7332c13f186ace321",
@@ -1649,8 +1992,8 @@
             "tuttu": false
           }
         ],
-        "tutan": 0,
-        "sonuclanan": 1
+        "tutan": 2,
+        "sonuclanan": 3
       },
       {
         "tarih": "2026-12-07",
@@ -1768,8 +2111,8 @@
               "it": "La solida forma di Trabzonspor in campionato e la sua motivazione superiore rispetto all'avversario rafforzano la probabilità di una vittoria interna.",
               "pt": "O excelente momento do Trabzonspor no campeonato e sua motivação superior em relação ao adversário fortalecem a probabilidade de vitória do time da casa."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "3-0",
+            "tuttu": true
           },
           {
             "mac_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
@@ -1788,8 +2131,8 @@
               "it": "La forte prestazione casalinga della Juventus e la difficile situazione dell'Udinese in campionato aumentano la probabilità di una vittoria dei padroni di casa.",
               "pt": "A forte atuação da Juventus em casa e a má fase do Udinese no campeonato aumentam a probabilidade de vitória da equipe da casa."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "4-0",
+            "tuttu": true
           },
           {
             "mac_id": "59e9722830fbf906910c1526eddf110c",
@@ -1808,8 +2151,8 @@
               "it": "Il potenziale complessivo del Real Madrid e la sua posizione in campionato aumentano la probabilità di vittoria in trasferta, nonostante le assenze dell'Athletic Bilbao.",
               "pt": "O poder geral do Real Madrid e sua posição na liga aumentam a probabilidade de vitória fora de casa, apesar das ausências do Athletic Bilbao."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "1-1",
+            "tuttu": false
           }
         ],
         "elenenler": [
@@ -1862,8 +2205,8 @@
             }
           }
         ],
-        "tutan": 0,
-        "sonuclanan": 0
+        "tutan": 2,
+        "sonuclanan": 3
       }
     ],
     "dun": {
@@ -2034,12 +2377,12 @@
                 "kod": "ev_gol",
                 "etiket": "Trabzonspor gol atar",
                 "olasilik": 0.8959,
-                "skor": null,
-                "tuttu": null
+                "skor": "3-0",
+                "tuttu": true
               }
             ],
             "tuttu": null,
-            "tutan": 1
+            "tutan": 2
           },
           "dengeli": {
             "ad": "Dengeli",
@@ -2056,8 +2399,8 @@
                 "kod": "12",
                 "etiket": "Beraberlik olmaz",
                 "olasilik": 0.7785,
-                "skor": null,
-                "tuttu": null
+                "skor": "5-2",
+                "tuttu": true
               },
               {
                 "mac_id": "b3ecf4f05571a5c613459857c9b3f7b0",
@@ -2096,8 +2439,8 @@
                 "tuttu": true
               }
             ],
-            "tuttu": null,
-            "tutan": 3
+            "tuttu": true,
+            "tutan": 4
           },
           "cesur": {
             "ad": "Cesur",
@@ -2146,8 +2489,8 @@
                 "kod": "kg_var",
                 "etiket": "İki takım da gol atar",
                 "olasilik": 0.5904,
-                "skor": null,
-                "tuttu": null
+                "skor": "1-1",
+                "tuttu": true
               },
               {
                 "mac_id": "cd691e8b28d5b604d02299341205b52c",
@@ -2158,8 +2501,8 @@
                 "kod": "kg_var",
                 "etiket": "İki takım da gol atar",
                 "olasilik": 0.5223,
-                "skor": null,
-                "tuttu": null
+                "skor": "1-1",
+                "tuttu": true
               },
               {
                 "mac_id": "24d5861f7f820bd4e070deaaa063fac9",
@@ -2175,7 +2518,7 @@
               }
             ],
             "tuttu": null,
-            "tutan": 1
+            "tutan": 3
           }
         }
       },

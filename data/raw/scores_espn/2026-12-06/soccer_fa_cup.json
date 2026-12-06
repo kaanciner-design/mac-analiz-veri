@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-06T17:30:45Z",
+  "fetched_at_utc": "2026-12-06T19:30:46Z",
   "league": "soccer_fa_cup",
   "endpoint": "espn/eng.fa/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401933792",
       "espn_mac": "AFC Fylde - Luton Town",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "ae7b345fdd4831586d7a2adb95bde2e7",
+      "sport_key": "soccer_fa_cup",
+      "commence_time": "2026-12-06T15:15:00Z",
+      "completed": true,
+      "home_team": "Crewe Alexandra",
+      "away_team": "Plymouth Argyle",
+      "scores": [
+        {
+          "name": "Crewe Alexandra",
+          "score": "2"
+        },
+        {
+          "name": "Plymouth Argyle",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401933794",
+      "espn_mac": "Crewe Alexandra - Plymouth Argyle",
       "espn_benzerlik": 1.0
     }
   ]

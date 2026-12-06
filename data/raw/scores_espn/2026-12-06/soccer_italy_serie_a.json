@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-06T17:30:45Z",
+  "fetched_at_utc": "2026-12-06T19:30:45Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401875029",
       "espn_mac": "Lazio - Atalanta",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-06T17:00:00Z",
+      "completed": true,
+      "home_team": "Juventus",
+      "away_team": "Udinese",
+      "scores": [
+        {
+          "name": "Juventus",
+          "score": "4"
+        },
+        {
+          "name": "Udinese",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875006",
+      "espn_mac": "Juventus - Udinese",
       "espn_benzerlik": 1.0
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-06T17:30:45Z",
+  "fetched_at_utc": "2026-12-06T19:30:46Z",
   "league": "soccer_france_ligue_one",
   "endpoint": "espn/fra.1/scoreboard",
   "params": {
@@ -29,6 +29,28 @@
       "espn_id": "401876377",
       "espn_mac": "Troyes - Lyon",
       "espn_benzerlik": 1.0
+    },
+    {
+      "id": "3160c4ebce077755037d4ff63025fca5",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-06T16:15:00Z",
+      "completed": true,
+      "home_team": "Rennes",
+      "away_team": "Brest",
+      "scores": [
+        {
+          "name": "Rennes",
+          "score": "4"
+        },
+        {
+          "name": "Brest",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876380",
+      "espn_mac": "Stade Rennais - Brest",
+      "espn_benzerlik": 0.76
     }
   ]
 }

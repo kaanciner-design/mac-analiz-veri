@@ -1,0 +1,78 @@
+{
+  "fetched_at_utc": "2026-12-06T17:30:44Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-06"
+    ]
+  },
+  "response": [
+    {
+      "id": "238dc538071aa9842fa51ade280e27f7",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-06T10:30:00Z",
+      "completed": true,
+      "home_team": "Erzurum BB",
+      "away_team": "Kocaelispor",
+      "scores": [
+        {
+          "name": "Erzurum BB",
+          "score": "2"
+        },
+        {
+          "name": "Kocaelispor",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888229",
+      "espn_mac": "Erzurum BB - Kocaelispor",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-06T13:00:00Z",
+      "completed": true,
+      "home_team": "Besiktas JK",
+      "away_team": "Samsunspor",
+      "scores": [
+        {
+          "name": "Besiktas JK",
+          "score": "6"
+        },
+        {
+          "name": "Samsunspor",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888230",
+      "espn_mac": "Besiktas - Samsunspor",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "53c7c293706d99a7332c13f186ace321",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-06T13:00:00Z",
+      "completed": true,
+      "home_team": "Genclerbirligi SK",
+      "away_team": "Eyüpspor",
+      "scores": [
+        {
+          "name": "Genclerbirligi SK",
+          "score": "0"
+        },
+        {
+          "name": "Eyüpspor",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888233",
+      "espn_mac": "Genclerbirligi - Eyupspor",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
