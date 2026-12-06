@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-06T19:30:45Z",
+  "league": "soccer_spain_la_liga",
+  "endpoint": "espn/esp.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-06"
+    ]
+  },
+  "response": [
+    {
+      "id": "b3ecf4f05571a5c613459857c9b3f7b0",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-06T13:00:00Z",
+      "completed": true,
+      "home_team": "CA Osasuna",
+      "away_team": "Elche CF",
+      "scores": [
+        {
+          "name": "CA Osasuna",
+          "score": "2"
+        },
+        {
+          "name": "Elche CF",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882781",
+      "espn_mac": "Osasuna - Elche",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "59e9722830fbf906910c1526eddf110c",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-06T15:15:00Z",
+      "completed": true,
+      "home_team": "Athletic Bilbao",
+      "away_team": "Real Madrid",
+      "scores": [
+        {
+          "name": "Athletic Bilbao",
+          "score": "1"
+        },
+        {
+          "name": "Real Madrid",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882785",
+      "espn_mac": "Athletic Club - Real Madrid",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

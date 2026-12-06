@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-06T19:30:46Z",
+  "fetched_at_utc": "2026-12-06T20:30:42Z",
   "league": "soccer_fa_cup",
   "endpoint": "espn/eng.fa/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401933794",
       "espn_mac": "Crewe Alexandra - Plymouth Argyle",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "33d9b7130a77cff449f37c5b9251d37c",
+      "sport_key": "soccer_fa_cup",
+      "commence_time": "2026-12-06T17:30:00Z",
+      "completed": true,
+      "home_team": "Plymouth Parkway FC",
+      "away_team": "Barnet FC",
+      "scores": [
+        {
+          "name": "Plymouth Parkway FC",
+          "score": "0"
+        },
+        {
+          "name": "Barnet FC",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401933815",
+      "espn_mac": "Plymouth Parkway - Barnet",
       "espn_benzerlik": 1.0
     }
   ]
