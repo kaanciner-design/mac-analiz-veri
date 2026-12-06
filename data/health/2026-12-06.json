@@ -1,6 +1,6 @@
 {
   "tarih": "2026-12-06",
-  "zaman_utc": "2026-12-06T05:37:18Z",
+  "zaman_utc": "2026-12-06T11:22:04Z",
   "hatalar": [],
   "uyarilar": [
     "1 AI çevirisi yapılamadı"
@@ -37,7 +37,7 @@
     "skor_ligleri": [
       "soccer_epl"
     ],
-    "ai_maliyet_usd": 0.01185,
+    "ai_maliyet_usd": 0.00316,
     "yeni_tahmin": 9,
     "sonuclanan": 574,
     "tutan": 354,
@@ -45,13 +45,38 @@
     "alt_ust_sonuclanan": 530,
     "alt_ust_tutan": 314,
     "baglam": {
-      "guclu": 15,
+      "guclu": 14,
       "net_favori": 1,
       "elenen": 0,
       "surpriz": 0
     },
-    "bugun_mac": 29,
+    "bugun_mac": 28,
     "kalan_kredi": 434,
-    "harcanan_kredi": 14
+    "harcanan_kredi": 14,
+    "kural_yarisi": {
+      "aktif": "en_olasi",
+      "skorlar": {
+        "en_olasi": {
+          "gun": 22,
+          "tutan": 19
+        },
+        "en_guvenli": {
+          "gun": 22,
+          "tutan": 19
+        },
+        "bant_50_75": {
+          "gun": 22,
+          "tutan": 18
+        }
+      }
+    },
+    "kombinasyon_ogrenme": {
+      "kg_var": {
+        "n": 6,
+        "tutan": 5,
+        "beklenen": 3.7,
+        "katsayi": 1.0
+      }
+    }
   }
 }
