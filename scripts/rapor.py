@@ -216,8 +216,9 @@ def md_table(rows: list[dict], label: str) -> list[str]:
     out = [f"| {label} | Gözlem | Beklenen | Gerçekleşen | Fark | %95 aralık | |", "|---|---:|---:|---:|---:|---|---|"]
     for r in rows:
         flag = "**anlamlı**" if r["anlamli"] else ("az veri" if r["n"] < MIN_N else "")
+        lo, hi = (r["ga_alt"], r["ga_ust"]) if "ga_alt" in r else tuple(r["ci"])  # iki tablo biçimi
         out.append(f"| {r['grup']} | {r['n']} | {pct(r['beklenen'])} | {pct(r['gerceklesen'])} | "
-                   f"{r['fark'] * 100:+.1f} | {pct(r['ga_alt'])}–{pct(r['ga_ust'])} | {flag} |")
+                   f"{r['fark'] * 100:+.1f} | {pct(lo)}–{pct(hi)} | {flag} |")
     return out
 
 

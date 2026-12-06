@@ -316,7 +316,11 @@ def choose_day(day: str, day_matches: list[dict], context_fn, recent_fn, notes: 
         legs = validate_package(pk, raw, cands)
         mantik = _clean(raw.get("mantik")) if legs else None
         source = "yapay_zeka"
-        if not legs or not mantik:
+        if j is not None and not legs:
+            log(f"kombinasyon {day} {pk}: model seçimi geçersiz {raw.get('secimler')}")
+        elif legs and not mantik:
+            log(f"kombinasyon {day} {pk}: mantık cümlesi reddedildi: {str(raw.get('mantik'))[:120]}")
+        if not legs:
             legs, mantik, source = rule_package(pk, cands), None, "kural"
         if not legs:
             continue
