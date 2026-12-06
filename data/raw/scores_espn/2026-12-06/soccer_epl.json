@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-06T17:30:44Z",
+  "league": "soccer_epl",
+  "endpoint": "espn/eng.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-06"
+    ]
+  },
+  "response": [
+    {
+      "id": "b8725d38e30dcd0b3f19e689a65387d9",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-06T14:00:00Z",
+      "completed": true,
+      "home_team": "Everton",
+      "away_team": "Fulham",
+      "scores": [
+        {
+          "name": "Everton",
+          "score": "2"
+        },
+        {
+          "name": "Fulham",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879212",
+      "espn_mac": "Everton - Fulham",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "e6ead961d2200d2a81bb31c2e3e4b09b",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-06T14:00:00Z",
+      "completed": true,
+      "home_team": "Newcastle United",
+      "away_team": "Sunderland",
+      "scores": [
+        {
+          "name": "Newcastle United",
+          "score": "0"
+        },
+        {
+          "name": "Sunderland",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878748",
+      "espn_mac": "Newcastle United - Sunderland",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

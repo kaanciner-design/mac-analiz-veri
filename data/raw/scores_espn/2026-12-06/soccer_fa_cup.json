@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-06T17:30:45Z",
+  "league": "soccer_fa_cup",
+  "endpoint": "espn/eng.fa/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-06"
+    ]
+  },
+  "response": [
+    {
+      "id": "2340b9cd6f5d4642539e1649205d9845",
+      "sport_key": "soccer_fa_cup",
+      "commence_time": "2026-12-06T12:15:00Z",
+      "completed": true,
+      "home_team": "Salisbury FC",
+      "away_team": "Blackpool",
+      "scores": [
+        {
+          "name": "Salisbury FC",
+          "score": "0"
+        },
+        {
+          "name": "Blackpool",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401933795",
+      "espn_mac": "Salisbury FC - Blackpool",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "9101e7a827a89f6e1deed9c9c59615bd",
+      "sport_key": "soccer_fa_cup",
+      "commence_time": "2026-12-06T14:30:00Z",
+      "completed": true,
+      "home_team": "AFC Fylde",
+      "away_team": "Luton Town",
+      "scores": [
+        {
+          "name": "AFC Fylde",
+          "score": "2"
+        },
+        {
+          "name": "Luton Town",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401933792",
+      "espn_mac": "AFC Fylde - Luton Town",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

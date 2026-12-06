@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-06T17:30:45Z",
+  "league": "soccer_france_ligue_one",
+  "endpoint": "espn/fra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-06"
+    ]
+  },
+  "response": [
+    {
+      "id": "f518a80f5839eb0ed1dbb7a3a786b5ce",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-06T14:00:00Z",
+      "completed": true,
+      "home_team": "Troyes",
+      "away_team": "Lyon",
+      "scores": [
+        {
+          "name": "Troyes",
+          "score": "1"
+        },
+        {
+          "name": "Lyon",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876377",
+      "espn_mac": "Troyes - Lyon",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

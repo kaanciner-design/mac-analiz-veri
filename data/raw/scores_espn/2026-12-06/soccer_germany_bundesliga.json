@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-06T17:30:45Z",
+  "league": "soccer_germany_bundesliga",
+  "endpoint": "espn/ger.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-06"
+    ]
+  },
+  "response": [
+    {
+      "id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-06T14:30:00Z",
+      "completed": true,
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Dortmund",
+      "scores": [
+        {
+          "name": "FC Schalke 04",
+          "score": "0"
+        },
+        {
+          "name": "Borussia Dortmund",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884711",
+      "espn_mac": "Schalke 04 - Borussia Dortmund",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
