@@ -41,8 +41,9 @@ LEAGUE_PRIORITY = {
     "soccer_uefa_nations_league": 6, "soccer_uefa_euro_qualification": 6, "soccer_fifa_world_cup_qualifiers_europe": 6,
     "soccer_brazil_campeonato": 5, "soccer_fifa_world_cup_qualifiers_south_america": 5,
     "soccer_spain_segunda_division": 3, "soccer_england_league1": 2, "soccer_england_league2": 2,
-    "soccer_fa_cup": 6, "soccer_spain_copa_del_rey": 6, "soccer_italy_coppa_italia": 5, "soccer_germany_dfb_pokal": 5,
-    "soccer_france_coupe_de_france": 4, "soccer_england_efl_cup": 5,
+    # Kupaların erken turlarında alt lig takımları çok: öncelik düşük (büyük maçlar yine lig önceliğiyle yarışır).
+    "soccer_fa_cup": 4, "soccer_spain_copa_del_rey": 4, "soccer_italy_coppa_italia": 4, "soccer_germany_dfb_pokal": 4,
+    "soccer_france_coupe_de_france": 2, "soccer_england_efl_cup": 4,
     "soccer_uefa_europa_league": 8, "soccer_uefa_europa_conference_league": 6,
 }
 LABELS = {"1": "{ev} kazanır", "X": "Beraberlik", "2": "{dep} kazanır", "1X": "{ev} kaybetmez",

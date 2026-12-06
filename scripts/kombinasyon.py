@@ -35,21 +35,21 @@ MARKETS = {
     "1X": ("{ev} kaybetmez", lambda h, a: h >= a),
     "X2": ("{dep} kaybetmez", lambda h, a: a >= h),
     "12": ("Beraberlik olmaz", lambda h, a: h != a),
-    "ust15": ("En az 2 gol", lambda h, a: h + a >= 2),
-    "ust": ("En az 3 gol", lambda h, a: h + a >= 3),
-    "alt": ("En fazla 2 gol", lambda h, a: h + a <= 2),
-    "alt35": ("En fazla 3 gol", lambda h, a: h + a <= 3),
+    "ust15": ("Maçta en az 2 gol", lambda h, a: h + a >= 2),
+    "ust": ("Maçta en az 3 gol", lambda h, a: h + a >= 3),
+    "alt": ("Maçta en fazla 2 gol", lambda h, a: h + a <= 2),
+    "alt35": ("Maçta en fazla 3 gol", lambda h, a: h + a <= 3),
     "kg_var": ("İki takım da gol atar", lambda h, a: h > 0 and a > 0),
     "kg_yok": ("En az bir takım gol atamaz", lambda h, a: h == 0 or a == 0),
     "ev_gol": ("{ev} gol atar", lambda h, a: h > 0),
     "dep_gol": ("{dep} gol atar", lambda h, a: a > 0),
-    "1_ust15": ("{ev} kazanır ve en az 2 gol", lambda h, a: h > a and h + a >= 2),
-    "2_ust15": ("{dep} kazanır ve en az 2 gol", lambda h, a: a > h and h + a >= 2),
+    "1_ust15": ("{ev} kazanır ve maçta en az 2 gol", lambda h, a: h > a and h + a >= 2),
+    "2_ust15": ("{dep} kazanır ve maçta en az 2 gol", lambda h, a: a > h and h + a >= 2),
     "1_kg": ("{ev} kazanır ve iki takım da gol atar", lambda h, a: h > a and a > 0),
     "2_kg": ("{dep} kazanır ve iki takım da gol atar", lambda h, a: a > h and h > 0),
-    "kg_ust": ("İki takım da gol atar ve en az 3 gol", lambda h, a: h > 0 and a > 0 and h + a >= 3),
-    "1X_ust15": ("{ev} kaybetmez ve en az 2 gol", lambda h, a: h >= a and h + a >= 2),
-    "X2_ust15": ("{dep} kaybetmez ve en az 2 gol", lambda h, a: a >= h and h + a >= 2),
+    "kg_ust": ("İki takım da gol atar ve maçta en az 3 gol", lambda h, a: h > 0 and a > 0 and h + a >= 3),
+    "1X_ust15": ("{ev} kaybetmez ve maçta en az 2 gol", lambda h, a: h >= a and h + a >= 2),
+    "X2_ust15": ("{dep} kaybetmez ve maçta en az 2 gol", lambda h, a: a >= h and h + a >= 2),
     "1_fark2": ("{ev} en az 2 farkla kazanır", lambda h, a: h - a >= 2),
     "2_fark2": ("{dep} en az 2 farkla kazanır", lambda h, a: a - h >= 2),
 }
@@ -169,6 +169,10 @@ def build_candidates(day_matches: list[dict], stats: dict[str, dict]) -> list[di
             adj[code] = min(0.97, probs[code] * f)
         cands.append({"m": m, "ham": probs, "p": adj, "prio": au.LEAGUE_PRIORITY.get(m["lig"], 1)})
     cands.sort(key=lambda c: (-c["prio"], c["m"]["baslama_utc"]))
+    # Kullanıcının tanıdığı maçlar: yeterince büyük lig maçı varsa alt lig/erken tur kupa maçları havuza girmez.
+    major = [c for c in cands if c["prio"] >= 5]
+    if len(major) >= 8:
+        cands = major
     return cands[:MAX_MATCHES]
 
 
@@ -209,8 +213,11 @@ def prompt(cands, contexts, notes, feedback) -> str:
           "- Güncel araştırmadaki eksikleri, rotasyonu, formu, motivasyonu ve yorgunluğu bizim olasılıklarla birleştir. "
           "Kilit eksikleri ya da rotasyon riski olan favorinin galibiyetini Sağlam pakete koyma.",
           "- Yalnız verilen seçenek kodlarını kullan; yeni seçenek ya da olasılık uydurma.",
-          "- Her paket için tek cümlelik mantık yaz (en fazla 22 kelime); yalnız verilen bilgileri kullan, "
-          "seçenek kodlarını yazma, tercihleri kelimelerle anlat.",
+          "- Her paket için 'mantik' yaz: NEDEN bu tercihler? Bağlamdan ve güncel araştırmadan 1-2 somut gerekçe ver "
+          "(ör. 'Sevilla evinde son 5 maçta kaybetmedi, Málaga'nın üç eksiği var; Kasımpaşa-Göztepe maçlarında iki "
+          "takım da son haftalarda sık gol buluyor'). Tercihleri tek tek sayma, liste yapma. En fazla 30 kelime, akıcı "
+          "Türkçe. 'Maçta en az 2 gol' iki takımın TOPLAM golüdür; bir takımın attığı gol gibi yazma.",
+          "- Yalnız verilen bilgileri kullan; verilmeyen oyuncu, sakatlık ya da istatistik uydurma; seçenek kodlarını yazma.",
           "- 'kupon', 'banko', 'iddaa', 'bahis', 'oran' kelimelerini kullanma.",
           "Yalnız şu JSON'u döndür:",
           '{"saglam": {"secimler": ["M2:1X_ust15", "M5:ust15", "M7:1X"], "mantik": "..."},'
