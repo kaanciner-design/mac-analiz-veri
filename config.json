@@ -91,8 +91,8 @@
   "analiz_uclu": {
     "acik": true,
     "model": "google/gemini-2.5-flash-lite",
-    "kombinasyon_model": "google/gemini-2.5-flash",
-    "_not_kombinasyon": "Günde tek çağrı (~$0.002): Flash Lite paket kuralına uymuyor ve gerekçeyi seçimle çelişkili yazıyordu (6 Ara testi).",
+    "kombinasyon_model": "google/gemini-3.8-flash",
+    "_not_kombinasyon": "Günde tek çağrı (~$0.008): Flash Lite paket kuralına uymuyor ve gerekçeyi seçimle çelişkili yazıyordu (6 Ara testi).",
     "_not": "Günün Analiz Üçlüsü: tercih olasılıkları bizim hesabımız, seçim ve gerekçe yapay zeka (scripts/analiz_uclu.py)."
   }
 }

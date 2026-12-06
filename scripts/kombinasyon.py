@@ -231,7 +231,7 @@ def ask(text: str, model: str, key: str, log=print) -> tuple[dict | None, float]
         try:
             r = requests.post(OPENROUTER_URL, headers={"Authorization": f"Bearer {key}"},
                               json={"model": model, "messages": [{"role": "user", "content": text}],
-                                    "temperature": 0.2, "max_tokens": 1500, "reasoning": {"enabled": False},
+                                    "temperature": 0.2, "max_tokens": 4000, "reasoning": {"effort": "low"},
                                     "usage": {"include": True}}, timeout=120)
             if r.status_code != 200:
                 log(f"kombinasyon modeli HTTP {r.status_code}: {r.text[:200]}")
