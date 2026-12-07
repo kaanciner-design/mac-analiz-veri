@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-06T22:30:43Z",
+  "guncelleme_utc": "2026-12-07T05:37:17Z",
   "mac_sayisi": 14,
   "maclar": [
     {
@@ -191,16 +191,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-03T05:29:51Z",
-        "son_utc": "2026-12-06T05:37:19Z",
+        "son_utc": "2026-12-07T05:37:18Z",
         "ilk": {
           "1": 0.3685,
           "X": 0.285,
           "2": 0.3465
         },
         "son": {
-          "1": 0.371,
-          "X": 0.2814,
-          "2": 0.3475
+          "1": 0.3713,
+          "X": 0.2816,
+          "2": 0.3471
         }
       },
       "baglam": {
@@ -415,17 +415,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-29T05:37:19Z",
-        "son_utc": "2026-12-06T05:37:19Z",
+        "ilk_utc": "2026-11-30T05:37:19Z",
+        "son_utc": "2026-12-07T05:37:18Z",
         "ilk": {
-          "1": 0.4323,
-          "X": 0.2684,
-          "2": 0.2993
+          "1": 0.4295,
+          "X": 0.273,
+          "2": 0.2975
         },
         "son": {
-          "1": 0.4371,
-          "X": 0.2765,
-          "2": 0.2865
+          "1": 0.4238,
+          "X": 0.2846,
+          "2": 0.2916
         }
       },
       "baglam": {
@@ -489,7 +489,20 @@
         "ev_sahibi": null,
         "deplasman": null
       },
-      "hareket": null,
+      "hareket": {
+        "ilk_utc": "2026-12-06T05:37:19Z",
+        "son_utc": "2026-12-07T05:37:18Z",
+        "ilk": {
+          "1": 0.1584,
+          "X": 0.212,
+          "2": 0.6296
+        },
+        "son": {
+          "1": 0.1569,
+          "X": 0.2132,
+          "2": 0.6299
+        }
+      },
       "baglam": null,
       "secim": {
         "guclu": true,
@@ -689,17 +702,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-29T05:37:19Z",
-        "son_utc": "2026-12-06T05:37:19Z",
+        "ilk_utc": "2026-11-30T05:37:19Z",
+        "son_utc": "2026-12-07T05:37:18Z",
         "ilk": {
-          "1": 0.5908,
-          "X": 0.2343,
-          "2": 0.1749
+          "1": 0.5913,
+          "X": 0.2338,
+          "2": 0.175
         },
         "son": {
-          "1": 0.5781,
-          "X": 0.2393,
-          "2": 0.1827
+          "1": 0.569,
+          "X": 0.2423,
+          "2": 0.1887
         }
       },
       "baglam": {
@@ -914,17 +927,17 @@
         }
       },
       "hareket": {
-        "ilk_utc": "2026-11-29T05:37:18Z",
-        "son_utc": "2026-12-06T05:37:19Z",
+        "ilk_utc": "2026-11-30T05:37:20Z",
+        "son_utc": "2026-12-07T05:37:18Z",
         "ilk": {
-          "1": 0.6625,
-          "X": 0.2084,
-          "2": 0.1291
+          "1": 0.6638,
+          "X": 0.209,
+          "2": 0.1273
         },
         "son": {
-          "1": 0.6758,
-          "X": 0.203,
-          "2": 0.1212
+          "1": 0.6735,
+          "X": 0.204,
+          "2": 0.1226
         }
       },
       "baglam": {
@@ -957,13 +970,24 @@
       "ev_sahibi": "Viking FK",
       "deplasman": "Feyenoord",
       "baslama_utc": "2026-12-08T17:45:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.3902,
+        "X": 0.2431,
+        "2": 0.3667
+      },
+      "tahmin": "1",
+      "guven": 0.0235,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Viking FK ev sahibi olarak hafif önde görünse de olasılıklar (%39 - %37) neredeyse eşit; maç dengeli bir karşılaşma olarak öne çıkıyor. Her iki takımın son dört maçta sınırlı formda olması ve gol yeme sorunları, rakiplerin ağlarını bulmak kadar savunmada da zorlanılabileceğini düşündürüyor. Viking'in son dört maçta 3, Feyenoord'un 2 maçta üç veya daha fazla gol görmesi, mücadelenin açık geçebileceğine işaret ediyor. Maç, güçlü tahmin listesine alınmadı; çünkü olasılıklar arasındaki fark küçük ve bağlam tek başına net bir üstünlük göstermiyor.",
+      "ai_metinler": {
+        "en": "Although Viking FK appear slightly ahead as the home side, the probabilities (39% - 37%) are nearly equal; the match stands out as a balanced contest. Both teams having limited form over their last four matches and problems conceding goals suggest that, in defence as much as in finding the net against opponents, difficulties may arise. Viking having seen 3 matches with three or more goals in their last four, and Feyenoord 2 such matches, points to the possibility that the contest could be open. The match was not included in the strong prediction list, because the gap between the probabilities is small and the context alone does not show a clear advantage.",
+        "es": "El Viking FK parece ligeramente favorito como equipo local, pero las probabilidades (39% - 37%) son casi iguales; el partido se perfila como un encuentro equilibrado. El hecho de que ambos equipos hayan tenido un rendimiento limitado en sus últimos cuatro partidos y tengan problemas para defender sugiere que podría haber dificultades defensivas tanto como dificultades para encontrar la red de los rivales. Que el Viking haya visto 3 goles en sus últimos cuatro partidos y el Feyenoord 3 o más goles en 2 partidos apunta a que el enfrentamiento podría ser abierto. El partido no fue incluido en la lista de pronósticos destacados, ya que la diferencia entre las probabilidades es pequeña y el contexto no muestra una superioridad clara de ningún equipo.",
+        "de": "Obwohl Viking FK als Gastgeber leicht im Vorteil erscheint, sind die Wahrscheinlichkeiten (39% - 37%) nahezu gleich; die Partie zeichnet sich als ausgeglichene Begegnung ab. Dass beide Teams in den letzten vier Spielen nur begrenzte Form zeigen und Probleme beim Gegentor haben, deutet darauf hin, dass es in der Abwehr ebenso schwierig werden kann wie beim Treffen ins gegnerische Netz. Dass Viking in den letzten vier Spielen in 3 Partien und Feyenoord in 2 Spielen jeweils 3 oder mehr Tore erzielt hat, weist darauf hin, dass sich das Duell offen gestalten könnte. Die Begegnung wurde nicht in die Liste der starken Vorhersagen aufgenommen, da der Unterschied zwischen den Wahrscheinlichkeiten gering ist und der Kontext allein keine klare Überlegenheit zeigt.",
+        "fr": "Viking FK reçoit à domicile et paraît légèrement avantagé, mais les probabilités (39 % - 37 %) sont presque égales ; la rencontre se présente comme un duel équilibré. Le fait que les deux équipes aient connu une forme limitée lors des quatre derniers matchs et qu'elles aient des difficultés défensives suggère que, tout autant que trouver le chemin des filets adverses, chacune pourrait peiner à protéger le sien. Viking a encaissé 3 buts lors de ses quatre derniers matchs, et Feyenoord a vu 3 buts ou plus dans 2 matchs, ce qui laisse penser que la confrontation pourrait être ouverte. Cette rencontre n'a pas été retenue dans la liste des pronostics forts, car l'écart entre les probabilités est faible et le contexte ne montre pas, à lui seul, de supériorité nette.",
+        "it": "Sebbene il Viking FK appaia leggermente in vantaggio giocando in casa, le probabilità (39% - 37%) sono quasi equivalenti; la partita si distingue come un incontro equilibrato. Il fatto che entrambe le squadre abbiano una forma limitata nelle ultime quattro partite e problemi nel subire gol suggerisce che potrebbero avere difficoltà tanto in difesa quanto nel trovare la rete avversaria. Il Viking ha subito 3 gol nelle ultime quattro partite e il Feyenoord ha subito 3 o più gol in 2 partite, il che indica che la sfida potrebbe risultare aperta. La partita non è stata inserita nell'elenco delle previsioni di rilievo, poiché la differenza tra le probabilità è ridotta e il contesto, da solo, non mostra un chiaro vantaggio.",
+        "pt": "Viking FK ev sahibi olarak hafif önde görünse de olasılıklar (39% - 37%) neredeyse eşit; maç dengeli bir karşılaşma olarak öne çıkıyor. Her iki takımın son dört maçta sınırlı formda olması ve gol yeme sorunları, rakiplerin ağlarını bulmak kadar savunmada da zorlanılabileceğini düşündürüyor. Viking'in son dört maçta 3, Feyenoord'un 2 maçta 3 veya daha fazla gol görmesi, mücadelenin açık geçebileceğine işaret ediyor. Maç, forte previsões em destaque não foi incluído; porque a diferença entre as probabilidades é pequena e o contexto, sozinho, não mostra uma vantagem clara.\n\nNote: the translation above has a slip in the last sentence. The corrected version is:\n\nViking FK ev sahibi olarak hafif önde görünse de olasılıklar (39% - 37%) neredeyse eşit; maç dengeli bir karşılaşma olarak öne çıkıyor. Her iki takımın son dört maçta sınırlı formda olması ve gol yeme sorunları, rakiplerin ağlarını bulmak kadar savunmada da zorlanılabileceğini düşündürüyor. Viking'in son dört maçta 3, Feyenoord'un 2 maçta 3 veya daha fazla gol görmesi, mücadelenin açık geçebileceğine işaret ediyor. Maç, destaque de previsões fortes não foi incluído, pois a diferença entre as probabilidades é pequena e o contexto, sozinho, não mostra uma vantagem clara."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1102,20 +1126,27 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-01T05:37:20Z",
-        "son_utc": "2026-12-04T05:37:20Z",
+        "son_utc": "2026-12-07T05:37:18Z",
         "ilk": {
           "1": 0.3505,
           "X": 0.2461,
           "2": 0.4034
         },
         "son": {
-          "1": 0.3609,
-          "X": 0.2455,
-          "2": 0.3936
+          "1": 0.3902,
+          "X": 0.2431,
+          "2": 0.3667
         }
       },
       "baglam": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1124,13 +1155,24 @@
       "ev_sahibi": "Villarreal",
       "deplasman": "Sabah FK",
       "baslama_utc": "2026-12-08T17:45:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.8302,
+        "X": 0.1058,
+        "2": 0.064
+      },
+      "tahmin": "1",
+      "guven": 0.7244,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Villarreal, Sabah FK karşısında belirgin biçimde önde görünüyor; son 5 maçta 4 galibiyeti ve 10 attığı golle formda bir ekip. Yine de iç sahadaki 2 galibiyet ve 8 yediği gol, ev sahibinin savunmasında hâlâ boşluk olduğunu gösteriyor. Sabah FK'nın son 4 maçta 10 gol yemesi ve bu maçların üçünde üç veya daha fazla gol görülmesi, maçın gol sayısı açısından açık bir senaryo olabileceğini düşündürüyor. Maç, Villarreal'in yüzde 83 olasılıkla kazanacağı bir karşılaşma olmakla birlikte, bağlamdaki bilgiler sonucun zaten beklenen olması nedeniyle güçlü tahmin listesine alınmadı.",
+      "ai_metinler": {
+        "en": "Villarreal appears clearly ahead against Sabah FK; they are in good form, with 4 wins and 10 goals scored in their last 5 matches. However, their 2 home wins and 8 goals conceded show there is still a gap in the host's defense. Sabah FK conceding 10 goals in their last 4 matches, with 3 or more goals seen in three of those games, suggests the match could produce an open, high-scoring scenario. Villarreal are a side with an 83% probability of winning this fixture, but because that result is already widely expected, the information in this context was not included in the strongest predictions list.",
+        "es": "Villarreal parece claramente favorito frente al Sabah FK; en sus últimos 5 partidos ha ganado 4 y ha marcado 10 goles, un equipo en buena forma. Aun así, sus 2 victorias en casa y los 8 goles encajados muestran que la defensa local todavía tiene fisuras. Que el Sabah FK haya recibido 10 goles en sus últimos 4 partidos, y que en tres de esos encuentros se hayan visto 3 goles o más, sugiere que el partido podría tener un escenario abierto en cuanto a número de goles. Aunque el partido es un encuentro en el que Villarreal tiene una probabilidad del 83% de ganar, la información del contexto no lo incluyó en la lista de pronósticos destacados, ya que el resultado esperado de antemano no lo justifica.",
+        "de": "Villarreal wirkt im Duell gegen Sabah FK deutlich im Vorteil; mit 4 Siegen aus den letzten 5 Spielen und 10 erzielten Toren ist die Mannschaft in guter Form. Dennoch zeigen die 2 Heimsiege und die 8 kassierten Gegentore, dass die Defensive des Gastgebers weiterhin Lücken aufweist. Dass Sabah FK in den letzten 4 Spielen 10 Gegentore hinnehmen musste und in drei dieser Partien jeweils 3 oder mehr Tore fielen, deutet darauf hin, dass die Anzahl der Tore in diesem Spiel offen sein könnte. Die Partie ist eine Begegnung, in der Villarreal mit einer Wahrscheinlichkeit von 83% gewinnen dürfte; die vorliegenden Informationen haben jedoch nicht dazu geführt, dass sie aufgrund des erwartbaren Ergebnisses in die Liste der starken Empfehlungen aufgenommen wurde.",
+        "fr": "Villarreal semble nettement en avance face au Sabah FK ; avec 4 victoires et 10 buts marqués lors de ses 5 derniers matchs, c'est une équipe en forme. Pourtant, ses 2 victoires à domicile et les 8 buts encaissés témoignent encore de failles dans la défense de l'équipe à domicile. Le fait que le Sabah FK ait concédé 10 buts lors de ses 4 derniers matchs, et que trois de ces rencontres aient vu 3 buts ou plus, laisse penser que le nombre de buts pourrait être élevé. La probabilité que Villarreal l'emporte est de 83 %, mais les informations disponibles ne font pas de ce résultat attendu un pronostic à retenir en priorité.",
+        "it": "Villarreal appare nettamente favorito contro lo Sabah FK; la squadra è in forma, con 4 vittorie e 10 gol segnati nelle ultime 5 partite. Tuttavia, le 2 vittorie interne e i 8 gol subiti in casa mostrano che la difesa del padrone di casa presenta ancora delle lacune. Il fatto che lo Sabah FK abbia subito 10 gol nelle ultime 4 partite, e che in tre di queste si siano viste 3 o più reti, fa pensare che la partita possa offrire uno scenario aperto dal punto di vista dei gol. Il Villarreal ha una probabilità del 83% di vincere l'incontro, ma poiché il risultato atteso è già evidente dal contesto, la partita non è stata inserita nell'elenco dei pronostici di spicco.",
+        "pt": "Villarreal parece claramente à frente diante do Sabah FK; é uma equipe em boa forma, com 4 vitórias nos últimos 5 jogos e 10 gols marcados. Ainda assim, as 2 vitórias em casa e os 8 gols sofridos indicam que a defesa do mandante ainda tem falhas. O fato de o Sabah FK ter sofrido 10 gols nos últimos 4 jogos, com 3 ou mais gols em três desses partidas, sugere que a partida pode ter um cenário aberto em termos de quantidade de gols. O jogo é um confronto em que o Villarreal tem probabilidade de 83% de vencer, mas, como o resultado já era esperado, as informações do contexto não o incluíram na lista de palpites fortes."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1278,20 +1320,27 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-01T05:37:20Z",
-        "son_utc": "2026-12-04T05:37:20Z",
+        "son_utc": "2026-12-07T05:37:18Z",
         "ilk": {
           "1": 0.8103,
           "X": 0.118,
           "2": 0.0717
         },
         "son": {
-          "1": 0.8216,
-          "X": 0.1115,
-          "2": 0.0668
+          "1": 0.8302,
+          "X": 0.1058,
+          "2": 0.064
         }
       },
       "baglam": null,
-      "secim": null,
+      "secim": {
+        "guclu": true,
+        "net_favori": true,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1300,13 +1349,24 @@
       "ev_sahibi": "AEK Athens",
       "deplasman": "Galatasaray",
       "baslama_utc": "2026-12-08T20:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.3672,
+        "X": 0.2623,
+        "2": 0.3705
+      },
+      "tahmin": "2",
+      "guven": 0.0033,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "AEK Athens ile Galatasaray dengeli bir maça çıkıyor; olasılıklar her iki takım için %37 olarak eşit, beraberlik ise %26. Asıl hikâye formda: Galatasaray son 5 maçında 4 galibiyet alıp deplasmanda da 3 galibiyetle güçlü bir görünüm sergilerken, AEK son 4 maçında puan alamadı ve 12 gol yedi. Bu tablo, deplasman takımının avantajını sayılardan daha anlamlı kılıyor. Maçın güçlü tahmin listesine alınmamasının nedeni ise geçmiş tahminlerdeki isabetin bu güven düzeyi için yeterince yüksek olmaması ve maçın belirgin bir favori taşımamasıdır.",
+      "ai_metinler": {
+        "en": "AEK Athens faces Galatasaray in a balanced match; the probabilities are equal for both teams at 37%, while the probability of a draw is 26%. The real story lies in form: Galatasaray has won 4 of its last 5 matches and, with 3 away wins, shows a strong picture on the road, while AEK has failed to earn any points in its last 4 matches and has conceded 12 goals. This picture makes the away side's advantage more meaningful than the numbers alone suggest. The reason this match is not included in the strong prediction list is that the accuracy of past predictions is not high enough for this level of confidence, and the match does not have a clear favorite.",
+        "es": "AEK Atenas contra Galatasaray es un partido equilibrado; las probabilidades son iguales para ambos equipos, con un 37%, mientras que el empate tiene un 26%. La verdadera historia está en la forma: el Galatasaray ganó 4 de sus últimos 5 partidos y también muestra un buen rendimiento fuera de casa, con 3 victorias, mientras que el AEK no ha sumado puntos en sus últimos 4 encuentros y ha encajado 12 goles. Este panorama hace que la ventaja del visitante sea más significativa que lo que indican los números. La razón por la que este partido no aparece en la lista de pronósticos destacados es que el acierto de los pronósticos anteriores no es lo bastante alto para este nivel de confianza, y el encuentro no tiene un favorito claro.",
+        "de": "AEK Athen gegen Galatasaray ist eine ausgeglichene Partie; die Wahrscheinlichkeiten sind für beide Mannschaften mit jeweils 37% gleich, während das Unentschieden bei 26% liegt. Die eigentliche Geschichte liegt in der Form: Galatasaray hat in den letzten 5 Spielen 4 Siege geholt und zeigt mit 3 Auswärtssiegen ein starkes Bild, während AEK in den letzten 4 Spielen keine Punkte holen konnte und 12 Gegentore kassierte. Diese Lage macht den Vorteil der Gastmannschaft aussagekräftiger als die bloßen Zahlen. Dass die Partie nicht in die Liste der starken Vorhersagen aufgenommen wurde, liegt daran, dass die Trefferquote früherer Vorhersagen für dieses Vertrauensniveau nicht hoch genug ist und die Begegnung keinen klaren Favoriten hat.",
+        "fr": "Le match AEK Athènes – Galatasaray s'annonce équilibré ; les probabilités sont égales pour les deux équipes à 37 %, tandis que le match nul ressort à 26 %. L'histoire réside avant tout dans la forme : Galatasaray a remporté 4 de ses 5 derniers matchs et affiche une belle dynamique en déplacement avec 3 victoires à l'extérieur, alors que AEK n'a pris aucun point lors de ses 4 dernières rencontres et a encaissé 12 buts. Ce constat rend l'avantage de l'équipe visiteuse plus parlant que les seuls chiffres. Si la rencontre n'a pas été retenue dans la liste des pronostics forts, c'est que la précision des pronostics passés n'est pas suffisamment élevée pour ce niveau de confiance, et que le match ne comporte pas de favori clairement identifié.",
+        "it": "AEK Atene e Galatasaray si affrontano in una partita equilibrata; le probabilità per entrambe le squadre sono uguali al 37%, mentre il pareggio si attesta al 26%. La vera storia è nella forma: il Galatasaray ha ottenuto 4 vittorie nelle ultime 5 partite e, con 3 vittorie in trasferta, mostra un rendimento solido, mentre l'AEK non ha conquistato punti nelle ultime 4 gare e ha subito 12 gol. Questo quadro rende il vantaggio della squadra ospite più significativo dei soli numeri. La partita non è stata inserita nell'elenco dei pronostici forti perché la precisione delle previsioni passate non è abbastanza alta per questo livello di fiducia e il match non presenta un favorito netto.",
+        "pt": "A AEK Atenas enfrenta o Galatasaray em um confronto equilibrado; as probabilidades são iguais para as duas equipes, com 37% cada, enquanto o empate tem 26%. A verdadeira história está na forma: o Galatasaray venceu 4 de seus últimos 5 jogos e, fora de casa, também mostra um desempenho forte com 3 vitórias, enquanto a AEK não somou pontos em seus últimos 4 jogos e sofreu 12 gols. Esse cenário torna a vantagem do time visitante mais significativa do que os números sozinhos indicam. O jogo não foi incluído na lista de palpites fortes porque o acerto em palpites anteriores não é alto o suficiente para esse nível de confiança, e a partida não tem um favorito claro."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1454,20 +1514,27 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-01T05:37:20Z",
-        "son_utc": "2026-12-04T05:37:20Z",
+        "son_utc": "2026-12-07T05:37:18Z",
         "ilk": {
           "1": 0.3749,
           "X": 0.261,
           "2": 0.3641
         },
         "son": {
-          "1": 0.3755,
-          "X": 0.26,
-          "2": 0.3645
+          "1": 0.3672,
+          "X": 0.2623,
+          "2": 0.3705
         }
       },
       "baglam": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1476,13 +1543,24 @@
       "ev_sahibi": "AS Roma",
       "deplasman": "Sporting Lisbon",
       "baslama_utc": "2026-12-08T20:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.656,
+        "X": 0.1968,
+        "2": 0.1471
+      },
+      "tahmin": "1",
+      "guven": 0.4592,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "AS Roma, %66 olasılıkla belirgin favori; son 5 iç saha maçında 5 galibiyet alıp 17 gol atması bu üstünlüğü destekliyor. Roma'nın son 5 maçta 14 gol atıp bu maçların dördünde 3 veya daha fazla gol görmesi ve Sporting'in son 4 maçta 5 gol yemesi, maçın gollü geçebileceğine işaret ediyor. Bu maç, yüksek olasılık seviyesi nedeniyle güçlü tahmin listesine alındı.",
+      "ai_metinler": {
+        "en": "AS Roma is the clear favorite with a 66% probability; their 5 wins and 17 goals in their last 5 home matches support this edge. Roma's 14 goals in their last 5 matches, with 3 or more goals in four of those matches, and Sporting's 5 goals conceded in their last 4 matches, suggest the match could be high-scoring. Due to the high probability level, this match has been included in the strong prediction list.",
+        "es": "AS Roma, con una probabilidad del 66%, es el claro favorito; sus 5 victorias en los últimos 5 partidos como local y los 17 goles marcados respaldan esta superioridad. Que Roma haya marcado 14 goles en sus últimos 5 partidos, que en cuatro de esos encuentros se hayan visto 3 goles o más, y que Sporting haya encajado 5 goles en sus últimos 4 partidos, apunta a que el encuentro podría ser goleador. Este partido ha sido incluido en la lista de pronósticos destacados debido a su alta probabilidad.",
+        "de": "AS Roma ist mit einer Wahrscheinlichkeit von 66% klarer Favorit; die letzten 5 Heimspiele mit 5 Siegen und 17 erzielten Toren untermauern diese Überlegenheit. Dass Roma in den letzten 5 Spielen 14 Tore erzielt hat und in vier dieser Spiele 3 oder mehr Tore fielen, sowie dass Sporting in den letzten 4 Spielen 5 Gegentore kassiert hat, deutet darauf hin, dass die Partie torreich verlaufen könnte. Aufgrund der hohen Wahrscheinlichkeit wurde dieses Spiel in die Liste der starken Vorhersagen aufgenommen.",
+        "fr": "AS Roma, avec une probabilité de 66 %, est nettement favori ; leurs 5 victoires lors des 5 derniers matchs à domicile, avec 17 buts marqués, renforcent cette supériorité. Le fait que Rome ait marqué 14 buts lors de ses 5 derniers matchs, avec 3 buts ou plus dans quatre de ces rencontres, et que Sporting ait encaissé 5 buts lors de ses 4 derniers matchs, laisse penser que la rencontre pourrait être riche en buts. Ce match a été retenu dans la liste des pronostics solides en raison de son niveau de probabilité élevé.",
+        "it": "AS Roma, 66% di probabilità, è nettamente favorita; le 5 vittorie nelle ultime 5 partite casalinghe e i 17 gol segnati sostengono questa superiorità. Il fatto che la Roma abbia segnato 14 gol nelle ultime 5 partite, con 3 o più gol in quattro di queste gare, e che lo Sporting abbia subito 5 gol nelle ultime 4 partite, indica che la sfida potrebbe essere ricca di reti. Questa partita è stata inserita nell'elenco dei pronostici forti grazie all'elevato livello di probabilità.",
+        "pt": "AS Roma tem probabilidade de 66%, sendo claramente o favorito; suas 5 vitórias nos últimos 5 jogos em casa e os 17 gols marcados sustentam essa superioridade. A Roma marcou 14 gols nos últimos 5 jogos, e em quatro desses jogos houve 3 ou mais gols, enquanto o Sporting sofreu 5 gols nos últimos 4 jogos, o que indica que a partida pode ter muitos gols. Por causa da alta probabilidade, este jogo foi incluído na lista de destaques mais fortes."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1630,20 +1708,27 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-01T05:37:20Z",
-        "son_utc": "2026-12-04T05:37:20Z",
+        "son_utc": "2026-12-07T05:37:18Z",
         "ilk": {
           "1": 0.6018,
           "X": 0.2168,
           "2": 0.1813
         },
         "son": {
-          "1": 0.6055,
-          "X": 0.213,
-          "2": 0.1816
+          "1": 0.656,
+          "X": 0.1968,
+          "2": 0.1471
         }
       },
       "baglam": null,
-      "secim": null,
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1652,13 +1737,24 @@
       "ev_sahibi": "Aston Villa",
       "deplasman": "Paris Saint Germain",
       "baslama_utc": "2026-12-08T20:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2467,
+        "X": 0.2335,
+        "2": 0.5198
+      },
+      "tahmin": "2",
+      "guven": 0.2731,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Paris Saint Germain deplasmanda son 5 maçını kazanmış ve yalnızca 4 gol yemiş; bu yüzden maçın net favorisi konumunda. Aston Villa'nın iç sahadaki 3 beraberliği ve son maçlardaki savunma açıkları ise ev sahibinin direncinin tam olarak kırılıp kırılmayacağını belirsiz kılıyor. Maç, PSG'nin %52 olasılıkla kazanmasıyla güçlü tahmin listesine alınmış durumda; çünkü olasılık seçim aralığında ve eleme koşullarının hiçbiri geçerli değil.",
+      "ai_metinler": {
+        "en": "Paris Saint Germain has won its last 5 away matches and conceded only 4 goals, which makes it the clear favorite for this game. However, Aston Villa's 3 draws at home and the defensive weaknesses in its recent matches leave it uncertain whether the host's resistance will be fully broken. The match has been placed on the strong prediction list with PSG's probability of winning at 52%, since the probability falls within the selection range and none of the exclusion conditions apply.",
+        "es": "París Saint-Germain ha ganado sus últimos 5 partidos como visitante y solo ha recibido 4 goles; por eso es el claro favorito del encuentro. Sin embargo, los 3 empates de Aston Villa en casa y sus fallos defensivos en los últimos partidos hacen incierto si la resistencia del anfitrión se romperá por completo. El partido ha sido incluido en la lista de pronósticos destacados porque la probabilidad de que PSG gane es del 52%, situada dentro del rango de selección, y ninguna de las condiciones de exclusión se cumple.",
+        "de": "Paris Saint Germain hat in der Auswärtsfremde seine letzten 5 Spiele gewonnen und dabei nur 4 Gegentore kassiert; deshalb gilt es klar als Favorit der Partie. Die 3 Unentschieden von Aston Villa auf eigenem Platz und die Abwehrschwächen in den jüngsten Spielen lassen jedoch offen, ob der Heimvorteil die Widerstandskraft des Gastgebers tatsächlich vollständig brechen wird. Die Partie ist mit einer Wahrscheinlichkeit von 52% für einen Sieg von PSG in die Liste der aussichtsreichsten Prognosen aufgenommen, da die Wahrscheinlichkeit im Auswahlbereich liegt und keine der Ausschlussbedingungen zutrifft.",
+        "fr": "Paris Saint-Germain a remporté ses 5 derniers matchs à l'extérieur et n'a encaissé que 4 buts ; il fait donc figure de favori net pour cette rencontre. Les 3 matchs nuls d'Aston Villa à domicile et ses lacunes défensives lors des dernières rencontres laissent toutefois planer un doute sur la question de savoir si la résistance du club local sera réellement brisée. La probabilité que PSG l'emporte est de 52 %, ce qui place la rencontre parmi les pronostics les plus solides, car cette probabilité se situe dans la fourchette retenue et aucune des conditions d'exclusion n'est remplie.",
+        "it": "Paris Saint Germain deplasmanda son 5 maçını kazanmış ve yalnızca 4 gol yemiş; bu yüzden maçın net favorisi konumunda. Aston Villa'nın iç sahadaki 3 beraberliği ve son maçlardaki savunma açıkları ise ev sahibinin direncinin tam olarak kırılıp kırılmayacağını belirsiz kılıyor. Maç, PSG'nin 52% olasılıkla kazanmasıyla güçlü tahmin listesine alınmış durumda; çünkü olasılık seçim aralığında ve eleme koşullarının hiçbiri geçerli değil.",
+        "pt": "Paris Saint Germain deplasmanda son 5 maçını kazanmış ve yalnızca 4 gol yemiş; bu yüzden maçın net favorisi konumunda. Aston Villa'nın iç sahadaki 3 beraberliği ve son maçlardaki savunma açıkları ise ev sahibinin direncinin tam olarak kırılıp kırılmayacağını belirsiz kılıyor. Maç, PSG'nin %52 olasılıkla kazanmasıyla güçlü tahmin listesine alınmış durumda; çünkü olasılık seçim aralığında ve eleme koşullarının hiçbiri geçerli değil.\n\nNote: the source text contains \"tahmin listesi\" (prediction list), which I've rendered as \"lista de palpites\" below. Here's the translation:\n\nParis Saint Germain venceu seus últimos 5 jogos fora de casa e sofreu apenas 4 gols; por isso, aparece como o claro favorito do confronto. Os 3 empates do Aston Villa em casa e as falhas defensivas nas últimas partidas, porém, deixam incerto se a resistência do anfitrião será totalmente quebrada. Com probabilidade de 52% de vitória do PSG, o jogo entrou na lista de destaques, já que essa probabilidade está dentro da faixa de seleção e nenhuma das condições de exclusão se aplica."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1815,20 +1911,27 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-01T05:37:20Z",
-        "son_utc": "2026-12-04T05:37:20Z",
+        "son_utc": "2026-12-07T05:37:18Z",
         "ilk": {
           "1": 0.2486,
           "X": 0.2341,
           "2": 0.5174
         },
         "son": {
-          "1": 0.2479,
-          "X": 0.234,
-          "2": 0.5181
+          "1": 0.2467,
+          "X": 0.2335,
+          "2": 0.5198
         }
       },
       "baglam": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1837,13 +1940,24 @@
       "ev_sahibi": "Barcelona",
       "deplasman": "Manchester City",
       "baslama_utc": "2026-12-08T20:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4878,
+        "X": 0.2163,
+        "2": 0.2959
+      },
+      "tahmin": "1",
+      "guven": 0.1919,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Barcelona, ev sahibi olarak %49 kazanma olasılığıyla belirgin biçimde önde; son beş maçını kazanmış ve iç sahada tam bir form yakalamış durumda. Manchester City'nin son beş maçta yalnızca bir galibiyeti ve deplasmanda iki mağlubiyeti var; bu tablo ev sahibi üstünlüğünü destekliyor. Yine de bu tahmin, bağlamda güçlü tahmin listesine alındığına dair bir ifade bulunmadığı için ekstra bir güven notu taşımıyor.",
+      "ai_metinler": {
+        "en": "Barcelona, home advantage, has a clear lead with a 49% probability of winning; they have won their last five matches and are in excellent form at home. Manchester City has won only one of its last five matches and lost two away games; this record supports the home side's advantage. Even so, this prediction carries no additional confidence note, since there is no statement in the context that it has been placed on the strong predictions list.",
+        "es": "Barcelona, ev sahibi olarak %49 kazanma olasılığıyla belirgin biçimde önde; son beş maçını kazanmış ve iç sahada tam bir form yakalamış durumda. Manchester City'nin son beş maçta yalnızca bir galibiyeti ve deplasmanda iki mağlubiyeti var; bu tablo ev sahibi üstünlüğünü destekliyor. Yine de bu tahmin, bağlamda güçlü tahmin listesine alındığına dair bir ifade bulunmadığı için ekstra bir güven notu taşımıyor.",
+        "de": "Barcelona ist als Heimmannschaft mit einer Siegwahrscheinlichkeit von 49% deutlich im Vorteil; das Team hat die letzten fünf Spiele gewonnen und ist zu Hause in hervorragender Form. Manchester City hat in den letzten fünf Spielen nur einen Sieg erzielt und zwei Auswärtsniederlagen kassiert; diese Bilanz unterstützt den Heimvorteil. Dennoch besitzt diese Einschätzung keine zusätzliche Vertrauensangabe, da im Kontext kein Hinweis darauf vorliegt, dass sie in die Liste der starken Einschätzungen aufgenommen wurde.",
+        "fr": "Barcelone, à domicile, est nettement favori avec une probabilité de 49 % de l'emporter ; l'équipe a remporté ses cinq derniers matchs et affiche une forme parfaite à domicile. Manchester City n'a gagné qu'un seul de ses cinq derniers matchs et a perdu deux déplacements, un tableau qui renforce l'avantage du côté local. Cette prévision ne comporte toutefois aucune note de confiance supplémentaire, car le contexte ne mentionne pas qu'elle figure parmi les pronostics forts.",
+        "it": "Barcellona, squadra di casa, è nettamente favorita con una probabilità di vittoria del 49%; ha vinto le ultime cinque partite e sta attraversando un momento di forma perfetta davanti al proprio pubblico. Il Manchester City ha ottenuto una sola vittoria nelle ultime cinque partite e ha subito due sconfitte in trasferta; questo quadro sostiene la superiorità del Barcellona in casa. Tuttavia, questa previsione non presenta alcuna nota di affidabilità aggiuntiva, poiché nel contesto non c'è alcuna indicazione che sia stata inserita nell'elenco delle previsioni più solide.",
+        "pt": "Barcelona, ev sahibi olarak %49 kazanma probabilidade significativamente à frente; venceu seus últimos cinco jogos e está em plena forma em casa. O Manchester City tem apenas uma vitória nos últimos cinco jogos e duas derrotas fora de casa; esse cenário reforça a vantagem do time da casa. No entanto, essa previsão não carrega nenhuma nota de confiança adicional, pois não há nenhuma indicação no contexto de que ela tenha sido incluída na lista de previsões fortes."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2000,20 +2114,27 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-01T05:37:20Z",
-        "son_utc": "2026-12-04T05:37:20Z",
+        "son_utc": "2026-12-07T05:37:18Z",
         "ilk": {
           "1": 0.5551,
           "X": 0.2039,
           "2": 0.241
         },
         "son": {
-          "1": 0.5251,
-          "X": 0.2095,
-          "2": 0.2654
+          "1": 0.4878,
+          "X": 0.2163,
+          "2": 0.2959
         }
       },
       "baglam": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -2022,13 +2143,24 @@
       "ev_sahibi": "Bayern Munich",
       "deplasman": "Slavia Praha",
       "baslama_utc": "2026-12-08T20:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.8488,
+        "X": 0.0993,
+        "2": 0.0518
+      },
+      "tahmin": "1",
+      "guven": 0.7495,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Bayern Münih, iç sahada son 5 maçta 2 galibiyet ve 3 beraberlik alarak yenilmedi; Slavia Prağa ise son 4 maçında galibiyet alamadı ve 7 gol yedi. Ev sahibi %85 kazanma olasılığıyla belirgin favori, ancak Bayern'in son maçlarında 4 gol yemesi ve maçların yarısından fazlasında üç gol görülmüş olması, sonucun tek taraflı olmayabileceğine işaret ediyor. Bu maçın güçlü tahmin listesine alınmamasının nedeni, kaynaklar arasında belirgin görüş farkı bulunması ve belirsizliğin normalin üzerinde olması.",
+      "ai_metinler": {
+        "en": "Bayern Munich has not lost in its last 5 home matches, winning 2 and drawing 3; Slavia Prague, meanwhile, has failed to win any of its last 4 matches and has conceded 7 goals. The home side is the clear favourite with an 85% probability of winning, yet Bayern conceding 4 goals in its recent matches and three or more goals being scored in more than half of the matches suggest the result may not be one-sided. The reason this match was not included in the strong picks list is the noticeable difference of opinion among sources and the uncertainty being above the norm.",
+        "es": "El Bayern Múnich no ha perdido en sus últimos 5 partidos en casa, con 2 victorias y 3 empates; el Slavia de Praga, por su parte, no ha logrado ninguna victoria en sus últimos 4 partidos y ha recibido 7 goles. El local es el favorito claro con una probabilidad de victoria del 85%, pero que el Bayern haya encajado 4 goles en sus últimos partidos y que en más de la mitad de los encuentros se hayan visto 3 o más goles indica que el resultado podría no ser unilateral. La razón por la que este partido no se ha incluido en la lista de pronósticos sólidos es que las fuentes presentan diferencias de opinión notables y la incertidumbre es superior a la normal.",
+        "de": "Bayern München ist im eigenen Stadion in den letzten 5 Spielen ungeschlagen geblieben, mit 2 Siegen und 3 Unentschieden. Slavia Prag hingegen konnte in den letzten 4 Spielen keinen Sieg einfahren und kassierte dabei 7 Gegentore. Der Gastgeber gilt mit einer Siegwahrscheinlichkeit von 85% als klarer Favorit. Allerdings hat Bayern in den letzten Spielen 4 Gegentore hinnehmen müssen, und in mehr als der Hälfte der Spiele fielen 3 oder mehr Tore. Das deutet darauf hin, dass das Ergebnis möglicherweise nicht einseitig ausfallen wird. Dass diese Partie nicht in die Liste der starken Vorhersagen aufgenommen wurde, liegt an deutlichen Meinungsunterschieden zwischen den Quellen sowie an einer Unsicherheit, die über dem Normalniveau liegt.",
+        "fr": "Le Bayern Munich n'a pas perdu à domicile lors de ses 5 derniers matchs, avec 2 victoires et 3 matchs nuls ; le Slavia Prague, lui, n'a pas gagné lors de ses 4 derniers matchs et a encaissé 7 buts. L'équipe à domicile est nettement favorite avec une probabilité de victoire de 85 %, mais le fait que le Bayern ait concédé 4 buts lors de ses derniers matchs et que plus de la moitié de ses rencontres aient vu 3 buts ou plus indique que le résultat pourrait ne pas être à sens unique. La raison pour laquelle ce match n'a pas été retenu dans la liste des pronostics forts est qu'il existe une divergence d'opinions marquée entre les sources et que l'incertitude y est supérieure à la normale.",
+        "it": "Il Bayern Monaco è rimasto imbattuto in casa nelle ultime 5 partite, con 2 vittorie e 3 pareggi; lo Slavia Praga, invece, non vince da 4 partite e ha subito 7 gol. La squadra di casa ha una probabilità dell'85% di vincere ed è nettamente favorita, tuttavia il fatto che il Bayern abbia subito 4 gol nelle sue ultime partite e che in più della metà delle partite si siano visti 3 o più gol indica che l'esito potrebbe non essere del tutto unilaterale. Questa partita non è stata inserita nell'elenco delle previsioni forti perché le fonti mostrano differenze di opinione significative e l'incertezza è superiore alla norma.",
+        "pt": "Bayern Munique, em casa, não perde há 5 partidas, com 2 vitórias e 3 empates; já o Slavia Praga não venceu nenhuma das últimas 4 partidas e sofreu 7 gols. O mandante tem uma probabilidade de 85% de vencer e é claramente o favorito, mas o fato de o Bayern ter sofrido 4 gols em seus últimos jogos e de mais da metade das partidas ter tido 3 ou more gols... \n\nCorrection: the sentence should read \"e de mais da metade das partidas ter tido 3 ou mais gols\", indicating that the result may not be one-sided. Esta partida não foi incluída na lista de destaques de alta confiança porque há diferença significativa de opinião entre as fontes e a incerteza está acima do normal."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2176,21 +2308,28 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-01T05:37:20Z",
-        "son_utc": "2026-12-04T05:37:20Z",
+        "son_utc": "2026-12-07T05:37:18Z",
         "ilk": {
           "1": 0.8117,
           "X": 0.1186,
           "2": 0.0697
         },
         "son": {
-          "1": 0.8332,
-          "X": 0.1088,
-          "2": 0.058
+          "1": 0.8488,
+          "X": 0.0993,
+          "2": 0.0518
         }
       },
       "baglam": null,
-      "secim": null,
-      "ucretsiz": false
+      "secim": {
+        "guclu": true,
+        "net_favori": true,
+        "secildi": true,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": true
     },
     {
       "mac_id": "be2b45def43d95fa2344420b4290e22c",
@@ -2198,13 +2337,23 @@
       "ev_sahibi": "Napoli",
       "deplasman": "Club Brugge",
       "baslama_utc": "2026-12-08T20:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5494,
+        "X": 0.2248,
+        "2": 0.2258
+      },
+      "tahmin": "1",
+      "guven": 0.3236,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Napoli ev sahibi olarak önde görünüyor: %55 Napoli, %22 beraberlik, %23 Club Brugge. Ancak Napoli'nin son 5 maçta yalnızca 1 galibiyeti ve iç sahada 2 galibiyeti var; Brugge ise son 4 maçta 3 galibiyetle formda. Maçta 3 veya daha fazla gol ihtimali yüksek, ancak bu değerlendirme olasılıklara dayanır ve kesin bir sonuç vaat etmez. Olasılık seçim aralığında yer aldığı ve eleme koşullarına takılmadığı için güçlü tahmin listesine alınmıştır.",
+      "ai_metinler": {
+        "en": "Napoli is viewed as the favorite as the home side: 55% Napoli, 22% draw, 23% Club Brugge. However, Napoli has only 1 win in its last 5 matches and 2 home wins, while Brugge is in form with 3 wins in its last 4 matches. The probability of 3 or more goals in the match is high, but this assessment is based on probabilities and does not promise a certain outcome. Since the probability falls within the selection range and does not hit any elimination conditions, it has been included in the strong picks list.",
+        "es": "El Napoli parte como favorito en casa: 55% Napoli, 22% empate, 23% Club Brugge. Sin embargo, el Napoli solo ha ganado 1 de sus últimos 5 partidos y 2 de sus encuentros en casa, mientras que el Brugge llega en buena forma, con 3 victorias en sus últimos 4 partidos. La probabilidad de 3 goles o más en el partido es alta, aunque esta valoración se basa en probabilidades y no garantiza un resultado concreto. Como la probabilidad se sitúa dentro del rango de selección y no ha sido descartada por los criterios de exclusión, este partido ha sido incluido en la lista de pronósticos destacados.",
+        "de": "Napoli tritt als Gastgeber als Favorit auf: 55 % Napoli, 22 % Unentschieden, 23 % Club Brugge. Allerdings hat Napoli in den letzten 5 Spielen nur 1 Sieg geholt und zu Hause 2 Siege, während Brugge in den letzten 4 Spielen mit 3 Siegen in guter Form ist. Die Wahrscheinlichkeit für 3 oder mehr Tore im Spiel ist hoch, doch diese Einschätzung beruht auf Wahrscheinlichkeiten und stellt kein sicheres Ergebnis in Aussicht. Da die Wahrscheinlichkeit im Auswahlbereich liegt und keine Ausschlusskriterien greifen, wurde sie in die Liste der starken Vorhersagen aufgenommen.",
+        "it": "Il Napoli appare favorito in casa: 55% Napoli, 22% pareggio, 23% Club Brugge. Tuttavia, il Napoli ha vinto solo 1 delle ultime 5 partite e 2 partite casalinghe, mentre il Brugge è in forma con 3 vittorie nelle ultime 4 partite. La probabilità di 3 o più gol nella partita è elevata, ma questa valutazione si basa su probabilità e non promette un risultato certo. Poiché la probabilità rientra nell'intervallo di selezione e non è soggetta a condizioni di esclusione, la previsione è stata inserita nell'elenco delle previsioni forti.",
+        "pt": "Napoli aparece em vantagem como mandante: 55% Napoli, 22% empate, 23% Club Brugge. No entanto, o Napoli venceu apenas 1 das últimas 5 partidas e 2 dos jogos em casa, enquanto o Brugge está em boa forma, com 3 vitórias nos últimos 4 jogos. A probabilidade de 3 ou mais gols na partida é alta, mas esta avaliação se baseia em probabilidades e não promete um resultado certo. Como a probabilidade está dentro da faixa de seleção e não atende aos critérios de exclusão, ela foi incluída na lista de palpites fortes."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2352,20 +2501,27 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-01T05:37:20Z",
-        "son_utc": "2026-12-04T05:37:20Z",
+        "son_utc": "2026-12-07T05:37:18Z",
         "ilk": {
           "1": 0.5437,
           "X": 0.2299,
           "2": 0.2264
         },
         "son": {
-          "1": 0.544,
-          "X": 0.2264,
-          "2": 0.2296
+          "1": 0.5494,
+          "X": 0.2248,
+          "2": 0.2258
         }
       },
       "baglam": null,
-      "secim": null,
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -2374,13 +2530,24 @@
       "ev_sahibi": "Manchester United",
       "deplasman": "RB Leipzig",
       "baslama_utc": "2026-12-08T20:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4808,
+        "X": 0.2297,
+        "2": 0.2895
+      },
+      "tahmin": "1",
+      "guven": 0.1913,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Manchester United'ın ev sahibi olarak %48 ile hafif önde olduğu bu maçta, son formu zayıf bir United ile son beş maçta 16 gol atıp 9 gol yiyen bir RB Leipzig karşı karşıya; iki takımın son dönem performansı da olasılıklarla uyumlu. United'ın son beş maçta 13 gol yemesi ve Leipzig'in istikrarlı hücum üretimi, maçın dengeli geçebileceğini gösteriyor. Bu tablo güçlü tahmin listesi için yeterli bir belirginlik taşımadığından maç o listeye alınmadı.",
+      "ai_metinler": {
+        "en": "Manchester United, playing at home, is slightly ahead with a 48% probability in this match, where a United side with poor recent form meets RB Leipzig, who have scored 16 goals and conceded 9 in their last five matches. Both teams' recent performances are consistent with these probabilities. United conceding 13 goals in their last five matches and Leipzig's steady attacking output suggest the match could be evenly contested. Because this picture does not show enough clarity for the strong predictions list, the match was not included in that list.",
+        "es": "Con Manchester United como anfitrión y una ligera ventaja del 48%, este partido enfrenta a un United con una forma reciente débil contra un RB Leipzig que en sus últimos cinco partidos anotó 16 goles y recibió 9. El rendimiento reciente de ambos equipos también es coherente con las probabilidades. El hecho de que United haya recibido 13 goles en sus últimos cinco partidos y que Leipzig mantenga una producción ofensiva estable indica que el encuentro podría ser equilibrado. Como este cuadro no tiene suficiente claridad para la lista de pronósticos destacados, el partido no fue incluido en esa lista.",
+        "de": "Bei diesem Spiel, in dem Manchester United als Gastgeber mit 48% leicht vorne liegt, treffen ein formschwaches United und ein RB Leipzig aufeinander, das in den letzten fünf Spielen 16 Tore erzielt und 9 Tore kassiert hat; die jüngste Leistung beider Teams passt ebenfalls zu diesen Wahrscheinlichkeiten. Dass United in den letzten fünf Spielen 13 Gegentore hinnehmen musste und Leipzig eine stabile Offensivproduktion zeigt, deutet darauf hin, dass die Partie ausgeglichen verlaufen könnte. Da diese Lage für eine starke Auswahl nicht eindeutig genug ist, wurde das Spiel nicht in diese Liste aufgenommen.",
+        "fr": "Dans ce match où Manchester United, à domicile, est légèrement favori avec 48 %, une équipe de United en méforme affronte un RB Leipzig qui a marqué 16 buts et en a encaissé 9 lors de ses cinq derniers matchs ; les performances récentes des deux équipes correspondent à ces probabilités. Le fait que United ait encaissé 13 buts lors de ses cinq derniers matchs et que Leipzig produise un jeu offensif régulier indique que la rencontre pourrait rester équilibrée. Ce tableau ne présente pas un degré de netteté suffisant pour figurer dans notre liste de pronostics forts, c'est pourquoi ce match n'y a pas été retenu.",
+        "it": "Nel match in cui il Manchester United, in casa, è leggermente favorito con il 48%, una squadra United in forma debole affronta un RB Leipzig che nelle ultime cinque partite ha segnato 16 gol e ne ha subiti 9; anche il rendimento recente delle due squadre è in linea con le probabilità. Il fatto che lo United abbia subito 13 gol nelle ultime cinque partite e la produzione offensiva costante del Leipzig indicano che la partita potrebbe essere equilibrata. Questo quadro non presenta una chiarezza sufficiente per l'elenco delle previsioni forti, quindi la partita non è stata inserita in quell'elenco.",
+        "pt": "Neste jogo, em que o Manchester United joga em casa e está ligeiramente à frente com 48%, um United com fraca forma recente enfrenta um RB Leipzig que marcou 16 gols e sofreu 9 nos últimos cinco jogos; o desempenho recente das duas equipes também é compatível com essas probabilidades. O fato de o United ter sofrido 13 gols nos últimos cinco jogos e a produção ofensiva consistente do Leipzig indicam que a partida pode ser equilibrada. Como esse quadro não apresenta clareza suficiente para a lista de palpites fortes, o jogo não foi incluído nessa lista."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2537,20 +2704,27 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-01T05:37:20Z",
-        "son_utc": "2026-12-04T05:37:20Z",
+        "son_utc": "2026-12-07T05:37:18Z",
         "ilk": {
           "1": 0.5042,
           "X": 0.2286,
           "2": 0.2672
         },
         "son": {
-          "1": 0.486,
-          "X": 0.2298,
-          "2": 0.2842
+          "1": 0.4808,
+          "X": 0.2297,
+          "2": 0.2895
         }
       },
       "baglam": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     }
   ],
@@ -2592,6 +2766,49 @@
             "tahmin": "1",
             "olasilik": 0.5781,
             "guven": 0.3388,
+            "skor": null,
+            "tuttu": null
+          }
+        ],
+        "tutan": 0,
+        "sonuclanan": 0
+      },
+      {
+        "tarih": "2026-12-08",
+        "maclar": [
+          {
+            "mac_id": "87632464088d5ba058a6778feb2dc1a7",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Bayern Munich",
+            "deplasman": "Slavia Praha",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "tahmin": "1",
+            "olasilik": 0.8488,
+            "guven": 0.7495,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Villarreal",
+            "deplasman": "Sabah FK",
+            "baslama_utc": "2026-12-08T17:45:00Z",
+            "tahmin": "1",
+            "olasilik": 0.8302,
+            "guven": 0.7244,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "c9c3058395e023c35505d79c505f7c23",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "AS Roma",
+            "deplasman": "Sporting Lisbon",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "tahmin": "1",
+            "olasilik": 0.656,
+            "guven": 0.4592,
             "skor": null,
             "tuttu": null
           }
@@ -2651,7 +2868,125 @@
     }
   },
   "analiz_uclu": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-08",
+        "secimler": [
+          {
+            "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Barcelona",
+            "deplasman": "Manchester City",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "kod": "kg_var",
+            "olasilik": 0.6563,
+            "gerekce": "Barcelona'nın evinde yüksek skorlu maçları ve Manchester City'nin son haftalardaki beraberlikleri, iki takımın da gol atma olasılığını artırıyor.",
+            "gerekce_ceviri": {
+              "en": "Barcelona's high-scoring home matches and Manchester City's draws in recent weeks both increase the probability that both teams score.",
+              "es": "Las altas puntuaciones de los partidos de Barcelona en casa y los empates recientes del Manchester City aumentan la probabilidad de que ambos equipos marquen.",
+              "de": "Barcelonas Heimspiele mit vielen Toren und die Unentschieden von Manchester City in den letzten Wochen erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen.",
+              "fr": "Les matchs à domicile du Barcelone sont souvent riches en buts, et les récents matchs nuls de Manchester City augmentent la probabilité que les deux équipes marquent.",
+              "it": "Il Barcellona in casa ha disputato molte partite ad alto punteggio e i pareggi recenti del Manchester City aumentano la probabilità che entrambe le squadre segnino.",
+              "pt": "O Barcelona jogando em casa e os empates recentes do Manchester City aumentam a probabilidade de que ambas as equipes marquem gols, além das partidas de alta pontuação que o Barcelona costuma disputar em seu estádio."
+            },
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "c9c3058395e023c35505d79c505f7c23",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "AS Roma",
+            "deplasman": "Sporting Lisbon",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "kod": "1",
+            "olasilik": 0.656,
+            "gerekce": "Roma'nın evinde aldığı iyi sonuçlar ve Sporting'in deplasmanlardaki zorlanmaları, Roma'nın galibiyet olasılığını yükseltiyor.",
+            "gerekce_ceviri": {
+              "en": "Roma's strong results at home and Sporting's struggles on the road raise Roma's probability of winning.",
+              "es": "Los buenos resultados de la Roma en su estadio y las dificultades de Sporting como visitante aumentan la probabilidad de victoria de la Roma.",
+              "de": "Die guten Ergebnisse der Roma auf eigenem Platz und die Schwierigkeiten von Sporting auf fremden Plätzen erhöhen die Wahrscheinlichkeit für einen Sieg der Roma.",
+              "fr": "Les bons résultats de la Roma à domicile et les difficultés de Sporting en déplacement augmentent la probabilité de victoire de la Roma.",
+              "it": "I risultati positivi della Roma in casa e le difficoltà dello Sporting in trasferta fanno salire la probabilità di vittoria della Roma.",
+              "pt": "A vitória da Roma em casa e as dificuldades do Sporting como visitante elevam a probabilidade de vitória da Roma."
+            },
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "afc6d69dfe736e86d3cab235f91c2c27",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Manchester United",
+            "deplasman": "RB Leipzig",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "kod": "kg_var",
+            "olasilik": 0.6225,
+            "gerekce": "Manchester United'ın son maçlarındaki gollü beraberlikleri ve RB Leipzig'in yüksek skorlu maçları, iki takımın da gol atma ihtimalini güçlendiriyor.",
+            "gerekce_ceviri": {
+              "en": "Manchester United's recent matches ending in goalful draws and RB Leipzig's high-scoring games both strengthen the probability that both teams will score.",
+              "es": "Las recientes igualadas con goles de Manchester United y los partidos de alta puntuación del RB Leipzig refuerzan la probabilidad de que ambos equipos marquen.",
+              "de": "Die torreichen Unentschieden von Manchester United in den jüngsten Spielen und die Partien mit hohen Torergebnissen von RB Leipzig sprechen dafür, dass beide Teams die Wahrscheinlichkeit haben, ein Tor zu erzielen.",
+              "fr": "Les matchs récents de Manchester United se sont souvent terminés sur des nuls avec des buts, et les rencontres à score élevé de RB Leipzig renforcent la probabilité que les deux équipes marquent.",
+              "it": "Le recenti partite di Manchester United con pareggi ricchi di gol e quelle ad alto punteggio del RB Leipzig rafforzano la probabilità che entrambe le squadre segnino.",
+              "pt": "As partidas recentes do Manchester United, com empates com gols, e os jogos de placar alto do RB Leipzig reforçam a probabilidade de que as duas equipes marquem."
+            },
+            "skor": null,
+            "tuttu": null
+          }
+        ],
+        "elenenler": [
+          {
+            "mac_id": "87632464088d5ba058a6778feb2dc1a7",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Bayern Munich",
+            "deplasman": "Slavia Praha",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "neden": "Bayern'deki çok sayıda kilit oyuncu sakatlığı, maçın gidişatını belirsizleştiriyor.",
+            "neden_ceviri": {
+              "en": "Numerous key player injuries at Bayern make the course of the match uncertain.",
+              "es": "Las numerosas lesiones de jugadores clave en el Bayern hacen que el desarrollo del partido sea incierto.",
+              "de": "Die zahlreichen Ausfälle wichtiger Schlüsselspieler bei Bayern machen den Verlauf des Spiels ungewiss.",
+              "fr": "Le nombre élevé de joueurs clés blessés au Bayern rend l'évolution du match incertaine.",
+              "it": "Le numerose assenze di giocatori chiave nel Bayern rendono incerto l'andamento della partita.",
+              "pt": "Muitas lesões de jogadores-chave no Bayern estão tornando o rumo da partida incerto."
+            }
+          },
+          {
+            "mac_id": "85c1782488b30523109ebc391efbd6b0",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Viking FK",
+            "deplasman": "Feyenoord",
+            "baslama_utc": "2026-12-08T17:45:00Z",
+            "neden": "Feyenoord'un son dönemdeki galibiyet alamama serisi ve Viking'in evdeki performansı, 'iki takım da gol atar' seçeneğini riskli hale getiriyor.",
+            "neden_ceviri": {
+              "en": "Feyenoord's recent run without a win and Viking's home form make the \"both teams to score\" outcome a risky proposition.",
+              "es": "La racha sin victorias de Feyenoord en los últimos tiempos y el rendimiento de Viking en casa hacen que la opción \"ambos equipos marcan\" resulte arriesgada.",
+              "de": "Die anhaltende Siegesflaute von Feyenoord und die Heimleistung von Viking machen die Option „beide Teams treffen\" riskant.",
+              "fr": "La série récente de Feyenoord sans victoire et la performance de Viking à domicile rendent l'option « les deux équipes marquent » risquée.",
+              "it": "La lunga serie di partite senza vittorie del Feyenoord e il rendimento casalingo del Viking rendono l'opzione \"entrambe le squadre segnano\" più rischiosa.",
+              "pt": "O histórico recente de jogos sem vitória do Feyenoord e o desempenho do Viking em casa tornam a opção 'as duas equipes marcam' arriscada."
+            }
+          },
+          {
+            "mac_id": "be2b45def43d95fa2344420b4290e22c",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Napoli",
+            "deplasman": "Club Brugge",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "neden": "Napoli'nin son dönemdeki beraberlik ağırlıklı sonuçları ve Club Brugge'un gruptaki avantajlı durumu, 'iki takım da gol atar' seçeneğini daha az olası kılıyor.",
+            "neden_ceviri": {
+              "en": "Napoli's recent results, which have often ended in draws, and Club Brugge's advantageous position in the group make the \"both teams to score\" outcome less likely.",
+              "es": "Los recientes resultados de empate del Napoli y la ventaja de Club Brugge en el grupo hacen que la opción de que ambos equipos marquen sea menos probable.",
+              "de": "Napolis jüngste Ergebnisse mit vielen Unentschieden und die günstige Ausgangslage von Club Brugge in der Gruppe machen das Szenario „beide Teams treffen\" weniger wahrscheinlich.",
+              "fr": "Les résultats récents de Naples, marqués par de nombreux matchs nuls, et la position favorable de Club Brugge dans le groupe rendent l'option « les deux équipes marquent » moins probable.",
+              "it": "Gli esiti di pareggio recenti del Napoli e la posizione di vantaggio del Club Brugge nel girone rendono l'opzione 'entrambe le squadre segnano' meno probabile.",
+              "pt": "Os resultados recentes do Napoli, com predominância de empates, e a posição vantajosa do Club Brugge no grupo tornam a opção \"ambas as equipes marcam\" menos provável."
+            }
+          }
+        ],
+        "tutan": 0,
+        "sonuclanan": 0
+      }
+    ],
     "dun": {
       "tarih": "2026-12-06",
       "secimler": [
@@ -2972,6 +3307,209 @@
                 "kod": "ust",
                 "etiket": "Maçta en az 3 gol",
                 "olasilik": 0.5923,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          }
+        }
+      },
+      {
+        "tarih": "2026-12-08",
+        "paketler": {
+          "saglam": {
+            "ad": "Sağlam",
+            "olasilik": 0.6879,
+            "mantik": "Villarreal hücum gücüyle öne çıkarken, Roma ve Barcelona evlerinde yüksek gol beklentisine sahip; form durumları bol pozisyonlu ve üretken maçlara işaret ediyor.",
+            "kaynak": "yapay_zeka",
+            "mantik_ceviri": {
+              "en": "Villarreal stands out for its attacking strength, while Roma and Barcelona have high goal expectations at home; their form points to open, chance-filled and productive matches.",
+              "es": "Villarreal destaca por su poder ofensivo, mientras que Roma y Barcelona, en casa, tienen una alta expectativa de goles; su forma reciente apunta a partidos con muchas ocasiones y productivos.",
+              "de": "Villarreal besticht mit seiner Offensivkraft, während Roma und Barcelona im eigenen Stadion eine hohe Torerwartung haben; ihre Formkurven deuten auf torreiche und chancenreiche Partien hin.",
+              "fr": "Villarreal se distingue par sa puissance offensive, tandis que la Roma et le Barcelone, à domicile, ont une forte attente de buts ; leur forme laisse présager des rencontres riches en occasions et en buts.",
+              "it": "Villarreal si distingue per la sua potenza offensiva, mentre Roma e Barcellona, giocando in casa, hanno un'alta aspettativa di gol; la forma recente indica partite ricche di occasioni e produttive.",
+              "pt": "Villarreal se destaca pelo seu poder ofensivo, enquanto Roma e Barcelona, jogando em casa, têm alta expectativa de gols; a fase de forma de ambos aponta para partidas com muitas chances e produtivas."
+            },
+            "secimler": [
+              {
+                "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+                "lig": "soccer_uefa_champs_league",
+                "ev_sahibi": "Villarreal",
+                "deplasman": "Sabah FK",
+                "baslama_utc": "2026-12-08T17:45:00Z",
+                "kod": "ust15",
+                "etiket": "Maçta en az 2 gol",
+                "olasilik": 0.9188,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "c9c3058395e023c35505d79c505f7c23",
+                "lig": "soccer_uefa_champs_league",
+                "ev_sahibi": "AS Roma",
+                "deplasman": "Sporting Lisbon",
+                "baslama_utc": "2026-12-08T20:00:00Z",
+                "kod": "ev_gol",
+                "etiket": "AS Roma gol atar",
+                "olasilik": 0.8791,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
+                "lig": "soccer_uefa_champs_league",
+                "ev_sahibi": "Barcelona",
+                "deplasman": "Manchester City",
+                "baslama_utc": "2026-12-08T20:00:00Z",
+                "kod": "ust15",
+                "etiket": "Maçta en az 2 gol",
+                "olasilik": 0.8517,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          },
+          "dengeli": {
+            "ad": "Dengeli",
+            "olasilik": 0.2464,
+            "mantik": "Villarreal ve Bayern Münih kaliteleriyle galibiyete yakınken, Manchester City deplasmanda üretken, Manchester United ve Leipzig maçında ise savunma zaafları karşılıklı golleri öne çıkarıyor.",
+            "kaynak": "yapay_zeka",
+            "mantik_ceviri": {
+              "en": "Villarreal and Bayern Munich are close to a win based on their quality, while Manchester City is productive on the road, and in the Manchester United vs. Leipzig match, defensive weaknesses on both sides make mutual goals stand out.",
+              "es": "Con sus calidades, Villarreal y Bayern Múnich están cerca de la victoria, mientras que el Manchester City, productivo como visitante, y el Manchester United frente al Leipzig, con debilidades defensivas, hacen que los goles de ambos equipos destaquen.",
+              "de": "Villarreal und Bayern München sind dank ihrer Qualität einem Sieg nahe, während Manchester City auswärts produktiv ist und im Spiel gegen Manchester United und Leipzig Abwehrschwächen beider Seiten die Wahrscheinlichkeit von Toren auf beiden Seiten in den Vordergrund rücken.",
+              "fr": "Villarreal et le Bayern Munich, grâce à leur qualité, sont proches de la victoire, tandis que Manchester City, en déplacement, se montre productif, et que le match entre Manchester United et Leipzig, marqué par des faiblesses défensives des deux côtés, met en avant la probabilité de buts des deux équipes.",
+              "it": "Il Villarreal e il Bayern Monaco, grazie alla loro qualità, sono vicini alla vittoria, mentre il Manchester City in trasferta si distingue per la sua produttività; nella partita tra Manchester United e Lipsia, invece, le fragilità difensive rendono più probabili le reti da entrambe le parti.",
+              "pt": "Villarreal e Bayern de Munique estão próximos da vitória com suas qualidades, enquanto o Manchester City é produtivo fora de casa, e na partida entre Manchester United e Leipzig as fragilidades defensivas colocam em destaque os gols para ambos os lados."
+            },
+            "secimler": [
+              {
+                "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+                "lig": "soccer_uefa_champs_league",
+                "ev_sahibi": "Villarreal",
+                "deplasman": "Sabah FK",
+                "baslama_utc": "2026-12-08T17:45:00Z",
+                "kod": "1_ust15",
+                "etiket": "Villarreal kazanır ve maçta en az 2 gol",
+                "olasilik": 0.7784,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
+                "lig": "soccer_uefa_champs_league",
+                "ev_sahibi": "Barcelona",
+                "deplasman": "Manchester City",
+                "baslama_utc": "2026-12-08T20:00:00Z",
+                "kod": "kg_var",
+                "etiket": "İki takım da gol atar",
+                "olasilik": 0.6563,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "87632464088d5ba058a6778feb2dc1a7",
+                "lig": "soccer_uefa_champs_league",
+                "ev_sahibi": "Bayern Munich",
+                "deplasman": "Slavia Praha",
+                "baslama_utc": "2026-12-08T20:00:00Z",
+                "kod": "1_ust15",
+                "etiket": "Bayern Munich kazanır ve maçta en az 2 gol",
+                "olasilik": 0.7749,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "afc6d69dfe736e86d3cab235f91c2c27",
+                "lig": "soccer_uefa_champs_league",
+                "ev_sahibi": "Manchester United",
+                "deplasman": "RB Leipzig",
+                "baslama_utc": "2026-12-08T20:00:00Z",
+                "kod": "kg_var",
+                "etiket": "İki takım da gol atar",
+                "olasilik": 0.6225,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          },
+          "cesur": {
+            "ad": "Cesur",
+            "olasilik": 0.0477,
+            "mantik": "Feyenoord ve Manchester United savunma sorunları yaşarken, dev randevularda iki yönlü yüksek tempo, ofansif güçlerin karşılıklı skor üretmesini ve gollü geçmesini destekliyor.",
+            "kaynak": "yapay_zeka",
+            "mantik_ceviri": {
+              "en": "Feyenoord and Manchester United are both experiencing defensive problems, and in this high-profile fixture, the high tempo on both sides supports their attacking strengths producing a goal-filled match with goals at both ends.",
+              "es": "Mientras Feyenoord y Manchester United atraviesan problemas defensivos, el alto ritmo de ida y vuelta en estos partidos de gran nivel favorece que las fuerzas ofensivas de ambos equipos generen goles y que el encuentro sea goleador.",
+              "de": "Während Feyenoord und Manchester United mit Abwehrproblemen zu kämpfen haben, sorgt das beidseitig hohe Tempo in diesen Spitzenbegegnungen dafür, dass die offensiven Kräfte beider Teams Tore erzielen und die Partie torreich verläuft.",
+              "fr": "Alors que Feyenoord et Manchester United rencontrent des problèmes défensifs, un match de tels géants devrait offrir un rythme élevé des deux côtés, favorisant des attaques capables de marquer chacune et une rencontre riche en buts.",
+              "it": "Mentre Feyenoord e Manchester United attraversano problemi difensivi, nei grandi incontri un ritmo elevato da entrambe le parti favorisce un gioco in cui le rispettive forze offensive producono reciprocamente occasioni e la partita tende a finire con molti gol.",
+              "pt": "Feyenoord e Manchester United estão enfrentando problemas defensivos, e em confrontos de peso como este, o ritmo intenso dos dois lados favorece gols de ambas as equipes e uma partida com muitos gols."
+            },
+            "secimler": [
+              {
+                "mac_id": "85c1782488b30523109ebc391efbd6b0",
+                "lig": "soccer_uefa_champs_league",
+                "ev_sahibi": "Viking FK",
+                "deplasman": "Feyenoord",
+                "baslama_utc": "2026-12-08T17:45:00Z",
+                "kod": "kg_ust",
+                "etiket": "İki takım da gol atar ve maçta en az 3 gol",
+                "olasilik": 0.4914,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "c37eddcccf96c6e365db48d92361243e",
+                "lig": "soccer_uefa_champs_league",
+                "ev_sahibi": "Aston Villa",
+                "deplasman": "Paris Saint Germain",
+                "baslama_utc": "2026-12-08T20:00:00Z",
+                "kod": "kg_var",
+                "etiket": "İki takım da gol atar",
+                "olasilik": 0.5675,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
+                "lig": "soccer_uefa_champs_league",
+                "ev_sahibi": "Barcelona",
+                "deplasman": "Manchester City",
+                "baslama_utc": "2026-12-08T20:00:00Z",
+                "kod": "kg_ust",
+                "etiket": "İki takım da gol atar ve maçta en az 3 gol",
+                "olasilik": 0.5611,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "be2b45def43d95fa2344420b4290e22c",
+                "lig": "soccer_uefa_champs_league",
+                "ev_sahibi": "Napoli",
+                "deplasman": "Club Brugge",
+                "baslama_utc": "2026-12-08T20:00:00Z",
+                "kod": "kg_var",
+                "etiket": "İki takım da gol atar",
+                "olasilik": 0.587,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "afc6d69dfe736e86d3cab235f91c2c27",
+                "lig": "soccer_uefa_champs_league",
+                "ev_sahibi": "Manchester United",
+                "deplasman": "RB Leipzig",
+                "baslama_utc": "2026-12-08T20:00:00Z",
+                "kod": "kg_ust",
+                "etiket": "İki takım da gol atar ve maçta en az 3 gol",
+                "olasilik": 0.5193,
                 "skor": null,
                 "tuttu": null
               }

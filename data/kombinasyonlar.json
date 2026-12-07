@@ -360,5 +360,194 @@
     "maliyet_usd": 0.00335,
     "ogrenme": {},
     "kayit_utc": "2026-12-06T11:44:59Z"
+  },
+  "2026-12-08": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Villarreal",
+            "deplasman": "Sabah FK",
+            "baslama_utc": "2026-12-08T17:45:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta en az 2 gol",
+            "olasilik": 0.9188,
+            "olasilik_ham": 0.9188
+          },
+          {
+            "mac_id": "c9c3058395e023c35505d79c505f7c23",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "AS Roma",
+            "deplasman": "Sporting Lisbon",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "kod": "ev_gol",
+            "etiket": "AS Roma gol atar",
+            "olasilik": 0.8791,
+            "olasilik_ham": 0.8791
+          },
+          {
+            "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Barcelona",
+            "deplasman": "Manchester City",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta en az 2 gol",
+            "olasilik": 0.8517,
+            "olasilik_ham": 0.8517
+          }
+        ],
+        "olasilik": 0.6879,
+        "mantik": "Villarreal hücum gücüyle öne çıkarken, Roma ve Barcelona evlerinde yüksek gol beklentisine sahip; form durumları bol pozisyonlu ve üretken maçlara işaret ediyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Villarreal stands out for its attacking strength, while Roma and Barcelona have high goal expectations at home; their form points to open, chance-filled and productive matches.",
+          "es": "Villarreal destaca por su poder ofensivo, mientras que Roma y Barcelona, en casa, tienen una alta expectativa de goles; su forma reciente apunta a partidos con muchas ocasiones y productivos.",
+          "de": "Villarreal besticht mit seiner Offensivkraft, während Roma und Barcelona im eigenen Stadion eine hohe Torerwartung haben; ihre Formkurven deuten auf torreiche und chancenreiche Partien hin.",
+          "fr": "Villarreal se distingue par sa puissance offensive, tandis que la Roma et le Barcelone, à domicile, ont une forte attente de buts ; leur forme laisse présager des rencontres riches en occasions et en buts.",
+          "it": "Villarreal si distingue per la sua potenza offensiva, mentre Roma e Barcellona, giocando in casa, hanno un'alta aspettativa di gol; la forma recente indica partite ricche di occasioni e produttive.",
+          "pt": "Villarreal se destaca pelo seu poder ofensivo, enquanto Roma e Barcelona, jogando em casa, têm alta expectativa de gols; a fase de forma de ambos aponta para partidas com muitas chances e produtivas."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Villarreal",
+            "deplasman": "Sabah FK",
+            "baslama_utc": "2026-12-08T17:45:00Z",
+            "kod": "1_ust15",
+            "etiket": "Villarreal kazanır ve maçta en az 2 gol",
+            "olasilik": 0.7784,
+            "olasilik_ham": 0.7784
+          },
+          {
+            "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Barcelona",
+            "deplasman": "Manchester City",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da gol atar",
+            "olasilik": 0.6563,
+            "olasilik_ham": 0.6563
+          },
+          {
+            "mac_id": "87632464088d5ba058a6778feb2dc1a7",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Bayern Munich",
+            "deplasman": "Slavia Praha",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "kod": "1_ust15",
+            "etiket": "Bayern Munich kazanır ve maçta en az 2 gol",
+            "olasilik": 0.7749,
+            "olasilik_ham": 0.7749
+          },
+          {
+            "mac_id": "afc6d69dfe736e86d3cab235f91c2c27",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Manchester United",
+            "deplasman": "RB Leipzig",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da gol atar",
+            "olasilik": 0.6225,
+            "olasilik_ham": 0.6225
+          }
+        ],
+        "olasilik": 0.2464,
+        "mantik": "Villarreal ve Bayern Münih kaliteleriyle galibiyete yakınken, Manchester City deplasmanda üretken, Manchester United ve Leipzig maçında ise savunma zaafları karşılıklı golleri öne çıkarıyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Villarreal and Bayern Munich are close to a win based on their quality, while Manchester City is productive on the road, and in the Manchester United vs. Leipzig match, defensive weaknesses on both sides make mutual goals stand out.",
+          "es": "Con sus calidades, Villarreal y Bayern Múnich están cerca de la victoria, mientras que el Manchester City, productivo como visitante, y el Manchester United frente al Leipzig, con debilidades defensivas, hacen que los goles de ambos equipos destaquen.",
+          "de": "Villarreal und Bayern München sind dank ihrer Qualität einem Sieg nahe, während Manchester City auswärts produktiv ist und im Spiel gegen Manchester United und Leipzig Abwehrschwächen beider Seiten die Wahrscheinlichkeit von Toren auf beiden Seiten in den Vordergrund rücken.",
+          "fr": "Villarreal et le Bayern Munich, grâce à leur qualité, sont proches de la victoire, tandis que Manchester City, en déplacement, se montre productif, et que le match entre Manchester United et Leipzig, marqué par des faiblesses défensives des deux côtés, met en avant la probabilité de buts des deux équipes.",
+          "it": "Il Villarreal e il Bayern Monaco, grazie alla loro qualità, sono vicini alla vittoria, mentre il Manchester City in trasferta si distingue per la sua produttività; nella partita tra Manchester United e Lipsia, invece, le fragilità difensive rendono più probabili le reti da entrambe le parti.",
+          "pt": "Villarreal e Bayern de Munique estão próximos da vitória com suas qualidades, enquanto o Manchester City é produtivo fora de casa, e na partida entre Manchester United e Leipzig as fragilidades defensivas colocam em destaque os gols para ambos os lados."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "85c1782488b30523109ebc391efbd6b0",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Viking FK",
+            "deplasman": "Feyenoord",
+            "baslama_utc": "2026-12-08T17:45:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da gol atar ve maçta en az 3 gol",
+            "olasilik": 0.4914,
+            "olasilik_ham": 0.4914
+          },
+          {
+            "mac_id": "c37eddcccf96c6e365db48d92361243e",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Aston Villa",
+            "deplasman": "Paris Saint Germain",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da gol atar",
+            "olasilik": 0.5675,
+            "olasilik_ham": 0.5675
+          },
+          {
+            "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Barcelona",
+            "deplasman": "Manchester City",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da gol atar ve maçta en az 3 gol",
+            "olasilik": 0.5611,
+            "olasilik_ham": 0.5611
+          },
+          {
+            "mac_id": "be2b45def43d95fa2344420b4290e22c",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Napoli",
+            "deplasman": "Club Brugge",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da gol atar",
+            "olasilik": 0.587,
+            "olasilik_ham": 0.587
+          },
+          {
+            "mac_id": "afc6d69dfe736e86d3cab235f91c2c27",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Manchester United",
+            "deplasman": "RB Leipzig",
+            "baslama_utc": "2026-12-08T20:00:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da gol atar ve maçta en az 3 gol",
+            "olasilik": 0.5193,
+            "olasilik_ham": 0.5193
+          }
+        ],
+        "olasilik": 0.0477,
+        "mantik": "Feyenoord ve Manchester United savunma sorunları yaşarken, dev randevularda iki yönlü yüksek tempo, ofansif güçlerin karşılıklı skor üretmesini ve gollü geçmesini destekliyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Feyenoord and Manchester United are both experiencing defensive problems, and in this high-profile fixture, the high tempo on both sides supports their attacking strengths producing a goal-filled match with goals at both ends.",
+          "es": "Mientras Feyenoord y Manchester United atraviesan problemas defensivos, el alto ritmo de ida y vuelta en estos partidos de gran nivel favorece que las fuerzas ofensivas de ambos equipos generen goles y que el encuentro sea goleador.",
+          "de": "Während Feyenoord und Manchester United mit Abwehrproblemen zu kämpfen haben, sorgt das beidseitig hohe Tempo in diesen Spitzenbegegnungen dafür, dass die offensiven Kräfte beider Teams Tore erzielen und die Partie torreich verläuft.",
+          "fr": "Alors que Feyenoord et Manchester United rencontrent des problèmes défensifs, un match de tels géants devrait offrir un rythme élevé des deux côtés, favorisant des attaques capables de marquer chacune et une rencontre riche en buts.",
+          "it": "Mentre Feyenoord e Manchester United attraversano problemi difensivi, nei grandi incontri un ritmo elevato da entrambe le parti favorisce un gioco in cui le rispettive forze offensive producono reciprocamente occasioni e la partita tende a finire con molti gol.",
+          "pt": "Feyenoord e Manchester United estão enfrentando problemas defensivos, e em confrontos de peso como este, o ritmo intenso dos dois lados favorece gols de ambas as equipes e uma partida com muitos gols."
+        }
+      }
+    },
+    "aday_mac": 9,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00665,
+    "ogrenme": {},
+    "kayit_utc": "2026-12-07T05:42:00Z"
   }
 }

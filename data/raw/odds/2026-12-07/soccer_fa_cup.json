@@ -1,0 +1,543 @@
+{
+  "fetched_at_utc": "2026-12-07T05:37:18Z",
+  "league": "soccer_fa_cup",
+  "endpoint": "/v4/sports/soccer_fa_cup/odds",
+  "params": {
+    "regions": "eu",
+    "markets": "h2h,totals",
+    "oddsFormat": "decimal"
+  },
+  "response": [
+    {
+      "id": "65dc4828cb292f311e5252ec86277cf3",
+      "sport_key": "soccer_fa_cup",
+      "sport_title": "FA Cup",
+      "commence_time": "2026-12-07T19:30:00Z",
+      "home_team": "Guiseley AFC",
+      "away_team": "Notts County FC",
+      "bookmakers": [
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-12-07T05:37:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-07T05:37:17Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.0
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.49
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-07T05:37:14Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-07T05:37:14Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.4
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.15
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-07T05:37:14Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.52,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.32,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-07T05:36:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-07T05:36:45Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.39
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.53
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.33
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-07T05:36:45Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.6,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.25,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-07T05:36:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-07T05:36:35Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.0
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-07T05:37:13Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-07T05:37:13Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.4
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.15
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-07T05:37:13Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.52,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.32,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-07T05:37:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-07T05:37:18Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.61
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.53
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.48
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-07T05:37:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.95,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.86,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-12-07T05:36:46Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-07T05:36:46Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.4
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.52
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-07T05:36:46Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.56,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.29,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-12-07T05:36:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-07T05:36:49Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.75
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-07T05:36:49Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.82,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-07T05:37:13Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-07T05:37:13Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 6.4
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.57
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-07T05:37:13Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 6.8
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.59
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-07T05:36:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-07T05:36:35Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.75
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.49
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-07T05:36:35Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.32,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.56,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-07T05:37:14Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-07T05:37:14Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.4
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-07T05:37:14Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.32,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.56,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-07T05:36:46Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-07T05:36:46Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 5.5
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.52
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-07T05:36:46Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.96,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "matchbook",
+          "title": "Matchbook",
+          "last_update": "2026-12-07T05:37:13Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-07T05:37:13Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 6.6
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.56
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.5
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-07T05:37:13Z",
+              "outcomes": [
+                {
+                  "name": "Guiseley AFC",
+                  "price": 6.8
+                },
+                {
+                  "name": "Notts County FC",
+                  "price": 1.59
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.9
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-07T05:37:13Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.65,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.5,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
