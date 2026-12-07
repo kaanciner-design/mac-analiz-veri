@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-07T21:30:47Z",
+  "guncelleme_utc": "2026-12-07T22:30:44Z",
   "mac_sayisi": 18,
   "maclar": [
     {
@@ -3436,8 +3436,8 @@
           "tahmin": "1",
           "olasilik": 0.6758,
           "guven": 0.4728,
-          "skor": null,
-          "tuttu": null
+          "skor": "6-1",
+          "tuttu": true
         },
         {
           "mac_id": "65dc4828cb292f311e5252ec86277cf3",
@@ -3448,8 +3448,8 @@
           "tahmin": "2",
           "olasilik": 0.6296,
           "guven": 0.4176,
-          "skor": null,
-          "tuttu": null
+          "skor": "2-4",
+          "tuttu": true
         },
         {
           "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
@@ -3460,18 +3460,18 @@
           "tahmin": "1",
           "olasilik": 0.5781,
           "guven": 0.3388,
-          "skor": null,
-          "tuttu": null
+          "skor": "3-1",
+          "tuttu": true
         }
       ],
-      "tutan": 0,
-      "sonuclanan": 0
+      "tutan": 3,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 21,
-      "tam_isabet_gun": 12,
-      "tahmin": 63,
-      "tutan": 50
+      "gun": 22,
+      "tam_isabet_gun": 13,
+      "tahmin": 66,
+      "tutan": 53
     }
   },
   "analiz_uclu": {
@@ -3834,8 +3834,8 @@
               "kod": "1X",
               "etiket": "Sevilla kaybetmez",
               "olasilik": 0.8788,
-              "skor": null,
-              "tuttu": null
+              "skor": "6-1",
+              "tuttu": true
             },
             {
               "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
@@ -3846,8 +3846,8 @@
               "kod": "ev_gol",
               "etiket": "Fiorentina gol atar",
               "olasilik": 0.8485,
-              "skor": null,
-              "tuttu": null
+              "skor": "3-1",
+              "tuttu": true
             },
             {
               "mac_id": "65dc4828cb292f311e5252ec86277cf3",
@@ -3858,12 +3858,12 @@
               "kod": "dep_gol",
               "etiket": "Notts County FC gol atar",
               "olasilik": 0.876,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-4",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 0
+          "tuttu": true,
+          "tutan": 3
         },
         "dengeli": {
           "ad": "Dengeli",
@@ -3900,8 +3900,8 @@
               "kod": "1X_ust15",
               "etiket": "Sevilla kaybetmez ve maçta en az 2 gol",
               "olasilik": 0.6961,
-              "skor": null,
-              "tuttu": null
+              "skor": "6-1",
+              "tuttu": true
             },
             {
               "mac_id": "b179b898dfd55412a2e75dfe42752adc",
@@ -3924,12 +3924,12 @@
               "kod": "X2_ust15",
               "etiket": "Notts County FC kaybetmez ve maçta en az 2 gol",
               "olasilik": 0.689,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-4",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 2
+          "tuttu": true,
+          "tutan": 4
         },
         "cesur": {
           "ad": "Cesur",
@@ -3966,8 +3966,8 @@
               "kod": "1_ust15",
               "etiket": "Sevilla kazanır ve maçta en az 2 gol",
               "olasilik": 0.5588,
-              "skor": null,
-              "tuttu": null
+              "skor": "6-1",
+              "tuttu": true
             },
             {
               "mac_id": "b179b898dfd55412a2e75dfe42752adc",
@@ -3990,8 +3990,8 @@
               "kod": "1",
               "etiket": "Fiorentina kazanır",
               "olasilik": 0.5781,
-              "skor": null,
-              "tuttu": null
+              "skor": "3-1",
+              "tuttu": true
             },
             {
               "mac_id": "65dc4828cb292f311e5252ec86277cf3",
@@ -4002,27 +4002,27 @@
               "kod": "ust",
               "etiket": "Maçta en az 3 gol",
               "olasilik": 0.5923,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-4",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 2
+          "tuttu": true,
+          "tutan": 5
         }
       }
     },
     "genel": {
       "saglam": {
-        "gun": 1,
-        "tuttu": 1
+        "gun": 2,
+        "tuttu": 2
       },
       "dengeli": {
-        "gun": 1,
-        "tuttu": 1
+        "gun": 2,
+        "tuttu": 2
       },
       "cesur": {
-        "gun": 1,
-        "tuttu": 0
+        "gun": 2,
+        "tuttu": 1
       }
     }
   }

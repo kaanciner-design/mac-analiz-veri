@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-07T20:30:48Z",
+  "fetched_at_utc": "2026-12-07T22:30:44Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -28,6 +28,28 @@
       "kaynak": "espn",
       "espn_id": "401875011",
       "espn_mac": "Venezia - Sassuolo",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "e14f8c52d44db0f33abb0c108145fb09",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-07T19:45:00Z",
+      "completed": true,
+      "home_team": "Fiorentina",
+      "away_team": "Cagliari",
+      "scores": [
+        {
+          "name": "Fiorentina",
+          "score": "3"
+        },
+        {
+          "name": "Cagliari",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875107",
+      "espn_mac": "Fiorentina - Cagliari",
       "espn_benzerlik": 1.0
     }
   ]
