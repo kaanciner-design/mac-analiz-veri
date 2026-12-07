@@ -30,28 +30,28 @@ BANNED = au.BANNED
 # Tercih türleri: kod -> (etiket, sonuç fonksiyonu (ev, dep) -> bool)
 MARKETS = {
     "1": ("{ev} kazanır", lambda h, a: h > a),
-    "X": ("Beraberlik", lambda h, a: h == a),
+    "X": ("Maç berabere biter", lambda h, a: h == a),
     "2": ("{dep} kazanır", lambda h, a: a > h),
-    "1X": ("{ev} kaybetmez", lambda h, a: h >= a),
-    "X2": ("{dep} kaybetmez", lambda h, a: a >= h),
-    "12": ("Beraberlik olmaz", lambda h, a: h != a),
-    "ust15": ("Maçta en az 2 gol", lambda h, a: h + a >= 2),
-    "ust": ("Maçta en az 3 gol", lambda h, a: h + a >= 3),
-    "alt": ("Maçta en fazla 2 gol", lambda h, a: h + a <= 2),
-    "alt35": ("Maçta en fazla 3 gol", lambda h, a: h + a <= 3),
-    "kg_var": ("İki takım da gol atar", lambda h, a: h > 0 and a > 0),
-    "kg_yok": ("En az bir takım gol atamaz", lambda h, a: h == 0 or a == 0),
-    "ev_gol": ("{ev} gol atar", lambda h, a: h > 0),
-    "dep_gol": ("{dep} gol atar", lambda h, a: a > 0),
-    "1_ust15": ("{ev} kazanır ve maçta en az 2 gol", lambda h, a: h > a and h + a >= 2),
-    "2_ust15": ("{dep} kazanır ve maçta en az 2 gol", lambda h, a: a > h and h + a >= 2),
-    "1_kg": ("{ev} kazanır ve iki takım da gol atar", lambda h, a: h > a and a > 0),
-    "2_kg": ("{dep} kazanır ve iki takım da gol atar", lambda h, a: a > h and h > 0),
-    "kg_ust": ("İki takım da gol atar ve maçta en az 3 gol", lambda h, a: h > 0 and a > 0 and h + a >= 3),
-    "1X_ust15": ("{ev} kaybetmez ve maçta en az 2 gol", lambda h, a: h >= a and h + a >= 2),
-    "X2_ust15": ("{dep} kaybetmez ve maçta en az 2 gol", lambda h, a: a >= h and h + a >= 2),
-    "1_fark2": ("{ev} en az 2 farkla kazanır", lambda h, a: h - a >= 2),
-    "2_fark2": ("{dep} en az 2 farkla kazanır", lambda h, a: a - h >= 2),
+    "1X": ("{ev} kazanır ya da maç berabere biter", lambda h, a: h >= a),
+    "X2": ("{dep} kazanır ya da maç berabere biter", lambda h, a: a >= h),
+    "12": ("Maç berabere bitmez, bir takım kazanır", lambda h, a: h != a),
+    "ust15": ("Maçta toplam 2 veya daha fazla gol olur", lambda h, a: h + a >= 2),
+    "ust": ("Maçta toplam 3 veya daha fazla gol olur", lambda h, a: h + a >= 3),
+    "alt": ("Maçta toplam en fazla 2 gol olur (0, 1 ya da 2)", lambda h, a: h + a <= 2),
+    "alt35": ("Maçta toplam en fazla 3 gol olur (0 ile 3 arası)", lambda h, a: h + a <= 3),
+    "kg_var": ("İki takım da en az 1 gol atar", lambda h, a: h > 0 and a > 0),
+    "kg_yok": ("Takımlardan en az biri gol atamaz", lambda h, a: h == 0 or a == 0),
+    "ev_gol": ("{ev} en az 1 gol atar", lambda h, a: h > 0),
+    "dep_gol": ("{dep} en az 1 gol atar", lambda h, a: a > 0),
+    "1_ust15": ("{ev} kazanır ve maçta toplam 2 veya daha fazla gol olur", lambda h, a: h > a and h + a >= 2),
+    "2_ust15": ("{dep} kazanır ve maçta toplam 2 veya daha fazla gol olur", lambda h, a: a > h and h + a >= 2),
+    "1_kg": ("{ev} kazanır ve iki takım da en az 1 gol atar", lambda h, a: h > a and a > 0),
+    "2_kg": ("{dep} kazanır ve iki takım da en az 1 gol atar", lambda h, a: a > h and h > 0),
+    "kg_ust": ("İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur", lambda h, a: h > 0 and a > 0 and h + a >= 3),
+    "1X_ust15": ("{ev} kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur", lambda h, a: h >= a and h + a >= 2),
+    "X2_ust15": ("{dep} kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur", lambda h, a: a >= h and h + a >= 2),
+    "1_fark2": ("{ev} en az 2 gol farkla kazanır", lambda h, a: h - a >= 2),
+    "2_fark2": ("{dep} en az 2 gol farkla kazanır", lambda h, a: a - h >= 2),
 }
 
 # Paketler: bacak sayısı ve her bacağın olasılık bandı.
@@ -216,7 +216,9 @@ def prompt(cands, contexts, notes, feedback) -> str:
           "- Her paket için 'mantik' yaz: NEDEN bu tercihler? Bağlamdan ve güncel araştırmadan 1-2 somut gerekçe ver "
           "(ör. 'Sevilla evinde son 5 maçta kaybetmedi, Málaga'nın üç eksiği var; Kasımpaşa-Göztepe maçlarında iki "
           "takım da son haftalarda sık gol buluyor'). Tercihleri tek tek sayma, liste yapma. En fazla 30 kelime, akıcı "
-          "Türkçe. 'Maçta en az 2 gol' iki takımın TOPLAM golüdür; bir takımın attığı gol gibi yazma.",
+          "Türkçe. Gol sayısı geçen tercihler iki takımın TOPLAM golüdür; bir takımın attığı gol gibi yazma. "
+          "Gerekçede 'kaybetmez', 'beraberlik olmaz', 'üst', 'alt', 'KG' gibi kısaltma ya da bülten dili kullanma; "
+          "tercihleri yukarıdaki açık adlarıyla an.",
           "- Yalnız verilen bilgileri kullan; verilmeyen oyuncu, sakatlık ya da istatistik uydurma; seçenek kodlarını yazma.",
           "- 'kupon', 'banko', 'iddaa', 'bahis', 'oran' kelimelerini kullanma.",
           "Yalnız şu JSON'u döndür:",
