@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-08T20:30:48Z",
+  "league": "soccer_uefa_champs_league",
+  "endpoint": "espn/uefa.champions/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-08"
+    ]
+  },
+  "response": [
+    {
+      "id": "85c1782488b30523109ebc391efbd6b0",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-08T17:45:00Z",
+      "completed": true,
+      "home_team": "Viking FK",
+      "away_team": "Feyenoord",
+      "scores": [
+        {
+          "name": "Viking FK",
+          "score": "3"
+        },
+        {
+          "name": "Feyenoord",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915290",
+      "espn_mac": "Viking FK - Feyenoord Rotterdam",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "0e4ac9baa85b97d437b08b2f6a66e633",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-08T17:45:00Z",
+      "completed": true,
+      "home_team": "Villarreal",
+      "away_team": "Sabah FK",
+      "scores": [
+        {
+          "name": "Villarreal",
+          "score": "4"
+        },
+        {
+          "name": "Sabah FK",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915372",
+      "espn_mac": "Villarreal - Sabah FK",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
