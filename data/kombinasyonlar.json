@@ -549,5 +549,193 @@
     "maliyet_usd": 0.00665,
     "ogrenme": {},
     "kayit_utc": "2026-12-07T05:42:00Z"
+  },
+  "2026-12-09": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "ŠK Slovan Bratislava",
+            "deplasman": "Shakhtar Donetsk",
+            "baslama_utc": "2026-12-09T17:45:00Z",
+            "kod": "dep_gol",
+            "etiket": "Shakhtar Donetsk en az 1 gol atar",
+            "olasilik": 0.8663,
+            "olasilik_ham": 0.8663
+          },
+          {
+            "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "PSV Eindhoven",
+            "deplasman": "Atlético Madrid",
+            "baslama_utc": "2026-12-09T20:00:00Z",
+            "kod": "dep_gol",
+            "etiket": "Atlético Madrid en az 1 gol atar",
+            "olasilik": 0.824,
+            "olasilik_ham": 0.824
+          },
+          {
+            "mac_id": "d4ac366d8f949adc772695474ea5487e",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Liverpool",
+            "deplasman": "Porto",
+            "baslama_utc": "2026-12-09T20:00:00Z",
+            "kod": "ev_gol",
+            "etiket": "Liverpool en az 1 gol atar",
+            "olasilik": 0.8791,
+            "olasilik_ham": 0.8791
+          }
+        ],
+        "olasilik": 0.6276,
+        "mantik": "Liverpool Anfield'da yüksek hücum gücüne sahipken, grupta puan arayan Shakhtar ve PSV'nin eksiklerinden yararlanmak isteyen Atlético Madrid deplasmanda en az bir gol bulacaktır.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Liverpool, with its strong attacking power at Anfield, faces opponents Shakhtar and PSV, who are looking for points in the group, while Atlético Madrid, seeking to exploit the shortcomings of its away opponents, is likely to find at least one goal on the road.",
+          "es": "Liverpool, con su gran potencia ofensiva en Anfield, y el Atlético de Madrid, que buscará aprovechar las carencias de Shakhtar y PSV en la lucha por puntos del grupo, tendrán probabilidad de marcar al menos un gol en el partido de visitante.",
+          "fr": "Liverpool, qui dispose d'une forte capacité offensive à Anfield, et l'Atlético Madrid, qui voudra profiter des faiblesses de Shakhtar et du PSV en quête de points dans le groupe, marqueront très probablement au moins un but à l'extérieur.",
+          "it": "Il Liverpool, forte di un'elevata capacità offensiva ad Anfield, e l'Atletico Madrid, che in trasferta cercherà di sfruttare le assenze di Shakhtar e PSV alla ricerca di punti nel girone, segneranno almeno un gol.",
+          "pt": "Liverpool, Anfield'da yüksek hücum gücüne sahip olduğu için... \n\nTranslation:\n\nO Liverpool, no Anfield, tem um poder ofensivo elevado, enquanto o Atlético de Madrid, que quer tirar proveito das fragilidades de Shakhtar e PSV, que buscam pontos no grupo, deverá marcar pelo menos um gol como visitante."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "ŠK Slovan Bratislava",
+            "deplasman": "Shakhtar Donetsk",
+            "baslama_utc": "2026-12-09T17:45:00Z",
+            "kod": "X2_ust15",
+            "etiket": "Shakhtar Donetsk kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.6683,
+            "olasilik_ham": 0.6683
+          },
+          {
+            "mac_id": "90941f0ac4b961cf3e119d5dce65ccfa",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Arsenal",
+            "deplasman": "Real Madrid",
+            "baslama_utc": "2026-12-09T20:00:00Z",
+            "kod": "12",
+            "etiket": "Maç berabere bitmez, bir takım kazanır",
+            "olasilik": 0.7558,
+            "olasilik_ham": 0.7558
+          },
+          {
+            "mac_id": "1acb765b628f5ee04071df556d5fe842",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "LASK",
+            "deplasman": "Fenerbahce",
+            "baslama_utc": "2026-12-09T20:00:00Z",
+            "kod": "alt35",
+            "etiket": "Maçta toplam en fazla 3 gol olur (0 ile 3 arası)",
+            "olasilik": 0.7196,
+            "olasilik_ham": 0.7196
+          },
+          {
+            "mac_id": "d4ac366d8f949adc772695474ea5487e",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Liverpool",
+            "deplasman": "Porto",
+            "baslama_utc": "2026-12-09T20:00:00Z",
+            "kod": "1X_ust15",
+            "etiket": "Liverpool kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.6973,
+            "olasilik_ham": 0.6973
+          }
+        ],
+        "olasilik": 0.2535,
+        "mantik": "Slovan grupta puansızken Shakhtar avantajlı; Arsenal ve Real Madrid kazanmak için açık oynarken LASK-Fenerbahçe mücadelesi dengeli ve kontrollü geçmeye aday görünüyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Slovan, grupta henüz puan alamamışken Shakhtar avantajlı görünüyor; Arsenal ve Real Madrid ise kazanmak için açık bir oyun oynarken LASK-Fenerbahçe mücadelesinin dengeli ve kontrollü geçmesi bekleniyor.",
+          "es": "Slovan, grupta puansızken Shakhtar'ın avantajlı olduğu bir maç; Arsenal ve Real Madrid kazanmak için açık oynarken LASK-Fenerbahçe mücadelesi ise dengeli ve kontrollü geçmeye aday görünüyor.",
+          "de": "Slovan, das in der Gruppe noch ohne Punkte ist, gilt gegen Shakhtar als der Benachteiligte; Arsenal und Real Madrid spielen auf Sieg und offensiv, während die Partie LASK – Fenerbahçe ausgeglichen und kontrolliert zu verlaufen verspricht.",
+          "fr": "Le Slovan, sans le moindre point dans le groupe, est défavorisé face au Shakhtar ; Arsenal et le Real Madrid, qui jouent pour gagner, semblent prêts à un jeu ouvert, tandis que la rencontre LASK-Fenerbahçe paraît devoir être équilibrée et maîtrisée.",
+          "it": "Lo Slovan, a zero punti nel girone, è in una posizione di svantaggio rispetto allo Shakhtar, mentre Arsenal e Real Madrid, che cercano la vittoria, si presentano con un gioco aperto; la sfida LASK-Fenerbahçe appare destinata a essere equilibrata e controllata.",
+          "pt": "Na tabela do grupo, o Slovan está sem pontos, então o Shakhtar parte em vantagem; já Arsenal e Real Madrid devem jogar de forma aberta para vencer, enquanto o confronto LASK-Fenerbahçe tem tudo para ser equilibrado e controlado."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "ŠK Slovan Bratislava",
+            "deplasman": "Shakhtar Donetsk",
+            "baslama_utc": "2026-12-09T17:45:00Z",
+            "kod": "2",
+            "etiket": "Shakhtar Donetsk kazanır",
+            "olasilik": 0.5917,
+            "olasilik_ham": 0.5917
+          },
+          {
+            "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "PSV Eindhoven",
+            "deplasman": "Atlético Madrid",
+            "baslama_utc": "2026-12-09T20:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5879,
+            "olasilik_ham": 0.5879
+          },
+          {
+            "mac_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "RC Lens",
+            "deplasman": "Bodø/Glimt",
+            "baslama_utc": "2026-12-09T20:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.593,
+            "olasilik_ham": 0.593
+          },
+          {
+            "mac_id": "2de9daab886f1298c62e23c7439b5a81",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "VfB Stuttgart",
+            "deplasman": "Lille",
+            "baslama_utc": "2026-12-09T20:00:00Z",
+            "kod": "1",
+            "etiket": "VfB Stuttgart kazanır",
+            "olasilik": 0.537,
+            "olasilik_ham": 0.537
+          },
+          {
+            "mac_id": "d4ac366d8f949adc772695474ea5487e",
+            "lig": "soccer_uefa_champs_league",
+            "ev_sahibi": "Liverpool",
+            "deplasman": "Porto",
+            "baslama_utc": "2026-12-09T20:00:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5796,
+            "olasilik_ham": 0.5796
+          }
+        ],
+        "olasilik": 0.0642,
+        "mantik": "Shakhtar son sıradaki rakibini geçebilecek güçte; PSV-Atlético ve Lens-Bodø maçlarında karşılıklı skorlar beklenirken Stuttgart evinde, Liverpool mücadelesinde ise yüksek skor öne çıkıyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Shakhtar looks strong enough to beat its next opponent. In the PSV-Atlético and Lens-Bodø matches, both-teams-to-score outcomes are expected, while Stuttgart stands out at home and, in the Liverpool clash, a high-scoring game is the main expectation.",
+          "es": "El Shakhtar tiene la fuerza para superar a su próximo rival; en los partidos PSV-Atlético y Lens-Bodø se espera que ambos equipos marquen, mientras que el Stuttgart en casa y el duelo ante el Liverpool apuntan a un marcador alto.",
+          "de": "Shakhtar ist stark genug, um seinen nächsten Gegner zu besiegen. Bei den Partien PSV–Atlético und Lens–Bodø wird mit beidseitigen Torerfolgen gerechnet, während Stuttgart zu Hause und im Duell mit Liverpool eine hohe Toranzahl wahrscheinlicher erscheint.",
+          "fr": "Shakhtar est de taille à battre son prochain adversaire ; dans les matchs PSV-Atlético et Lens-Bodø, les deux équipes devraient marquer, tandis que Stuttgart à domicile et le duel face à Liverpool laissent entrevoir un nombre élevé de buts.",
+          "it": "Lo Shakhtar è in grado di superare il suo prossimo avversario; nelle partite PSV-Atlético e Lens-Bodø si prevedono entrambe le squadre a segno, mentre lo Stoccarda in casa e la sfida contro il Liverpool vedono in primo piano un punteggio elevato.",
+          "pt": "O Shakhtar tem força suficiente para vencer o próximo adversário; nas partidas PSV-Atlético e Lens-Bodø espera-se que ambas as equipes marquem, enquanto o Stuttgart, em casa, e o confronto com o Liverpool apontam para um placar com muitos gols."
+        }
+      }
+    },
+    "aday_mac": 9,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00715,
+    "ogrenme": {},
+    "kayit_utc": "2026-12-08T05:42:26Z"
   }
 }
