@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-08T21:30:50Z",
+  "guncelleme_utc": "2026-12-08T22:30:46Z",
   "mac_sayisi": 9,
   "maclar": [
     {
@@ -1851,8 +1851,8 @@
           "tahmin": "1",
           "olasilik": 0.8488,
           "guven": 0.7495,
-          "skor": null,
-          "tuttu": null
+          "skor": "3-5",
+          "tuttu": false
         },
         {
           "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
@@ -1875,18 +1875,18 @@
           "tahmin": "1",
           "olasilik": 0.656,
           "guven": 0.4592,
-          "skor": null,
-          "tuttu": null
+          "skor": "0-0",
+          "tuttu": false
         }
       ],
       "tutan": 1,
-      "sonuclanan": 1
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 22,
+      "gun": 23,
       "tam_isabet_gun": 13,
-      "tahmin": 66,
-      "tutan": 53
+      "tahmin": 69,
+      "tutan": 54
     }
   },
   "analiz_uclu": {
@@ -2013,8 +2013,8 @@
             "it": "Il Barcellona in casa ha disputato molte partite ad alto punteggio e i pareggi recenti del Manchester City aumentano la probabilità che entrambe le squadre segnino.",
             "pt": "O Barcelona jogando em casa e os empates recentes do Manchester City aumentam a probabilidade de que ambas as equipes marquem gols, além das partidas de alta pontuação que o Barcelona costuma disputar em seu estádio."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "2-1",
+          "tuttu": true
         },
         {
           "mac_id": "c9c3058395e023c35505d79c505f7c23",
@@ -2033,8 +2033,8 @@
             "it": "I risultati positivi della Roma in casa e le difficoltà dello Sporting in trasferta fanno salire la probabilità di vittoria della Roma.",
             "pt": "A vitória da Roma em casa e as dificuldades do Sporting como visitante elevam a probabilidade de vitória da Roma."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "0-0",
+          "tuttu": false
         },
         {
           "mac_id": "afc6d69dfe736e86d3cab235f91c2c27",
@@ -2053,8 +2053,8 @@
             "it": "Le recenti partite di Manchester United con pareggi ricchi di gol e quelle ad alto punteggio del RB Leipzig rafforzano la probabilità che entrambe le squadre segnino.",
             "pt": "As partidas recentes do Manchester United, com empates com gols, e os jogos de placar alto do RB Leipzig reforçam a probabilidade de que as duas equipes marquem."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "1-1",
+          "tuttu": true
         }
       ],
       "elenenler": [
@@ -2107,14 +2107,14 @@
           }
         }
       ],
-      "tutan": 0,
-      "sonuclanan": 0
+      "tutan": 2,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 7,
+      "gun": 8,
       "tam_isabet_gun": 2,
-      "tahmin": 21,
-      "tutan": 16
+      "tahmin": 24,
+      "tutan": 18
     }
   },
   "kombinasyonlar": {
@@ -2361,8 +2361,8 @@
               "kod": "ev_gol",
               "etiket": "AS Roma gol atar",
               "olasilik": 0.8791,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-0",
+              "tuttu": false
             },
             {
               "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
@@ -2373,12 +2373,12 @@
               "kod": "ust15",
               "etiket": "Maçta en az 2 gol",
               "olasilik": 0.8517,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-1",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": false,
+          "tutan": 2
         },
         "dengeli": {
           "ad": "Dengeli",
@@ -2415,8 +2415,8 @@
               "kod": "kg_var",
               "etiket": "İki takım da gol atar",
               "olasilik": 0.6563,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-1",
+              "tuttu": true
             },
             {
               "mac_id": "87632464088d5ba058a6778feb2dc1a7",
@@ -2427,8 +2427,8 @@
               "kod": "1_ust15",
               "etiket": "Bayern Munich kazanır ve maçta en az 2 gol",
               "olasilik": 0.7749,
-              "skor": null,
-              "tuttu": null
+              "skor": "3-5",
+              "tuttu": false
             },
             {
               "mac_id": "afc6d69dfe736e86d3cab235f91c2c27",
@@ -2439,12 +2439,12 @@
               "kod": "kg_var",
               "etiket": "İki takım da gol atar",
               "olasilik": 0.6225,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-1",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": false,
+          "tutan": 3
         },
         "cesur": {
           "ad": "Cesur",
@@ -2481,8 +2481,8 @@
               "kod": "kg_var",
               "etiket": "İki takım da gol atar",
               "olasilik": 0.5675,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-1",
+              "tuttu": true
             },
             {
               "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
@@ -2493,8 +2493,8 @@
               "kod": "kg_ust",
               "etiket": "İki takım da gol atar ve maçta en az 3 gol",
               "olasilik": 0.5611,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-1",
+              "tuttu": true
             },
             {
               "mac_id": "be2b45def43d95fa2344420b4290e22c",
@@ -2505,8 +2505,8 @@
               "kod": "kg_var",
               "etiket": "İki takım da gol atar",
               "olasilik": 0.587,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-1",
+              "tuttu": true
             },
             {
               "mac_id": "afc6d69dfe736e86d3cab235f91c2c27",
@@ -2517,26 +2517,26 @@
               "kod": "kg_ust",
               "etiket": "İki takım da gol atar ve maçta en az 3 gol",
               "olasilik": 0.5193,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-1",
+              "tuttu": false
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": false,
+          "tutan": 4
         }
       }
     },
     "genel": {
       "saglam": {
-        "gun": 2,
+        "gun": 3,
         "tuttu": 2
       },
       "dengeli": {
-        "gun": 2,
+        "gun": 3,
         "tuttu": 2
       },
       "cesur": {
-        "gun": 2,
+        "gun": 3,
         "tuttu": 1
       }
     }

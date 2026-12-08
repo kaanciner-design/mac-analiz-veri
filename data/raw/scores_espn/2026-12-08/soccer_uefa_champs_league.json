@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-08T20:30:48Z",
+  "fetched_at_utc": "2026-12-08T22:30:46Z",
   "league": "soccer_uefa_champs_league",
   "endpoint": "espn/uefa.champions/scoreboard",
   "params": {
@@ -50,6 +50,160 @@
       "kaynak": "espn",
       "espn_id": "401915372",
       "espn_mac": "Villarreal - Sabah FK",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "9aeb221243f84003c1857479e76c7c09",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "completed": true,
+      "home_team": "AEK Athens",
+      "away_team": "Galatasaray",
+      "scores": [
+        {
+          "name": "AEK Athens",
+          "score": "3"
+        },
+        {
+          "name": "Galatasaray",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915289",
+      "espn_mac": "AEK Athens - Galatasaray",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "c9c3058395e023c35505d79c505f7c23",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "completed": true,
+      "home_team": "AS Roma",
+      "away_team": "Sporting Lisbon",
+      "scores": [
+        {
+          "name": "AS Roma",
+          "score": "0"
+        },
+        {
+          "name": "Sporting Lisbon",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915288",
+      "espn_mac": "AS Roma - Sporting CP",
+      "espn_benzerlik": 0.85
+    },
+    {
+      "id": "c37eddcccf96c6e365db48d92361243e",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "completed": true,
+      "home_team": "Aston Villa",
+      "away_team": "Paris Saint Germain",
+      "scores": [
+        {
+          "name": "Aston Villa",
+          "score": "1"
+        },
+        {
+          "name": "Paris Saint Germain",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915286",
+      "espn_mac": "Aston Villa - Paris Saint-Germain",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "2f13c5da1a2d2a94e4ceb59feca66992",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "completed": true,
+      "home_team": "Barcelona",
+      "away_team": "Manchester City",
+      "scores": [
+        {
+          "name": "Barcelona",
+          "score": "2"
+        },
+        {
+          "name": "Manchester City",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915285",
+      "espn_mac": "Barcelona - Manchester City",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "87632464088d5ba058a6778feb2dc1a7",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "completed": true,
+      "home_team": "Bayern Munich",
+      "away_team": "Slavia Praha",
+      "scores": [
+        {
+          "name": "Bayern Munich",
+          "score": "3"
+        },
+        {
+          "name": "Slavia Praha",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915284",
+      "espn_mac": "Bayern Munich - Slavia Prague",
+      "espn_benzerlik": 0.9
+    },
+    {
+      "id": "be2b45def43d95fa2344420b4290e22c",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "completed": true,
+      "home_team": "Napoli",
+      "away_team": "Club Brugge",
+      "scores": [
+        {
+          "name": "Napoli",
+          "score": "2"
+        },
+        {
+          "name": "Club Brugge",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915287",
+      "espn_mac": "Napoli - Club Brugge",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "afc6d69dfe736e86d3cab235f91c2c27",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "completed": true,
+      "home_team": "Manchester United",
+      "away_team": "RB Leipzig",
+      "scores": [
+        {
+          "name": "Manchester United",
+          "score": "1"
+        },
+        {
+          "name": "RB Leipzig",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915371",
+      "espn_mac": "Manchester United - RB Leipzig",
       "espn_benzerlik": 1.0
     }
   ]
