@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-09T20:30:48Z",
+  "league": "soccer_uefa_champs_league",
+  "endpoint": "espn/uefa.champions/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-09"
+    ]
+  },
+  "response": [
+    {
+      "id": "8742d72bd33f03a724809542a766f7d4",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-09T17:45:00Z",
+      "completed": true,
+      "home_team": "Real Betis",
+      "away_team": "Como",
+      "scores": [
+        {
+          "name": "Real Betis",
+          "score": "0"
+        },
+        {
+          "name": "Como",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915283",
+      "espn_mac": "Real Betis - Como",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "02ef18ded1d7ed2c53c83802f1b260a4",
+      "sport_key": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-09T17:45:00Z",
+      "completed": true,
+      "home_team": "ŠK Slovan Bratislava",
+      "away_team": "Shakhtar Donetsk",
+      "scores": [
+        {
+          "name": "ŠK Slovan Bratislava",
+          "score": "0"
+        },
+        {
+          "name": "Shakhtar Donetsk",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915282",
+      "espn_mac": "Slovan Bratislava - Shakhtar Donetsk",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
