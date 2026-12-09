@@ -1,6 +1,6 @@
 {
   "tarih": "2026-12-09",
-  "zaman_utc": "2026-12-09T21:30:46Z",
+  "zaman_utc": "2026-12-09T22:30:46Z",
   "hatalar": [],
   "uyarilar": [
     "2 AI çevirisi yapılamadı"
@@ -25,15 +25,15 @@
       "soccer_uefa_europa_conference_league",
       "soccer_uefa_champs_league"
     ],
-    "espn_sonuc": 0,
+    "espn_sonuc": 7,
     "skor_ligleri": [],
-    "ai_maliyet_usd": 0.00064,
+    "ai_maliyet_usd": 0.00066,
     "yeni_tahmin": 36,
-    "sonuclanan": 614,
-    "tutan": 374,
-    "bekleyen": 51,
-    "alt_ust_sonuclanan": 550,
-    "alt_ust_tutan": 325,
+    "sonuclanan": 621,
+    "tutan": 376,
+    "bekleyen": 44,
+    "alt_ust_sonuclanan": 551,
+    "alt_ust_tutan": 326,
     "baglam": {
       "guclu": 18,
       "net_favori": 3,
@@ -44,36 +44,42 @@
       "aktif": "en_olasi",
       "skorlar": {
         "en_olasi": {
-          "gun": 22,
+          "gun": 23,
           "tutan": 18
         },
         "en_guvenli": {
-          "gun": 22,
+          "gun": 23,
           "tutan": 18
         },
         "bant_50_75": {
-          "gun": 22,
+          "gun": 23,
           "tutan": 17
         }
       }
     },
     "kombinasyon_ogrenme": {
+      "ev_gol": {
+        "n": 5,
+        "tutan": 4,
+        "beklenen": 4.3,
+        "katsayi": 1.0
+      },
       "1": {
-        "n": 9,
+        "n": 10,
         "tutan": 7,
-        "beklenen": 6.2,
+        "beklenen": 6.7,
         "katsayi": 1.0
       },
       "kg_var": {
-        "n": 16,
-        "tutan": 15,
-        "beklenen": 9.7,
+        "n": 21,
+        "tutan": 18,
+        "beklenen": 12.7,
         "katsayi": 1.0
       },
       "ust": {
-        "n": 6,
-        "tutan": 6,
-        "beklenen": 4.1,
+        "n": 7,
+        "tutan": 7,
+        "beklenen": 4.7,
         "katsayi": 1.0
       }
     },

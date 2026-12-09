@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-09T21:30:46Z",
+  "guncelleme_utc": "2026-12-09T22:30:46Z",
   "mac_sayisi": 40,
   "maclar": [
     {
@@ -3855,8 +3855,8 @@
           "tahmin": "1",
           "olasilik": 0.6519,
           "guven": 0.4538,
-          "skor": null,
-          "tuttu": null
+          "skor": "1-2",
+          "tuttu": false
         },
         {
           "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
@@ -3879,18 +3879,18 @@
           "tahmin": "1",
           "olasilik": 0.537,
           "guven": 0.3048,
-          "skor": null,
-          "tuttu": null
+          "skor": "0-1",
+          "tuttu": false
         }
       ],
       "tutan": 1,
-      "sonuclanan": 1
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 23,
+      "gun": 24,
       "tam_isabet_gun": 13,
-      "tahmin": 69,
-      "tutan": 54
+      "tahmin": 72,
+      "tutan": 55
     }
   },
   "analiz_uclu": {
@@ -4028,8 +4028,8 @@
             "it": "L'serie di pareggi recenti dell'Arsenal e l'efficacia di gol del Real Madrid aumentano la probabilità che entrambe le squadre segnino.",
             "pt": "As sequências de empates recentes do Arsenal e a eficiência do Real Madrid nas conclusões aumentam a probabilidade de ambas as equipes marcarem."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "2-4",
+          "tuttu": true
         },
         {
           "mac_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
@@ -4048,8 +4048,8 @@
             "it": "La tendenza del Lens a segnare in casa e la struttura offensiva del Bodø/Glimt in trasferta rendono probabile che entrambe le squadre riescano a realizzare dei gol.",
             "pt": "A tendência de gols do Lens em casa e a estrutura ofensiva do Bodø/Glimt fora de casa tornam provável que os dois times marquem."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "4-0",
+          "tuttu": false
         },
         {
           "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
@@ -4068,8 +4068,8 @@
             "it": "L'identità del goleador di casa del PSV e il potenziale offensivo dell'Atlético Madrid in trasferta aumentano la probabilità che entrambe le squadre segnino.",
             "pt": "A identidade goleadora do PSV em casa e o potencial do Atlético de Madrid de marcar gols como visitante aumentam a probabilidade de ambas as equipes marcarem."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "1-1",
+          "tuttu": true
         }
       ],
       "elenenler": [
@@ -4106,14 +4106,14 @@
           }
         }
       ],
-      "tutan": 0,
-      "sonuclanan": 0
+      "tutan": 2,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 8,
+      "gun": 9,
       "tam_isabet_gun": 2,
-      "tahmin": 24,
-      "tutan": 18
+      "tahmin": 27,
+      "tutan": 20
     }
   },
   "kombinasyonlar": {
@@ -4360,8 +4360,8 @@
               "kod": "dep_gol",
               "etiket": "Atlético Madrid en az 1 gol atar",
               "olasilik": 0.824,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-1",
+              "tuttu": true
             },
             {
               "mac_id": "d4ac366d8f949adc772695474ea5487e",
@@ -4372,12 +4372,12 @@
               "kod": "ev_gol",
               "etiket": "Liverpool en az 1 gol atar",
               "olasilik": 0.8791,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-2",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": true,
+          "tutan": 3
         },
         "dengeli": {
           "ad": "Dengeli",
@@ -4414,8 +4414,8 @@
               "kod": "12",
               "etiket": "Maç berabere bitmez, bir takım kazanır",
               "olasilik": 0.7558,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-4",
+              "tuttu": true
             },
             {
               "mac_id": "1acb765b628f5ee04071df556d5fe842",
@@ -4426,8 +4426,8 @@
               "kod": "alt35",
               "etiket": "Maçta toplam en fazla 3 gol olur (0 ile 3 arası)",
               "olasilik": 0.7196,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-2",
+              "tuttu": false
             },
             {
               "mac_id": "d4ac366d8f949adc772695474ea5487e",
@@ -4438,12 +4438,12 @@
               "kod": "1X_ust15",
               "etiket": "Liverpool kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.6973,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-2",
+              "tuttu": false
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": false,
+          "tutan": 2
         },
         "cesur": {
           "ad": "Cesur",
@@ -4480,8 +4480,8 @@
               "kod": "kg_var",
               "etiket": "İki takım da en az 1 gol atar",
               "olasilik": 0.5879,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-1",
+              "tuttu": true
             },
             {
               "mac_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
@@ -4492,8 +4492,8 @@
               "kod": "kg_var",
               "etiket": "İki takım da en az 1 gol atar",
               "olasilik": 0.593,
-              "skor": null,
-              "tuttu": null
+              "skor": "4-0",
+              "tuttu": false
             },
             {
               "mac_id": "2de9daab886f1298c62e23c7439b5a81",
@@ -4504,8 +4504,8 @@
               "kod": "1",
               "etiket": "VfB Stuttgart kazanır",
               "olasilik": 0.537,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-1",
+              "tuttu": false
             },
             {
               "mac_id": "d4ac366d8f949adc772695474ea5487e",
@@ -4516,26 +4516,26 @@
               "kod": "ust",
               "etiket": "Maçta toplam 3 veya daha fazla gol olur",
               "olasilik": 0.5796,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-2",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": false,
+          "tutan": 3
         }
       }
     },
     "genel": {
       "saglam": {
-        "gun": 3,
-        "tuttu": 2
+        "gun": 4,
+        "tuttu": 3
       },
       "dengeli": {
-        "gun": 3,
+        "gun": 4,
         "tuttu": 2
       },
       "cesur": {
-        "gun": 3,
+        "gun": 4,
         "tuttu": 1
       }
     }
