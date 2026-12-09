@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-09T20:30:47Z",
+  "guncelleme_utc": "2026-12-09T21:30:46Z",
   "mac_sayisi": 40,
   "maclar": [
     {
@@ -3800,49 +3800,6 @@
   "en_guclu_3": {
     "gunler": [
       {
-        "tarih": "2026-12-09",
-        "maclar": [
-          {
-            "mac_id": "d4ac366d8f949adc772695474ea5487e",
-            "lig": "soccer_uefa_champs_league",
-            "ev_sahibi": "Liverpool",
-            "deplasman": "Porto",
-            "baslama_utc": "2026-12-09T20:00:00Z",
-            "tahmin": "1",
-            "olasilik": 0.6519,
-            "guven": 0.4538,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
-            "lig": "soccer_uefa_champs_league",
-            "ev_sahibi": "ŠK Slovan Bratislava",
-            "deplasman": "Shakhtar Donetsk",
-            "baslama_utc": "2026-12-09T17:45:00Z",
-            "tahmin": "2",
-            "olasilik": 0.5917,
-            "guven": 0.3634,
-            "skor": "0-3",
-            "tuttu": true
-          },
-          {
-            "mac_id": "2de9daab886f1298c62e23c7439b5a81",
-            "lig": "soccer_uefa_champs_league",
-            "ev_sahibi": "VfB Stuttgart",
-            "deplasman": "Lille",
-            "baslama_utc": "2026-12-09T20:00:00Z",
-            "tahmin": "1",
-            "olasilik": 0.537,
-            "guven": 0.3048,
-            "skor": null,
-            "tuttu": null
-          }
-        ],
-        "tutan": 1,
-        "sonuclanan": 1
-      },
-      {
         "tarih": "2026-12-10",
         "maclar": [
           {
@@ -3887,47 +3844,47 @@
       }
     ],
     "dun": {
-      "tarih": "2026-12-08",
+      "tarih": "2026-12-09",
       "maclar": [
         {
-          "mac_id": "87632464088d5ba058a6778feb2dc1a7",
+          "mac_id": "d4ac366d8f949adc772695474ea5487e",
           "lig": "soccer_uefa_champs_league",
-          "ev_sahibi": "Bayern Munich",
-          "deplasman": "Slavia Praha",
-          "baslama_utc": "2026-12-08T20:00:00Z",
+          "ev_sahibi": "Liverpool",
+          "deplasman": "Porto",
+          "baslama_utc": "2026-12-09T20:00:00Z",
           "tahmin": "1",
-          "olasilik": 0.8488,
-          "guven": 0.7495,
-          "skor": "3-5",
-          "tuttu": false
+          "olasilik": 0.6519,
+          "guven": 0.4538,
+          "skor": null,
+          "tuttu": null
         },
         {
-          "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+          "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
           "lig": "soccer_uefa_champs_league",
-          "ev_sahibi": "Villarreal",
-          "deplasman": "Sabah FK",
-          "baslama_utc": "2026-12-08T17:45:00Z",
-          "tahmin": "1",
-          "olasilik": 0.8302,
-          "guven": 0.7244,
-          "skor": "4-2",
+          "ev_sahibi": "ŠK Slovan Bratislava",
+          "deplasman": "Shakhtar Donetsk",
+          "baslama_utc": "2026-12-09T17:45:00Z",
+          "tahmin": "2",
+          "olasilik": 0.5917,
+          "guven": 0.3634,
+          "skor": "0-3",
           "tuttu": true
         },
         {
-          "mac_id": "c9c3058395e023c35505d79c505f7c23",
+          "mac_id": "2de9daab886f1298c62e23c7439b5a81",
           "lig": "soccer_uefa_champs_league",
-          "ev_sahibi": "AS Roma",
-          "deplasman": "Sporting Lisbon",
-          "baslama_utc": "2026-12-08T20:00:00Z",
+          "ev_sahibi": "VfB Stuttgart",
+          "deplasman": "Lille",
+          "baslama_utc": "2026-12-09T20:00:00Z",
           "tahmin": "1",
-          "olasilik": 0.656,
-          "guven": 0.4592,
-          "skor": "0-0",
-          "tuttu": false
+          "olasilik": 0.537,
+          "guven": 0.3048,
+          "skor": null,
+          "tuttu": null
         }
       ],
       "tutan": 1,
-      "sonuclanan": 3
+      "sonuclanan": 1
     },
     "genel": {
       "gun": 23,
@@ -3938,107 +3895,6 @@
   },
   "analiz_uclu": {
     "gunler": [
-      {
-        "tarih": "2026-12-09",
-        "secimler": [
-          {
-            "mac_id": "90941f0ac4b961cf3e119d5dce65ccfa",
-            "lig": "soccer_uefa_champs_league",
-            "ev_sahibi": "Arsenal",
-            "deplasman": "Real Madrid",
-            "baslama_utc": "2026-12-09T20:00:00Z",
-            "kod": "kg_var",
-            "olasilik": 0.6158,
-            "gerekce": "Arsenal'in son maçlarındaki beraberlik serisi ve Real Madrid'in gol yollarındaki etkinliği, iki takımın da gol atma olasılığını yükseltiyor.",
-            "gerekce_ceviri": {
-              "en": "Arsenal's recent run of draws and Real Madrid's effectiveness in front of goal are raising the probability that both teams score.",
-              "es": "Las recientes rachas de empates del Arsenal y la eficacia del Real Madrid en sus vías de gol aumentan la probabilidad de que ambos equipos anoten.",
-              "de": "Die Serie von Unentschieden in den jüngsten Spielen von Arsenal und die Torgefährlichkeit von Real Madrid erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen.",
-              "fr": "La série de matchs nuls récents d'Arsenal et l'efficacité offensive du Real Madrid augmentent la probabilité que les deux équipes marquent.",
-              "it": "L'serie di pareggi recenti dell'Arsenal e l'efficacia di gol del Real Madrid aumentano la probabilità che entrambe le squadre segnino.",
-              "pt": "As sequências de empates recentes do Arsenal e a eficiência do Real Madrid nas conclusões aumentam a probabilidade de ambas as equipes marcarem."
-            },
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
-            "lig": "soccer_uefa_champs_league",
-            "ev_sahibi": "RC Lens",
-            "deplasman": "Bodø/Glimt",
-            "baslama_utc": "2026-12-09T20:00:00Z",
-            "kod": "kg_var",
-            "olasilik": 0.593,
-            "gerekce": "Lens'in evinde gol bulma eğilimi ve Bodø/Glimt'in deplasmanlardaki golcü yapısı, iki takımın da skor üretmesini olası kılıyor.",
-            "gerekce_ceviri": {
-              "en": "Lens's tendency to score at home and Bodø/Glimt's goal-scoring profile away from home make it likely that both teams will find the net.",
-              "es": "El historial de goles en casa del Lens y la estructura ofensiva del Bodø/Glimt como visitante hacen probable que ambos equipos logren marcar.",
-              "de": "Die Neigung von Lens, im eigenen Stadion Tore zu erzielen, und die Torgefährlichkeit von Bodø/Glimt auf fremden Plätzen machen es wahrscheinlich, dass beide Mannschaften treffen.",
-              "fr": "Le penchant de Lens à marquer à domicile et la force offensive de Bodø/Glimt en déplacement rendent plausible que les deux équipes trouvent le chemin des filets.",
-              "it": "La tendenza del Lens a segnare in casa e la struttura offensiva del Bodø/Glimt in trasferta rendono probabile che entrambe le squadre riescano a realizzare dei gol.",
-              "pt": "A tendência de gols do Lens em casa e a estrutura ofensiva do Bodø/Glimt fora de casa tornam provável que os dois times marquem."
-            },
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
-            "lig": "soccer_uefa_champs_league",
-            "ev_sahibi": "PSV Eindhoven",
-            "deplasman": "Atlético Madrid",
-            "baslama_utc": "2026-12-09T20:00:00Z",
-            "kod": "kg_var",
-            "olasilik": 0.5879,
-            "gerekce": "PSV'nin evindeki golcü kimliği ve Atlético Madrid'in deplasmanlarda gol bulma potansiyeli, karşılıklı gollerin gelme ihtimalini artırıyor.",
-            "gerekce_ceviri": {
-              "en": "PSV's goal-scoring presence at home and Atlético Madrid's potential to find the net on the road raise the probability of both teams scoring.",
-              "es": "La identidad goleadora del PSV en casa y el potencial del Atlético de Madrid para marcar a domicilio aumentan la probabilidad de que ambos equipos anoten.",
-              "de": "PSV's goal threat at home and Atlético Madrid's ability to find the net on the road increase the probability that both teams score.",
-              "fr": "La capacité de buteur de PSV à domicile et le potentiel offensif d'Atlético Madrid en déplacement augmentent la probabilité que les deux équipes marquent.",
-              "it": "L'identità del goleador di casa del PSV e il potenziale offensivo dell'Atlético Madrid in trasferta aumentano la probabilità che entrambe le squadre segnino.",
-              "pt": "A identidade goleadora do PSV em casa e o potencial do Atlético de Madrid de marcar gols como visitante aumentam a probabilidade de ambas as equipes marcarem."
-            },
-            "skor": null,
-            "tuttu": null
-          }
-        ],
-        "elenenler": [
-          {
-            "mac_id": "d4ac366d8f949adc772695474ea5487e",
-            "lig": "soccer_uefa_champs_league",
-            "ev_sahibi": "Liverpool",
-            "deplasman": "Porto",
-            "baslama_utc": "2026-12-09T20:00:00Z",
-            "neden": "Liverpool'un önemli eksikleri ve Porto'nun formda olması, Liverpool galibiyeti olasılığını düşürüyor.",
-            "neden_ceviri": {
-              "en": "Liverpool's key absences and Porto's good form reduce the probability of a Liverpool win.",
-              "es": "Las importantes ausencias del Liverpool y la buena forma del Porto reducen la probabilidad de victoria del Liverpool.",
-              "de": "Liverpools wichtige Ausfälle und die gute Form von Porto senken die Wahrscheinlichkeit eines Liverpool-Siegs.",
-              "fr": "Les absences importantes de Liverpool et la bonne forme du FC Porto font baisser la probabilité d'une victoire de Liverpool.",
-              "it": "I segreti delle formazioni: l'assenza di giocatori chiave del Liverpool e la buona forma del Porto riducono la probabilità di una vittoria dei Reds.",
-              "pt": "Os desfalques importantes do Liverpool e a boa fase do Porto reduzem a probabilidade de vitória do Liverpool."
-            }
-          },
-          {
-            "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
-            "lig": "soccer_uefa_champs_league",
-            "ev_sahibi": "ŠK Slovan Bratislava",
-            "deplasman": "Shakhtar Donetsk",
-            "baslama_utc": "2026-12-09T17:45:00Z",
-            "neden": "Her iki takımın da son dönemdeki formsuzluğu ve gol yollarındaki sıkıntıları, yüksek gol beklentisini zayıflatıyor.",
-            "neden_ceviri": {
-              "en": "Both teams' recent loss of form and their struggles in front of goal weaken the expectation of a high-scoring match.",
-              "es": "La falta de forma reciente de ambos equipos y sus problemas para marcar goles debilitan la expectativa de un partido con muchos goles.",
-              "de": "Die schwache Form beider Mannschaften in letzter Zeit und ihre Probleme beim Torabschluss schwächen die Erwartung vieler Tore ab.",
-              "fr": "Les difficultés actuelles des deux équipes, qui traversent une période de méforme et peinent à trouver le chemin des filets, affaiblissent l'attente d'un match riche en buts.",
-              "it": "Entrambe le squadre attraversano un periodo di forma deludente e hanno difficoltà sotto porta, il che indebolisce l'aspettativa di una partita ricca di reti.",
-              "pt": "Ambas as equipes estão em má fase recente e têm dificuldades para marcar gols, o que enfraquece a expectativa de muitos gols."
-            }
-          }
-        ],
-        "tutan": 0,
-        "sonuclanan": 0
-      },
       {
         "tarih": "2026-12-10",
         "secimler": [
@@ -4153,121 +4009,105 @@
       }
     ],
     "dun": {
-      "tarih": "2026-12-08",
+      "tarih": "2026-12-09",
       "secimler": [
         {
-          "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
+          "mac_id": "90941f0ac4b961cf3e119d5dce65ccfa",
           "lig": "soccer_uefa_champs_league",
-          "ev_sahibi": "Barcelona",
-          "deplasman": "Manchester City",
-          "baslama_utc": "2026-12-08T20:00:00Z",
+          "ev_sahibi": "Arsenal",
+          "deplasman": "Real Madrid",
+          "baslama_utc": "2026-12-09T20:00:00Z",
           "kod": "kg_var",
-          "olasilik": 0.6563,
-          "gerekce": "Barcelona'nın evinde yüksek skorlu maçları ve Manchester City'nin son haftalardaki beraberlikleri, iki takımın da gol atma olasılığını artırıyor.",
+          "olasilik": 0.6158,
+          "gerekce": "Arsenal'in son maçlarındaki beraberlik serisi ve Real Madrid'in gol yollarındaki etkinliği, iki takımın da gol atma olasılığını yükseltiyor.",
           "gerekce_ceviri": {
-            "en": "Barcelona's high-scoring home matches and Manchester City's draws in recent weeks both increase the probability that both teams score.",
-            "es": "Las altas puntuaciones de los partidos de Barcelona en casa y los empates recientes del Manchester City aumentan la probabilidad de que ambos equipos marquen.",
-            "de": "Barcelonas Heimspiele mit vielen Toren und die Unentschieden von Manchester City in den letzten Wochen erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen.",
-            "fr": "Les matchs à domicile du Barcelone sont souvent riches en buts, et les récents matchs nuls de Manchester City augmentent la probabilité que les deux équipes marquent.",
-            "it": "Il Barcellona in casa ha disputato molte partite ad alto punteggio e i pareggi recenti del Manchester City aumentano la probabilità che entrambe le squadre segnino.",
-            "pt": "O Barcelona jogando em casa e os empates recentes do Manchester City aumentam a probabilidade de que ambas as equipes marquem gols, além das partidas de alta pontuação que o Barcelona costuma disputar em seu estádio."
+            "en": "Arsenal's recent run of draws and Real Madrid's effectiveness in front of goal are raising the probability that both teams score.",
+            "es": "Las recientes rachas de empates del Arsenal y la eficacia del Real Madrid en sus vías de gol aumentan la probabilidad de que ambos equipos anoten.",
+            "de": "Die Serie von Unentschieden in den jüngsten Spielen von Arsenal und die Torgefährlichkeit von Real Madrid erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen.",
+            "fr": "La série de matchs nuls récents d'Arsenal et l'efficacité offensive du Real Madrid augmentent la probabilité que les deux équipes marquent.",
+            "it": "L'serie di pareggi recenti dell'Arsenal e l'efficacia di gol del Real Madrid aumentano la probabilità che entrambe le squadre segnino.",
+            "pt": "As sequências de empates recentes do Arsenal e a eficiência do Real Madrid nas conclusões aumentam a probabilidade de ambas as equipes marcarem."
           },
-          "skor": "2-1",
-          "tuttu": true
+          "skor": null,
+          "tuttu": null
         },
         {
-          "mac_id": "c9c3058395e023c35505d79c505f7c23",
+          "mac_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
           "lig": "soccer_uefa_champs_league",
-          "ev_sahibi": "AS Roma",
-          "deplasman": "Sporting Lisbon",
-          "baslama_utc": "2026-12-08T20:00:00Z",
-          "kod": "1",
-          "olasilik": 0.656,
-          "gerekce": "Roma'nın evinde aldığı iyi sonuçlar ve Sporting'in deplasmanlardaki zorlanmaları, Roma'nın galibiyet olasılığını yükseltiyor.",
+          "ev_sahibi": "RC Lens",
+          "deplasman": "Bodø/Glimt",
+          "baslama_utc": "2026-12-09T20:00:00Z",
+          "kod": "kg_var",
+          "olasilik": 0.593,
+          "gerekce": "Lens'in evinde gol bulma eğilimi ve Bodø/Glimt'in deplasmanlardaki golcü yapısı, iki takımın da skor üretmesini olası kılıyor.",
           "gerekce_ceviri": {
-            "en": "Roma's strong results at home and Sporting's struggles on the road raise Roma's probability of winning.",
-            "es": "Los buenos resultados de la Roma en su estadio y las dificultades de Sporting como visitante aumentan la probabilidad de victoria de la Roma.",
-            "de": "Die guten Ergebnisse der Roma auf eigenem Platz und die Schwierigkeiten von Sporting auf fremden Plätzen erhöhen die Wahrscheinlichkeit für einen Sieg der Roma.",
-            "fr": "Les bons résultats de la Roma à domicile et les difficultés de Sporting en déplacement augmentent la probabilité de victoire de la Roma.",
-            "it": "I risultati positivi della Roma in casa e le difficoltà dello Sporting in trasferta fanno salire la probabilità di vittoria della Roma.",
-            "pt": "A vitória da Roma em casa e as dificuldades do Sporting como visitante elevam a probabilidade de vitória da Roma."
+            "en": "Lens's tendency to score at home and Bodø/Glimt's goal-scoring profile away from home make it likely that both teams will find the net.",
+            "es": "El historial de goles en casa del Lens y la estructura ofensiva del Bodø/Glimt como visitante hacen probable que ambos equipos logren marcar.",
+            "de": "Die Neigung von Lens, im eigenen Stadion Tore zu erzielen, und die Torgefährlichkeit von Bodø/Glimt auf fremden Plätzen machen es wahrscheinlich, dass beide Mannschaften treffen.",
+            "fr": "Le penchant de Lens à marquer à domicile et la force offensive de Bodø/Glimt en déplacement rendent plausible que les deux équipes trouvent le chemin des filets.",
+            "it": "La tendenza del Lens a segnare in casa e la struttura offensiva del Bodø/Glimt in trasferta rendono probabile che entrambe le squadre riescano a realizzare dei gol.",
+            "pt": "A tendência de gols do Lens em casa e a estrutura ofensiva do Bodø/Glimt fora de casa tornam provável que os dois times marquem."
           },
-          "skor": "0-0",
-          "tuttu": false
+          "skor": null,
+          "tuttu": null
         },
         {
-          "mac_id": "afc6d69dfe736e86d3cab235f91c2c27",
+          "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
           "lig": "soccer_uefa_champs_league",
-          "ev_sahibi": "Manchester United",
-          "deplasman": "RB Leipzig",
-          "baslama_utc": "2026-12-08T20:00:00Z",
+          "ev_sahibi": "PSV Eindhoven",
+          "deplasman": "Atlético Madrid",
+          "baslama_utc": "2026-12-09T20:00:00Z",
           "kod": "kg_var",
-          "olasilik": 0.6225,
-          "gerekce": "Manchester United'ın son maçlarındaki gollü beraberlikleri ve RB Leipzig'in yüksek skorlu maçları, iki takımın da gol atma ihtimalini güçlendiriyor.",
+          "olasilik": 0.5879,
+          "gerekce": "PSV'nin evindeki golcü kimliği ve Atlético Madrid'in deplasmanlarda gol bulma potansiyeli, karşılıklı gollerin gelme ihtimalini artırıyor.",
           "gerekce_ceviri": {
-            "en": "Manchester United's recent matches ending in goalful draws and RB Leipzig's high-scoring games both strengthen the probability that both teams will score.",
-            "es": "Las recientes igualadas con goles de Manchester United y los partidos de alta puntuación del RB Leipzig refuerzan la probabilidad de que ambos equipos marquen.",
-            "de": "Die torreichen Unentschieden von Manchester United in den jüngsten Spielen und die Partien mit hohen Torergebnissen von RB Leipzig sprechen dafür, dass beide Teams die Wahrscheinlichkeit haben, ein Tor zu erzielen.",
-            "fr": "Les matchs récents de Manchester United se sont souvent terminés sur des nuls avec des buts, et les rencontres à score élevé de RB Leipzig renforcent la probabilité que les deux équipes marquent.",
-            "it": "Le recenti partite di Manchester United con pareggi ricchi di gol e quelle ad alto punteggio del RB Leipzig rafforzano la probabilità che entrambe le squadre segnino.",
-            "pt": "As partidas recentes do Manchester United, com empates com gols, e os jogos de placar alto do RB Leipzig reforçam a probabilidade de que as duas equipes marquem."
+            "en": "PSV's goal-scoring presence at home and Atlético Madrid's potential to find the net on the road raise the probability of both teams scoring.",
+            "es": "La identidad goleadora del PSV en casa y el potencial del Atlético de Madrid para marcar a domicilio aumentan la probabilidad de que ambos equipos anoten.",
+            "de": "PSV's goal threat at home and Atlético Madrid's ability to find the net on the road increase the probability that both teams score.",
+            "fr": "La capacité de buteur de PSV à domicile et le potentiel offensif d'Atlético Madrid en déplacement augmentent la probabilité que les deux équipes marquent.",
+            "it": "L'identità del goleador di casa del PSV e il potenziale offensivo dell'Atlético Madrid in trasferta aumentano la probabilità che entrambe le squadre segnino.",
+            "pt": "A identidade goleadora do PSV em casa e o potencial do Atlético de Madrid de marcar gols como visitante aumentam a probabilidade de ambas as equipes marcarem."
           },
-          "skor": "1-1",
-          "tuttu": true
+          "skor": null,
+          "tuttu": null
         }
       ],
       "elenenler": [
         {
-          "mac_id": "87632464088d5ba058a6778feb2dc1a7",
+          "mac_id": "d4ac366d8f949adc772695474ea5487e",
           "lig": "soccer_uefa_champs_league",
-          "ev_sahibi": "Bayern Munich",
-          "deplasman": "Slavia Praha",
-          "baslama_utc": "2026-12-08T20:00:00Z",
-          "neden": "Bayern'deki çok sayıda kilit oyuncu sakatlığı, maçın gidişatını belirsizleştiriyor.",
+          "ev_sahibi": "Liverpool",
+          "deplasman": "Porto",
+          "baslama_utc": "2026-12-09T20:00:00Z",
+          "neden": "Liverpool'un önemli eksikleri ve Porto'nun formda olması, Liverpool galibiyeti olasılığını düşürüyor.",
           "neden_ceviri": {
-            "en": "Numerous key player injuries at Bayern make the course of the match uncertain.",
-            "es": "Las numerosas lesiones de jugadores clave en el Bayern hacen que el desarrollo del partido sea incierto.",
-            "de": "Die zahlreichen Ausfälle wichtiger Schlüsselspieler bei Bayern machen den Verlauf des Spiels ungewiss.",
-            "fr": "Le nombre élevé de joueurs clés blessés au Bayern rend l'évolution du match incertaine.",
-            "it": "Le numerose assenze di giocatori chiave nel Bayern rendono incerto l'andamento della partita.",
-            "pt": "Muitas lesões de jogadores-chave no Bayern estão tornando o rumo da partida incerto."
+            "en": "Liverpool's key absences and Porto's good form reduce the probability of a Liverpool win.",
+            "es": "Las importantes ausencias del Liverpool y la buena forma del Porto reducen la probabilidad de victoria del Liverpool.",
+            "de": "Liverpools wichtige Ausfälle und die gute Form von Porto senken die Wahrscheinlichkeit eines Liverpool-Siegs.",
+            "fr": "Les absences importantes de Liverpool et la bonne forme du FC Porto font baisser la probabilité d'une victoire de Liverpool.",
+            "it": "I segreti delle formazioni: l'assenza di giocatori chiave del Liverpool e la buona forma del Porto riducono la probabilità di una vittoria dei Reds.",
+            "pt": "Os desfalques importantes do Liverpool e a boa fase do Porto reduzem a probabilidade de vitória do Liverpool."
           }
         },
         {
-          "mac_id": "85c1782488b30523109ebc391efbd6b0",
+          "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
           "lig": "soccer_uefa_champs_league",
-          "ev_sahibi": "Viking FK",
-          "deplasman": "Feyenoord",
-          "baslama_utc": "2026-12-08T17:45:00Z",
-          "neden": "Feyenoord'un son dönemdeki galibiyet alamama serisi ve Viking'in evdeki performansı, 'iki takım da gol atar' seçeneğini riskli hale getiriyor.",
+          "ev_sahibi": "ŠK Slovan Bratislava",
+          "deplasman": "Shakhtar Donetsk",
+          "baslama_utc": "2026-12-09T17:45:00Z",
+          "neden": "Her iki takımın da son dönemdeki formsuzluğu ve gol yollarındaki sıkıntıları, yüksek gol beklentisini zayıflatıyor.",
           "neden_ceviri": {
-            "en": "Feyenoord's recent run without a win and Viking's home form make the \"both teams to score\" outcome a risky proposition.",
-            "es": "La racha sin victorias de Feyenoord en los últimos tiempos y el rendimiento de Viking en casa hacen que la opción \"ambos equipos marcan\" resulte arriesgada.",
-            "de": "Die anhaltende Siegesflaute von Feyenoord und die Heimleistung von Viking machen die Option „beide Teams treffen\" riskant.",
-            "fr": "La série récente de Feyenoord sans victoire et la performance de Viking à domicile rendent l'option « les deux équipes marquent » risquée.",
-            "it": "La lunga serie di partite senza vittorie del Feyenoord e il rendimento casalingo del Viking rendono l'opzione \"entrambe le squadre segnano\" più rischiosa.",
-            "pt": "O histórico recente de jogos sem vitória do Feyenoord e o desempenho do Viking em casa tornam a opção 'as duas equipes marcam' arriscada."
-          }
-        },
-        {
-          "mac_id": "be2b45def43d95fa2344420b4290e22c",
-          "lig": "soccer_uefa_champs_league",
-          "ev_sahibi": "Napoli",
-          "deplasman": "Club Brugge",
-          "baslama_utc": "2026-12-08T20:00:00Z",
-          "neden": "Napoli'nin son dönemdeki beraberlik ağırlıklı sonuçları ve Club Brugge'un gruptaki avantajlı durumu, 'iki takım da gol atar' seçeneğini daha az olası kılıyor.",
-          "neden_ceviri": {
-            "en": "Napoli's recent results, which have often ended in draws, and Club Brugge's advantageous position in the group make the \"both teams to score\" outcome less likely.",
-            "es": "Los recientes resultados de empate del Napoli y la ventaja de Club Brugge en el grupo hacen que la opción de que ambos equipos marquen sea menos probable.",
-            "de": "Napolis jüngste Ergebnisse mit vielen Unentschieden und die günstige Ausgangslage von Club Brugge in der Gruppe machen das Szenario „beide Teams treffen\" weniger wahrscheinlich.",
-            "fr": "Les résultats récents de Naples, marqués par de nombreux matchs nuls, et la position favorable de Club Brugge dans le groupe rendent l'option « les deux équipes marquent » moins probable.",
-            "it": "Gli esiti di pareggio recenti del Napoli e la posizione di vantaggio del Club Brugge nel girone rendono l'opzione 'entrambe le squadre segnano' meno probabile.",
-            "pt": "Os resultados recentes do Napoli, com predominância de empates, e a posição vantajosa do Club Brugge no grupo tornam a opção \"ambas as equipes marcam\" menos provável."
+            "en": "Both teams' recent loss of form and their struggles in front of goal weaken the expectation of a high-scoring match.",
+            "es": "La falta de forma reciente de ambos equipos y sus problemas para marcar goles debilitan la expectativa de un partido con muchos goles.",
+            "de": "Die schwache Form beider Mannschaften in letzter Zeit und ihre Probleme beim Torabschluss schwächen die Erwartung vieler Tore ab.",
+            "fr": "Les difficultés actuelles des deux équipes, qui traversent une période de méforme et peinent à trouver le chemin des filets, affaiblissent l'attente d'un match riche en buts.",
+            "it": "Entrambe le squadre attraversano un periodo di forma deludente e hanno difficoltà sotto porta, il che indebolisce l'aspettativa di una partita ricca di reti.",
+            "pt": "Ambas as equipes estão em má fase recente e têm dificuldades para marcar gols, o que enfraquece a expectativa de muitos gols."
           }
         }
       ],
-      "tutan": 2,
-      "sonuclanan": 3
+      "tutan": 0,
+      "sonuclanan": 0
     },
     "genel": {
       "gun": 8,
@@ -4278,209 +4118,6 @@
   },
   "kombinasyonlar": {
     "gunler": [
-      {
-        "tarih": "2026-12-09",
-        "paketler": {
-          "saglam": {
-            "ad": "Sağlam",
-            "olasilik": 0.6276,
-            "mantik": "Liverpool Anfield'da yüksek hücum gücüne sahipken, grupta puan arayan Shakhtar ve PSV'nin eksiklerinden yararlanmak isteyen Atlético Madrid deplasmanda en az bir gol bulacaktır.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Liverpool, with its strong attacking power at Anfield, faces opponents Shakhtar and PSV, who are looking for points in the group, while Atlético Madrid, seeking to exploit the shortcomings of its away opponents, is likely to find at least one goal on the road.",
-              "es": "Liverpool, con su gran potencia ofensiva en Anfield, y el Atlético de Madrid, que buscará aprovechar las carencias de Shakhtar y PSV en la lucha por puntos del grupo, tendrán probabilidad de marcar al menos un gol en el partido de visitante.",
-              "fr": "Liverpool, qui dispose d'une forte capacité offensive à Anfield, et l'Atlético Madrid, qui voudra profiter des faiblesses de Shakhtar et du PSV en quête de points dans le groupe, marqueront très probablement au moins un but à l'extérieur.",
-              "it": "Il Liverpool, forte di un'elevata capacità offensiva ad Anfield, e l'Atletico Madrid, che in trasferta cercherà di sfruttare le assenze di Shakhtar e PSV alla ricerca di punti nel girone, segneranno almeno un gol.",
-              "pt": "Liverpool, Anfield'da yüksek hücum gücüne sahip olduğu için... \n\nTranslation:\n\nO Liverpool, no Anfield, tem um poder ofensivo elevado, enquanto o Atlético de Madrid, que quer tirar proveito das fragilidades de Shakhtar e PSV, que buscam pontos no grupo, deverá marcar pelo menos um gol como visitante.",
-              "de": "Liverpool verfügt in Anfield über eine hohe Offensivkraft, und Shakhtar sowie PSV, die in der Gruppe Punkte suchen, dürften gegen Atlético Madrid, das die Schwächen der Gegner ausnutzen will, mindestens ein Tor erzielen."
-            },
-            "secimler": [
-              {
-                "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
-                "lig": "soccer_uefa_champs_league",
-                "ev_sahibi": "ŠK Slovan Bratislava",
-                "deplasman": "Shakhtar Donetsk",
-                "baslama_utc": "2026-12-09T17:45:00Z",
-                "kod": "dep_gol",
-                "etiket": "Shakhtar Donetsk en az 1 gol atar",
-                "olasilik": 0.8663,
-                "skor": "0-3",
-                "tuttu": true
-              },
-              {
-                "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
-                "lig": "soccer_uefa_champs_league",
-                "ev_sahibi": "PSV Eindhoven",
-                "deplasman": "Atlético Madrid",
-                "baslama_utc": "2026-12-09T20:00:00Z",
-                "kod": "dep_gol",
-                "etiket": "Atlético Madrid en az 1 gol atar",
-                "olasilik": 0.824,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "d4ac366d8f949adc772695474ea5487e",
-                "lig": "soccer_uefa_champs_league",
-                "ev_sahibi": "Liverpool",
-                "deplasman": "Porto",
-                "baslama_utc": "2026-12-09T20:00:00Z",
-                "kod": "ev_gol",
-                "etiket": "Liverpool en az 1 gol atar",
-                "olasilik": 0.8791,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 1
-          },
-          "dengeli": {
-            "ad": "Dengeli",
-            "olasilik": 0.2535,
-            "mantik": "Slovan grupta puansızken Shakhtar avantajlı; Arsenal ve Real Madrid kazanmak için açık oynarken LASK-Fenerbahçe mücadelesi dengeli ve kontrollü geçmeye aday görünüyor.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Slovan, grupta henüz puan alamamışken Shakhtar avantajlı görünüyor; Arsenal ve Real Madrid ise kazanmak için açık bir oyun oynarken LASK-Fenerbahçe mücadelesinin dengeli ve kontrollü geçmesi bekleniyor.",
-              "es": "Slovan, grupta puansızken Shakhtar'ın avantajlı olduğu bir maç; Arsenal ve Real Madrid kazanmak için açık oynarken LASK-Fenerbahçe mücadelesi ise dengeli ve kontrollü geçmeye aday görünüyor.",
-              "de": "Slovan, das in der Gruppe noch ohne Punkte ist, gilt gegen Shakhtar als der Benachteiligte; Arsenal und Real Madrid spielen auf Sieg und offensiv, während die Partie LASK – Fenerbahçe ausgeglichen und kontrolliert zu verlaufen verspricht.",
-              "fr": "Le Slovan, sans le moindre point dans le groupe, est défavorisé face au Shakhtar ; Arsenal et le Real Madrid, qui jouent pour gagner, semblent prêts à un jeu ouvert, tandis que la rencontre LASK-Fenerbahçe paraît devoir être équilibrée et maîtrisée.",
-              "it": "Lo Slovan, a zero punti nel girone, è in una posizione di svantaggio rispetto allo Shakhtar, mentre Arsenal e Real Madrid, che cercano la vittoria, si presentano con un gioco aperto; la sfida LASK-Fenerbahçe appare destinata a essere equilibrata e controllata.",
-              "pt": "Na tabela do grupo, o Slovan está sem pontos, então o Shakhtar parte em vantagem; já Arsenal e Real Madrid devem jogar de forma aberta para vencer, enquanto o confronto LASK-Fenerbahçe tem tudo para ser equilibrado e controlado."
-            },
-            "secimler": [
-              {
-                "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
-                "lig": "soccer_uefa_champs_league",
-                "ev_sahibi": "ŠK Slovan Bratislava",
-                "deplasman": "Shakhtar Donetsk",
-                "baslama_utc": "2026-12-09T17:45:00Z",
-                "kod": "X2_ust15",
-                "etiket": "Shakhtar Donetsk kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.6683,
-                "skor": "0-3",
-                "tuttu": true
-              },
-              {
-                "mac_id": "90941f0ac4b961cf3e119d5dce65ccfa",
-                "lig": "soccer_uefa_champs_league",
-                "ev_sahibi": "Arsenal",
-                "deplasman": "Real Madrid",
-                "baslama_utc": "2026-12-09T20:00:00Z",
-                "kod": "12",
-                "etiket": "Maç berabere bitmez, bir takım kazanır",
-                "olasilik": 0.7558,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "1acb765b628f5ee04071df556d5fe842",
-                "lig": "soccer_uefa_champs_league",
-                "ev_sahibi": "LASK",
-                "deplasman": "Fenerbahce",
-                "baslama_utc": "2026-12-09T20:00:00Z",
-                "kod": "alt35",
-                "etiket": "Maçta toplam en fazla 3 gol olur (0 ile 3 arası)",
-                "olasilik": 0.7196,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "d4ac366d8f949adc772695474ea5487e",
-                "lig": "soccer_uefa_champs_league",
-                "ev_sahibi": "Liverpool",
-                "deplasman": "Porto",
-                "baslama_utc": "2026-12-09T20:00:00Z",
-                "kod": "1X_ust15",
-                "etiket": "Liverpool kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.6973,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 1
-          },
-          "cesur": {
-            "ad": "Cesur",
-            "olasilik": 0.0642,
-            "mantik": "Shakhtar son sıradaki rakibini geçebilecek güçte; PSV-Atlético ve Lens-Bodø maçlarında karşılıklı skorlar beklenirken Stuttgart evinde, Liverpool mücadelesinde ise yüksek skor öne çıkıyor.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Shakhtar looks strong enough to beat its next opponent. In the PSV-Atlético and Lens-Bodø matches, both-teams-to-score outcomes are expected, while Stuttgart stands out at home and, in the Liverpool clash, a high-scoring game is the main expectation.",
-              "es": "El Shakhtar tiene la fuerza para superar a su próximo rival; en los partidos PSV-Atlético y Lens-Bodø se espera que ambos equipos marquen, mientras que el Stuttgart en casa y el duelo ante el Liverpool apuntan a un marcador alto.",
-              "de": "Shakhtar ist stark genug, um seinen nächsten Gegner zu besiegen. Bei den Partien PSV–Atlético und Lens–Bodø wird mit beidseitigen Torerfolgen gerechnet, während Stuttgart zu Hause und im Duell mit Liverpool eine hohe Toranzahl wahrscheinlicher erscheint.",
-              "fr": "Shakhtar est de taille à battre son prochain adversaire ; dans les matchs PSV-Atlético et Lens-Bodø, les deux équipes devraient marquer, tandis que Stuttgart à domicile et le duel face à Liverpool laissent entrevoir un nombre élevé de buts.",
-              "it": "Lo Shakhtar è in grado di superare il suo prossimo avversario; nelle partite PSV-Atlético e Lens-Bodø si prevedono entrambe le squadre a segno, mentre lo Stoccarda in casa e la sfida contro il Liverpool vedono in primo piano un punteggio elevato.",
-              "pt": "O Shakhtar tem força suficiente para vencer o próximo adversário; nas partidas PSV-Atlético e Lens-Bodø espera-se que ambas as equipes marquem, enquanto o Stuttgart, em casa, e o confronto com o Liverpool apontam para um placar com muitos gols."
-            },
-            "secimler": [
-              {
-                "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
-                "lig": "soccer_uefa_champs_league",
-                "ev_sahibi": "ŠK Slovan Bratislava",
-                "deplasman": "Shakhtar Donetsk",
-                "baslama_utc": "2026-12-09T17:45:00Z",
-                "kod": "2",
-                "etiket": "Shakhtar Donetsk kazanır",
-                "olasilik": 0.5917,
-                "skor": "0-3",
-                "tuttu": true
-              },
-              {
-                "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
-                "lig": "soccer_uefa_champs_league",
-                "ev_sahibi": "PSV Eindhoven",
-                "deplasman": "Atlético Madrid",
-                "baslama_utc": "2026-12-09T20:00:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5879,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
-                "lig": "soccer_uefa_champs_league",
-                "ev_sahibi": "RC Lens",
-                "deplasman": "Bodø/Glimt",
-                "baslama_utc": "2026-12-09T20:00:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.593,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "2de9daab886f1298c62e23c7439b5a81",
-                "lig": "soccer_uefa_champs_league",
-                "ev_sahibi": "VfB Stuttgart",
-                "deplasman": "Lille",
-                "baslama_utc": "2026-12-09T20:00:00Z",
-                "kod": "1",
-                "etiket": "VfB Stuttgart kazanır",
-                "olasilik": 0.537,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "d4ac366d8f949adc772695474ea5487e",
-                "lig": "soccer_uefa_champs_league",
-                "ev_sahibi": "Liverpool",
-                "deplasman": "Porto",
-                "baslama_utc": "2026-12-09T20:00:00Z",
-                "kod": "ust",
-                "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-                "olasilik": 0.5796,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 1
-          }
-        }
-      },
       {
         "tarih": "2026-12-10",
         "paketler": {
@@ -4686,205 +4323,205 @@
       }
     ],
     "dun": {
-      "tarih": "2026-12-08",
+      "tarih": "2026-12-09",
       "paketler": {
         "saglam": {
           "ad": "Sağlam",
-          "olasilik": 0.6879,
-          "mantik": "Villarreal hücum gücüyle öne çıkarken, Roma ve Barcelona evlerinde yüksek gol beklentisine sahip; form durumları bol pozisyonlu ve üretken maçlara işaret ediyor.",
+          "olasilik": 0.6276,
+          "mantik": "Liverpool Anfield'da yüksek hücum gücüne sahipken, grupta puan arayan Shakhtar ve PSV'nin eksiklerinden yararlanmak isteyen Atlético Madrid deplasmanda en az bir gol bulacaktır.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "Villarreal stands out for its attacking strength, while Roma and Barcelona have high goal expectations at home; their form points to open, chance-filled and productive matches.",
-            "es": "Villarreal destaca por su poder ofensivo, mientras que Roma y Barcelona, en casa, tienen una alta expectativa de goles; su forma reciente apunta a partidos con muchas ocasiones y productivos.",
-            "de": "Villarreal besticht mit seiner Offensivkraft, während Roma und Barcelona im eigenen Stadion eine hohe Torerwartung haben; ihre Formkurven deuten auf torreiche und chancenreiche Partien hin.",
-            "fr": "Villarreal se distingue par sa puissance offensive, tandis que la Roma et le Barcelone, à domicile, ont une forte attente de buts ; leur forme laisse présager des rencontres riches en occasions et en buts.",
-            "it": "Villarreal si distingue per la sua potenza offensiva, mentre Roma e Barcellona, giocando in casa, hanno un'alta aspettativa di gol; la forma recente indica partite ricche di occasioni e produttive.",
-            "pt": "Villarreal se destaca pelo seu poder ofensivo, enquanto Roma e Barcelona, jogando em casa, têm alta expectativa de gols; a fase de forma de ambos aponta para partidas com muitas chances e produtivas."
+            "en": "Liverpool, with its strong attacking power at Anfield, faces opponents Shakhtar and PSV, who are looking for points in the group, while Atlético Madrid, seeking to exploit the shortcomings of its away opponents, is likely to find at least one goal on the road.",
+            "es": "Liverpool, con su gran potencia ofensiva en Anfield, y el Atlético de Madrid, que buscará aprovechar las carencias de Shakhtar y PSV en la lucha por puntos del grupo, tendrán probabilidad de marcar al menos un gol en el partido de visitante.",
+            "fr": "Liverpool, qui dispose d'une forte capacité offensive à Anfield, et l'Atlético Madrid, qui voudra profiter des faiblesses de Shakhtar et du PSV en quête de points dans le groupe, marqueront très probablement au moins un but à l'extérieur.",
+            "it": "Il Liverpool, forte di un'elevata capacità offensiva ad Anfield, e l'Atletico Madrid, che in trasferta cercherà di sfruttare le assenze di Shakhtar e PSV alla ricerca di punti nel girone, segneranno almeno un gol.",
+            "pt": "Liverpool, Anfield'da yüksek hücum gücüne sahip olduğu için... \n\nTranslation:\n\nO Liverpool, no Anfield, tem um poder ofensivo elevado, enquanto o Atlético de Madrid, que quer tirar proveito das fragilidades de Shakhtar e PSV, que buscam pontos no grupo, deverá marcar pelo menos um gol como visitante.",
+            "de": "Liverpool verfügt in Anfield über eine hohe Offensivkraft, und Shakhtar sowie PSV, die in der Gruppe Punkte suchen, dürften gegen Atlético Madrid, das die Schwächen der Gegner ausnutzen will, mindestens ein Tor erzielen."
           },
           "secimler": [
             {
-              "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+              "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
               "lig": "soccer_uefa_champs_league",
-              "ev_sahibi": "Villarreal",
-              "deplasman": "Sabah FK",
-              "baslama_utc": "2026-12-08T17:45:00Z",
-              "kod": "ust15",
-              "etiket": "Maçta en az 2 gol",
-              "olasilik": 0.9188,
-              "skor": "4-2",
+              "ev_sahibi": "ŠK Slovan Bratislava",
+              "deplasman": "Shakhtar Donetsk",
+              "baslama_utc": "2026-12-09T17:45:00Z",
+              "kod": "dep_gol",
+              "etiket": "Shakhtar Donetsk en az 1 gol atar",
+              "olasilik": 0.8663,
+              "skor": "0-3",
               "tuttu": true
             },
             {
-              "mac_id": "c9c3058395e023c35505d79c505f7c23",
+              "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
               "lig": "soccer_uefa_champs_league",
-              "ev_sahibi": "AS Roma",
-              "deplasman": "Sporting Lisbon",
-              "baslama_utc": "2026-12-08T20:00:00Z",
+              "ev_sahibi": "PSV Eindhoven",
+              "deplasman": "Atlético Madrid",
+              "baslama_utc": "2026-12-09T20:00:00Z",
+              "kod": "dep_gol",
+              "etiket": "Atlético Madrid en az 1 gol atar",
+              "olasilik": 0.824,
+              "skor": null,
+              "tuttu": null
+            },
+            {
+              "mac_id": "d4ac366d8f949adc772695474ea5487e",
+              "lig": "soccer_uefa_champs_league",
+              "ev_sahibi": "Liverpool",
+              "deplasman": "Porto",
+              "baslama_utc": "2026-12-09T20:00:00Z",
               "kod": "ev_gol",
-              "etiket": "AS Roma gol atar",
+              "etiket": "Liverpool en az 1 gol atar",
               "olasilik": 0.8791,
-              "skor": "0-0",
-              "tuttu": false
-            },
-            {
-              "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
-              "lig": "soccer_uefa_champs_league",
-              "ev_sahibi": "Barcelona",
-              "deplasman": "Manchester City",
-              "baslama_utc": "2026-12-08T20:00:00Z",
-              "kod": "ust15",
-              "etiket": "Maçta en az 2 gol",
-              "olasilik": 0.8517,
-              "skor": "2-1",
-              "tuttu": true
+              "skor": null,
+              "tuttu": null
             }
           ],
-          "tuttu": false,
-          "tutan": 2
+          "tuttu": null,
+          "tutan": 1
         },
         "dengeli": {
           "ad": "Dengeli",
-          "olasilik": 0.2464,
-          "mantik": "Villarreal ve Bayern Münih kaliteleriyle galibiyete yakınken, Manchester City deplasmanda üretken, Manchester United ve Leipzig maçında ise savunma zaafları karşılıklı golleri öne çıkarıyor.",
+          "olasilik": 0.2535,
+          "mantik": "Slovan grupta puansızken Shakhtar avantajlı; Arsenal ve Real Madrid kazanmak için açık oynarken LASK-Fenerbahçe mücadelesi dengeli ve kontrollü geçmeye aday görünüyor.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "Villarreal and Bayern Munich are close to a win based on their quality, while Manchester City is productive on the road, and in the Manchester United vs. Leipzig match, defensive weaknesses on both sides make mutual goals stand out.",
-            "es": "Con sus calidades, Villarreal y Bayern Múnich están cerca de la victoria, mientras que el Manchester City, productivo como visitante, y el Manchester United frente al Leipzig, con debilidades defensivas, hacen que los goles de ambos equipos destaquen.",
-            "de": "Villarreal und Bayern München sind dank ihrer Qualität einem Sieg nahe, während Manchester City auswärts produktiv ist und im Spiel gegen Manchester United und Leipzig Abwehrschwächen beider Seiten die Wahrscheinlichkeit von Toren auf beiden Seiten in den Vordergrund rücken.",
-            "fr": "Villarreal et le Bayern Munich, grâce à leur qualité, sont proches de la victoire, tandis que Manchester City, en déplacement, se montre productif, et que le match entre Manchester United et Leipzig, marqué par des faiblesses défensives des deux côtés, met en avant la probabilité de buts des deux équipes.",
-            "it": "Il Villarreal e il Bayern Monaco, grazie alla loro qualità, sono vicini alla vittoria, mentre il Manchester City in trasferta si distingue per la sua produttività; nella partita tra Manchester United e Lipsia, invece, le fragilità difensive rendono più probabili le reti da entrambe le parti.",
-            "pt": "Villarreal e Bayern de Munique estão próximos da vitória com suas qualidades, enquanto o Manchester City é produtivo fora de casa, e na partida entre Manchester United e Leipzig as fragilidades defensivas colocam em destaque os gols para ambos os lados."
+            "en": "Slovan, grupta henüz puan alamamışken Shakhtar avantajlı görünüyor; Arsenal ve Real Madrid ise kazanmak için açık bir oyun oynarken LASK-Fenerbahçe mücadelesinin dengeli ve kontrollü geçmesi bekleniyor.",
+            "es": "Slovan, grupta puansızken Shakhtar'ın avantajlı olduğu bir maç; Arsenal ve Real Madrid kazanmak için açık oynarken LASK-Fenerbahçe mücadelesi ise dengeli ve kontrollü geçmeye aday görünüyor.",
+            "de": "Slovan, das in der Gruppe noch ohne Punkte ist, gilt gegen Shakhtar als der Benachteiligte; Arsenal und Real Madrid spielen auf Sieg und offensiv, während die Partie LASK – Fenerbahçe ausgeglichen und kontrolliert zu verlaufen verspricht.",
+            "fr": "Le Slovan, sans le moindre point dans le groupe, est défavorisé face au Shakhtar ; Arsenal et le Real Madrid, qui jouent pour gagner, semblent prêts à un jeu ouvert, tandis que la rencontre LASK-Fenerbahçe paraît devoir être équilibrée et maîtrisée.",
+            "it": "Lo Slovan, a zero punti nel girone, è in una posizione di svantaggio rispetto allo Shakhtar, mentre Arsenal e Real Madrid, che cercano la vittoria, si presentano con un gioco aperto; la sfida LASK-Fenerbahçe appare destinata a essere equilibrata e controllata.",
+            "pt": "Na tabela do grupo, o Slovan está sem pontos, então o Shakhtar parte em vantagem; já Arsenal e Real Madrid devem jogar de forma aberta para vencer, enquanto o confronto LASK-Fenerbahçe tem tudo para ser equilibrado e controlado."
           },
           "secimler": [
             {
-              "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+              "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
               "lig": "soccer_uefa_champs_league",
-              "ev_sahibi": "Villarreal",
-              "deplasman": "Sabah FK",
-              "baslama_utc": "2026-12-08T17:45:00Z",
-              "kod": "1_ust15",
-              "etiket": "Villarreal kazanır ve maçta en az 2 gol",
-              "olasilik": 0.7784,
-              "skor": "4-2",
+              "ev_sahibi": "ŠK Slovan Bratislava",
+              "deplasman": "Shakhtar Donetsk",
+              "baslama_utc": "2026-12-09T17:45:00Z",
+              "kod": "X2_ust15",
+              "etiket": "Shakhtar Donetsk kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.6683,
+              "skor": "0-3",
               "tuttu": true
             },
             {
-              "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
+              "mac_id": "90941f0ac4b961cf3e119d5dce65ccfa",
               "lig": "soccer_uefa_champs_league",
-              "ev_sahibi": "Barcelona",
-              "deplasman": "Manchester City",
-              "baslama_utc": "2026-12-08T20:00:00Z",
-              "kod": "kg_var",
-              "etiket": "İki takım da gol atar",
-              "olasilik": 0.6563,
-              "skor": "2-1",
-              "tuttu": true
+              "ev_sahibi": "Arsenal",
+              "deplasman": "Real Madrid",
+              "baslama_utc": "2026-12-09T20:00:00Z",
+              "kod": "12",
+              "etiket": "Maç berabere bitmez, bir takım kazanır",
+              "olasilik": 0.7558,
+              "skor": null,
+              "tuttu": null
             },
             {
-              "mac_id": "87632464088d5ba058a6778feb2dc1a7",
+              "mac_id": "1acb765b628f5ee04071df556d5fe842",
               "lig": "soccer_uefa_champs_league",
-              "ev_sahibi": "Bayern Munich",
-              "deplasman": "Slavia Praha",
-              "baslama_utc": "2026-12-08T20:00:00Z",
-              "kod": "1_ust15",
-              "etiket": "Bayern Munich kazanır ve maçta en az 2 gol",
-              "olasilik": 0.7749,
-              "skor": "3-5",
-              "tuttu": false
+              "ev_sahibi": "LASK",
+              "deplasman": "Fenerbahce",
+              "baslama_utc": "2026-12-09T20:00:00Z",
+              "kod": "alt35",
+              "etiket": "Maçta toplam en fazla 3 gol olur (0 ile 3 arası)",
+              "olasilik": 0.7196,
+              "skor": null,
+              "tuttu": null
             },
             {
-              "mac_id": "afc6d69dfe736e86d3cab235f91c2c27",
+              "mac_id": "d4ac366d8f949adc772695474ea5487e",
               "lig": "soccer_uefa_champs_league",
-              "ev_sahibi": "Manchester United",
-              "deplasman": "RB Leipzig",
-              "baslama_utc": "2026-12-08T20:00:00Z",
-              "kod": "kg_var",
-              "etiket": "İki takım da gol atar",
-              "olasilik": 0.6225,
-              "skor": "1-1",
-              "tuttu": true
+              "ev_sahibi": "Liverpool",
+              "deplasman": "Porto",
+              "baslama_utc": "2026-12-09T20:00:00Z",
+              "kod": "1X_ust15",
+              "etiket": "Liverpool kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.6973,
+              "skor": null,
+              "tuttu": null
             }
           ],
-          "tuttu": false,
-          "tutan": 3
+          "tuttu": null,
+          "tutan": 1
         },
         "cesur": {
           "ad": "Cesur",
-          "olasilik": 0.0477,
-          "mantik": "Feyenoord ve Manchester United savunma sorunları yaşarken, dev randevularda iki yönlü yüksek tempo, ofansif güçlerin karşılıklı skor üretmesini ve gollü geçmesini destekliyor.",
+          "olasilik": 0.0642,
+          "mantik": "Shakhtar son sıradaki rakibini geçebilecek güçte; PSV-Atlético ve Lens-Bodø maçlarında karşılıklı skorlar beklenirken Stuttgart evinde, Liverpool mücadelesinde ise yüksek skor öne çıkıyor.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "Feyenoord and Manchester United are both experiencing defensive problems, and in this high-profile fixture, the high tempo on both sides supports their attacking strengths producing a goal-filled match with goals at both ends.",
-            "es": "Mientras Feyenoord y Manchester United atraviesan problemas defensivos, el alto ritmo de ida y vuelta en estos partidos de gran nivel favorece que las fuerzas ofensivas de ambos equipos generen goles y que el encuentro sea goleador.",
-            "de": "Während Feyenoord und Manchester United mit Abwehrproblemen zu kämpfen haben, sorgt das beidseitig hohe Tempo in diesen Spitzenbegegnungen dafür, dass die offensiven Kräfte beider Teams Tore erzielen und die Partie torreich verläuft.",
-            "fr": "Alors que Feyenoord et Manchester United rencontrent des problèmes défensifs, un match de tels géants devrait offrir un rythme élevé des deux côtés, favorisant des attaques capables de marquer chacune et une rencontre riche en buts.",
-            "it": "Mentre Feyenoord e Manchester United attraversano problemi difensivi, nei grandi incontri un ritmo elevato da entrambe le parti favorisce un gioco in cui le rispettive forze offensive producono reciprocamente occasioni e la partita tende a finire con molti gol.",
-            "pt": "Feyenoord e Manchester United estão enfrentando problemas defensivos, e em confrontos de peso como este, o ritmo intenso dos dois lados favorece gols de ambas as equipes e uma partida com muitos gols."
+            "en": "Shakhtar looks strong enough to beat its next opponent. In the PSV-Atlético and Lens-Bodø matches, both-teams-to-score outcomes are expected, while Stuttgart stands out at home and, in the Liverpool clash, a high-scoring game is the main expectation.",
+            "es": "El Shakhtar tiene la fuerza para superar a su próximo rival; en los partidos PSV-Atlético y Lens-Bodø se espera que ambos equipos marquen, mientras que el Stuttgart en casa y el duelo ante el Liverpool apuntan a un marcador alto.",
+            "de": "Shakhtar ist stark genug, um seinen nächsten Gegner zu besiegen. Bei den Partien PSV–Atlético und Lens–Bodø wird mit beidseitigen Torerfolgen gerechnet, während Stuttgart zu Hause und im Duell mit Liverpool eine hohe Toranzahl wahrscheinlicher erscheint.",
+            "fr": "Shakhtar est de taille à battre son prochain adversaire ; dans les matchs PSV-Atlético et Lens-Bodø, les deux équipes devraient marquer, tandis que Stuttgart à domicile et le duel face à Liverpool laissent entrevoir un nombre élevé de buts.",
+            "it": "Lo Shakhtar è in grado di superare il suo prossimo avversario; nelle partite PSV-Atlético e Lens-Bodø si prevedono entrambe le squadre a segno, mentre lo Stoccarda in casa e la sfida contro il Liverpool vedono in primo piano un punteggio elevato.",
+            "pt": "O Shakhtar tem força suficiente para vencer o próximo adversário; nas partidas PSV-Atlético e Lens-Bodø espera-se que ambas as equipes marquem, enquanto o Stuttgart, em casa, e o confronto com o Liverpool apontam para um placar com muitos gols."
           },
           "secimler": [
             {
-              "mac_id": "85c1782488b30523109ebc391efbd6b0",
+              "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
               "lig": "soccer_uefa_champs_league",
-              "ev_sahibi": "Viking FK",
-              "deplasman": "Feyenoord",
-              "baslama_utc": "2026-12-08T17:45:00Z",
-              "kod": "kg_ust",
-              "etiket": "İki takım da gol atar ve maçta en az 3 gol",
-              "olasilik": 0.4914,
-              "skor": "3-2",
+              "ev_sahibi": "ŠK Slovan Bratislava",
+              "deplasman": "Shakhtar Donetsk",
+              "baslama_utc": "2026-12-09T17:45:00Z",
+              "kod": "2",
+              "etiket": "Shakhtar Donetsk kazanır",
+              "olasilik": 0.5917,
+              "skor": "0-3",
               "tuttu": true
             },
             {
-              "mac_id": "c37eddcccf96c6e365db48d92361243e",
+              "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
               "lig": "soccer_uefa_champs_league",
-              "ev_sahibi": "Aston Villa",
-              "deplasman": "Paris Saint Germain",
-              "baslama_utc": "2026-12-08T20:00:00Z",
+              "ev_sahibi": "PSV Eindhoven",
+              "deplasman": "Atlético Madrid",
+              "baslama_utc": "2026-12-09T20:00:00Z",
               "kod": "kg_var",
-              "etiket": "İki takım da gol atar",
-              "olasilik": 0.5675,
-              "skor": "1-1",
-              "tuttu": true
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.5879,
+              "skor": null,
+              "tuttu": null
             },
             {
-              "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
+              "mac_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
               "lig": "soccer_uefa_champs_league",
-              "ev_sahibi": "Barcelona",
-              "deplasman": "Manchester City",
-              "baslama_utc": "2026-12-08T20:00:00Z",
-              "kod": "kg_ust",
-              "etiket": "İki takım da gol atar ve maçta en az 3 gol",
-              "olasilik": 0.5611,
-              "skor": "2-1",
-              "tuttu": true
-            },
-            {
-              "mac_id": "be2b45def43d95fa2344420b4290e22c",
-              "lig": "soccer_uefa_champs_league",
-              "ev_sahibi": "Napoli",
-              "deplasman": "Club Brugge",
-              "baslama_utc": "2026-12-08T20:00:00Z",
+              "ev_sahibi": "RC Lens",
+              "deplasman": "Bodø/Glimt",
+              "baslama_utc": "2026-12-09T20:00:00Z",
               "kod": "kg_var",
-              "etiket": "İki takım da gol atar",
-              "olasilik": 0.587,
-              "skor": "2-1",
-              "tuttu": true
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.593,
+              "skor": null,
+              "tuttu": null
             },
             {
-              "mac_id": "afc6d69dfe736e86d3cab235f91c2c27",
+              "mac_id": "2de9daab886f1298c62e23c7439b5a81",
               "lig": "soccer_uefa_champs_league",
-              "ev_sahibi": "Manchester United",
-              "deplasman": "RB Leipzig",
-              "baslama_utc": "2026-12-08T20:00:00Z",
-              "kod": "kg_ust",
-              "etiket": "İki takım da gol atar ve maçta en az 3 gol",
-              "olasilik": 0.5193,
-              "skor": "1-1",
-              "tuttu": false
+              "ev_sahibi": "VfB Stuttgart",
+              "deplasman": "Lille",
+              "baslama_utc": "2026-12-09T20:00:00Z",
+              "kod": "1",
+              "etiket": "VfB Stuttgart kazanır",
+              "olasilik": 0.537,
+              "skor": null,
+              "tuttu": null
+            },
+            {
+              "mac_id": "d4ac366d8f949adc772695474ea5487e",
+              "lig": "soccer_uefa_champs_league",
+              "ev_sahibi": "Liverpool",
+              "deplasman": "Porto",
+              "baslama_utc": "2026-12-09T20:00:00Z",
+              "kod": "ust",
+              "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+              "olasilik": 0.5796,
+              "skor": null,
+              "tuttu": null
             }
           ],
-          "tuttu": false,
-          "tutan": 4
+          "tuttu": null,
+          "tutan": 1
         }
       }
     },
