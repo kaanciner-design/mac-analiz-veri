@@ -738,5 +738,194 @@
     "maliyet_usd": 0.00715,
     "ogrenme": {},
     "kayit_utc": "2026-12-08T05:42:26Z"
+  },
+  "2026-12-10": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "1d860010d70f018a5ea87b50f00d44de",
+            "lig": "soccer_uefa_europa_league",
+            "ev_sahibi": "Benfica",
+            "deplasman": "OFI Crete",
+            "baslama_utc": "2026-12-10T20:00:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.912,
+            "olasilik_ham": 0.912
+          },
+          {
+            "mac_id": "0a39ca511dc2a00eddcfdbdef9235655",
+            "lig": "soccer_uefa_europa_league",
+            "ev_sahibi": "Hapoel Be'er Sheva",
+            "deplasman": "Juventus",
+            "baslama_utc": "2026-12-10T17:45:00Z",
+            "kod": "dep_gol",
+            "etiket": "Juventus en az 1 gol atar",
+            "olasilik": 0.9238,
+            "olasilik_ham": 0.9238
+          },
+          {
+            "mac_id": "d62405187df08a62c8248b1e99618f92",
+            "lig": "soccer_uefa_europa_league",
+            "ev_sahibi": "Bournemouth",
+            "deplasman": "Viktoria Plzeň",
+            "baslama_utc": "2026-12-10T20:00:00Z",
+            "kod": "1X",
+            "etiket": "Bournemouth kazanır ya da maç berabere biter",
+            "olasilik": 0.9283,
+            "olasilik_ham": 0.9283
+          }
+        ],
+        "olasilik": 0.7821,
+        "mantik": "Benfica hücumda yüksek üretkenliğe sahipken, son beş Avrupa randevusunu kazanan Bournemouth evinde son derece dirençli duruyor; Juventus ise zayıf rakibi karşısında gol bulmakta zorlanmayacaktır.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Benfica has high attacking productivity, while Bournemouth, who have won their last five European home matches, look extremely resilient at home; Juventus, meanwhile, should not struggle to find the net against a weaker opponent.",
+          "es": "Benfica tiene una alta productividad en ataque, mientras que el Bournemouth, que ha ganado sus últimos cinco partidos europeos, se muestra muy resistente en casa; por su parte, la Juventus no tendrá dificultades para marcar goles ante su débil rival.",
+          "de": "Benfica verfügt im Angriff über eine hohe Torgefährlichkeit, während Bournemouth, das in den letzten fünf europäischen Spielen siegreich war, auf eigenem Platz äußerst widerstandsfähig auftritt; Juventus wird es gegen den schwächeren Gegner dagegen nicht schwerfallen, Tore zu erzielen.",
+          "fr": "Benfica possède une grande efficacité offensive, tandis que Bournemouth, qui a remporté ses cinq derniers matchs européens, se montre extrêmement solide à domicile ; quant à la Juventus, elle ne devrait pas avoir de mal à trouver le chemin des filets face à un adversaire plus faible.",
+          "it": "Il Benfica mantiene un'elevata produttività offensiva, mentre il Bournemouth, che ha vinto le ultime cinque sfide europee, si dimostra estremamente resistente in casa; la Juventus, invece, non dovrebbe avere difficoltà a trovare la rete contro un avversario debole.",
+          "pt": "Benfica tem alta produtividade no ataque, enquanto o Bournemouth, que venceu seus últimos cinco compromissos europeus, se mostra extremamente resistente em casa; já a Juventus não deverá ter dificuldade para marcar gols diante de um adversário fraco."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "29b7977e60b22e9a6f53559a55d5c4e9",
+            "lig": "soccer_uefa_europa_league",
+            "ev_sahibi": "AZ Alkmaar",
+            "deplasman": "SK Sturm Graz",
+            "baslama_utc": "2026-12-10T17:45:00Z",
+            "kod": "1X_ust15",
+            "etiket": "AZ Alkmaar kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7226,
+            "olasilik_ham": 0.7226
+          },
+          {
+            "mac_id": "1d860010d70f018a5ea87b50f00d44de",
+            "lig": "soccer_uefa_europa_league",
+            "ev_sahibi": "Benfica",
+            "deplasman": "OFI Crete",
+            "baslama_utc": "2026-12-10T20:00:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.769,
+            "olasilik_ham": 0.769
+          },
+          {
+            "mac_id": "0a39ca511dc2a00eddcfdbdef9235655",
+            "lig": "soccer_uefa_europa_league",
+            "ev_sahibi": "Hapoel Be'er Sheva",
+            "deplasman": "Juventus",
+            "baslama_utc": "2026-12-10T17:45:00Z",
+            "kod": "2",
+            "etiket": "Juventus kazanır",
+            "olasilik": 0.762,
+            "olasilik_ham": 0.762
+          },
+          {
+            "mac_id": "d62405187df08a62c8248b1e99618f92",
+            "lig": "soccer_uefa_europa_league",
+            "ev_sahibi": "Bournemouth",
+            "deplasman": "Viktoria Plzeň",
+            "baslama_utc": "2026-12-10T20:00:00Z",
+            "kod": "1_ust15",
+            "etiket": "Bournemouth kazanır ve maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7103,
+            "olasilik_ham": 0.7103
+          }
+        ],
+        "olasilik": 0.3007,
+        "mantik": "Son beş resmi müsabakasında dört galibiyet alan Juventus ve grupta kayıpsız ilerleyen Bournemouth kaliteleriyle öne çıkıyor; Benfica ile AZ Alkmaar maçlarında ise taraf üstünlükleri gollü geçmeye aday.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Juventus, which has won four of its last five official matches, and Bournemouth, unbeaten so far in the group stage, stand out for their quality; in the Benfica and AZ Alkmaar matches, the sides' advantages are likely to produce goals.",
+          "es": "Tras cuatro victorias en sus últimos cinco partidos oficiales, la Juventus destaca por su calidad, al igual que el Bournemouth, que avanza invicto en el grupo; en los duelos contra el Benfica y el AZ Alkmaar, en cambio, es probable que los equipos marquen goles.",
+          "de": "Juventus, das in seinen letzten fünf offiziellen Spielen vier Siege feierte, und Bournemouth, das in der Gruppe ungeschlagen weiterkommt, stechen durch ihre Qualität hervor; bei den Partien Benfica gegen AZ Alkmaar dürfte die Mannschaftsüberlegenheit hingegen mit vielen Toren einhergehen.",
+          "fr": "Après quatre victoires lors de ses cinq derniers matchs officiels, la Juventus, tout comme Bournemouth, qui progresse sans défaite dans sa poule, se distingue par sa qualité ; en revanche, dans les rencontres Benfica – AZ Alkmaar, la supériorité de l'une ou l'autre équipe devrait se traduire par un match à buts.",
+          "it": "Nelle sue ultime cinque partite ufficiali, la Juventus ha ottenuto quattro vittorie, mentre il Bournemouth, imbattuto nel girone, si distingue per la sua qualità; nelle sfide tra Benfica e AZ Alkmaar, invece, il pronostico di una partita con 3 o più gol è destinato a rivelarsi una probabilità concreta.",
+          "pt": "Juventus, que venceu quatro das suas últimas cinco partidas oficiais, e o Bournemouth, que avança invicto na fase de grupos, se destacam pela qualidade. Já nos jogos contra o Benfica e o AZ Alkmaar, a probabilidade de as equipes marcarem gols é alta."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "125a811d4892638eccd0ef01051664c9",
+            "lig": "soccer_uefa_europa_league",
+            "ev_sahibi": "Bayer Leverkusen",
+            "deplasman": "Besiktas JK",
+            "baslama_utc": "2026-12-10T20:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5612,
+            "olasilik_ham": 0.5612
+          },
+          {
+            "mac_id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+            "lig": "soccer_uefa_europa_league",
+            "ev_sahibi": "Lech Poznań",
+            "deplasman": "Ferencváros TC",
+            "baslama_utc": "2026-12-10T20:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5786,
+            "olasilik_ham": 0.5786
+          },
+          {
+            "mac_id": "8db8757f07e81f9737b3023f4f23a6c7",
+            "lig": "soccer_uefa_europa_league",
+            "ev_sahibi": "Rennes",
+            "deplasman": "Dinamo Zagreb",
+            "baslama_utc": "2026-12-10T17:45:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5704,
+            "olasilik_ham": 0.5704
+          },
+          {
+            "mac_id": "0a39ca511dc2a00eddcfdbdef9235655",
+            "lig": "soccer_uefa_europa_league",
+            "ev_sahibi": "Hapoel Be'er Sheva",
+            "deplasman": "Juventus",
+            "baslama_utc": "2026-12-10T17:45:00Z",
+            "kod": "2_fark2",
+            "etiket": "Juventus en az 2 gol farkla kazanır",
+            "olasilik": 0.5453,
+            "olasilik_ham": 0.5453
+          },
+          {
+            "mac_id": "7a3ee787c3b9e721e3198a75f1c73f6c",
+            "lig": "soccer_uefa_europa_league",
+            "ev_sahibi": "Jagiellonia Białystok",
+            "deplasman": "Crystal Palace",
+            "baslama_utc": "2026-12-10T17:45:00Z",
+            "kod": "2",
+            "etiket": "Crystal Palace kazanır",
+            "olasilik": 0.5849,
+            "olasilik_ham": 0.5849
+          }
+        ],
+        "olasilik": 0.0591,
+        "mantik": "Formda hücum hatlarıyla Bayer Leverkusen ve Beşiktaş karşılıklı skor üretmeye yatkın; Juventus deplasmanda rahat bir galibiyete yakınken Rennes ve Crystal Palace maçlarında yüksek skorlar beklenebilir.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Both Bayer Leverkusen and Beşiktaş have attacking lines that tend to produce goals at both ends, while Juventus look close to a comfortable away win; high-scoring games can be expected in the Rennes and Crystal Palace matches.",
+          "es": "En forma, Bayer Leverkusen y Beşiktaş tienden a producir partidos con goles para ambos equipos; mientras que la Juventus, como visitante, está cerca de una victoria cómoda, en los partidos contra Rennes y Crystal Palace se pueden esperar marcadores altos.",
+          "de": "In der Form sind die Offensivreihen von Bayer Leverkusen und Beşiktaş torgefährlich, sodass beide Teams zu einem offenen Schlagabtausch neigen; Juventus steht auswärts kurz vor einem souveränen Sieg, während in den Partien Rennes gegen Crystal Palace torreiche Ergebnisse zu erwarten sind.",
+          "fr": "En forme, les lignes offensives du Bayer Leverkusen et de Beşiktaş ont tendance à produire des matchs à but partagé ; la Juventus, en déplacement, est proche d'une victoire aisée, tandis que les rencontres Rennes et Crystal Palace pourraient voir plusieurs buts.",
+          "it": "In forma attuale, sia il Bayer Leverkusen che il Beşiktaş tendono a produrre gol da entrambe le parti grazie alle loro linee offensive; la Juventus, in trasferta, è vicina a una vittoria comoda, mentre nelle partite contro Rennes e Crystal Palace ci si può aspettare risultati ricchi di gol.",
+          "pt": "Com a forma atual dos setores ofensivos, Bayer Leverkusen e Beşiktaş tendem a marcar gols nos dois lados; já a Juventus, jogando fora de casa, está perto de uma vitória tranquila, enquanto nos jogos Rennes e Crystal Palace podem ser esperados placares altos."
+        }
+      }
+    },
+    "aday_mac": 14,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00863,
+    "ogrenme": {},
+    "kayit_utc": "2026-12-09T05:49:49Z"
   }
 }

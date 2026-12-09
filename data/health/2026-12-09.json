@@ -1,0 +1,85 @@
+{
+  "tarih": "2026-12-09",
+  "zaman_utc": "2026-12-09T05:37:28Z",
+  "hatalar": [],
+  "uyarilar": [
+    "1 tahmin AI metni olmadan kaydedildi (OpenRouter hatası, anahtar ya da yasak kelime)",
+    "2 AI çevirisi yapılamadı"
+  ],
+  "sayilar": {
+    "kredi_plani": {
+      "zorunlu": [
+        "soccer_uefa_europa_league",
+        "soccer_uefa_europa_conference_league"
+      ],
+      "tazeleme": [
+        "soccer_uefa_champs_league"
+      ],
+      "atlanan_tazeleme": [],
+      "kalan_kredi": 422,
+      "ay_sonuna_gun": 23,
+      "bugun_harcanan_onceden": 0,
+      "gunluk_pay": 14.4
+    },
+    "oran_ligleri": [
+      "soccer_uefa_europa_league",
+      "soccer_uefa_europa_conference_league",
+      "soccer_uefa_champs_league"
+    ],
+    "espn_sonuc": 0,
+    "skor_ligleri": [],
+    "ai_maliyet_usd": 0.10352,
+    "yeni_tahmin": 36,
+    "sonuclanan": 612,
+    "tutan": 373,
+    "bekleyen": 53,
+    "alt_ust_sonuclanan": 549,
+    "alt_ust_tutan": 324,
+    "baglam": {
+      "guclu": 21,
+      "net_favori": 3,
+      "elenen": 0,
+      "surpriz": 0
+    },
+    "kural_yarisi": {
+      "aktif": "en_olasi",
+      "skorlar": {
+        "en_olasi": {
+          "gun": 22,
+          "tutan": 18
+        },
+        "en_guvenli": {
+          "gun": 22,
+          "tutan": 18
+        },
+        "bant_50_75": {
+          "gun": 22,
+          "tutan": 17
+        }
+      }
+    },
+    "kombinasyon_ogrenme": {
+      "1": {
+        "n": 9,
+        "tutan": 7,
+        "beklenen": 6.2,
+        "katsayi": 1.0
+      },
+      "kg_var": {
+        "n": 16,
+        "tutan": 15,
+        "beklenen": 9.7,
+        "katsayi": 1.0
+      },
+      "ust": {
+        "n": 6,
+        "tutan": 6,
+        "beklenen": 4.1,
+        "katsayi": 1.0
+      }
+    },
+    "bugun_mac": 45,
+    "kalan_kredi": 416,
+    "harcanan_kredi": 6
+  }
+}
