@@ -1,9 +1,9 @@
 {
- "guncelleme_utc": "2026-12-09T21:34:35+00:00",
+ "guncelleme_utc": "2026-12-09T22:34:27+00:00",
  "ozet": {
   "uyumlu": 0,
   "UYUSMAZ": 0,
-  "sadece_espn": 15,
+  "sadece_espn": 22,
   "espn_bulamadi": 0,
   "ikisinde_de_yok": 0
  },
@@ -156,6 +156,76 @@
    "odds_api": null,
    "espn": "0-3",
    "espn_mac": "Slovan Bratislava - Shakhtar Donetsk",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "90941f0ac4b961cf3e119d5dce65ccfa",
+   "mac": "Arsenal - Real Madrid",
+   "baslama_utc": "2026-12-09T20:00:00Z",
+   "odds_api": null,
+   "espn": "2-4",
+   "espn_mac": "Arsenal - Real Madrid",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
+   "mac": "PSV Eindhoven - Atlético Madrid",
+   "baslama_utc": "2026-12-09T20:00:00Z",
+   "odds_api": null,
+   "espn": "1-1",
+   "espn_mac": "PSV Eindhoven - Atlético Madrid",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+   "mac": "RC Lens - Bodø/Glimt",
+   "baslama_utc": "2026-12-09T20:00:00Z",
+   "odds_api": null,
+   "espn": "4-0",
+   "espn_mac": "Lens - Bodo/Glimt",
+   "benzerlik": 0.97,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "035ff956c73ea2a9700fef5aaa880268",
+   "mac": "Borussia Dortmund - Inter Milan",
+   "baslama_utc": "2026-12-09T20:00:00Z",
+   "odds_api": null,
+   "espn": "2-1",
+   "espn_mac": "Borussia Dortmund - Internazionale",
+   "benzerlik": 0.78,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "1acb765b628f5ee04071df556d5fe842",
+   "mac": "LASK - Fenerbahce",
+   "baslama_utc": "2026-12-09T20:00:00Z",
+   "odds_api": null,
+   "espn": "2-2",
+   "espn_mac": "LASK Linz - Fenerbahce",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "2de9daab886f1298c62e23c7439b5a81",
+   "mac": "VfB Stuttgart - Lille",
+   "baslama_utc": "2026-12-09T20:00:00Z",
+   "odds_api": null,
+   "espn": "0-1",
+   "espn_mac": "VfB Stuttgart - Lille",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "d4ac366d8f949adc772695474ea5487e",
+   "mac": "Liverpool - Porto",
+   "baslama_utc": "2026-12-09T20:00:00Z",
+   "odds_api": null,
+   "espn": "1-2",
+   "espn_mac": "Liverpool - FC Porto",
    "benzerlik": 1.0,
    "durum": "sadece_espn"
   }
@@ -471,7 +541,7 @@
    "tarih": "2026-12-09",
    "uyumlu": 0,
    "UYUSMAZ": 0,
-   "sadece_espn": 15,
+   "sadece_espn": 22,
    "espn_bulamadi": 0,
    "ikisinde_de_yok": 0,
    "erisilemeyen": 0
