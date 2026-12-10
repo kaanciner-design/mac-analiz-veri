@@ -1,7 +1,46 @@
 {
-  "guncelleme_utc": "2026-12-10T14:30:49Z",
-  "mac_sayisi": 629,
+  "guncelleme_utc": "2026-12-10T17:30:55Z",
+  "mac_sayisi": 630,
   "maclar": [
+    {
+      "mac_id": "3c293caf5f59afaaa0c7c75137297798",
+      "lig": "soccer_uefa_europa_conference_league",
+      "ev_sahibi": "FC Kairat",
+      "deplasman": "Universitatea Craiova",
+      "baslama_utc": "2026-12-10T15:30:00Z",
+      "olasiliklar": {
+        "1": 0.301,
+        "X": 0.2999,
+        "2": 0.3991
+      },
+      "tahmin": "2",
+      "guven": 0.0981,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.453,
+          "alt": 0.547
+        },
+        "tahmin": "alt",
+        "guven": 0.094,
+        "kaynak_sayisi": 9
+      },
+      "ai_metin": "Universitatea Craiova'nın deplasmanda hafif ama net bir üstünlüğe sahip olduğu, maçın dengeli geçmesinin beklendiği bir karşılaşma. Olasılıklar Craiova'dan yana %40 gösterirken ev sahibi Kairat'ın %30 ile yakın takipte olması, sonucun açık olmadığını ortaya koyuyor. Bu tabloda maçın belirleyici unsurları ise bağlamda ayrıca paylaşılmadığından değerlendirmeye dahil edilemiyor. Güçlü tahmin listesine, geçmiş isabet oranı %49 olsa da bu maçın dengeli yapısı nedeniyle alınmadığını belirtmek gerekir.",
+      "ai_metinler": {
+        "en": "Universitatea Craiova is facing a match where it holds a slight but clear edge on the road, and the game is expected to be balanced. Probabilities favor Craiova at 40%, while home side Kairat is closely behind at 30%, showing that the outcome is far from settled. The factors that could decide this match cannot be included in the assessment, since they were not provided in the context. This match was also left off the strong prediction list, even though the historical hit rate is 49%, because of its balanced nature.",
+        "es": "Universitatea Craiova tiene una ligera pero clara ventaja como visitante, en un partido que se espera equilibrado. Las probabilidades dan un 40% a favor de Craiova, mientras que el local Kairat, con un 30%, se mantiene cerca, lo que indica que el resultado no está decidido. En este panorama, los factores determinantes del encuentro no se pueden incluir en la valoración, ya que no se han compartido en el contexto. En la lista de pronósticos fuertes, este partido no se ha incluido, aunque la tasa de acierto histórica sea del 49%, debido a la estructura equilibrada del encuentro.",
+        "de": "Universitatea Craiova hat auswärts einen leichten, aber klaren Vorteil, und die Begegnung dürfte ausgeglichen verlaufen. Die Wahrscheinlichkeiten sprechen mit 40% für Craiova, während der Gastgeber Kairat mit 30% dicht dahinter liegt. Das Ergebnis ist somit nicht eindeutig. Die entscheidenden Faktoren des Spiels können in diesem Zusammenhang nicht in die Bewertung einfließen, da sie im Kontext nicht mitgeteilt wurden. Die Liste der starken Vorhersagen wurde für diese Partie nicht berücksichtigt, obwohl die bisherige Trefferquote bei 49% liegt; der ausgeglichene Charakter dieses Spiels ist der Grund dafür.",
+        "fr": "Universitatea Craiova dispose d'un avantage léger mais net à l'extérieur, dans une rencontre qui devrait rester équilibrée. Les probabilités accordent 40 % à Craiova, tandis que l'équipe à domicile, Kairat, suit de près avec 30 %, ce qui montre que l'issue du match n'est pas acquise. Dans ce tableau, les éléments déterminants de la rencontre ne peuvent pas être pris en compte, car ils ne sont pas communiqués dans le contexte. Il convient également de préciser que ce match n'a pas été retenu dans la liste des pronostics forts, malgré un taux de réussite historique de 49 %, en raison de la structure équilibrée de la partie.",
+        "it": "Universitatea Craiova è in trasferta con un vantaggio leggero ma netto, in una partita attesa come equilibrata. Le probabilità indicano il 40% a favore di Craiova, mentre il padrone di casa Kairat, al 30%, resta vicino, il che mostra che il risultato non è affatto scontato. In questo quadro, gli elementi decisivi della partita non possono essere valutati perché non sono stati forniti nel contesto. Nell'elenco delle previsioni più forti, questa partita non è stata inserita, nonostante una percentuale di precisione storica del 49%, poiché la struttura equilibrata dell'incontro lo rende non idonea.",
+        "pt": "A Universitatea Craiova tem uma vantagem leve, mas clara, como visitante, e espera-se que a partida seja equilibrada. As probabilidades dão 40% para a Craiova, enquanto o anfitrião Kairat, com 30%, está de perto, o que mostra que o resultado não está definido. Os fatores decisivos do jogo não podem ser incluídos na avaliação, pois não foram compartilhados no contexto. Deve-se destacar que, embora a taxa de acerto anterior seja de 49%, esta partida não foi incluída na lista de palpites fortes por causa de sua estrutura equilibrada."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "90941f0ac4b961cf3e119d5dce65ccfa",
       "lig": "soccer_uefa_champs_league",
@@ -11192,45 +11231,6 @@
       "toplam_gol": 6,
       "tuttu": true,
       "alt_ust_tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "e637ea0237f583a1b24ab839d809d3e5",
-      "lig": "soccer_england_league2",
-      "ev_sahibi": "Walsall",
-      "deplasman": "Barnet",
-      "baslama_utc": "2026-11-14T15:00:00Z",
-      "olasiliklar": {
-        "1": 0.346,
-        "X": 0.2668,
-        "2": 0.3871
-      },
-      "tahmin": "2",
-      "guven": 0.0411,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5705,
-          "alt": 0.4295
-        },
-        "tahmin": "ust",
-        "guven": 0.141,
-        "kaynak_sayisi": 4
-      },
-      "ai_metin": "Walsall ile Barnet arasındaki maç dengeli görünüyor; Barnet %39 ile çok hafif önde, Walsall ise %35'te kalıyor. %57'lik 3 veya daha fazla gol ihtimali, iki tarafın da skora katkı yapabileceği, açık ve hareketli bir maça işaret ediyor. Bu güven seviyesindeki tahminlerimiz 92 maçta %49 isabet bulurken beklentimiz %41'di; yani bu tür dengeli maçlarda geçmişimiz olasılıkların biraz üzerinde kaldı. En olası ikinci sonuç Walsall galibiyeti, ancak %35 ile Barnet'in hemen arkasında ve ihtimal hiç de küçümsenecek düzeyde değil.",
-      "ai_metinler": {
-        "en": "The match between Walsall and Barnet looks evenly balanced; Barnet is very slightly ahead at 39%, while Walsall stays at 35%. The 57% probability of 3 or more goals points to an open, lively match in which both sides could contribute to the scoreline. Our predictions at this confidence level have been correct 49% of the time across 92 matches, against an expectation of 41%, so our record in balanced matches like this has run slightly above the stated probabilities. The second most likely outcome is a Walsall win, but at 35% it sits just behind Barnet, and the chance is by no means one to dismiss.",
-        "es": "El partido entre Walsall y Barnet parece equilibrado: Barnet va muy ligeramente por delante con un 39%, mientras que Walsall se queda en un 35%. La probabilidad del 57% de que haya 3 o más goles apunta a un encuentro abierto y movido, en el que ambos equipos pueden aportar al marcador. Nuestras predicciones con este nivel de confianza acertaron un 49% en 92 partidos, cuando esperábamos un 41%; es decir, en este tipo de partidos equilibrados nuestro historial ha quedado algo por encima de las probabilidades. El segundo resultado más probable es la victoria de Walsall, pero con un 35% está justo por detrás de Barnet y su probabilidad no es en absoluto despreciable.",
-        "de": "Die Partie zwischen Walsall und Barnet wirkt ausgeglichen: Barnet liegt mit 39% ganz knapp vorn, Walsall bleibt bei 35%. Die Wahrscheinlichkeit von 57% für 3 oder mehr Tore deutet auf ein offenes, lebhaftes Spiel hin, in dem beide Teams zum Ergebnis beitragen können. Unsere Vorhersagen auf diesem Konfidenzniveau lagen in 92 Spielen mit 49% richtig, während wir 41% erwartet hatten; bei solch ausgeglichenen Partien blieb unsere Bilanz also etwas über den Wahrscheinlichkeiten. Das zweitwahrscheinlichste Ergebnis ist ein Sieg von Walsall, der mit 35% allerdings direkt hinter Barnet liegt und keineswegs zu unterschätzen ist.",
-        "fr": "Le match entre Walsall et Barnet semble équilibré : Barnet est très légèrement devant avec 39 %, tandis que Walsall reste à 35 %. La probabilité de 57 % de voir 3 buts ou plus indique un match ouvert et animé, où les deux équipes peuvent contribuer au score. À ce niveau de confiance, nos prévisions ont été justes à 49 % sur 92 matchs, alors que notre attente était de 41 % ; autrement dit, dans ce type de matchs équilibrés, nos résultats passés ont été légèrement supérieurs aux probabilités. Le deuxième résultat le plus probable est une victoire de Walsall, mais avec 35 %, elle arrive juste derrière Barnet et sa probabilité est loin d'être négligeable.",
-        "it": "La partita tra Walsall e Barnet appare equilibrata: il Barnet è leggermente avanti con il 39%, mentre il Walsall resta al 35%. La probabilità del 57% di 3 o più gol indica una gara aperta e vivace, in cui entrambe le squadre possono contribuire al punteggio. Con questo livello di fiducia, le nostre previsioni sono risultate corrette nel 49% dei casi su 92 partite, a fronte di un'aspettativa del 41%; in altre parole, in queste partite equilibrate il nostro storico è stato leggermente superiore alle probabilità. Il secondo esito più probabile è la vittoria del Walsall, che con il 35% è subito dietro al Barnet, e la sua probabilità non è affatto trascurabile.",
-        "pt": "A partida entre Walsall e Barnet parece equilibrada: o Barnet aparece levemente à frente, com 39%, enquanto o Walsall fica em 35%. A probabilidade de 57% de 3 ou mais gols indica um jogo aberto e movimentado, em que os dois lados podem marcar. Nas previsões com esse nível de confiança, acertamos 49% em 92 jogos, quando a expectativa era de 41%; ou seja, nesses jogos equilibrados, nosso histórico ficou um pouco acima das probabilidades. O segundo resultado mais provável é a vitória do Walsall, mas, com 35%, ele está logo atrás do Barnet, e essa possibilidade não pode ser subestimada de forma alguma."
-      },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
-      "alt_ust_tuttu": null,
       "ucretsiz": false
     }
   ]
