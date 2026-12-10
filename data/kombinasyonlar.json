@@ -927,5 +927,194 @@
     "maliyet_usd": 0.00863,
     "ogrenme": {},
     "kayit_utc": "2026-12-09T05:49:49Z"
+  },
+  "2026-12-11": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "04006bf5491b1c28063fcc8f2dfeda90",
+            "lig": "soccer_france_ligue_one",
+            "ev_sahibi": "Auxerre",
+            "deplasman": "Toulouse",
+            "baslama_utc": "2026-12-11T19:45:00Z",
+            "kod": "dep_gol",
+            "etiket": "Toulouse en az 1 gol atar",
+            "olasilik": 0.8218,
+            "olasilik_ham": 0.8218
+          },
+          {
+            "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Elche CF",
+            "deplasman": "Sevilla",
+            "baslama_utc": "2026-12-11T20:00:00Z",
+            "kod": "dep_gol",
+            "etiket": "Sevilla en az 1 gol atar",
+            "olasilik": 0.793,
+            "olasilik_ham": 0.793
+          },
+          {
+            "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+            "lig": "soccer_germany_bundesliga",
+            "ev_sahibi": "Hamburger SV",
+            "deplasman": "FC Schalke 04",
+            "baslama_utc": "2026-12-11T19:30:00Z",
+            "kod": "ev_gol",
+            "etiket": "Hamburger SV en az 1 gol atar",
+            "olasilik": 0.7824,
+            "olasilik_ham": 0.7824
+          }
+        ],
+        "olasilik": 0.5099,
+        "mantik": "Toulouse ve Sevilla deplasmanda yüksek gol beklentisiyle oynarken, Hamburger SV iç sahada hücumda üretken kalarak skor üretmeye çok yakın görünüyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Toulouse and Sevilla, playing away with a high expectation of goals, while Hamburger SV, keeping up productivity in attack at home, appear very close to producing a scoring game.",
+          "es": "Toulouse y Sevilla, jugando de visitante, se enfrentan con una alta expectativa de goles, mientras que el Hamburger SV, en casa, mantiene su producción ofensiva y parece muy cerca de marcar.",
+          "de": "Toulouse und Sevilla treten auswärts mit einer hohen Torerwartung an, während der Hamburger SV auf eigenem Platz offensiv produktiv bleibt und dem Torerfolg sehr nahe zu sein scheint.",
+          "fr": "Toulouse et Séville, en déplacement, devraient s'affronter avec une forte attente de buts, tandis que le Hambourg SV, à domicile, semble proche de marquer grâce à une attaque productive.",
+          "it": "Toulouse e Siviglia, in trasferta, giocano con un'alta attesa di gol, mentre l'Amburgo, in casa, mantiene una produzione offensiva efficace e appare molto vicino a segnare.",
+          "pt": "Toulouse e Sevilla, jogando fora de casa, têm uma alta expectativa de gols, enquanto o Hamburger SV, em casa, segue produtivo no ataque e parece muito próximo de marcar gols."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "04006bf5491b1c28063fcc8f2dfeda90",
+            "lig": "soccer_france_ligue_one",
+            "ev_sahibi": "Auxerre",
+            "deplasman": "Toulouse",
+            "baslama_utc": "2026-12-11T19:45:00Z",
+            "kod": "X2",
+            "etiket": "Toulouse kazanır ya da maç berabere biter",
+            "olasilik": 0.7773,
+            "olasilik_ham": 0.7773
+          },
+          {
+            "mac_id": "7d708975904b236fd85b683792334805",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Çorum FK",
+            "deplasman": "Amed SK",
+            "baslama_utc": "2026-12-11T17:00:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7689,
+            "olasilik_ham": 0.7689
+          },
+          {
+            "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Elche CF",
+            "deplasman": "Sevilla",
+            "baslama_utc": "2026-12-11T20:00:00Z",
+            "kod": "X2",
+            "etiket": "Sevilla kazanır ya da maç berabere biter",
+            "olasilik": 0.7661,
+            "olasilik_ham": 0.7661
+          },
+          {
+            "mac_id": "1b63a3566be0565c98f62582f98a34e3",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Udinese",
+            "deplasman": "Frosinone",
+            "baslama_utc": "2026-12-11T19:45:00Z",
+            "kod": "dep_gol",
+            "etiket": "Frosinone en az 1 gol atar",
+            "olasilik": 0.7796,
+            "olasilik_ham": 0.7796
+          }
+        ],
+        "olasilik": 0.357,
+        "mantik": "Sevilla ve Toulouse alt sıralardaki rakipleri karşısında üstün formlarını korurken, Çorum deplasmanında gollü mücadele ve Frosinone'nin skor üretmesi öne çıkıyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Sevilla and Toulouse are maintaining their superior form against their lower-table opponents, while the goal-rich contest in Çorum's away match and Frosinone's ability to produce scores stand out.",
+          "es": "Sevilla y Toulouse mantienen su buena forma frente a sus rivales de la parte baja de la tabla, mientras que en el partido a domicilio contra el Çorum destacan un encuentro con goles y la capacidad del Frosinone para generar marcador.",
+          "de": "Sevilla und Toulouse behalten ihre starke Form gegen ihre Gegner aus den unteren Tabellenregionen, während im Auswärtsspiel in Çorum ein torreiches Duell und die Torgefährlichkeit von Frosinone im Vordergrund stehen.",
+          "fr": "Sevilla et Toulouse conservent leur bonne forme face à leurs adversaires de bas de classement, tandis que le déplacement à Çorum laisse entrevoir une rencontre riche en buts, et que Frosinone devrait aussi trouver le chemin des filets.",
+          "it": "Siviglia e Tolosa, pur mantenendo la loro miglior forma contro avversari della parte bassa della classifica, mentre nella trasferta contro il Çorum spiccano una partita ricca di gol e la capacità del Frosinone di segnare.",
+          "pt": "Sevilla e Toulouse mantêm sua boa forma diante de adversários das posições mais baixas da tabela, enquanto o jogo fora de casa contra o Çorum deve ter muitos gols e o Frosinone se destaca por sua capacidade de marcar."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "04006bf5491b1c28063fcc8f2dfeda90",
+            "lig": "soccer_france_ligue_one",
+            "ev_sahibi": "Auxerre",
+            "deplasman": "Toulouse",
+            "baslama_utc": "2026-12-11T19:45:00Z",
+            "kod": "X2_ust15",
+            "etiket": "Toulouse kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.5982,
+            "olasilik_ham": 0.5982
+          },
+          {
+            "mac_id": "7d708975904b236fd85b683792334805",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Çorum FK",
+            "deplasman": "Amed SK",
+            "baslama_utc": "2026-12-11T17:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5676,
+            "olasilik_ham": 0.5676
+          },
+          {
+            "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+            "lig": "soccer_germany_bundesliga",
+            "ev_sahibi": "Hamburger SV",
+            "deplasman": "FC Schalke 04",
+            "baslama_utc": "2026-12-11T19:30:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5692,
+            "olasilik_ham": 0.5692
+          },
+          {
+            "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Elche CF",
+            "deplasman": "Sevilla",
+            "baslama_utc": "2026-12-11T20:00:00Z",
+            "kod": "X2_ust15",
+            "etiket": "Sevilla kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.562,
+            "olasilik_ham": 0.562
+          },
+          {
+            "mac_id": "1b63a3566be0565c98f62582f98a34e3",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Udinese",
+            "deplasman": "Frosinone",
+            "baslama_utc": "2026-12-11T19:45:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5419,
+            "olasilik_ham": 0.5419
+          }
+        ],
+        "olasilik": 0.0589,
+        "mantik": "Çorum, Hamburg ve Udinese maçlarında savunma zafiyetleri karşılıklı golleri öne çıkarırken, formda Toulouse ve Sevilla deplasmanlarda iki veya daha fazla golle yenilmezliği koruyabilir.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Defensive weaknesses in the matches involving Çorum, Hamburg and Udinese make both teams scoring a probable outcome, while Toulouse and Sevilla, in form, could keep their away clean sheets intact by conceding two or more goals.",
+          "es": "Las debilidades defensivas en los partidos de Çorum, Hamburgo y Udinese hacen destacar la probabilidad de ambos equipos marcando, mientras que Toulouse y Sevilla, en buena forma, podrían mantener su imbatibilidad jugando como visitantes con 2 o más goles encajados.",
+          "de": "Bei den Partien Çorum, Hamburg und Udinese rücken die Abwehrschwächen beide Teams in den Vordergrund, die Wahrscheinlichkeit für beidseitige Treffer steigt, während Toulouse und Sevilla in auswärtiger Form mit Wahrscheinlichkeit 3 oder mehr Gegentore kassieren könnten.",
+          "fr": "Les faiblesses défensives lors des matchs de Çorum, Hamburg et Udinese font ressortir les deux équipes qui marquent, tandis que Toulouse et Séville, en forme, pourraient conserver leur invincibilité en déplacement face à 2 buts ou plus.",
+          "it": "Le fragilità difensive nelle partite di Çorum, Hamburg e Udinese mettono in primo piano le reti reciproche, mentre il Toulouse e il Siviglia, in forma, potrebbero mantenere l'imbattibilità in trasferta con 2 o più gol subiti.",
+          "pt": "Nos jogos do Çorum, Hamburg e Udinese, as fragilidades defensivas tornam mais provável que ambas as equipes marquem, enquanto o Toulouse e o Sevilla, em boa fase, podem manter a invencibilidade em jogos fora de casa com 3 ou mais gols."
+        }
+      }
+    },
+    "aday_mac": 5,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00422,
+    "ogrenme": {},
+    "kayit_utc": "2026-12-10T05:43:18Z"
   }
 }
