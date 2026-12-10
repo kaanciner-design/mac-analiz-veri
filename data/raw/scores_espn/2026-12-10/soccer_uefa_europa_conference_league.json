@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-10T20:30:48Z",
+  "fetched_at_utc": "2026-12-10T22:30:47Z",
   "league": "soccer_uefa_europa_conference_league",
   "endpoint": "espn/uefa.europa.conf/scoreboard",
   "params": {
@@ -226,6 +226,182 @@
       "kaynak": "espn",
       "espn_id": "401915797",
       "espn_mac": "SK Brann - Braga",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "53c0f3973337086defe6726f48f1cd98",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "completed": true,
+      "home_team": "AGF Aarhus",
+      "away_team": "FC Twente Enschede",
+      "scores": [
+        {
+          "name": "AGF Aarhus",
+          "score": "1"
+        },
+        {
+          "name": "FC Twente Enschede",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915795",
+      "espn_mac": "AGF - FC Twente",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "4251855bfa310239e70cc7bfd980448e",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "completed": true,
+      "home_team": "Brighton and Hove Albion",
+      "away_team": "AS Monaco",
+      "scores": [
+        {
+          "name": "Brighton and Hove Albion",
+          "score": "2"
+        },
+        {
+          "name": "AS Monaco",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915732",
+      "espn_mac": "Brighton & Hove Albion - AS Monaco",
+      "espn_benzerlik": 0.95
+    },
+    {
+      "id": "a2614561a38a29c8859dcae8f942833f",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "completed": true,
+      "home_team": "Sint Truiden",
+      "away_team": "Ajax",
+      "scores": [
+        {
+          "name": "Sint Truiden",
+          "score": "2"
+        },
+        {
+          "name": "Ajax",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915630",
+      "espn_mac": "Sint-Truidense - Ajax Amsterdam",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "916533f9980236a56456f6d2c6fe7b83",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "completed": true,
+      "home_team": "Hajduk Split",
+      "away_team": "FC Nordsjaelland",
+      "scores": [
+        {
+          "name": "Hajduk Split",
+          "score": "0"
+        },
+        {
+          "name": "FC Nordsjaelland",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915792",
+      "espn_mac": "Hajduk Split - FC Nordsjælland",
+      "espn_benzerlik": 0.96
+    },
+    {
+      "id": "e0d66b08ece6e41c8f1ee2690db3947f",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "completed": true,
+      "home_team": "FC Thun",
+      "away_team": "Gent",
+      "scores": [
+        {
+          "name": "FC Thun",
+          "score": "2"
+        },
+        {
+          "name": "Gent",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915794",
+      "espn_mac": "FC Thun - KAA Gent",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "01a9f8664d7b121d0754ff42b160d224",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "completed": true,
+      "home_team": "Hearts",
+      "away_team": "FK Borac Banja Luka",
+      "scores": [
+        {
+          "name": "Hearts",
+          "score": "1"
+        },
+        {
+          "name": "FK Borac Banja Luka",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915793",
+      "espn_mac": "Heart of Midlothian - Borac Banja Luka",
+      "espn_benzerlik": 0.7
+    },
+    {
+      "id": "c636bad74fdae8e9249d04dff17986f7",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "completed": true,
+      "home_team": "KF Egnatia",
+      "away_team": "FK Kauno Žalgiris",
+      "scores": [
+        {
+          "name": "KF Egnatia",
+          "score": "3"
+        },
+        {
+          "name": "FK Kauno Žalgiris",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915629",
+      "espn_mac": "Egnatia - Kauno Zalgiris",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "487f146cdc481d4c4c0c0673d4d419a1",
+      "sport_key": "soccer_uefa_europa_conference_league",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "completed": true,
+      "home_team": "Mjällby AIF",
+      "away_team": "Pafos FC",
+      "scores": [
+        {
+          "name": "Mjällby AIF",
+          "score": "0"
+        },
+        {
+          "name": "Pafos FC",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401915628",
+      "espn_mac": "Mjällby AIF - Pafos",
       "espn_benzerlik": 1.0
     }
   ]

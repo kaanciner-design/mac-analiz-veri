@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-10T21:30:48Z",
+  "guncelleme_utc": "2026-12-10T22:30:46Z",
   "mac_sayisi": 25,
   "maclar": [
     {
@@ -4830,8 +4830,8 @@
           "tahmin": "1",
           "olasilik": 0.8596,
           "guven": 0.7665,
-          "skor": null,
-          "tuttu": null
+          "skor": "6-1",
+          "tuttu": true
         },
         {
           "mac_id": "e0e928315b7daa85f25d40219a120598",
@@ -4842,8 +4842,8 @@
           "tahmin": "1",
           "olasilik": 0.8344,
           "guven": 0.7231,
-          "skor": null,
-          "tuttu": null
+          "skor": "3-2",
+          "tuttu": true
         },
         {
           "mac_id": "e318db33dadbd04eb494dc55eb3b9765",
@@ -4858,14 +4858,14 @@
           "tuttu": true
         }
       ],
-      "tutan": 1,
-      "sonuclanan": 1
+      "tutan": 3,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 24,
-      "tam_isabet_gun": 13,
-      "tahmin": 72,
-      "tutan": 55
+      "gun": 25,
+      "tam_isabet_gun": 14,
+      "tahmin": 75,
+      "tutan": 58
     }
   },
   "analiz_uclu": {
@@ -4890,8 +4890,8 @@
             "it": "La forma attuale del Bayer Leverkusen e la sua motivazione in Europa League, considerando le assenze del Beşiktaş, rendono molto probabile la vittoria della squadra di casa.",
             "pt": "A forma atual do Bayer Leverkusen e sua motivação na Liga Europa, considerando as ausências do Beşiktaş, tornam a probabilidade de vitória do mandante alta."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "4-0",
+          "tuttu": true
         },
         {
           "mac_id": "edbdd61fe8779811320eb3fccbaa7c04",
@@ -4979,14 +4979,14 @@
           }
         }
       ],
-      "tutan": 2,
-      "sonuclanan": 2
+      "tutan": 3,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 9,
-      "tam_isabet_gun": 2,
-      "tahmin": 27,
-      "tutan": 20
+      "gun": 10,
+      "tam_isabet_gun": 3,
+      "tahmin": 30,
+      "tutan": 23
     }
   },
   "kombinasyonlar": {
@@ -5221,8 +5221,8 @@
               "kod": "ust15",
               "etiket": "Maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.912,
-              "skor": null,
-              "tuttu": null
+              "skor": "6-1",
+              "tuttu": true
             },
             {
               "mac_id": "0a39ca511dc2a00eddcfdbdef9235655",
@@ -5245,12 +5245,12 @@
               "kod": "1X",
               "etiket": "Bournemouth kazanır ya da maç berabere biter",
               "olasilik": 0.9283,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-3",
+              "tuttu": false
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": false,
+          "tutan": 2
         },
         "dengeli": {
           "ad": "Dengeli",
@@ -5287,8 +5287,8 @@
               "kod": "ust",
               "etiket": "Maçta toplam 3 veya daha fazla gol olur",
               "olasilik": 0.769,
-              "skor": null,
-              "tuttu": null
+              "skor": "6-1",
+              "tuttu": true
             },
             {
               "mac_id": "0a39ca511dc2a00eddcfdbdef9235655",
@@ -5311,12 +5311,12 @@
               "kod": "1_ust15",
               "etiket": "Bournemouth kazanır ve maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.7103,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-3",
+              "tuttu": false
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": false,
+          "tutan": 2
         },
         "cesur": {
           "ad": "Cesur",
@@ -5341,8 +5341,8 @@
               "kod": "kg_var",
               "etiket": "İki takım da en az 1 gol atar",
               "olasilik": 0.5612,
-              "skor": null,
-              "tuttu": null
+              "skor": "4-0",
+              "tuttu": false
             },
             {
               "mac_id": "6c9201a6b009c1ef18018ccbaf9c8e58",
@@ -5353,8 +5353,8 @@
               "kod": "kg_var",
               "etiket": "İki takım da en az 1 gol atar",
               "olasilik": 0.5786,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-1",
+              "tuttu": true
             },
             {
               "mac_id": "8db8757f07e81f9737b3023f4f23a6c7",
@@ -5393,22 +5393,22 @@
               "tuttu": false
             }
           ],
-          "tuttu": null,
-          "tutan": 2
+          "tuttu": false,
+          "tutan": 3
         }
       }
     },
     "genel": {
       "saglam": {
-        "gun": 4,
+        "gun": 5,
         "tuttu": 3
       },
       "dengeli": {
-        "gun": 4,
+        "gun": 5,
         "tuttu": 2
       },
       "cesur": {
-        "gun": 4,
+        "gun": 5,
         "tuttu": 1
       }
     }
