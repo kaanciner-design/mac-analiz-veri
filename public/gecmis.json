@@ -1,7 +1,44 @@
 {
-  "guncelleme_utc": "2026-12-11T14:30:46Z",
-  "mac_sayisi": 665,
+  "guncelleme_utc": "2026-12-11T17:30:46Z",
+  "mac_sayisi": 666,
   "maclar": [
+    {
+      "mac_id": "7d708975904b236fd85b683792334805",
+      "lig": "soccer_turkey_super_league",
+      "ev_sahibi": "Çorum FK",
+      "deplasman": "Amed SK",
+      "baslama_utc": "2026-12-11T17:00:00Z",
+      "olasiliklar": {
+        "1": 0.3628,
+        "X": 0.2761,
+        "2": 0.3611
+      },
+      "tahmin": "1",
+      "guven": 0.0017,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5376,
+          "alt": 0.4624
+        },
+        "tahmin": "ust",
+        "guven": 0.0752,
+        "kaynak_sayisi": 13
+      },
+      "ai_metin": "Çorum FK ev sahibi olarak hafif önde görünse de olasılıklar neredeyse eşit: %36 ev sahibi galibiyeti, %36 deplasman galibiyeti. Asıl hikâye form ve puan durumunda; Çorum son 5 maçta yalnızca 1 galibiyet alıp 14 gol yerken, Amed SK ligde 4. sırada ve deplasmanda son 4 maçta 2 galibiyet aldı. Bu nedenle maç, Süper Lig ortalamasına göre belirgin bir ev sahibi avantajı taşımıyor ve 3 veya daha fazla gol ihtimali (%54) öne çıkıyor. Maç, ortalama ve geçmiş isabet bilgileri güçlü tahmin için yeterli bir ayrışma sunmadığından güçlü tahmin listesine alınmadı.",
+      "ai_metinler": {
+        "en": "Although Çorum FK appear slightly ahead as the home side, the probabilities are almost equal: 36% for a home win and 36% for an away win. The real story lies in form and league standing: Çorum have won just 1 of their last 5 matches while conceding 14 goals, whereas Amed SK sit 4th in the league and have won 2 of their last 4 away matches. Because of this, the match does not carry a clear home advantage compared with the Süper Lig average, and the probability of 3 or more goals (54%) stands out. Since the averages and past performance data do not offer a sufficient separation for a strong pick, this match was not included in the strong picks list.",
+        "es": "Aunque el Çorum FK aparece ligeramente por delante como local, las probabilidades están casi igualadas: 36% de victoria local y 36% de victoria visitante. La verdadera historia está en la forma y en la clasificación: el Çorum solo ha ganado 1 de sus últimos 5 partidos y ha encajado 14 goles, mientras que el Amed SK ocupa el 4.º puesto de la liga y ha ganado 2 de sus últimos 4 partidos fuera de casa. Por ello, el partido no presenta una ventaja local significativa frente al promedio de la Süper Lig, y la probabilidad de 3 goles o más (54%) destaca. Como el promedio y el historial de aciertos no ofrecen una diferencia suficiente para una predicción sólida, el partido no se ha incluido en la lista de predicciones sólidas.",
+        "de": "Obwohl Çorum FK als Gastgeber etwas besser dasteht, sind die Wahrscheinlichkeiten nahezu gleich: 36% für einen Heimsieg und 36% für einen Auswärtssieg. Die eigentliche Geschichte liegt in Form und Tabellenstand: Çorum holte in den letzten 5 Spielen nur 1 Sieg und kassierte dabei 14 Gegentore, während Amed SK auf Platz 4 der Liga steht und in den letzten 4 Auswärtsspielen 2 Siege einfuhr. Daher bringt das Spiel im Vergleich zum Durchschnitt der Süper Lig keinen deutlichen Heimvorteil mit sich, und die Wahrscheinlichkeit für 3 oder mehr Tore (54%) tritt in den Vordergrund. Da Durchschnittswerte und bisherige Trefferquoten keine ausreichende Abgrenzung für eine starke Empfehlung bieten, wurde die Partie nicht in die Liste der starken Empfehlungen aufgenommen.",
+        "pt": "Embora o Çorum FK pareça levemente à frente como mandante, as probabilidades estão quase empatadas: 36% de vitória do mandante e 36% de vitória do visitante. A verdadeira história está na forma e na tabela de classificação: o Çorum venceu apenas 1 de seus últimos 5 jogos e sofreu 14 gols, enquanto o Amed SK ocupa a 4ª posição na liga e somou 2 vitórias nos últimos 4 jogos fora de casa. Por isso, a partida não apresenta uma vantagem clara do mandante em relação à média da Süper Lig, e a probabilidade de 3 ou mais gols (54%) se destaca. Como a média e o histórico de acertos não oferecem uma separação suficiente para uma previsão forte, este jogo não foi incluído na lista de previsões fortes."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "53e8fe5cddc0274fa5b093aa1c31b239",
       "lig": "soccer_uefa_europa_league",
@@ -11074,45 +11111,6 @@
       "skor": "2-3",
       "toplam_gol": 5,
       "tuttu": false,
-      "alt_ust_tuttu": true,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "c31db8a4f0558632e2b6422676a32efc",
-      "lig": "soccer_uefa_nations_league",
-      "ev_sahibi": "France",
-      "deplasman": "Turkey",
-      "baslama_utc": "2026-11-15T19:45:00Z",
-      "olasiliklar": {
-        "1": 0.7706,
-        "X": 0.1409,
-        "2": 0.0885
-      },
-      "tahmin": "1",
-      "guven": 0.6297,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.7174,
-          "alt": 0.2826
-        },
-        "tahmin": "ust",
-        "guven": 0.4348,
-        "kaynak_sayisi": 3
-      },
-      "ai_metin": "France ev sahibi olarak açık ara favori; %77 galibiyet olasılığı ve maçın büyük ölçüde gollü bir karşılaşmaya işaret ettiği (%72 ile 3 veya daha fazla gol) dikkat çekiyor. Bu tablo, favorinin üstünlüğünü gollü bir galibiyetle taçlandırabileceği bir senaryoyu öne çıkarıyor. Geçmişte bu güven seviyesindeki UEFA Uluslar Ligi tahminlerimiz 10 maçta %80 isabet etti; bu da beklenen %73'ün biraz üzerinde. Kaynaklar arasındaki görüş farkı yüksek olduğu için tabloyu kesin saymak yerine dikkatli okumak gerekir. Beraberlik %14 olasılıkla en olası ikinci sonuç olsa da, Türkiye'nin galibiyeti %9 ile düşük bir ihtimal olarak öne çıkıyor.",
-      "ai_metinler": {
-        "en": "France, playing at home, are clear favourites, with a 77% probability of victory. The match also points strongly to a high-scoring game, with a 72% probability of 3 or more goals. This picture highlights a scenario in which the favourite could crown its superiority with a victory featuring plenty of goals. In the past, our predictions at this confidence level for UEFA Nations League matches hit the mark 80% of the time across 10 matches, slightly above the expected 73%. Because sources differ widely in their views, this table should be read carefully rather than treated as certain. A draw, at 14% probability, is the second most likely outcome, while a Türkiye win, at 9%, stands out as a low-probability scenario.",
-        "es": "Como local favorito claro, Francia cuenta con un 77% de probabilidad de victoria, y el partido apunta en gran medida a un encuentro con goles, con un 72% de probabilidad de 3 goles o más. Este panorama resalta un escenario en el que el favorito podría coronar su superioridad con una victoria con goles. En el pasado, nuestras predicciones de la UEFA Nations League con este nivel de confianza acertaron en 10 partidos de cada 10 con un 80% de aciertos, ligeramente por encima del 73% esperado. Como hay una gran diferencia de opinión entre las fuentes, conviene leer esta tabla con cautela en lugar de considerarla definitiva. El empate, con un 14% de probabilidad, es el segundo resultado más probable, mientras que la victoria de Turquía, con un 9%, aparece como una posibilidad baja.",
-        "de": "Als Gastgeber ist Frankreich mit großem Abstand der Favorit; auffällig sind die 77% Siegwahrscheinlichkeit und der Hinweis, dass die Partie größtenteils torreich verlaufen dürfte (72% für 3 oder mehr Tore). Diese Lage hebt ein Szenario hervor, in dem der Favorit seine Überlegenheit mit einem torreichen Sieg untermauern könnte. In der Vergangenheit traf unsere Prognose bei Spielen der UEFA Nations League mit diesem Konfidenzniveau in 10 Spielen zu 80%; das liegt etwas über den erwarteten 73%. Da die Einschätzungen der Quellen stark auseinandergehen, sollte die Übersicht eher sorgfältig gelesen als als sicher betrachtet werden. Ein Unentschieden ist mit 14% Wahrscheinlichkeit das zweitwahrscheinlichste Ergebnis, während ein Sieg der Türkei mit 9% als unwahrscheinliche Option erscheint.",
-        "fr": "La France, en tant qu'équipe à domicile, est de loin favorite ; une probabilité de victoire de 77 % et une probabilité de 72 % pour 3 buts ou plus mettent en évidence un match qui devrait être largement riche en buts. Ce tableau met en avant un scénario dans lequel le favori pourrait couronner sa supériorité par une victoire avec plusieurs buts. Par le passé, nos prévisions de ce niveau de confiance pour les matchs de la Ligue des nations de l'UEFA ont été justes dans 80 % des cas sur 10 matchs, soit un peu au-dessus des 73 % attendus. Comme les sources divergent fortement, il convient de lire ce tableau avec prudence plutôt que de le considérer comme certain. Le match nul, avec une probabilité de 14 %, est le deuxième résultat le plus probable, tandis que la victoire de la Turquie, à 9 %, apparaît comme une issue peu probable.",
-        "it": "La Francia, in casa, è nettamente favorita: la probabilità di vittoria è del 77%, e la partita appare in gran parte ricca di gol, con una probabilità del 72% di 3 o più gol. Questo quadro evidenzia uno scenario in cui il favorito potrebbe coronare la sua superiorità con una vittoria ricca di reti. In passato, le nostre previsioni per le partite di UEFA Nations League con questo livello di fiducia hanno avuto successo nell'80% dei casi su 10 partite, leggermente al di sopra del 73% atteso. Poiché le fonti presentano una forte divergenza di opinioni, è opportuno leggere questo quadro con cautela piuttosto che considerarlo definitivo. Il pareggio, con una probabilità del 14%, è il secondo esito più probabile, mentre la vittoria della Turchia, con il 9%, appare come un'ipotesi poco probabile.",
-        "pt": "A França, como anfitriã, é de longe a favorita; a probabilidade de vitória é de 77%, e a partida aponta para um jogo com muitos gols, com 72% de probabilidade de 3 ou mais gols. Este cenário destaca a possibilidade de a superioridade do favorito se confirmar com uma vitória com muitos gols. No passado, nossas previsões da UEFA Liga das Nações com este nível de confiança acertaram 80% das vezes em 10 partidas, um pouco acima dos 73% esperados. Como há grande divergência entre as fontes, é preciso interpretar esta tabela com cautela, em vez de considerá-la definitiva. O empate, com 14% de probabilidade, é o segundo resultado mais provável, enquanto a vitória da Turquia, com 9%, aparece como uma possibilidade remota."
-      },
-      "gercek_sonuc": "1",
-      "skor": "2-1",
-      "toplam_gol": 3,
-      "tuttu": true,
       "alt_ust_tuttu": true,
       "ucretsiz": false
     }
