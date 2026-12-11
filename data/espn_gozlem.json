@@ -1,9 +1,9 @@
 {
- "guncelleme_utc": "2026-12-11T21:33:32+00:00",
+ "guncelleme_utc": "2026-12-11T22:18:40+00:00",
  "ozet": {
   "uyumlu": 0,
   "UYUSMAZ": 0,
-  "sadece_espn": 10,
+  "sadece_espn": 13,
   "espn_bulamadi": 0,
   "ikisinde_de_yok": 0
  },
@@ -106,6 +106,36 @@
    "odds_api": null,
    "espn": "0-4",
    "espn_mac": "Çorum FK - Amed SFK",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "1b63a3566be0565c98f62582f98a34e3",
+   "mac": "Udinese - Frosinone",
+   "baslama_utc": "2026-12-11T19:45:00Z",
+   "odds_api": null,
+   "espn": "2-3",
+   "espn_mac": "Udinese - Frosinone",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+   "mac": "Hamburger SV - FC Schalke 04",
+   "baslama_utc": "2026-12-11T19:30:00Z",
+   "odds_api": null,
+   "espn": "1-3",
+   "espn_mac": "Hamburg SV - Schalke 04",
+   "benzerlik": 0.95,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "04006bf5491b1c28063fcc8f2dfeda90",
+   "mac": "Auxerre - Toulouse",
+   "baslama_utc": "2026-12-11T19:45:00Z",
+   "odds_api": null,
+   "espn": "1-1",
+   "espn_mac": "AJ Auxerre - Toulouse",
    "benzerlik": 1.0,
    "durum": "sadece_espn"
   }
@@ -439,7 +469,7 @@
    "tarih": "2026-12-11",
    "uyumlu": 0,
    "UYUSMAZ": 0,
-   "sadece_espn": 10,
+   "sadece_espn": 13,
    "espn_bulamadi": 0,
    "ikisinde_de_yok": 0,
    "erisilemeyen": 0
