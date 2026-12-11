@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-11T22:30:42Z",
+  "league": "soccer_spain_la_liga",
+  "endpoint": "espn/esp.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-11"
+    ]
+  },
+  "response": [
+    {
+      "id": "47bfe91f9fbf172b58a05ba2416f2f32",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-11T20:00:00Z",
+      "completed": true,
+      "home_team": "Elche CF",
+      "away_team": "Sevilla",
+      "scores": [
+        {
+          "name": "Elche CF",
+          "score": "0"
+        },
+        {
+          "name": "Sevilla",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882773",
+      "espn_mac": "Elche - Sevilla",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

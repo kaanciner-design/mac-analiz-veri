@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-11T22:30:42Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-11"
+    ]
+  },
+  "response": [
+    {
+      "id": "1b63a3566be0565c98f62582f98a34e3",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-11T19:45:00Z",
+      "completed": true,
+      "home_team": "Udinese",
+      "away_team": "Frosinone",
+      "scores": [
+        {
+          "name": "Udinese",
+          "score": "2"
+        },
+        {
+          "name": "Frosinone",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874775",
+      "espn_mac": "Udinese - Frosinone",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

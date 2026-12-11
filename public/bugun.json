@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-11T21:30:42Z",
+  "guncelleme_utc": "2026-12-11T22:30:42Z",
   "mac_sayisi": 47,
   "maclar": [
     {
@@ -5067,7 +5067,7 @@
           "durum": null
         },
         "deplasman": {
-          "sira": 11,
+          "sira": 12,
           "puan": 17,
           "kalan_mac": 21,
           "durum": null
@@ -9969,8 +9969,8 @@
               "kod": "dep_gol",
               "etiket": "Toulouse en az 1 gol atar",
               "olasilik": 0.8218,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-1",
+              "tuttu": true
             },
             {
               "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
@@ -9981,8 +9981,8 @@
               "kod": "dep_gol",
               "etiket": "Sevilla en az 1 gol atar",
               "olasilik": 0.793,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-0",
+              "tuttu": false
             },
             {
               "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
@@ -9993,12 +9993,12 @@
               "kod": "ev_gol",
               "etiket": "Hamburger SV en az 1 gol atar",
               "olasilik": 0.7824,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-3",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 0
+          "tuttu": false,
+          "tutan": 2
         },
         "dengeli": {
           "ad": "Dengeli",
@@ -10023,8 +10023,8 @@
               "kod": "X2",
               "etiket": "Toulouse kazanır ya da maç berabere biter",
               "olasilik": 0.7773,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-1",
+              "tuttu": true
             },
             {
               "mac_id": "7d708975904b236fd85b683792334805",
@@ -10047,8 +10047,8 @@
               "kod": "X2",
               "etiket": "Sevilla kazanır ya da maç berabere biter",
               "olasilik": 0.7661,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-0",
+              "tuttu": true
             },
             {
               "mac_id": "1b63a3566be0565c98f62582f98a34e3",
@@ -10059,12 +10059,12 @@
               "kod": "dep_gol",
               "etiket": "Frosinone en az 1 gol atar",
               "olasilik": 0.7796,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-3",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": true,
+          "tutan": 4
         },
         "cesur": {
           "ad": "Cesur",
@@ -10089,8 +10089,8 @@
               "kod": "X2_ust15",
               "etiket": "Toulouse kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.5982,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-1",
+              "tuttu": true
             },
             {
               "mac_id": "7d708975904b236fd85b683792334805",
@@ -10113,8 +10113,8 @@
               "kod": "kg_var",
               "etiket": "İki takım da en az 1 gol atar",
               "olasilik": 0.5692,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-3",
+              "tuttu": true
             },
             {
               "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
@@ -10125,8 +10125,8 @@
               "kod": "X2_ust15",
               "etiket": "Sevilla kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.562,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-0",
+              "tuttu": false
             },
             {
               "mac_id": "1b63a3566be0565c98f62582f98a34e3",
@@ -10137,26 +10137,26 @@
               "kod": "kg_var",
               "etiket": "İki takım da en az 1 gol atar",
               "olasilik": 0.5419,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-3",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 0
+          "tuttu": false,
+          "tutan": 3
         }
       }
     },
     "genel": {
       "saglam": {
-        "gun": 5,
+        "gun": 6,
         "tuttu": 3
       },
       "dengeli": {
-        "gun": 5,
-        "tuttu": 2
+        "gun": 6,
+        "tuttu": 3
       },
       "cesur": {
-        "gun": 5,
+        "gun": 6,
         "tuttu": 1
       }
     }
