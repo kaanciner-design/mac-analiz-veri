@@ -1,672 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-11T19:30:48Z",
+  "guncelleme_utc": "2026-12-11T20:30:43Z",
   "mac_sayisi": 47,
   "maclar": [
-    {
-      "mac_id": "1b63a3566be0565c98f62582f98a34e3",
-      "lig": "soccer_italy_serie_a",
-      "ev_sahibi": "Udinese",
-      "deplasman": "Frosinone",
-      "baslama_utc": "2026-12-11T19:45:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.2991,
-        "X": 0.2549,
-        "2": 0.446
-      },
-      "tahmin": "2",
-      "guven": 0.1469,
-      "alt_ust": null,
-      "ai_metin": "Deplasman ekibi Frosinone, %45 ile hafif önde, ancak maç dengeli görünüyor. Udinese küme düşme hattına yakın ve iç sahada son 4 maçında 3 mağlubiyet alarak zor bir dönemden geçiyor; Frosinone ise ligde 6. sırada olsa da deplasmanda son 4 maçta galibiyet alamadı. Bu nedenle maç, her iki takımın da kötü formunu yansıtıyor ve tahmin listemize alınmadı.",
-      "ai_metinler": {
-        "en": "The visiting side Frosinone is slightly ahead at 45%, but the match looks balanced. Udinese are close to the relegation zone and have gone through a difficult spell, losing 3 of their last 4 home matches. Frosinone, although 6th in the league, have not won any of their last 4 away matches. The match therefore reflects the poor form of both teams and has not been included in our prediction list.",
-        "es": "El equipo visitante, Frosinone, tiene una ligera ventaja con un 45%, pero el partido parece equilibrado. Udinese está cerca de la zona de descenso y atraviesa un momento difícil, con 3 derrotas en sus últimos 4 partidos en casa; Frosinone, por su parte, aunque está 6.º en la liga, no ha logrado ninguna victoria en sus últimos 4 partidos como visitante. Por ello, el encuentro refleja la mala forma de ambos equipos y no lo hemos incluido en nuestra lista de pronósticos.",
-        "de": "Der Auswärtsgast Frosinone liegt mit 45% leicht vorn, doch die Partie wirkt ausgeglichen. Udinese befindet sich nahe der Abstiegszone und hat in den letzten 4 Heimspielen 3 Niederlagen kassiert, sodass das Team gerade eine schwierige Phase durchlebt. Frosinone steht zwar auf Rang 6 der Liga, hat aber in den letzten 4 Auswärtsspielen keinen Sieg eingefahren. Deshalb spiegelt diese Begegnung die schwache Form beider Mannschaften wider und wurde nicht in unsere Auswahl aufgenommen.",
-        "fr": "L'équipe visiteuse Frosinone est légèrement favorite avec 45 %, mais la rencontre semble équilibrée. Udinese se rapproche de la zone de relégation et traverse une période difficile à domicile, avec 3 défaites lors de ses 4 derniers matchs ; Frosinone, bien que 6e du championnat, n'a pas remporté la moindre victoire à l'extérieur lors de ses 4 dernières sorties. Ce match reflète donc la mauvaise forme des deux équipes et n'a pas été retenu dans notre liste de pronostics.",
-        "pt": "O time visitante, Frosinone, está ligeiramente à frente com 45%, mas a partida parece equilibrada. O Udinese está perto da zona de rebaixamento e atravessa um momento difícil, somando 3 derrotas nos últimos 4 jogos em casa; já o Frosinone, mesmo em 6º lugar na liga, não conquistou nenhuma vitória fora de casa nos últimos 4 jogos. Por isso, a partida reflete a má fase das duas equipes e não foi incluída na nossa lista de palpites."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Juventus",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 4,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Fiorentina",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Bologna",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-06",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Venezia",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-10-31",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "AS Roma",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 5,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 5,
-            "yenilen": 12,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 3,
-            "atilan": 3,
-            "yenilen": 10,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 2,
-            "maglubiyet": 3,
-            "atilan": 3,
-            "yenilen": 9,
-            "ust25": 3
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Inter Milan",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 4,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Parma",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "AC Milan",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 5,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-07",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Cagliari",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-01",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Torino",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 10,
-            "yenilen": 10,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 18,
-            "yenilen": 7,
-            "ust25": 4
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 5,
-            "yenilen": 13,
-            "ust25": 3
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-04T05:37:20Z",
-        "son_utc": "2026-12-11T00:35:54Z",
-        "ilk": {
-          "1": 0.3303,
-          "X": 0.2525,
-          "2": 0.4172
-        },
-        "son": {
-          "1": 0.3012,
-          "X": 0.2561,
-          "2": 0.4427
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 19,
-          "puan": 9,
-          "kalan_mac": 24,
-          "durum": "kume_baskisi"
-        },
-        "deplasman": {
-          "sira": 6,
-          "puan": 24,
-          "kalan_mac": 24,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "04006bf5491b1c28063fcc8f2dfeda90",
-      "lig": "soccer_france_ligue_one",
-      "ev_sahibi": "Auxerre",
-      "deplasman": "Toulouse",
-      "baslama_utc": "2026-12-11T19:45:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.2227,
-        "X": 0.2592,
-        "2": 0.5181
-      },
-      "tahmin": "2",
-      "guven": 0.2589,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5353,
-          "alt": 0.4647
-        },
-        "tahmin": "ust",
-        "guven": 0.0706,
-        "kaynak_sayisi": 14
-      },
-      "ai_metin": "Deplasman takımı Toulouse, maçın net favorisi: kazanma olasılığı %52, ev sahibi Auxerre'in %22. Auxerre, lidere 20 puan geride ve küme düşme hattına çok yakın; son 5 maçta galibiyet alamaması ve iç sahadaki zayıf gidişatı, ev sahibi avantajını ciddi biçimde törpülüyor. Toulouse'un son maçlardaki daha dengeli gidişatı ve %54 ile 3 veya daha fazla gol ihtimali, maçın gol açısından da açık geçebileceğine işaret ediyor; bu sonuç güçlü tahmin listesine, yüksek olasılık ve eleme koşullarının olmaması sayesinde alındı.",
-      "ai_metinler": {
-        "en": "The away side, Toulouse, are the clear favourite for this match: their probability of winning is 52%, while the home side Auxerre's is 22%. Auxerre sit 20 points behind the league leaders and are very close to the relegation zone; their failure to win any of their last 5 matches and their weak run at home considerably dampen the home advantage. Toulouse's more balanced form in recent matches, along with a 54% probability of 3 or more goals, suggests the game could also be open in terms of goals. This result made it onto the strong prediction list thanks to its high probability and the absence of any elimination conditions.",
-        "es": "El visitante Toulouse es el claro favorito del partido: probabilidad de victoria del 52%, frente al 22% de probabilidad para el local Auxerre. Auxerre está 20 puntos por detrás del líder y muy cerca de la zona de descenso; el hecho de no haber logrado ninguna victoria en sus últimos 5 partidos y su mala trayectoria en casa reducen considerablemente la ventaja de jugar como local. La trayectoria más equilibrada de Toulouse en los últimos partidos y la probabilidad del 54% de 3 goles o más indican que el encuentro también podría ser abierto en cuanto a goles; este resultado se incluyó en la lista de predicciones destacadas gracias a su alta probabilidad y a la ausencia de condiciones eliminatorias.",
-        "de": "Der Auswärtsgegner Toulouse ist der klare Favorit des Spiels: Die Wahrscheinlichkeit für einen Sieg liegt bei 52 %, für den Gastgeber Auxerre bei 22 %. Auxerre liegt 20 Punkte hinter dem Spitzenreiter und steht nahe an der Abstiegszone; dass die Mannschaft in den letzten 5 Spielen keinen Sieg einfahren konnte und auf eigenem Platz schwach auftritt, schmälert den Heimvorteil deutlich. Der ausgeglichenere Verlauf der letzten Spiele bei Toulouse und die Wahrscheinlichkeit von 54 % für 3 oder mehr Tore deuten darauf hin, dass die Partie auch torreich verlaufen kann. Dieses Ergebnis wurde aufgrund der hohen Wahrscheinlichkeit und des Fehlens von Ausschlusskriterien in die Liste der starken Prognosen aufgenommen.",
-        "fr": "Toulouse, en tant qu'équipe visiteuse, est clairement le favori de la rencontre : probabilité de victoire de 52 %, contre 22 % pour l'équipe à domicile, Auxerre. Auxerre, à 20 points du leader et très proche de la zone de relégation, n'a pas remporté le moindre match lors des 5 dernières rencontres, et sa série médiocre à domicile réduit sérieusement son avantage du terrain. La forme plus équilibrée de Toulouse ces derniers matchs, ainsi qu'une probabilité de 54 % pour 3 buts ou plus, laissent penser que la rencontre pourrait aussi être ouverte offensivement ; ce résultat a été retenu dans la liste des pronostics forts grâce à sa probabilité élevée et à l'absence de conditions d'élimination.",
-        "it": "La squadra in trasferta Toulouse è la chiara favorita del match: la probabilità di vittoria è del 52%, mentre per l'Auxerre, squadra di casa, è del 22%. L'Auxerre è 20 punti dietro la capolista e molto vicina alla zona retrocessione; il fatto di non aver ottenuto vittorie nelle ultime 5 partite e il suo rendimento debole in casa riducono sensibilmente il vantaggio del fattore campo. Il percorso più equilibrato del Toulouse nelle ultime gare e la probabilità del 54% di 3 o più gol indicano che la partita potrebbe essere aperta anche sul piano dei gol; questo risultato è stato inserito nell'elenco delle previsioni più solide grazie all'elevata probabilità e all'assenza di condizioni di esclusione.",
-        "pt": "O visitante Toulouse é o claro favorito da partida: probabilidade de vitória de 52%, contra 22% do anfitrião Auxerre. O Auxerre está 20 pontos atrás do líder e muito perto da zona de rebaixamento; sem conquistar nenhuma vitória nos últimos 5 jogos e com um desempenho fraco em casa, a vantagem de jogar em seu campo está sendo bastante reduzida. A campanha mais equilibrada do Toulouse nas últimas partidas e a probabilidade de 54% de 3 ou mais gols indicam que o jogo também pode ser aberto em termos de gols. Esse resultado entrou na lista de previsões fortes por causa da alta probabilidade e da ausência de condições eliminatórias."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Lille",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Marseille",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "AS Monaco",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-07",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Paris FC",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-01",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Strasbourg",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 5,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 2,
-            "maglubiyet": 3,
-            "atilan": 3,
-            "yenilen": 10,
-            "ust25": 1
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 1,
-            "yenilen": 4,
-            "ust25": 0
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 6,
-            "yenilen": 8,
-            "ust25": 2
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-04",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Paris Saint Germain",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Rennes",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "RC Lens",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-06",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Strasbourg",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-01",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Marseille",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 7,
-            "yenilen": 8,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 6,
-            "yenilen": 5,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 3,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 4,
-            "yenilen": 3,
-            "ust25": 1
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-04T05:37:20Z",
-        "son_utc": "2026-12-11T00:35:54Z",
-        "ilk": {
-          "1": 0.2586,
-          "X": 0.2669,
-          "2": 0.4746
-        },
-        "son": {
-          "1": 0.2258,
-          "X": 0.256,
-          "2": 0.5182
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 15,
-          "puan": 12,
-          "kalan_mac": 21,
-          "durum": "kume_baskisi"
-        },
-        "deplasman": {
-          "sira": 12,
-          "puan": 17,
-          "kalan_mac": 21,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
-      "lig": "soccer_spain_la_liga",
-      "ev_sahibi": "Elche CF",
-      "deplasman": "Sevilla",
-      "baslama_utc": "2026-12-11T20:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.2339,
-        "X": 0.2741,
-        "2": 0.492
-      },
-      "tahmin": "2",
-      "guven": 0.2179,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.4834,
-          "alt": 0.5166
-        },
-        "tahmin": "alt",
-        "guven": 0.0332,
-        "kaynak_sayisi": 14
-      },
-      "ai_metin": "Sevilla, deplasmanda ligin 5. sırasındaki formuyla ve 20 puanlık lig farkıyla belirgin biçimde önde; Elche ise 11 puanla küme düşme hattına yakın ve son beş maçta tek galibiyet alamadı. Bu nedenle maç, bağlamdaki puan durumu ve form verilerine göre deplasman takımının avantajlı olduğu bir görünüm çiziyor. Ancak tahminlerimizin bu güven seviyesindeki geçmiş isabet oranı (%41, beklenen %49) düşük kaldığından, bu maç güçlü tahmin listesine alınmadı.",
-      "ai_metinler": {
-        "en": "Sevilla is clearly ahead going into this away match, with a 5th-place league form and a 20-point gap; Elche, on 11 points, is close to the relegation zone and has not won any of its last five matches. For this reason, based on the league standings and form data in context, the match points to an advantage for the away side. However, since the historical hit rate of our predictions at this confidence level is low (41%, expected 49%), this match was not included in the strong prediction list.",
-        "es": "Sevilla, visitante, se encuentra claramente por delante con su forma en la 5.ª posición de la liga y una diferencia de 20 puntos en la tabla; Elche, por su parte, está cerca de la zona de descenso con 11 puntos y no ha logrado ninguna victoria en sus últimos cinco partidos. Por ello, según la clasificación y los datos de forma del contexto, el partido dibuja un escenario en el que el equipo visitante tiene la ventaja. Sin embargo, como la tasa de acierto histórica de nuestras predicciones en este nivel de confianza ha sido baja (41%, esperada 49%), este partido no se ha incluido en la lista de predicciones fuertes.",
-        "de": "Sevilla ist auswärts mit seiner Form, dem 5. Tabellenplatz und einem Vorsprung von 20 Punkten in der Liga deutlich im Vorteil; Elche liegt mit 11 Punkten nahe der Abstiegszone und hat in den letzten fünf Spielen keinen einzigen Sieg geholt. Daher zeichnet das Spiel auf Basis des Punktestands und der Formdaten das Bild, dass das Auswärtsteam im Vorteil ist. Da die bisherige Trefferquote unserer Prognosen auf diesem Vertrauensniveau jedoch niedrig ausfiel (41%, erwartet 49%), wurde dieses Spiel nicht in die Liste der starken Prognosen aufgenommen.",
-        "fr": "Séville, en déplacement, est nettement favori avec sa forme actuelle, sa 5e place en championnat et un écart de 20 points au classement ; Elche, à 11 points et proche de la zone de relégation, n'a pas remporté le moindre succès lors de ses cinq derniers matchs. Le match dessine donc, selon le classement et les données de forme, un scénario où l'équipe visiteuse est avantagée. Toutefois, le taux de réussite passé de nos pronostics à ce niveau de confiance étant faible (41 %, contre 49 % attendus), cette rencontre n'a pas été retenue dans la liste des pronostics forts.",
-        "it": "Siviglia, in trasferta, si presenta nettamente in vantaggio con la sua forma al 5° posto della classifica e un distacco di 20 punti in classifica; l'Elche, invece, con 11 punti si trova vicino alla zona retrocessione e nelle ultime cinque partite non ha ottenuto nemmeno una vittoria. Per questo motivo, in base alla classifica e ai dati di forma del contesto, la partita delinea un quadro in cui la squadra ospite è favorita. Tuttavia, poiché il tasso di successo storico delle nostre previsioni a questo livello di confidenza è basso (41%, atteso 49%), questa partita non è stata inserita nell'elenco delle previsioni forti.",
-        "pt": "Sevilla, visitante, está claramente à frente com sua forma no 5º lugar da liga e uma diferença de 20 pontos na tabela; já o Elche, com 11 pontos, está próximo da zona de rebaixamento e não conquistou nenhuma vitória nos últimos cinco jogos. Por isso, o confronto aponta para uma situação em que o time visitante tem vantagem, com base na classificação e nos dados de forma. No entanto, como a taxa de acertos históricos de nossas previsões nesse nível de confiança ficou baixa (41%, esperado 49%), este jogo não foi incluído na lista de previsões fortes."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "CA Osasuna",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Atlético Madrid",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-23",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Levante",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Betis",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-01",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Valencia",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 4,
-            "atilan": 3,
-            "yenilen": 9,
-            "ust25": 1
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 2,
-            "yenilen": 6,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 4,
-            "yenilen": 3,
-            "ust25": 1
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-07",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Málaga",
-              "ic_saha": true,
-              "atilan": 6,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Sociedad",
-              "ic_saha": false,
-              "atilan": 4,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Betis",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-06",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Alavés",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-01",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Getafe",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 3,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 12,
-            "yenilen": 7,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 0,
-            "atilan": 9,
-            "yenilen": 2,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 9,
-            "yenilen": 12,
-            "ust25": 4
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-04T05:37:20Z",
-        "son_utc": "2026-12-11T00:35:54Z",
-        "ilk": {
-          "1": 0.2849,
-          "X": 0.2861,
-          "2": 0.429
-        },
-        "son": {
-          "1": 0.2318,
-          "X": 0.2707,
-          "2": 0.4975
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 19,
-          "puan": 11,
-          "kalan_mac": 23,
-          "durum": "kume_baskisi"
-        },
-        "deplasman": {
-          "sira": 5,
-          "puan": 25,
-          "kalan_mac": 23,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "3d638be17e2915d1d80ad916bd21aaf3",
       "lig": "soccer_turkey_super_league",
@@ -9658,6 +8993,561 @@
           "1": 0.2852,
           "X": 0.2543,
           "2": 0.4606
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "39dfae8b536841370e74bd5579c9808b",
+      "lig": "soccer_italy_serie_a",
+      "ev_sahibi": "Napoli",
+      "deplasman": "AC Milan",
+      "baslama_utc": "2026-12-13T19:45:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-08",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Club Brugge",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Lecce",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 1,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Sassuolo",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Manchester City",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Torino",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 5,
+            "yenilen": 4,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 7,
+            "yenilen": 6,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 2,
+            "atilan": 7,
+            "yenilen": 9,
+            "ust25": 3
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-10",
+              "lig": "soccer_uefa_europa_league",
+              "rakip": "Sunderland",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Parma",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-30",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Cagliari",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-22",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Frosinone",
+              "ic_saha": true,
+              "atilan": 5,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-08",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Genoa",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 5,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 12,
+            "yenilen": 2,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 14,
+            "yenilen": 6,
+            "ust25": 4
+          },
+          "deplasman": {
+            "mac": 4,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 6,
+            "yenilen": 2,
+            "ust25": 1
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-04T05:37:20Z",
+        "son_utc": "2026-12-11T00:35:54Z",
+        "ilk": {
+          "1": 0.4121,
+          "X": 0.2819,
+          "2": 0.306
+        },
+        "son": {
+          "1": 0.4182,
+          "X": 0.2816,
+          "2": 0.3002
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "db66ca98c55cc867b1bec7b9522dd070",
+      "lig": "soccer_france_ligue_one",
+      "ev_sahibi": "Lyon",
+      "deplasman": "Marseille",
+      "baslama_utc": "2026-12-13T19:45:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-10",
+              "lig": "soccer_uefa_europa_league",
+              "rakip": "Union Saint-Gilloise",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Troyes",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "AS Monaco",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Lille",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-08",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Brest",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 1,
+            "maglubiyet": 2,
+            "atilan": 6,
+            "yenilen": 8,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 4,
+            "galibiyet": 2,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 7,
+            "yenilen": 6,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 4,
+            "galibiyet": 2,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 3,
+            "yenilen": 5,
+            "ust25": 1
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-10",
+              "lig": "soccer_uefa_europa_league",
+              "rakip": "Celta Vigo",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Nice",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Auxerre",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-22",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Le Mans FC",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-08",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "RC Lens",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 8,
+            "yenilen": 5,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 10,
+            "yenilen": 7,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 3,
+            "galibiyet": 3,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 9,
+            "yenilen": 3,
+            "ust25": 2
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-04T05:37:20Z",
+        "son_utc": "2026-12-11T00:35:54Z",
+        "ilk": {
+          "1": 0.4572,
+          "X": 0.2628,
+          "2": 0.28
+        },
+        "son": {
+          "1": 0.4393,
+          "X": 0.2694,
+          "2": 0.2914
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "b0e098cb07f4916a905fbc0863b15492",
+      "lig": "soccer_spain_la_liga",
+      "ev_sahibi": "Real Madrid",
+      "deplasman": "CA Osasuna",
+      "baslama_utc": "2026-12-13T20:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-09",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Arsenal",
+              "ic_saha": false,
+              "atilan": 4,
+              "yenilen": 2,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Athletic Bilbao",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-02",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Real Sociedad",
+              "ic_saha": false,
+              "atilan": 4,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-28",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Alavés",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "PSV Eindhoven",
+              "ic_saha": true,
+              "atilan": 5,
+              "yenilen": 1,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 15,
+            "yenilen": 6,
+            "ust25": 4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 16,
+            "yenilen": 6,
+            "ust25": 5
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 15,
+            "yenilen": 5,
+            "ust25": 4
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Elche CF",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Valencia",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-22",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Málaga",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-07",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Athletic Bilbao",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-02",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Deportivo La Coruña",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 6,
+            "yenilen": 4,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 4,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 6,
+            "yenilen": 1,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 4,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 3,
+            "atilan": 4,
+            "yenilen": 10,
+            "ust25": 2
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-04T05:37:20Z",
+        "son_utc": "2026-12-11T00:35:54Z",
+        "ilk": {
+          "1": 0.8505,
+          "X": 0.0998,
+          "2": 0.0497
+        },
+        "son": {
+          "1": 0.8502,
+          "X": 0.099,
+          "2": 0.0508
         }
       },
       "baglam": null,
