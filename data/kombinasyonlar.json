@@ -1116,5 +1116,194 @@
     "maliyet_usd": 0.00422,
     "ogrenme": {},
     "kayit_utc": "2026-12-10T05:43:18Z"
+  },
+  "2026-12-12": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Málaga",
+            "deplasman": "Barcelona",
+            "baslama_utc": "2026-12-12T17:30:00Z",
+            "kod": "X2_ust15",
+            "etiket": "Barcelona kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.9001,
+            "olasilik_ham": 0.9001
+          },
+          {
+            "mac_id": "d8cb57580af2597eaa8fff65dce6c22f",
+            "lig": "soccer_germany_bundesliga",
+            "ev_sahibi": "Borussia Dortmund",
+            "deplasman": "Augsburg",
+            "baslama_utc": "2026-12-12T14:30:00Z",
+            "kod": "ev_gol",
+            "etiket": "Borussia Dortmund en az 1 gol atar",
+            "olasilik": 0.8906,
+            "olasilik_ham": 0.8906
+          },
+          {
+            "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Eyüpspor",
+            "deplasman": "Galatasaray",
+            "baslama_utc": "2026-12-12T16:00:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.8791,
+            "olasilik_ham": 0.8791
+          }
+        ],
+        "olasilik": 0.7047,
+        "mantik": "Lider Barcelona lig sonuncusu karşısında büyük kalite farkına sahip; Dortmund sahasında gol yollarında son derece üretken ve Eyüpspor'un savunmadaki çok sayıdaki eksikleri gollü bir maça işaret ediyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Leader Barcelona holds a major quality advantage over the league's last-placed side; Dortmund is extremely productive in front of goal on its own pitch, and Eyüpspor's numerous defensive absences point to a match with plenty of goals.",
+          "es": "El líder Barcelona tiene una enorme diferencia de calidad frente al último clasificado de la liga; el Dortmund es muy productivo en el camino al gol en su propio campo, y las numerosas ausencias en la defensa del Eyüpspor apuntan a un partido con goles.",
+          "de": "Barcelona führt die Liga an und hat gegenüber dem Tabellenletzten einen deutlichen Qualitätsunterschied; Dortmund ist auf dem eigenen Platz im Abschluss äußerst effektiv, und die zahlreichen Ausfälle in der Abwehr von Eyüpspor deuten auf ein torreiches Spiel hin.",
+          "fr": "Le leader Barcelone dispose d'une nette supériorité qualitative face au dernier du championnat ; Dortmund, très productif devant le but sur son terrain, et les nombreuses absences défensives d'Eyüpspor laissent présager un match riche en buts.",
+          "it": "Il Barcellona, capolista, ha un enorme vantaggio di qualità contro l'ultima in classifica; il Dortmund, in casa, è molto produttivo nelle azioni offensive, e le numerose assenze nella difesa dell'Eyüpspor fanno pensare a una partita ricca di gol.",
+          "pt": "O Barcelona, líder, tem uma enorme diferença de qualidade contra o último colocado da liga; o Dortmund é extremamente produtivo nas jogadas que levam ao gol em seu próprio campo, e as numerosas ausências na defesa do Eyüpspor apontam para uma partida com muitos gols."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Eyüpspor",
+            "deplasman": "Galatasaray",
+            "baslama_utc": "2026-12-12T16:00:00Z",
+            "kod": "2_ust15",
+            "etiket": "Galatasaray kazanır ve maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7659,
+            "olasilik_ham": 0.7659
+          },
+          {
+            "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Málaga",
+            "deplasman": "Barcelona",
+            "baslama_utc": "2026-12-12T17:30:00Z",
+            "kod": "2_fark2",
+            "etiket": "Barcelona en az 2 gol farkla kazanır",
+            "olasilik": 0.7243,
+            "olasilik_ham": 0.7243
+          },
+          {
+            "mac_id": "52a005e23716872fc40b6471bdfcc80f",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Real Betis",
+            "deplasman": "Real Racing Club de Santander",
+            "baslama_utc": "2026-12-12T20:00:00Z",
+            "kod": "1",
+            "etiket": "Real Betis kazanır",
+            "olasilik": 0.695,
+            "olasilik_ham": 0.695
+          },
+          {
+            "mac_id": "d8cb57580af2597eaa8fff65dce6c22f",
+            "lig": "soccer_germany_bundesliga",
+            "ev_sahibi": "Borussia Dortmund",
+            "deplasman": "Augsburg",
+            "baslama_utc": "2026-12-12T14:30:00Z",
+            "kod": "1",
+            "etiket": "Borussia Dortmund kazanır",
+            "olasilik": 0.6314,
+            "olasilik_ham": 0.6314
+          }
+        ],
+        "olasilik": 0.2434,
+        "mantik": "Galatasaray lig sonuncusu rakibine karşı çok üstün, Barcelona'nın Málaga deplasmanında rahat kazanması bekleniyor; Dortmund ve Betis ise taraftarı önünde form durumlarıyla galibiyete oldukça yakın duruyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Galatasaray is heavily favored against the league's bottom-placed opponent, and Barcelona is expected to win comfortably away at Málaga; Dortmund and Betis, backed by their home crowds and current form, are also very close to winning.",
+          "es": "Galatasaray es muy superior al último clasificado de la liga, y se espera que Barcelona gane con holgura en su visita a Málaga; Dortmund y Betis, por su parte, se acercan bastante a la victoria gracias a su forma reciente y el apoyo de su afición.",
+          "de": "Galatasaray ist gegen den Tabellenletzten klar überlegen, und ein problemloser Sieg von Barcelona auf dem Platz von Málaga wird erwartet; Dortmund und Betis stehen mit ihrer Form vor heimischem Publikum dem Sieg ebenfalls sehr nahe.",
+          "fr": "Galatasaray est nettement supérieur à son adversaire, dernier du championnat, et une victoire aisée est attendue ; le Barça, en déplacement à Málaga, devrait également s'imposer sans difficulté, tandis que Dortmund et le Betis, forts de leur forme et devant leur public, se rapprochent nettement de la victoire.",
+          "it": "Galatasaray, lig sonuncusu rakibine karşı çok üstün durumda; Barcelona'nın Málaga deplasmanında rahat bir galibiyet alması bekleniyor. Dortmund ve Betis ise taraftarları önünde, form durumlarıyla galibiyete oldukça yakın görünüyor.",
+          "pt": "Galatasaray é muito superior ao último colocado da liga, e espera-se que o Barcelona vença com tranquilidade em sua visita ao Málaga; já Dortmund e Betis, jogando em casa e com boa fase, estão bem próximos da vitória."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "1ecd00743f9c036a5618d96b3a362bb8",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Alanyaspor",
+            "deplasman": "Samsunspor",
+            "baslama_utc": "2026-12-12T13:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5397,
+            "olasilik_ham": 0.5397
+          },
+          {
+            "mac_id": "801891db3ea7475f18fd0a6454759397",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Fulham",
+            "deplasman": "Brentford",
+            "baslama_utc": "2026-12-12T15:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5731,
+            "olasilik_ham": 0.5731
+          },
+          {
+            "mac_id": "719efb642d4e7a8c77f8eb9bd37e0039",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Ipswich Town",
+            "deplasman": "Newcastle United",
+            "baslama_utc": "2026-12-12T15:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5893,
+            "olasilik_ham": 0.5893
+          },
+          {
+            "mac_id": "b98705db1a69c7166527803c3fb333fb",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Villarreal",
+            "deplasman": "Rayo Vallecano",
+            "baslama_utc": "2026-12-12T15:15:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5812,
+            "olasilik_ham": 0.5812
+          },
+          {
+            "mac_id": "6f104e29ae14ebba34d3b1059afbb51b",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Manchester City",
+            "deplasman": "Chelsea",
+            "baslama_utc": "2026-12-12T17:30:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5557,
+            "olasilik_ham": 0.5557
+          }
+        ],
+        "olasilik": 0.0589,
+        "mantik": "Küme hattındaki Alanya ile Samsun'un savunma açıkları, Londra derbisinde Brentford'un formda hücumu ve City-Chelsea mücadelesindeki hücum güçleri karşılıklı gol beklentisini fazlasıyla destekliyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "The defensive weaknesses of Alanyaspor and Samsunspor in the relegation-zone clash, together with Brentford's in-form attack in the London derby and the attacking strength on display in the City-Chelsea match, strongly support the probability of both teams scoring.",
+          "es": "Las debilidades defensivas de Alanya y Samsun en la liga, el buen momento ofensivo del Brentford en el derbi de Londres y el poder de ataque en el duelo City-Chelsea respaldan con creces la expectativa de que ambos equipos marquen.",
+          "de": "Die Abwehrschwächen von Alanya und Samsun in der Relegationsgruppe sowie der formstarke Angriff von Brentford im Londoner Derby und die Offensivkraft im Duell City gegen Chelsea sprechen deutlich für eine hohe Wahrscheinlichkeit, dass beide Teams treffen.",
+          "fr": "Les failles défensives d'Alanya et de Samsun en championnat, l'attaque en forme de Brentford lors du derby de Londres et la puissance offensive du match City-Chelsea soutiennent largement l'idée que les deux équipes marqueront.",
+          "it": "Le difese di Alanya e Samsun in questo turno di campionato, l'attacco in forma del Brentford nel derby di Londra e la potenza offensiva nella sfida City-Chelsea rendono molto probabile che entrambe le squadre segnino.",
+          "pt": "As fragilidades defensivas de Alanya e Samsun na divisão, o ataque em boa forma do Brentford no clássico de Londres e o poder ofensivo no confronto City-Chelsea sustentam com folga a expectativa de que ambas as equipes marquem."
+        }
+      }
+    },
+    "aday_mac": 14,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00951,
+    "ogrenme": {},
+    "kayit_utc": "2026-12-11T00:46:18Z"
   }
 }
