@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-12T19:30:45Z",
+  "fetched_at_utc": "2026-12-12T20:30:45Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401882767",
       "espn_mac": "Villarreal - Rayo Vallecano",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "a0779dbc294bff027431b9ab20c1ef45",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-12T17:30:00Z",
+      "completed": true,
+      "home_team": "Málaga",
+      "away_team": "Barcelona",
+      "scores": [
+        {
+          "name": "Málaga",
+          "score": "0"
+        },
+        {
+          "name": "Barcelona",
+          "score": "6"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882770",
+      "espn_mac": "Málaga - Barcelona",
       "espn_benzerlik": 1.0
     }
   ]

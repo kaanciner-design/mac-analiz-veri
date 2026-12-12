@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-12T17:30:42Z",
+  "fetched_at_utc": "2026-12-12T20:30:45Z",
   "league": "soccer_epl",
   "endpoint": "espn/eng.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401878743",
       "espn_mac": "Liverpool - Leeds United",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "6f104e29ae14ebba34d3b1059afbb51b",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-12T17:30:00Z",
+      "completed": true,
+      "home_team": "Manchester City",
+      "away_team": "Chelsea",
+      "scores": [
+        {
+          "name": "Manchester City",
+          "score": "3"
+        },
+        {
+          "name": "Chelsea",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878742",
+      "espn_mac": "Manchester City - Chelsea",
       "espn_benzerlik": 1.0
     }
   ]

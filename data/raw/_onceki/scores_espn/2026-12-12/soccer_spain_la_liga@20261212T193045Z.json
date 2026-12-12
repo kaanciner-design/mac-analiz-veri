@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-12T19:30:45Z",
+  "league": "soccer_spain_la_liga",
+  "endpoint": "espn/esp.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-12"
+    ]
+  },
+  "response": [
+    {
+      "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-12T13:00:00Z",
+      "completed": true,
+      "home_team": "Levante",
+      "away_team": "Alavés",
+      "scores": [
+        {
+          "name": "Levante",
+          "score": "3"
+        },
+        {
+          "name": "Alavés",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882771",
+      "espn_mac": "Levante - Alavés",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "b98705db1a69c7166527803c3fb333fb",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-12T15:15:00Z",
+      "completed": true,
+      "home_team": "Villarreal",
+      "away_team": "Rayo Vallecano",
+      "scores": [
+        {
+          "name": "Villarreal",
+          "score": "2"
+        },
+        {
+          "name": "Rayo Vallecano",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882767",
+      "espn_mac": "Villarreal - Rayo Vallecano",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
