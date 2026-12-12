@@ -1,0 +1,100 @@
+{
+  "fetched_at_utc": "2026-12-12T17:30:42Z",
+  "league": "soccer_germany_bundesliga",
+  "endpoint": "espn/ger.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-12"
+    ]
+  },
+  "response": [
+    {
+      "id": "3baadc83020fffc88db62884a1069b73",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-12T14:30:00Z",
+      "completed": true,
+      "home_team": "1. FC Köln",
+      "away_team": "RB Leipzig",
+      "scores": [
+        {
+          "name": "1. FC Köln",
+          "score": "4"
+        },
+        {
+          "name": "RB Leipzig",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884703",
+      "espn_mac": "FC Cologne - RB Leipzig",
+      "espn_benzerlik": 0.73
+    },
+    {
+      "id": "d8cb57580af2597eaa8fff65dce6c22f",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-12T14:30:00Z",
+      "completed": true,
+      "home_team": "Borussia Dortmund",
+      "away_team": "Augsburg",
+      "scores": [
+        {
+          "name": "Borussia Dortmund",
+          "score": "4"
+        },
+        {
+          "name": "Augsburg",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884709",
+      "espn_mac": "Borussia Dortmund - FC Augsburg",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "d99f5a9ff1888d50bbdd89c9f4ea22b2",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-12T14:30:00Z",
+      "completed": true,
+      "home_team": "SC Paderborn",
+      "away_team": "Elversberg",
+      "scores": [
+        {
+          "name": "SC Paderborn",
+          "score": "1"
+        },
+        {
+          "name": "Elversberg",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884701",
+      "espn_mac": "SC Paderborn 07 - SV Elversberg",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "86f732609723b7b8d7aceda97a57073f",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-12T14:30:00Z",
+      "completed": true,
+      "home_team": "VfB Stuttgart",
+      "away_team": "Union Berlin",
+      "scores": [
+        {
+          "name": "VfB Stuttgart",
+          "score": "2"
+        },
+        {
+          "name": "Union Berlin",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884708",
+      "espn_mac": "VfB Stuttgart - 1. FC Union Berlin",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
