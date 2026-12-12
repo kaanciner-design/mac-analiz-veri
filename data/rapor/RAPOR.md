@@ -1,6 +1,6 @@
 # Kalibrasyon raporu
 
-Oluşturma: 2026-12-11T22:33:26Z · Maç: 703 · Dönem: 2026-10-12 – 2026-12-11
+Oluşturma: 2026-12-12T00:59:52Z · Maç: 703 · Dönem: 2026-10-12 – 2026-12-11
 
 **Nasıl okunur:** "Beklenen", piyasanın o gruba verdiği ortalama olasılık. "Gerçekleşen", o grubun gerçekte tutma oranı. Fark artıysa piyasa o grubu hafife almış, eksiyse abartmış demektir. Bir satır ancak en az 30 gözlem varsa ve beklenen değer %95 aralığın dışında kalıyorsa **anlamlı** sayılır. Diğer farklar şans olabilir.
 

@@ -1305,5 +1305,201 @@
     "maliyet_usd": 0.00951,
     "ogrenme": {},
     "kayit_utc": "2026-12-11T00:46:18Z"
+  },
+  "2026-12-13": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "b0e098cb07f4916a905fbc0863b15492",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Real Madrid",
+            "deplasman": "CA Osasuna",
+            "baslama_utc": "2026-12-13T20:00:00Z",
+            "kod": "1",
+            "etiket": "Real Madrid kazanır",
+            "olasilik": 0.8641,
+            "olasilik_ham": 0.8641
+          },
+          {
+            "mac_id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Atlético Madrid",
+            "deplasman": "Valencia",
+            "baslama_utc": "2026-12-13T13:00:00Z",
+            "kod": "1X",
+            "etiket": "Atlético Madrid kazanır ya da maç berabere biter",
+            "olasilik": 0.9083,
+            "olasilik_ham": 0.9083
+          },
+          {
+            "mac_id": "2c8e89da011b4cea07b855999e1af51d",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Arsenal",
+            "deplasman": "Bournemouth",
+            "baslama_utc": "2026-12-13T14:00:00Z",
+            "kod": "ev_gol",
+            "etiket": "Arsenal en az 1 gol atar",
+            "olasilik": 0.8504,
+            "olasilik_ham": 0.8504
+          }
+        ],
+        "olasilik": 0.6675,
+        "mantik": "Real Madrid iç sahada yüksek gol beklentisiyle kazanmaya yakınken, lider Arsenal evinde üretkenliğini koruyor; Valencia karşısında Atlético Madrid saha avantajıyla yenilgisizliği sürdürür.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Real Madrid, playing at home with a high expectation of goals, is close to winning, while league leaders Arsenal maintain their productivity at home; Atlético Madrid, with home advantage, is likely to remain unbeaten against Valencia.",
+          "es": "Real Madrid, con una alta expectativa de goles en casa, está cerca de ganar, mientras que el líder Arsenal mantiene su productividad en su estadio; frente al Valencia, el Atlético de Madrid, con la ventaja de jugar en casa, sigue invicto.",
+          "de": "Real Madrid steht im eigenen Stadion mit hoher Torerwartung kurz davor zu gewinnen, während der Tabellenführer Arsenal zu Hause weiterhin produktiv bleibt; Atlético Madrid bleibt im Heimspiel gegen Valencia mit dem Vorteil des eigenen Platzes ungeschlagen.",
+          "fr": "Real Madrid, qui joue à domicile avec une forte attente de buts, est proche de l'emporter, tandis que le leader Arsenal conserve sa productivité à domicile ; face à Valence, l'Atlético de Madrid poursuit sa série sans défaite grâce à l'avantage du terrain.",
+          "it": "Il Real Madrid, in casa, con un'alta attesa di gol, è vicino alla vittoria, mentre la capolista Arsenal mantiene la sua produttività in casa; contro il Valencia, l'Atlético Madrid, grazie al vantaggio del campo, continua a restare imbattuto.",
+          "pt": "O Real Madrid, jogando em casa com alta expectativa de gols, está perto de vencer, enquanto o líder Arsenal mantém sua produtividade em seu próprio campo; o Atlético de Madrid, com a vantagem de jogar em casa diante do Valencia, segue invicto."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "b0e098cb07f4916a905fbc0863b15492",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Real Madrid",
+            "deplasman": "CA Osasuna",
+            "baslama_utc": "2026-12-13T20:00:00Z",
+            "kod": "1_fark2",
+            "etiket": "Real Madrid en az 2 gol farkla kazanır",
+            "olasilik": 0.7028,
+            "olasilik_ham": 0.7028
+          },
+          {
+            "mac_id": "547d4be26857a5298eebdcb3e90b2ffa",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Crystal Palace",
+            "deplasman": "Manchester United",
+            "baslama_utc": "2026-12-13T19:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.6953,
+            "olasilik_ham": 0.6208
+          },
+          {
+            "mac_id": "e13b3fcbc90c658c72551d15ac24dbff",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Lazio",
+            "deplasman": "AS Roma",
+            "baslama_utc": "2026-12-13T11:30:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.665,
+            "olasilik_ham": 0.5938
+          },
+          {
+            "mac_id": "df7807df6be2c01cc46b590122c1cd7c",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Coventry City",
+            "deplasman": "Aston Villa",
+            "baslama_utc": "2026-12-13T16:30:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.6586,
+            "olasilik_ham": 0.5881
+          }
+        ],
+        "olasilik": 0.214,
+        "mantik": "Hücum gücü yüksek Real Madrid farkı açabilir. Roma derbisinde ve savunma zaafları süren Crystal Palace ile Manchester United eşleşmesinde iki ekip de skor üretir.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "High-scoring Real Madrid could open a lead. In the Manchester United versus Crystal Palace match, where both sides have ongoing defensive weaknesses, both teams are likely to score.",
+          "es": "El equipo con mayor potencia ofensiva, el Real Madrid, puede abrir diferencia. En el derbi de Roma y en el enfrentamiento entre Crystal Palace y Manchester United, donde persisten las debilidades defensivas, ambos equipos son capaces de marcar.",
+          "de": "Die Offensivkraft von Real Madrid ist hoch, sie kann sich einen Vorsprung verschaffen. Im Derby der Roma sowie bei der Partie zwischen Crystal Palace und Manchester United, wo anhaltende Abwehrschwächen eine Rolle spielen, erzielen beide Teams Tore.",
+          "fr": "Une attaque puissante du Real Madrid peut creuser l'écart. Dans le derby de Rome et dans le match entre Crystal Palace et Manchester United, où les faiblesses défensives persistent, les deux équipes sont susceptibles de marquer.",
+          "it": "Una squadra con un attacco potente, il Real Madrid, può fare la differenza. Nel derby di Roma e nella sfida tra Crystal Palace e Manchester United, con le difese ancora vulnerabili, entrambe le squadre sono destinate a segnare.",
+          "pt": "O time ofensivo do Real Madrid pode abrir vantagem. No confronto entre Crystal Palace e Manchester United, com as fragilidades defensivas persistentes de ambos, as duas equipes têm potencial para marcar gols."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "df7807df6be2c01cc46b590122c1cd7c",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Coventry City",
+            "deplasman": "Aston Villa",
+            "baslama_utc": "2026-12-13T16:30:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5854,
+            "olasilik_ham": 0.5854
+          },
+          {
+            "mac_id": "547d4be26857a5298eebdcb3e90b2ffa",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Crystal Palace",
+            "deplasman": "Manchester United",
+            "baslama_utc": "2026-12-13T19:00:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5153,
+            "olasilik_ham": 0.5153
+          },
+          {
+            "mac_id": "4ca33aecfb8b326b3972b8d72f3ee179",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Brighton and Hove Albion",
+            "deplasman": "Everton",
+            "baslama_utc": "2026-12-13T14:00:00Z",
+            "kod": "1",
+            "etiket": "Brighton and Hove Albion kazanır",
+            "olasilik": 0.57,
+            "olasilik_ham": 0.57
+          },
+          {
+            "mac_id": "fa2083aa036ed501e5e8290041f38046",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Deportivo La Coruña",
+            "deplasman": "Athletic Bilbao",
+            "baslama_utc": "2026-12-13T15:15:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5868,
+            "olasilik_ham": 0.524
+          },
+          {
+            "mac_id": "54b31bc083b69dd4ee852c07153fc05c",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Kocaelispor",
+            "deplasman": "Genclerbirligi SK",
+            "baslama_utc": "2026-12-13T10:30:00Z",
+            "kod": "1",
+            "etiket": "Kocaelispor kazanır",
+            "olasilik": 0.5386,
+            "olasilik_ham": 0.5386
+          }
+        ],
+        "olasilik": 0.0543,
+        "mantik": "Savunmaları kırılgan Crystal Palace ve Coventry City maçlarında yüksek toplam gol sayısı beklenirken, iç sahada etkili Kocaelispor ile formda Brighton galibiyete yakın duruyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Against Crystal Palace and Coventry City, whose defenses are fragile, a high total goal count is expected, while Kocaelispor, strong at home, and the in-form Brighton are close to victory.",
+          "es": "Se espera un alto número de goles en los partidos entre el Crystal Palace y el Coventry City, cuyas defensas son frágiles, mientras que el Kocaelispor, eficaz en casa, y el Brighton, en buena forma, están cerca de conseguir la victoria.",
+          "de": "Bei den Spielen von Crystal Palace und Coventry City, deren Abwehr anfällig ist, wird eine hohe Torzahl erwartet, während Kocaelispor mit seinem starken Heimauftritt und Brighton in guter Form einem Sieg nahekommen.",
+          "fr": "Dans les matchs où les défenses de Crystal Palace et de Coventry City sont fragiles, un nombre élevé de buts est attendu, tandis que Kocaelispor, efficace à domicile, et Brighton, en bonne forme, semblent proches de la victoire.",
+          "it": "Con difese fragili, nelle partite tra Crystal Palace e Coventry City ci si aspetta un alto numero di gol complessivi, mentre Kocaelispor, forte in casa, e il Brighton, in buona forma, sono vicini alla vittoria.",
+          "pt": "Nos jogos em que as defesas do Crystal Palace e do Coventry City são frágeis, espera-se um alto número de gols, enquanto o Kocaelispor, forte jogando em casa, e o Brighton, em boa fase, estão perto da vitória."
+        }
+      }
+    },
+    "aday_mac": 14,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00958,
+    "ogrenme": {
+      "kg_var": {
+        "n": 26,
+        "tutan": 21,
+        "beklenen": 15.5,
+        "katsayi": 1.12
+      }
+    },
+    "kayit_utc": "2026-12-12T00:59:29Z"
   }
 }
