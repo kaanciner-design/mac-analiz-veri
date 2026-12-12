@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-12T14:30:46Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-12"
+    ]
+  },
+  "response": [
+    {
+      "id": "3d638be17e2915d1d80ad916bd21aaf3",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-12T10:30:00Z",
+      "completed": true,
+      "home_team": "Erzurum BB",
+      "away_team": "Kasimpasa SK",
+      "scores": [
+        {
+          "name": "Erzurum BB",
+          "score": "0"
+        },
+        {
+          "name": "Kasimpasa SK",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888221",
+      "espn_mac": "Erzurum BB - Kasimpasa",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
