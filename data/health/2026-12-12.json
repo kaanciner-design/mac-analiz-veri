@@ -1,6 +1,6 @@
 {
   "tarih": "2026-12-12",
-  "zaman_utc": "2026-12-12T20:30:44Z",
+  "zaman_utc": "2026-12-12T21:30:48Z",
   "hatalar": [],
   "uyarilar": [
     "12 AI çevirisi yapılamadı",
@@ -32,7 +32,7 @@
       "soccer_germany_bundesliga",
       "soccer_france_ligue_one"
     ],
-    "espn_sonuc": 3,
+    "espn_sonuc": 0,
     "skor_ligleri": [],
     "ai_maliyet_usd": 0.00354,
     "yeni_tahmin": 23,
@@ -66,22 +66,22 @@
     },
     "kombinasyon_ogrenme": {
       "ev_gol": {
-        "n": 6,
-        "tutan": 5,
-        "beklenen": 5.1,
+        "n": 7,
+        "tutan": 6,
+        "beklenen": 6.0,
         "katsayi": 1.0
       },
       "1": {
-        "n": 11,
-        "tutan": 8,
-        "beklenen": 7.4,
+        "n": 15,
+        "tutan": 12,
+        "beklenen": 10.0,
         "katsayi": 1.0
       },
       "kg_var": {
-        "n": 26,
-        "tutan": 21,
-        "beklenen": 15.5,
-        "katsayi": 1.12
+        "n": 31,
+        "tutan": 23,
+        "beklenen": 18.3,
+        "katsayi": 1.111
       },
       "ust": {
         "n": 9,
@@ -96,9 +96,15 @@
         "katsayi": 1.0
       },
       "ust15": {
+        "n": 6,
+        "tutan": 6,
+        "beklenen": 5.1,
+        "katsayi": 1.0
+      },
+      "X2_ust15": {
         "n": 5,
-        "tutan": 5,
-        "beklenen": 4.2,
+        "tutan": 4,
+        "beklenen": 3.4,
         "katsayi": 1.0
       },
       "2": {

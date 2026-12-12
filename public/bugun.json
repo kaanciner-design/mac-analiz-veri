@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-12T20:30:44Z",
+  "guncelleme_utc": "2026-12-12T21:30:48Z",
   "mac_sayisi": 28,
   "maclar": [
     {
@@ -6043,49 +6043,6 @@
   "en_guclu_3": {
     "gunler": [
       {
-        "tarih": "2026-12-12",
-        "maclar": [
-          {
-            "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Málaga",
-            "deplasman": "Barcelona",
-            "baslama_utc": "2026-12-12T17:30:00Z",
-            "tahmin": "2",
-            "olasilik": 0.8706,
-            "guven": 0.7867,
-            "skor": "0-6",
-            "tuttu": true
-          },
-          {
-            "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Eyüpspor",
-            "deplasman": "Galatasaray",
-            "baslama_utc": "2026-12-12T16:00:00Z",
-            "tahmin": "2",
-            "olasilik": 0.8444,
-            "guven": 0.739,
-            "skor": "0-4",
-            "tuttu": true
-          },
-          {
-            "mac_id": "86f732609723b7b8d7aceda97a57073f",
-            "lig": "soccer_germany_bundesliga",
-            "ev_sahibi": "VfB Stuttgart",
-            "deplasman": "Union Berlin",
-            "baslama_utc": "2026-12-12T14:30:00Z",
-            "tahmin": "1",
-            "olasilik": 0.7011,
-            "guven": 0.5285,
-            "skor": "2-1",
-            "tuttu": true
-          }
-        ],
-        "tutan": 3,
-        "sonuclanan": 3
-      },
-      {
         "tarih": "2026-12-13",
         "maclar": [
           {
@@ -6129,133 +6086,58 @@
         "sonuclanan": 0
       }
     ],
-    "dun": null,
+    "dun": {
+      "tarih": "2026-12-12",
+      "maclar": [
+        {
+          "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Málaga",
+          "deplasman": "Barcelona",
+          "baslama_utc": "2026-12-12T17:30:00Z",
+          "tahmin": "2",
+          "olasilik": 0.8706,
+          "guven": 0.7867,
+          "skor": "0-6",
+          "tuttu": true
+        },
+        {
+          "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
+          "lig": "soccer_turkey_super_league",
+          "ev_sahibi": "Eyüpspor",
+          "deplasman": "Galatasaray",
+          "baslama_utc": "2026-12-12T16:00:00Z",
+          "tahmin": "2",
+          "olasilik": 0.8444,
+          "guven": 0.739,
+          "skor": "0-4",
+          "tuttu": true
+        },
+        {
+          "mac_id": "86f732609723b7b8d7aceda97a57073f",
+          "lig": "soccer_germany_bundesliga",
+          "ev_sahibi": "VfB Stuttgart",
+          "deplasman": "Union Berlin",
+          "baslama_utc": "2026-12-12T14:30:00Z",
+          "tahmin": "1",
+          "olasilik": 0.7011,
+          "guven": 0.5285,
+          "skor": "2-1",
+          "tuttu": true
+        }
+      ],
+      "tutan": 3,
+      "sonuclanan": 3
+    },
     "genel": {
-      "gun": 25,
-      "tam_isabet_gun": 14,
-      "tahmin": 75,
-      "tutan": 58
+      "gun": 26,
+      "tam_isabet_gun": 15,
+      "tahmin": 78,
+      "tutan": 61
     }
   },
   "analiz_uclu": {
     "gunler": [
-      {
-        "tarih": "2026-12-12",
-        "secimler": [
-          {
-            "mac_id": "86f732609723b7b8d7aceda97a57073f",
-            "lig": "soccer_germany_bundesliga",
-            "ev_sahibi": "VfB Stuttgart",
-            "deplasman": "Union Berlin",
-            "baslama_utc": "2026-12-12T14:30:00Z",
-            "kod": "1",
-            "olasilik": 0.7011,
-            "gerekce": "Stuttgart'ın Avrupa kupaları hedefi, Union Berlin'in ise küme düşme hattından kurtulma mücadelesi motivasyonlarını artırıyor. Stuttgart'ın ev sahibi avantajı ve rakibinin kötü formu galibiyet olasılığını yükseltiyor.",
-            "gerekce_ceviri": {
-              "en": "Stuttgart's aim of European qualification and Union Berlin's fight to escape the relegation zone are both boosting their motivation. Stuttgart's home advantage and their opponent's poor form are raising their probability of winning.",
-              "es": "El objetivo del Stuttgart de clasificarse para las copas europeas, y la lucha del Union Berlín por salir de la zona de descenso, aumentan la motivación de ambos equipos. La ventaja de jugar como local del Stuttgart y la mala forma de su rival elevan la probabilidad de victoria.",
-              "de": "Stuttgarts Ziel, sich für den Europapokal zu qualifizieren, und Union Berlins Kampf, den Abstieg zu vermeiden, steigern die Motivation beider Teams. Der Heimvorteil Stuttgarts und die schwache Form des Gegners erhöhen die Wahrscheinlichkeit eines Sieges.",
-              "fr": "L'objectif de Stuttgart de se qualifier pour les coupes d'Europe et la lutte de l'Union Berlin pour échapper à la zone de relégation renforcent leur motivation. L'avantage du terrain de Stuttgart et la mauvaise forme de son adversaire font grimper la probabilité d'une victoire.",
-              "it": "L'obiettivo di Stoccarda di qualificarsi alle coppe europee e la lotta di Union Berlino per sfuggire alla zona retrocessione aumentano la motivazione di entrambe le squadre. Il vantaggio di giocare in casa per lo Stoccarda e la cattiva forma dell'avversario fanno salire la probabilità di una vittoria.",
-              "pt": "O objetivo do Stuttgart de disputar as competições europeias e a luta do Union Berlin para escapar da zona de rebaixamento aumentam a motivação de ambas as equipes. A vantagem de jogar em casa do Stuttgart e a má fase do adversário elevam a probabilidade de vitória."
-            },
-            "skor": "2-1",
-            "tuttu": true
-          },
-          {
-            "mac_id": "8355d2b362515c39c6512b7ae68a9ee1",
-            "lig": "soccer_france_ligue_one",
-            "ev_sahibi": "Paris Saint Germain",
-            "deplasman": "Paris FC",
-            "baslama_utc": "2026-12-12T16:15:00Z",
-            "kod": "1",
-            "olasilik": 0.682,
-            "gerekce": "Paris Saint Germain ligde lider ve evinde Paris FC karşısında galibiyet olasılığı yüksek. Rakibin ligdeki konumu ve PSG'nin gol yollarındaki etkinliği bu tercihi destekliyor.",
-            "gerekce_ceviri": {
-              "en": "Paris Saint Germain is the league leader and, at home against Paris FC, has a high probability of victory. The opponent's league position and PSG's effectiveness in scoring support this assessment.",
-              "es": "París Saint Germain es líder de la liga y en su casa tiene una alta probabilidad de victoria frente al Paris FC. La posición del rival en la liga y la eficacia del PSG en sus caminos al gol respaldan esta valoración.",
-              "de": "Paris Saint Germain ist Tabellenführer der Liga, und die Wahrscheinlichkeit eines Sieges zu Hause gegen Paris FC ist hoch. Die Tabellenposition des Gegners und die Torgefährlichkeit von PSG unterstützen diese Einschätzung.",
-              "fr": "Paris Saint-Germain est leader du championnat et, à domicile, la probabilité d'une victoire face au Paris FC est élevée. La position de l'adversaire en championnat et l'efficacité de PSG dans la création de buts soutiennent ce choix.",
-              "it": "Paris Saint Germain è in testa alla classifica del campionato e gioca in casa contro il Paris FC, con una probabilità di vittoria elevata. La posizione del avversario in campionato e l'efficacia del PSG nella realizzazione dei gol sostengono questa valutazione.",
-              "pt": "O Paris Saint Germain lidera o campeonato e, jogando em casa, tem alta probabilidade de vitória contra o Paris FC. A posição do adversário na liga e a eficiência do PSG nas jogadas que resultam em gols sustentam essa avaliação."
-            },
-            "skor": "2-0",
-            "tuttu": true
-          },
-          {
-            "mac_id": "d8cb57580af2597eaa8fff65dce6c22f",
-            "lig": "soccer_germany_bundesliga",
-            "ev_sahibi": "Borussia Dortmund",
-            "deplasman": "Augsburg",
-            "baslama_utc": "2026-12-12T14:30:00Z",
-            "kod": "1",
-            "olasilik": 0.6314,
-            "gerekce": "Borussia Dortmund ligde lider ve şampiyonluk yarışında. Augsburg karşısında ev sahibi avantajı ve genel olarak daha güçlü kadrosuyla galibiyet olasılığı yüksek görünüyor.",
-            "gerekce_ceviri": {
-              "en": "Borussia Dortmund leads the league and is in the title race. Against Augsburg, they appear to have a high probability of winning, thanks to home advantage and a generally stronger squad.",
-              "es": "El Borussia Dortmund es líder de la liga y está en la lucha por el título. Frente al Augsburg, parece tener una alta probabilidad de victoria gracias a la ventaja de jugar en casa y a su plantilla, que en general es más fuerte.",
-              "de": "Borussia Dortmund steht in der Liga an der Spitze und ist im Meisterschaftsrennen dabei. Gegen Augsburg scheint ein Sieg dank des Heimvorteils und des insgesamt stärkeren Kaders eine hohe Wahrscheinlichkeit zu haben.",
-              "fr": "Borussia Dortmund est leader du championnat et dans la course au titre. Face à l'Augsburg, avec l'avantage du terrain et un effectif globalement plus fort, sa probabilité de victoire paraît élevée.",
-              "it": "Il Borussia Dortmund è in testa alla classifica e lotta per il titolo. Contro l'Augsburg, il vantaggio di giocare in casa e una rosa complessivamente più forte rendono la probabilità di vittoria elevata.",
-              "pt": "O Borussia Dortmund lidera a liga e está na disputa pelo título. Contra o Augsburg, com a vantagem de jogar em casa e um elenco geralmente mais forte, a probabilidade de vitória parece alta."
-            },
-            "skor": "4-2",
-            "tuttu": true
-          }
-        ],
-        "elenenler": [
-          {
-            "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Eyüpspor",
-            "deplasman": "Galatasaray",
-            "baslama_utc": "2026-12-12T16:00:00Z",
-            "neden": "Eyüpspor'un ligdeki konumu ve kadrosundaki eksikler, Galatasaray'ın şampiyonluk motivasyonu ve genel formuna rağmen riskli bir tercih.",
-            "neden_ceviri": {
-              "en": "Eyüpspor's position in the league and the absences in its squad make it a risky choice, despite Galatasaray's championship motivation and overall form.",
-              "es": "El posicionamiento de Eyüpspor en la liga y las bajas en su plantilla hacen que, pese a la motivación de Galatasaray por el título y su buena forma general, sea una opción arriesgada.",
-              "de": "Eyüpspor steht in der Liga und mit seinen Personalausfällen vor einer schwierigen Aufgabe, doch angesichts des Titelkampfmotivs und der allgemeinen Form von Galatasaray ist dies eine riskante Wahl.",
-              "fr": "Malgré la position d'Eyüpspor en championnat et les absences dans son effectif, ainsi que la motivation de Galatasaray pour le titre et sa forme générale, ce choix reste risqué.",
-              "it": "L'attuale posizione in classifica dell'Eyüpspor e le assenze in rosa rendono questa scelta rischiosa, nonostante la motivazione del Galatasaray per la conquista del titolo e la sua forma generale.",
-              "pt": "Apesar da posição do Eyüpspor na liga e das ausências em seu elenco, a escolha é arriscada diante da motivação do Galatasaray pelo título e da sua forma geral."
-            }
-          },
-          {
-            "mac_id": "6f104e29ae14ebba34d3b1059afbb51b",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Manchester City",
-            "deplasman": "Chelsea",
-            "baslama_utc": "2026-12-12T17:30:00Z",
-            "neden": "Manchester City'nin son maçlardaki beraberlikleri ve Chelsea'nin toparlanma sinyalleri, favori olsalar da risk taşıyor.",
-            "neden_ceviri": {
-              "en": "Manchester City's draws in recent matches and Chelsea's signs of recovery mean that, despite City being the favourites, there is still risk involved.",
-              "es": "El Manchester City ha tenido empates en sus últimos partidos, y las señales de recuperación del Chelsea hacen que, aunque sean los favoritos, el escenario conlleve cierto riesgo.",
-              "de": "Die jüngsten Unentschieden von Manchester City und die Anzeichen einer Erholung bei Chelsea zeigen, dass Manchester City trotz seiner Favoritenrolle ein gewisses Risiko birgt.",
-              "fr": "Les matchs nuls récents de Manchester City et les signes de reprise de Chelsea font de City le favori, mais ce statut comporte tout de même un risque.",
-              "it": "Le recenti partite di pareggio del Manchester City e i segnali di ripresa del Chelsea, pur con il City favorito, comportano un certo grado di rischio.",
-              "pt": "Os empates recentes do Manchester City e os sinais de recuperação do Chelsea, mesmo com o City como favorito, carregam algum risco."
-            }
-          },
-          {
-            "mac_id": "719efb642d4e7a8c77f8eb9bd37e0039",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Ipswich Town",
-            "deplasman": "Newcastle United",
-            "baslama_utc": "2026-12-12T15:00:00Z",
-            "neden": "Ipswich'in galibiyet hasreti ve Newcastle'ın derbi mağlubiyeti sonrası toparlanma isteği, iki takımın da gol atması seçeneğini belirsiz kılıyor.",
-            "neden_ceviri": {
-              "en": "Ipswich's hunger for a win and Newcastle's desire to bounce back after their derby defeat make the likelihood of both teams scoring uncertain.",
-              "es": "Las ganas de victoria del Ipswich y el deseo de recuperación del Newcastle tras su derrota en el derbi hacen que la opción de que ambos equipos marquen resulte incierta.",
-              "de": "Ipswichs Siegeshunger und Newcastles Wunsch, sich nach der Derbyniederlage zu erholen, machen die Option, dass beide Teams treffen, unsicher.",
-              "fr": "Le désir de victoire d'Ipswich et la volonté de rebond de Newcastle après sa défaite dans le derby rendent incertaine l'option que les deux équipes marquent.",
-              "it": "La voglia di vittoria dell'Ipswich e la volontà del Newcastle di riprendersi dopo la sconfitta nel derby rendono incerta l'ipotesi che entrambe le squadre segnino.",
-              "pt": "A vitória em casa do Ipswich e a vontade do Newcastle de se recuperar após a derrota no clássico deixam incerta a possibilidade de as duas equipes marcarem gols."
-            }
-          }
-        ],
-        "tutan": 3,
-        "sonuclanan": 3
-      },
       {
         "tarih": "2026-12-13",
         "secimler": [
@@ -6374,219 +6256,132 @@
         "sonuclanan": 0
       }
     ],
-    "dun": null,
+    "dun": {
+      "tarih": "2026-12-12",
+      "secimler": [
+        {
+          "mac_id": "86f732609723b7b8d7aceda97a57073f",
+          "lig": "soccer_germany_bundesliga",
+          "ev_sahibi": "VfB Stuttgart",
+          "deplasman": "Union Berlin",
+          "baslama_utc": "2026-12-12T14:30:00Z",
+          "kod": "1",
+          "olasilik": 0.7011,
+          "gerekce": "Stuttgart'ın Avrupa kupaları hedefi, Union Berlin'in ise küme düşme hattından kurtulma mücadelesi motivasyonlarını artırıyor. Stuttgart'ın ev sahibi avantajı ve rakibinin kötü formu galibiyet olasılığını yükseltiyor.",
+          "gerekce_ceviri": {
+            "en": "Stuttgart's aim of European qualification and Union Berlin's fight to escape the relegation zone are both boosting their motivation. Stuttgart's home advantage and their opponent's poor form are raising their probability of winning.",
+            "es": "El objetivo del Stuttgart de clasificarse para las copas europeas, y la lucha del Union Berlín por salir de la zona de descenso, aumentan la motivación de ambos equipos. La ventaja de jugar como local del Stuttgart y la mala forma de su rival elevan la probabilidad de victoria.",
+            "de": "Stuttgarts Ziel, sich für den Europapokal zu qualifizieren, und Union Berlins Kampf, den Abstieg zu vermeiden, steigern die Motivation beider Teams. Der Heimvorteil Stuttgarts und die schwache Form des Gegners erhöhen die Wahrscheinlichkeit eines Sieges.",
+            "fr": "L'objectif de Stuttgart de se qualifier pour les coupes d'Europe et la lutte de l'Union Berlin pour échapper à la zone de relégation renforcent leur motivation. L'avantage du terrain de Stuttgart et la mauvaise forme de son adversaire font grimper la probabilité d'une victoire.",
+            "it": "L'obiettivo di Stoccarda di qualificarsi alle coppe europee e la lotta di Union Berlino per sfuggire alla zona retrocessione aumentano la motivazione di entrambe le squadre. Il vantaggio di giocare in casa per lo Stoccarda e la cattiva forma dell'avversario fanno salire la probabilità di una vittoria.",
+            "pt": "O objetivo do Stuttgart de disputar as competições europeias e a luta do Union Berlin para escapar da zona de rebaixamento aumentam a motivação de ambas as equipes. A vantagem de jogar em casa do Stuttgart e a má fase do adversário elevam a probabilidade de vitória."
+          },
+          "skor": "2-1",
+          "tuttu": true
+        },
+        {
+          "mac_id": "8355d2b362515c39c6512b7ae68a9ee1",
+          "lig": "soccer_france_ligue_one",
+          "ev_sahibi": "Paris Saint Germain",
+          "deplasman": "Paris FC",
+          "baslama_utc": "2026-12-12T16:15:00Z",
+          "kod": "1",
+          "olasilik": 0.682,
+          "gerekce": "Paris Saint Germain ligde lider ve evinde Paris FC karşısında galibiyet olasılığı yüksek. Rakibin ligdeki konumu ve PSG'nin gol yollarındaki etkinliği bu tercihi destekliyor.",
+          "gerekce_ceviri": {
+            "en": "Paris Saint Germain is the league leader and, at home against Paris FC, has a high probability of victory. The opponent's league position and PSG's effectiveness in scoring support this assessment.",
+            "es": "París Saint Germain es líder de la liga y en su casa tiene una alta probabilidad de victoria frente al Paris FC. La posición del rival en la liga y la eficacia del PSG en sus caminos al gol respaldan esta valoración.",
+            "de": "Paris Saint Germain ist Tabellenführer der Liga, und die Wahrscheinlichkeit eines Sieges zu Hause gegen Paris FC ist hoch. Die Tabellenposition des Gegners und die Torgefährlichkeit von PSG unterstützen diese Einschätzung.",
+            "fr": "Paris Saint-Germain est leader du championnat et, à domicile, la probabilité d'une victoire face au Paris FC est élevée. La position de l'adversaire en championnat et l'efficacité de PSG dans la création de buts soutiennent ce choix.",
+            "it": "Paris Saint Germain è in testa alla classifica del campionato e gioca in casa contro il Paris FC, con una probabilità di vittoria elevata. La posizione del avversario in campionato e l'efficacia del PSG nella realizzazione dei gol sostengono questa valutazione.",
+            "pt": "O Paris Saint Germain lidera o campeonato e, jogando em casa, tem alta probabilidade de vitória contra o Paris FC. A posição do adversário na liga e a eficiência do PSG nas jogadas que resultam em gols sustentam essa avaliação."
+          },
+          "skor": "2-0",
+          "tuttu": true
+        },
+        {
+          "mac_id": "d8cb57580af2597eaa8fff65dce6c22f",
+          "lig": "soccer_germany_bundesliga",
+          "ev_sahibi": "Borussia Dortmund",
+          "deplasman": "Augsburg",
+          "baslama_utc": "2026-12-12T14:30:00Z",
+          "kod": "1",
+          "olasilik": 0.6314,
+          "gerekce": "Borussia Dortmund ligde lider ve şampiyonluk yarışında. Augsburg karşısında ev sahibi avantajı ve genel olarak daha güçlü kadrosuyla galibiyet olasılığı yüksek görünüyor.",
+          "gerekce_ceviri": {
+            "en": "Borussia Dortmund leads the league and is in the title race. Against Augsburg, they appear to have a high probability of winning, thanks to home advantage and a generally stronger squad.",
+            "es": "El Borussia Dortmund es líder de la liga y está en la lucha por el título. Frente al Augsburg, parece tener una alta probabilidad de victoria gracias a la ventaja de jugar en casa y a su plantilla, que en general es más fuerte.",
+            "de": "Borussia Dortmund steht in der Liga an der Spitze und ist im Meisterschaftsrennen dabei. Gegen Augsburg scheint ein Sieg dank des Heimvorteils und des insgesamt stärkeren Kaders eine hohe Wahrscheinlichkeit zu haben.",
+            "fr": "Borussia Dortmund est leader du championnat et dans la course au titre. Face à l'Augsburg, avec l'avantage du terrain et un effectif globalement plus fort, sa probabilité de victoire paraît élevée.",
+            "it": "Il Borussia Dortmund è in testa alla classifica e lotta per il titolo. Contro l'Augsburg, il vantaggio di giocare in casa e una rosa complessivamente più forte rendono la probabilità di vittoria elevata.",
+            "pt": "O Borussia Dortmund lidera a liga e está na disputa pelo título. Contra o Augsburg, com a vantagem de jogar em casa e um elenco geralmente mais forte, a probabilidade de vitória parece alta."
+          },
+          "skor": "4-2",
+          "tuttu": true
+        }
+      ],
+      "elenenler": [
+        {
+          "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
+          "lig": "soccer_turkey_super_league",
+          "ev_sahibi": "Eyüpspor",
+          "deplasman": "Galatasaray",
+          "baslama_utc": "2026-12-12T16:00:00Z",
+          "neden": "Eyüpspor'un ligdeki konumu ve kadrosundaki eksikler, Galatasaray'ın şampiyonluk motivasyonu ve genel formuna rağmen riskli bir tercih.",
+          "neden_ceviri": {
+            "en": "Eyüpspor's position in the league and the absences in its squad make it a risky choice, despite Galatasaray's championship motivation and overall form.",
+            "es": "El posicionamiento de Eyüpspor en la liga y las bajas en su plantilla hacen que, pese a la motivación de Galatasaray por el título y su buena forma general, sea una opción arriesgada.",
+            "de": "Eyüpspor steht in der Liga und mit seinen Personalausfällen vor einer schwierigen Aufgabe, doch angesichts des Titelkampfmotivs und der allgemeinen Form von Galatasaray ist dies eine riskante Wahl.",
+            "fr": "Malgré la position d'Eyüpspor en championnat et les absences dans son effectif, ainsi que la motivation de Galatasaray pour le titre et sa forme générale, ce choix reste risqué.",
+            "it": "L'attuale posizione in classifica dell'Eyüpspor e le assenze in rosa rendono questa scelta rischiosa, nonostante la motivazione del Galatasaray per la conquista del titolo e la sua forma generale.",
+            "pt": "Apesar da posição do Eyüpspor na liga e das ausências em seu elenco, a escolha é arriscada diante da motivação do Galatasaray pelo título e da sua forma geral."
+          }
+        },
+        {
+          "mac_id": "6f104e29ae14ebba34d3b1059afbb51b",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Manchester City",
+          "deplasman": "Chelsea",
+          "baslama_utc": "2026-12-12T17:30:00Z",
+          "neden": "Manchester City'nin son maçlardaki beraberlikleri ve Chelsea'nin toparlanma sinyalleri, favori olsalar da risk taşıyor.",
+          "neden_ceviri": {
+            "en": "Manchester City's draws in recent matches and Chelsea's signs of recovery mean that, despite City being the favourites, there is still risk involved.",
+            "es": "El Manchester City ha tenido empates en sus últimos partidos, y las señales de recuperación del Chelsea hacen que, aunque sean los favoritos, el escenario conlleve cierto riesgo.",
+            "de": "Die jüngsten Unentschieden von Manchester City und die Anzeichen einer Erholung bei Chelsea zeigen, dass Manchester City trotz seiner Favoritenrolle ein gewisses Risiko birgt.",
+            "fr": "Les matchs nuls récents de Manchester City et les signes de reprise de Chelsea font de City le favori, mais ce statut comporte tout de même un risque.",
+            "it": "Le recenti partite di pareggio del Manchester City e i segnali di ripresa del Chelsea, pur con il City favorito, comportano un certo grado di rischio.",
+            "pt": "Os empates recentes do Manchester City e os sinais de recuperação do Chelsea, mesmo com o City como favorito, carregam algum risco."
+          }
+        },
+        {
+          "mac_id": "719efb642d4e7a8c77f8eb9bd37e0039",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Ipswich Town",
+          "deplasman": "Newcastle United",
+          "baslama_utc": "2026-12-12T15:00:00Z",
+          "neden": "Ipswich'in galibiyet hasreti ve Newcastle'ın derbi mağlubiyeti sonrası toparlanma isteği, iki takımın da gol atması seçeneğini belirsiz kılıyor.",
+          "neden_ceviri": {
+            "en": "Ipswich's hunger for a win and Newcastle's desire to bounce back after their derby defeat make the likelihood of both teams scoring uncertain.",
+            "es": "Las ganas de victoria del Ipswich y el deseo de recuperación del Newcastle tras su derrota en el derbi hacen que la opción de que ambos equipos marquen resulte incierta.",
+            "de": "Ipswichs Siegeshunger und Newcastles Wunsch, sich nach der Derbyniederlage zu erholen, machen die Option, dass beide Teams treffen, unsicher.",
+            "fr": "Le désir de victoire d'Ipswich et la volonté de rebond de Newcastle après sa défaite dans le derby rendent incertaine l'option que les deux équipes marquent.",
+            "it": "La voglia di vittoria dell'Ipswich e la volontà del Newcastle di riprendersi dopo la sconfitta nel derby rendono incerta l'ipotesi che entrambe le squadre segnino.",
+            "pt": "A vitória em casa do Ipswich e a vontade do Newcastle de se recuperar após a derrota no clássico deixam incerta a possibilidade de as duas equipes marcarem gols."
+          }
+        }
+      ],
+      "tutan": 3,
+      "sonuclanan": 3
+    },
     "genel": {
-      "gun": 10,
-      "tam_isabet_gun": 3,
-      "tahmin": 30,
-      "tutan": 23
+      "gun": 11,
+      "tam_isabet_gun": 4,
+      "tahmin": 33,
+      "tutan": 26
     }
   },
   "kombinasyonlar": {
     "gunler": [
-      {
-        "tarih": "2026-12-12",
-        "paketler": {
-          "saglam": {
-            "ad": "Sağlam",
-            "olasilik": 0.7047,
-            "mantik": "Lider Barcelona lig sonuncusu karşısında büyük kalite farkına sahip; Dortmund sahasında gol yollarında son derece üretken ve Eyüpspor'un savunmadaki çok sayıdaki eksikleri gollü bir maça işaret ediyor.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Leader Barcelona holds a major quality advantage over the league's last-placed side; Dortmund is extremely productive in front of goal on its own pitch, and Eyüpspor's numerous defensive absences point to a match with plenty of goals.",
-              "es": "El líder Barcelona tiene una enorme diferencia de calidad frente al último clasificado de la liga; el Dortmund es muy productivo en el camino al gol en su propio campo, y las numerosas ausencias en la defensa del Eyüpspor apuntan a un partido con goles.",
-              "de": "Barcelona führt die Liga an und hat gegenüber dem Tabellenletzten einen deutlichen Qualitätsunterschied; Dortmund ist auf dem eigenen Platz im Abschluss äußerst effektiv, und die zahlreichen Ausfälle in der Abwehr von Eyüpspor deuten auf ein torreiches Spiel hin.",
-              "fr": "Le leader Barcelone dispose d'une nette supériorité qualitative face au dernier du championnat ; Dortmund, très productif devant le but sur son terrain, et les nombreuses absences défensives d'Eyüpspor laissent présager un match riche en buts.",
-              "it": "Il Barcellona, capolista, ha un enorme vantaggio di qualità contro l'ultima in classifica; il Dortmund, in casa, è molto produttivo nelle azioni offensive, e le numerose assenze nella difesa dell'Eyüpspor fanno pensare a una partita ricca di gol.",
-              "pt": "O Barcelona, líder, tem uma enorme diferença de qualidade contra o último colocado da liga; o Dortmund é extremamente produtivo nas jogadas que levam ao gol em seu próprio campo, e as numerosas ausências na defesa do Eyüpspor apontam para uma partida com muitos gols."
-            },
-            "secimler": [
-              {
-                "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Málaga",
-                "deplasman": "Barcelona",
-                "baslama_utc": "2026-12-12T17:30:00Z",
-                "kod": "X2_ust15",
-                "etiket": "Barcelona kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.9001,
-                "skor": "0-6",
-                "tuttu": true
-              },
-              {
-                "mac_id": "d8cb57580af2597eaa8fff65dce6c22f",
-                "lig": "soccer_germany_bundesliga",
-                "ev_sahibi": "Borussia Dortmund",
-                "deplasman": "Augsburg",
-                "baslama_utc": "2026-12-12T14:30:00Z",
-                "kod": "ev_gol",
-                "etiket": "Borussia Dortmund en az 1 gol atar",
-                "olasilik": 0.8906,
-                "skor": "4-2",
-                "tuttu": true
-              },
-              {
-                "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Eyüpspor",
-                "deplasman": "Galatasaray",
-                "baslama_utc": "2026-12-12T16:00:00Z",
-                "kod": "ust15",
-                "etiket": "Maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.8791,
-                "skor": "0-4",
-                "tuttu": true
-              }
-            ],
-            "tuttu": true,
-            "tutan": 3
-          },
-          "dengeli": {
-            "ad": "Dengeli",
-            "olasilik": 0.2434,
-            "mantik": "Galatasaray lig sonuncusu rakibine karşı çok üstün, Barcelona'nın Málaga deplasmanında rahat kazanması bekleniyor; Dortmund ve Betis ise taraftarı önünde form durumlarıyla galibiyete oldukça yakın duruyor.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Galatasaray is heavily favored against the league's bottom-placed opponent, and Barcelona is expected to win comfortably away at Málaga; Dortmund and Betis, backed by their home crowds and current form, are also very close to winning.",
-              "es": "Galatasaray es muy superior al último clasificado de la liga, y se espera que Barcelona gane con holgura en su visita a Málaga; Dortmund y Betis, por su parte, se acercan bastante a la victoria gracias a su forma reciente y el apoyo de su afición.",
-              "de": "Galatasaray ist gegen den Tabellenletzten klar überlegen, und ein problemloser Sieg von Barcelona auf dem Platz von Málaga wird erwartet; Dortmund und Betis stehen mit ihrer Form vor heimischem Publikum dem Sieg ebenfalls sehr nahe.",
-              "fr": "Galatasaray est nettement supérieur à son adversaire, dernier du championnat, et une victoire aisée est attendue ; le Barça, en déplacement à Málaga, devrait également s'imposer sans difficulté, tandis que Dortmund et le Betis, forts de leur forme et devant leur public, se rapprochent nettement de la victoire.",
-              "it": "Galatasaray, lig sonuncusu rakibine karşı çok üstün durumda; Barcelona'nın Málaga deplasmanında rahat bir galibiyet alması bekleniyor. Dortmund ve Betis ise taraftarları önünde, form durumlarıyla galibiyete oldukça yakın görünüyor.",
-              "pt": "Galatasaray é muito superior ao último colocado da liga, e espera-se que o Barcelona vença com tranquilidade em sua visita ao Málaga; já Dortmund e Betis, jogando em casa e com boa fase, estão bem próximos da vitória."
-            },
-            "secimler": [
-              {
-                "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Eyüpspor",
-                "deplasman": "Galatasaray",
-                "baslama_utc": "2026-12-12T16:00:00Z",
-                "kod": "2_ust15",
-                "etiket": "Galatasaray kazanır ve maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.7659,
-                "skor": "0-4",
-                "tuttu": true
-              },
-              {
-                "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Málaga",
-                "deplasman": "Barcelona",
-                "baslama_utc": "2026-12-12T17:30:00Z",
-                "kod": "2_fark2",
-                "etiket": "Barcelona en az 2 gol farkla kazanır",
-                "olasilik": 0.7243,
-                "skor": "0-6",
-                "tuttu": true
-              },
-              {
-                "mac_id": "52a005e23716872fc40b6471bdfcc80f",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Real Betis",
-                "deplasman": "Real Racing Club de Santander",
-                "baslama_utc": "2026-12-12T20:00:00Z",
-                "kod": "1",
-                "etiket": "Real Betis kazanır",
-                "olasilik": 0.695,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "d8cb57580af2597eaa8fff65dce6c22f",
-                "lig": "soccer_germany_bundesliga",
-                "ev_sahibi": "Borussia Dortmund",
-                "deplasman": "Augsburg",
-                "baslama_utc": "2026-12-12T14:30:00Z",
-                "kod": "1",
-                "etiket": "Borussia Dortmund kazanır",
-                "olasilik": 0.6314,
-                "skor": "4-2",
-                "tuttu": true
-              }
-            ],
-            "tuttu": null,
-            "tutan": 3
-          },
-          "cesur": {
-            "ad": "Cesur",
-            "olasilik": 0.0589,
-            "mantik": "Küme hattındaki Alanya ile Samsun'un savunma açıkları, Londra derbisinde Brentford'un formda hücumu ve City-Chelsea mücadelesindeki hücum güçleri karşılıklı gol beklentisini fazlasıyla destekliyor.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "The defensive weaknesses of Alanyaspor and Samsunspor in the relegation-zone clash, together with Brentford's in-form attack in the London derby and the attacking strength on display in the City-Chelsea match, strongly support the probability of both teams scoring.",
-              "es": "Las debilidades defensivas de Alanya y Samsun en la liga, el buen momento ofensivo del Brentford en el derbi de Londres y el poder de ataque en el duelo City-Chelsea respaldan con creces la expectativa de que ambos equipos marquen.",
-              "de": "Die Abwehrschwächen von Alanya und Samsun in der Relegationsgruppe sowie der formstarke Angriff von Brentford im Londoner Derby und die Offensivkraft im Duell City gegen Chelsea sprechen deutlich für eine hohe Wahrscheinlichkeit, dass beide Teams treffen.",
-              "fr": "Les failles défensives d'Alanya et de Samsun en championnat, l'attaque en forme de Brentford lors du derby de Londres et la puissance offensive du match City-Chelsea soutiennent largement l'idée que les deux équipes marqueront.",
-              "it": "Le difese di Alanya e Samsun in questo turno di campionato, l'attacco in forma del Brentford nel derby di Londra e la potenza offensiva nella sfida City-Chelsea rendono molto probabile che entrambe le squadre segnino.",
-              "pt": "As fragilidades defensivas de Alanya e Samsun na divisão, o ataque em boa forma do Brentford no clássico de Londres e o poder ofensivo no confronto City-Chelsea sustentam com folga a expectativa de que ambas as equipes marquem."
-            },
-            "secimler": [
-              {
-                "mac_id": "1ecd00743f9c036a5618d96b3a362bb8",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Alanyaspor",
-                "deplasman": "Samsunspor",
-                "baslama_utc": "2026-12-12T13:00:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5397,
-                "skor": "1-2",
-                "tuttu": true
-              },
-              {
-                "mac_id": "801891db3ea7475f18fd0a6454759397",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Fulham",
-                "deplasman": "Brentford",
-                "baslama_utc": "2026-12-12T15:00:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5731,
-                "skor": "0-2",
-                "tuttu": false
-              },
-              {
-                "mac_id": "719efb642d4e7a8c77f8eb9bd37e0039",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Ipswich Town",
-                "deplasman": "Newcastle United",
-                "baslama_utc": "2026-12-12T15:00:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5893,
-                "skor": "0-3",
-                "tuttu": false
-              },
-              {
-                "mac_id": "b98705db1a69c7166527803c3fb333fb",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Villarreal",
-                "deplasman": "Rayo Vallecano",
-                "baslama_utc": "2026-12-12T15:15:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5812,
-                "skor": "2-0",
-                "tuttu": false
-              },
-              {
-                "mac_id": "6f104e29ae14ebba34d3b1059afbb51b",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Manchester City",
-                "deplasman": "Chelsea",
-                "baslama_utc": "2026-12-12T17:30:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5557,
-                "skor": "3-3",
-                "tuttu": true
-              }
-            ],
-            "tuttu": false,
-            "tutan": 2
-          }
-        }
-      },
       {
         "tarih": "2026-12-13",
         "paketler": {
@@ -6792,219 +6587,219 @@
       }
     ],
     "dun": {
-      "tarih": "2026-12-11",
+      "tarih": "2026-12-12",
       "paketler": {
         "saglam": {
           "ad": "Sağlam",
-          "olasilik": 0.5099,
-          "mantik": "Toulouse ve Sevilla deplasmanda yüksek gol beklentisiyle oynarken, Hamburger SV iç sahada hücumda üretken kalarak skor üretmeye çok yakın görünüyor.",
+          "olasilik": 0.7047,
+          "mantik": "Lider Barcelona lig sonuncusu karşısında büyük kalite farkına sahip; Dortmund sahasında gol yollarında son derece üretken ve Eyüpspor'un savunmadaki çok sayıdaki eksikleri gollü bir maça işaret ediyor.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "Toulouse and Sevilla, playing away with a high expectation of goals, while Hamburger SV, keeping up productivity in attack at home, appear very close to producing a scoring game.",
-            "es": "Toulouse y Sevilla, jugando de visitante, se enfrentan con una alta expectativa de goles, mientras que el Hamburger SV, en casa, mantiene su producción ofensiva y parece muy cerca de marcar.",
-            "de": "Toulouse und Sevilla treten auswärts mit einer hohen Torerwartung an, während der Hamburger SV auf eigenem Platz offensiv produktiv bleibt und dem Torerfolg sehr nahe zu sein scheint.",
-            "fr": "Toulouse et Séville, en déplacement, devraient s'affronter avec une forte attente de buts, tandis que le Hambourg SV, à domicile, semble proche de marquer grâce à une attaque productive.",
-            "it": "Toulouse e Siviglia, in trasferta, giocano con un'alta attesa di gol, mentre l'Amburgo, in casa, mantiene una produzione offensiva efficace e appare molto vicino a segnare.",
-            "pt": "Toulouse e Sevilla, jogando fora de casa, têm uma alta expectativa de gols, enquanto o Hamburger SV, em casa, segue produtivo no ataque e parece muito próximo de marcar gols."
+            "en": "Leader Barcelona holds a major quality advantage over the league's last-placed side; Dortmund is extremely productive in front of goal on its own pitch, and Eyüpspor's numerous defensive absences point to a match with plenty of goals.",
+            "es": "El líder Barcelona tiene una enorme diferencia de calidad frente al último clasificado de la liga; el Dortmund es muy productivo en el camino al gol en su propio campo, y las numerosas ausencias en la defensa del Eyüpspor apuntan a un partido con goles.",
+            "de": "Barcelona führt die Liga an und hat gegenüber dem Tabellenletzten einen deutlichen Qualitätsunterschied; Dortmund ist auf dem eigenen Platz im Abschluss äußerst effektiv, und die zahlreichen Ausfälle in der Abwehr von Eyüpspor deuten auf ein torreiches Spiel hin.",
+            "fr": "Le leader Barcelone dispose d'une nette supériorité qualitative face au dernier du championnat ; Dortmund, très productif devant le but sur son terrain, et les nombreuses absences défensives d'Eyüpspor laissent présager un match riche en buts.",
+            "it": "Il Barcellona, capolista, ha un enorme vantaggio di qualità contro l'ultima in classifica; il Dortmund, in casa, è molto produttivo nelle azioni offensive, e le numerose assenze nella difesa dell'Eyüpspor fanno pensare a una partita ricca di gol.",
+            "pt": "O Barcelona, líder, tem uma enorme diferença de qualidade contra o último colocado da liga; o Dortmund é extremamente produtivo nas jogadas que levam ao gol em seu próprio campo, e as numerosas ausências na defesa do Eyüpspor apontam para uma partida com muitos gols."
           },
           "secimler": [
             {
-              "mac_id": "04006bf5491b1c28063fcc8f2dfeda90",
-              "lig": "soccer_france_ligue_one",
-              "ev_sahibi": "Auxerre",
-              "deplasman": "Toulouse",
-              "baslama_utc": "2026-12-11T19:45:00Z",
-              "kod": "dep_gol",
-              "etiket": "Toulouse en az 1 gol atar",
-              "olasilik": 0.8218,
-              "skor": "1-1",
+              "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Málaga",
+              "deplasman": "Barcelona",
+              "baslama_utc": "2026-12-12T17:30:00Z",
+              "kod": "X2_ust15",
+              "etiket": "Barcelona kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.9001,
+              "skor": "0-6",
               "tuttu": true
             },
             {
-              "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+              "mac_id": "d8cb57580af2597eaa8fff65dce6c22f",
+              "lig": "soccer_germany_bundesliga",
+              "ev_sahibi": "Borussia Dortmund",
+              "deplasman": "Augsburg",
+              "baslama_utc": "2026-12-12T14:30:00Z",
+              "kod": "ev_gol",
+              "etiket": "Borussia Dortmund en az 1 gol atar",
+              "olasilik": 0.8906,
+              "skor": "4-2",
+              "tuttu": true
+            },
+            {
+              "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Eyüpspor",
+              "deplasman": "Galatasaray",
+              "baslama_utc": "2026-12-12T16:00:00Z",
+              "kod": "ust15",
+              "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.8791,
+              "skor": "0-4",
+              "tuttu": true
+            }
+          ],
+          "tuttu": true,
+          "tutan": 3
+        },
+        "dengeli": {
+          "ad": "Dengeli",
+          "olasilik": 0.2434,
+          "mantik": "Galatasaray lig sonuncusu rakibine karşı çok üstün, Barcelona'nın Málaga deplasmanında rahat kazanması bekleniyor; Dortmund ve Betis ise taraftarı önünde form durumlarıyla galibiyete oldukça yakın duruyor.",
+          "kaynak": "yapay_zeka",
+          "mantik_ceviri": {
+            "en": "Galatasaray is heavily favored against the league's bottom-placed opponent, and Barcelona is expected to win comfortably away at Málaga; Dortmund and Betis, backed by their home crowds and current form, are also very close to winning.",
+            "es": "Galatasaray es muy superior al último clasificado de la liga, y se espera que Barcelona gane con holgura en su visita a Málaga; Dortmund y Betis, por su parte, se acercan bastante a la victoria gracias a su forma reciente y el apoyo de su afición.",
+            "de": "Galatasaray ist gegen den Tabellenletzten klar überlegen, und ein problemloser Sieg von Barcelona auf dem Platz von Málaga wird erwartet; Dortmund und Betis stehen mit ihrer Form vor heimischem Publikum dem Sieg ebenfalls sehr nahe.",
+            "fr": "Galatasaray est nettement supérieur à son adversaire, dernier du championnat, et une victoire aisée est attendue ; le Barça, en déplacement à Málaga, devrait également s'imposer sans difficulté, tandis que Dortmund et le Betis, forts de leur forme et devant leur public, se rapprochent nettement de la victoire.",
+            "it": "Galatasaray, lig sonuncusu rakibine karşı çok üstün durumda; Barcelona'nın Málaga deplasmanında rahat bir galibiyet alması bekleniyor. Dortmund ve Betis ise taraftarları önünde, form durumlarıyla galibiyete oldukça yakın görünüyor.",
+            "pt": "Galatasaray é muito superior ao último colocado da liga, e espera-se que o Barcelona vença com tranquilidade em sua visita ao Málaga; já Dortmund e Betis, jogando em casa e com boa fase, estão bem próximos da vitória."
+          },
+          "secimler": [
+            {
+              "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Eyüpspor",
+              "deplasman": "Galatasaray",
+              "baslama_utc": "2026-12-12T16:00:00Z",
+              "kod": "2_ust15",
+              "etiket": "Galatasaray kazanır ve maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.7659,
+              "skor": "0-4",
+              "tuttu": true
+            },
+            {
+              "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
               "lig": "soccer_spain_la_liga",
-              "ev_sahibi": "Elche CF",
-              "deplasman": "Sevilla",
-              "baslama_utc": "2026-12-11T20:00:00Z",
-              "kod": "dep_gol",
-              "etiket": "Sevilla en az 1 gol atar",
-              "olasilik": 0.793,
-              "skor": "0-0",
+              "ev_sahibi": "Málaga",
+              "deplasman": "Barcelona",
+              "baslama_utc": "2026-12-12T17:30:00Z",
+              "kod": "2_fark2",
+              "etiket": "Barcelona en az 2 gol farkla kazanır",
+              "olasilik": 0.7243,
+              "skor": "0-6",
+              "tuttu": true
+            },
+            {
+              "mac_id": "52a005e23716872fc40b6471bdfcc80f",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Real Betis",
+              "deplasman": "Real Racing Club de Santander",
+              "baslama_utc": "2026-12-12T20:00:00Z",
+              "kod": "1",
+              "etiket": "Real Betis kazanır",
+              "olasilik": 0.695,
+              "skor": null,
+              "tuttu": null
+            },
+            {
+              "mac_id": "d8cb57580af2597eaa8fff65dce6c22f",
+              "lig": "soccer_germany_bundesliga",
+              "ev_sahibi": "Borussia Dortmund",
+              "deplasman": "Augsburg",
+              "baslama_utc": "2026-12-12T14:30:00Z",
+              "kod": "1",
+              "etiket": "Borussia Dortmund kazanır",
+              "olasilik": 0.6314,
+              "skor": "4-2",
+              "tuttu": true
+            }
+          ],
+          "tuttu": null,
+          "tutan": 3
+        },
+        "cesur": {
+          "ad": "Cesur",
+          "olasilik": 0.0589,
+          "mantik": "Küme hattındaki Alanya ile Samsun'un savunma açıkları, Londra derbisinde Brentford'un formda hücumu ve City-Chelsea mücadelesindeki hücum güçleri karşılıklı gol beklentisini fazlasıyla destekliyor.",
+          "kaynak": "yapay_zeka",
+          "mantik_ceviri": {
+            "en": "The defensive weaknesses of Alanyaspor and Samsunspor in the relegation-zone clash, together with Brentford's in-form attack in the London derby and the attacking strength on display in the City-Chelsea match, strongly support the probability of both teams scoring.",
+            "es": "Las debilidades defensivas de Alanya y Samsun en la liga, el buen momento ofensivo del Brentford en el derbi de Londres y el poder de ataque en el duelo City-Chelsea respaldan con creces la expectativa de que ambos equipos marquen.",
+            "de": "Die Abwehrschwächen von Alanya und Samsun in der Relegationsgruppe sowie der formstarke Angriff von Brentford im Londoner Derby und die Offensivkraft im Duell City gegen Chelsea sprechen deutlich für eine hohe Wahrscheinlichkeit, dass beide Teams treffen.",
+            "fr": "Les failles défensives d'Alanya et de Samsun en championnat, l'attaque en forme de Brentford lors du derby de Londres et la puissance offensive du match City-Chelsea soutiennent largement l'idée que les deux équipes marqueront.",
+            "it": "Le difese di Alanya e Samsun in questo turno di campionato, l'attacco in forma del Brentford nel derby di Londra e la potenza offensiva nella sfida City-Chelsea rendono molto probabile che entrambe le squadre segnino.",
+            "pt": "As fragilidades defensivas de Alanya e Samsun na divisão, o ataque em boa forma do Brentford no clássico de Londres e o poder ofensivo no confronto City-Chelsea sustentam com folga a expectativa de que ambas as equipes marquem."
+          },
+          "secimler": [
+            {
+              "mac_id": "1ecd00743f9c036a5618d96b3a362bb8",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Alanyaspor",
+              "deplasman": "Samsunspor",
+              "baslama_utc": "2026-12-12T13:00:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.5397,
+              "skor": "1-2",
+              "tuttu": true
+            },
+            {
+              "mac_id": "801891db3ea7475f18fd0a6454759397",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Fulham",
+              "deplasman": "Brentford",
+              "baslama_utc": "2026-12-12T15:00:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.5731,
+              "skor": "0-2",
               "tuttu": false
             },
             {
-              "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
-              "lig": "soccer_germany_bundesliga",
-              "ev_sahibi": "Hamburger SV",
-              "deplasman": "FC Schalke 04",
-              "baslama_utc": "2026-12-11T19:30:00Z",
-              "kod": "ev_gol",
-              "etiket": "Hamburger SV en az 1 gol atar",
-              "olasilik": 0.7824,
-              "skor": "1-3",
+              "mac_id": "719efb642d4e7a8c77f8eb9bd37e0039",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Ipswich Town",
+              "deplasman": "Newcastle United",
+              "baslama_utc": "2026-12-12T15:00:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.5893,
+              "skor": "0-3",
+              "tuttu": false
+            },
+            {
+              "mac_id": "b98705db1a69c7166527803c3fb333fb",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Villarreal",
+              "deplasman": "Rayo Vallecano",
+              "baslama_utc": "2026-12-12T15:15:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.5812,
+              "skor": "2-0",
+              "tuttu": false
+            },
+            {
+              "mac_id": "6f104e29ae14ebba34d3b1059afbb51b",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Manchester City",
+              "deplasman": "Chelsea",
+              "baslama_utc": "2026-12-12T17:30:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.5557,
+              "skor": "3-3",
               "tuttu": true
             }
           ],
           "tuttu": false,
           "tutan": 2
-        },
-        "dengeli": {
-          "ad": "Dengeli",
-          "olasilik": 0.357,
-          "mantik": "Sevilla ve Toulouse alt sıralardaki rakipleri karşısında üstün formlarını korurken, Çorum deplasmanında gollü mücadele ve Frosinone'nin skor üretmesi öne çıkıyor.",
-          "kaynak": "yapay_zeka",
-          "mantik_ceviri": {
-            "en": "Sevilla and Toulouse are maintaining their superior form against their lower-table opponents, while the goal-rich contest in Çorum's away match and Frosinone's ability to produce scores stand out.",
-            "es": "Sevilla y Toulouse mantienen su buena forma frente a sus rivales de la parte baja de la tabla, mientras que en el partido a domicilio contra el Çorum destacan un encuentro con goles y la capacidad del Frosinone para generar marcador.",
-            "de": "Sevilla und Toulouse behalten ihre starke Form gegen ihre Gegner aus den unteren Tabellenregionen, während im Auswärtsspiel in Çorum ein torreiches Duell und die Torgefährlichkeit von Frosinone im Vordergrund stehen.",
-            "fr": "Sevilla et Toulouse conservent leur bonne forme face à leurs adversaires de bas de classement, tandis que le déplacement à Çorum laisse entrevoir une rencontre riche en buts, et que Frosinone devrait aussi trouver le chemin des filets.",
-            "it": "Siviglia e Tolosa, pur mantenendo la loro miglior forma contro avversari della parte bassa della classifica, mentre nella trasferta contro il Çorum spiccano una partita ricca di gol e la capacità del Frosinone di segnare.",
-            "pt": "Sevilla e Toulouse mantêm sua boa forma diante de adversários das posições mais baixas da tabela, enquanto o jogo fora de casa contra o Çorum deve ter muitos gols e o Frosinone se destaca por sua capacidade de marcar."
-          },
-          "secimler": [
-            {
-              "mac_id": "04006bf5491b1c28063fcc8f2dfeda90",
-              "lig": "soccer_france_ligue_one",
-              "ev_sahibi": "Auxerre",
-              "deplasman": "Toulouse",
-              "baslama_utc": "2026-12-11T19:45:00Z",
-              "kod": "X2",
-              "etiket": "Toulouse kazanır ya da maç berabere biter",
-              "olasilik": 0.7773,
-              "skor": "1-1",
-              "tuttu": true
-            },
-            {
-              "mac_id": "7d708975904b236fd85b683792334805",
-              "lig": "soccer_turkey_super_league",
-              "ev_sahibi": "Çorum FK",
-              "deplasman": "Amed SK",
-              "baslama_utc": "2026-12-11T17:00:00Z",
-              "kod": "ust15",
-              "etiket": "Maçta toplam 2 veya daha fazla gol olur",
-              "olasilik": 0.7689,
-              "skor": "0-4",
-              "tuttu": true
-            },
-            {
-              "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
-              "lig": "soccer_spain_la_liga",
-              "ev_sahibi": "Elche CF",
-              "deplasman": "Sevilla",
-              "baslama_utc": "2026-12-11T20:00:00Z",
-              "kod": "X2",
-              "etiket": "Sevilla kazanır ya da maç berabere biter",
-              "olasilik": 0.7661,
-              "skor": "0-0",
-              "tuttu": true
-            },
-            {
-              "mac_id": "1b63a3566be0565c98f62582f98a34e3",
-              "lig": "soccer_italy_serie_a",
-              "ev_sahibi": "Udinese",
-              "deplasman": "Frosinone",
-              "baslama_utc": "2026-12-11T19:45:00Z",
-              "kod": "dep_gol",
-              "etiket": "Frosinone en az 1 gol atar",
-              "olasilik": 0.7796,
-              "skor": "2-3",
-              "tuttu": true
-            }
-          ],
-          "tuttu": true,
-          "tutan": 4
-        },
-        "cesur": {
-          "ad": "Cesur",
-          "olasilik": 0.0589,
-          "mantik": "Çorum, Hamburg ve Udinese maçlarında savunma zafiyetleri karşılıklı golleri öne çıkarırken, formda Toulouse ve Sevilla deplasmanlarda iki veya daha fazla golle yenilmezliği koruyabilir.",
-          "kaynak": "yapay_zeka",
-          "mantik_ceviri": {
-            "en": "Defensive weaknesses in the matches involving Çorum, Hamburg and Udinese make both teams scoring a probable outcome, while Toulouse and Sevilla, in form, could keep their away clean sheets intact by conceding two or more goals.",
-            "es": "Las debilidades defensivas en los partidos de Çorum, Hamburgo y Udinese hacen destacar la probabilidad de ambos equipos marcando, mientras que Toulouse y Sevilla, en buena forma, podrían mantener su imbatibilidad jugando como visitantes con 2 o más goles encajados.",
-            "de": "Bei den Partien Çorum, Hamburg und Udinese rücken die Abwehrschwächen beide Teams in den Vordergrund, die Wahrscheinlichkeit für beidseitige Treffer steigt, während Toulouse und Sevilla in auswärtiger Form mit Wahrscheinlichkeit 3 oder mehr Gegentore kassieren könnten.",
-            "fr": "Les faiblesses défensives lors des matchs de Çorum, Hamburg et Udinese font ressortir les deux équipes qui marquent, tandis que Toulouse et Séville, en forme, pourraient conserver leur invincibilité en déplacement face à 2 buts ou plus.",
-            "it": "Le fragilità difensive nelle partite di Çorum, Hamburg e Udinese mettono in primo piano le reti reciproche, mentre il Toulouse e il Siviglia, in forma, potrebbero mantenere l'imbattibilità in trasferta con 2 o più gol subiti.",
-            "pt": "Nos jogos do Çorum, Hamburg e Udinese, as fragilidades defensivas tornam mais provável que ambas as equipes marquem, enquanto o Toulouse e o Sevilla, em boa fase, podem manter a invencibilidade em jogos fora de casa com 3 ou mais gols."
-          },
-          "secimler": [
-            {
-              "mac_id": "04006bf5491b1c28063fcc8f2dfeda90",
-              "lig": "soccer_france_ligue_one",
-              "ev_sahibi": "Auxerre",
-              "deplasman": "Toulouse",
-              "baslama_utc": "2026-12-11T19:45:00Z",
-              "kod": "X2_ust15",
-              "etiket": "Toulouse kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-              "olasilik": 0.5982,
-              "skor": "1-1",
-              "tuttu": true
-            },
-            {
-              "mac_id": "7d708975904b236fd85b683792334805",
-              "lig": "soccer_turkey_super_league",
-              "ev_sahibi": "Çorum FK",
-              "deplasman": "Amed SK",
-              "baslama_utc": "2026-12-11T17:00:00Z",
-              "kod": "kg_var",
-              "etiket": "İki takım da en az 1 gol atar",
-              "olasilik": 0.5676,
-              "skor": "0-4",
-              "tuttu": false
-            },
-            {
-              "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
-              "lig": "soccer_germany_bundesliga",
-              "ev_sahibi": "Hamburger SV",
-              "deplasman": "FC Schalke 04",
-              "baslama_utc": "2026-12-11T19:30:00Z",
-              "kod": "kg_var",
-              "etiket": "İki takım da en az 1 gol atar",
-              "olasilik": 0.5692,
-              "skor": "1-3",
-              "tuttu": true
-            },
-            {
-              "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
-              "lig": "soccer_spain_la_liga",
-              "ev_sahibi": "Elche CF",
-              "deplasman": "Sevilla",
-              "baslama_utc": "2026-12-11T20:00:00Z",
-              "kod": "X2_ust15",
-              "etiket": "Sevilla kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-              "olasilik": 0.562,
-              "skor": "0-0",
-              "tuttu": false
-            },
-            {
-              "mac_id": "1b63a3566be0565c98f62582f98a34e3",
-              "lig": "soccer_italy_serie_a",
-              "ev_sahibi": "Udinese",
-              "deplasman": "Frosinone",
-              "baslama_utc": "2026-12-11T19:45:00Z",
-              "kod": "kg_var",
-              "etiket": "İki takım da en az 1 gol atar",
-              "olasilik": 0.5419,
-              "skor": "2-3",
-              "tuttu": true
-            }
-          ],
-          "tuttu": false,
-          "tutan": 3
         }
       }
     },
     "genel": {
       "saglam": {
-        "gun": 6,
-        "tuttu": 3
+        "gun": 7,
+        "tuttu": 4
       },
       "dengeli": {
         "gun": 6,
         "tuttu": 3
       },
       "cesur": {
-        "gun": 6,
+        "gun": 7,
         "tuttu": 1
       }
     }
