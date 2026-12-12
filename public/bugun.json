@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-12T17:30:42Z",
+  "guncelleme_utc": "2026-12-12T19:30:45Z",
   "mac_sayisi": 31,
   "maclar": [
     {
@@ -4219,7 +4219,7 @@
           "sira": 2,
           "puan": 34,
           "kalan_mac": 20,
-          "durum": "sampiyonluk_yarisi"
+          "durum": null
         }
       },
       "secim": {
@@ -5541,7 +5541,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 6,
+          "sira": 7,
           "puan": 19,
           "kalan_mac": 22,
           "durum": null
@@ -6849,8 +6849,8 @@
             "tahmin": "2",
             "olasilik": 0.8444,
             "guven": 0.739,
-            "skor": null,
-            "tuttu": null
+            "skor": "0-4",
+            "tuttu": true
           },
           {
             "mac_id": "86f732609723b7b8d7aceda97a57073f",
@@ -6865,8 +6865,8 @@
             "tuttu": true
           }
         ],
-        "tutan": 1,
-        "sonuclanan": 1
+        "tutan": 2,
+        "sonuclanan": 2
       },
       {
         "tarih": "2026-12-13",
@@ -6962,8 +6962,8 @@
               "it": "Paris Saint Germain è in testa alla classifica del campionato e gioca in casa contro il Paris FC, con una probabilità di vittoria elevata. La posizione del avversario in campionato e l'efficacia del PSG nella realizzazione dei gol sostengono questa valutazione.",
               "pt": "O Paris Saint Germain lidera o campeonato e, jogando em casa, tem alta probabilidade de vitória contra o Paris FC. A posição do adversário na liga e a eficiência do PSG nas jogadas que resultam em gols sustentam essa avaliação."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "2-0",
+            "tuttu": true
           },
           {
             "mac_id": "d8cb57580af2597eaa8fff65dce6c22f",
@@ -7036,8 +7036,8 @@
             }
           }
         ],
-        "tutan": 2,
-        "sonuclanan": 2
+        "tutan": 3,
+        "sonuclanan": 3
       },
       {
         "tarih": "2026-12-13",
@@ -7217,12 +7217,12 @@
                 "kod": "ust15",
                 "etiket": "Maçta toplam 2 veya daha fazla gol olur",
                 "olasilik": 0.8791,
-                "skor": null,
-                "tuttu": null
+                "skor": "0-4",
+                "tuttu": true
               }
             ],
             "tuttu": null,
-            "tutan": 1
+            "tutan": 2
           },
           "dengeli": {
             "ad": "Dengeli",
@@ -7247,8 +7247,8 @@
                 "kod": "2_ust15",
                 "etiket": "Galatasaray kazanır ve maçta toplam 2 veya daha fazla gol olur",
                 "olasilik": 0.7659,
-                "skor": null,
-                "tuttu": null
+                "skor": "0-4",
+                "tuttu": true
               },
               {
                 "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
@@ -7288,7 +7288,7 @@
               }
             ],
             "tuttu": null,
-            "tutan": 1
+            "tutan": 2
           },
           "cesur": {
             "ad": "Cesur",
@@ -7349,8 +7349,8 @@
                 "kod": "kg_var",
                 "etiket": "İki takım da en az 1 gol atar",
                 "olasilik": 0.5812,
-                "skor": null,
-                "tuttu": null
+                "skor": "2-0",
+                "tuttu": false
               },
               {
                 "mac_id": "6f104e29ae14ebba34d3b1059afbb51b",

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-12T17:30:42Z",
+  "fetched_at_utc": "2026-12-12T19:30:45Z",
   "league": "soccer_turkey_super_league",
   "endpoint": "espn/tur.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401888226",
       "espn_mac": "Alanyaspor - Samsunspor",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "022b0aa470032a22dd22a0c55d67e88a",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-12T16:00:00Z",
+      "completed": true,
+      "home_team": "Eyüpspor",
+      "away_team": "Galatasaray",
+      "scores": [
+        {
+          "name": "Eyüpspor",
+          "score": "0"
+        },
+        {
+          "name": "Galatasaray",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888227",
+      "espn_mac": "Eyupspor - Galatasaray",
       "espn_benzerlik": 1.0
     }
   ]
