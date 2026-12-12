@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-12T19:30:45Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-12"
+    ]
+  },
+  "response": [
+    {
+      "id": "e7d99229906cb5415e41b96f3e1319bc",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-12T14:00:00Z",
+      "completed": true,
+      "home_team": "Cagliari",
+      "away_team": "Venezia",
+      "scores": [
+        {
+          "name": "Cagliari",
+          "score": "0"
+        },
+        {
+          "name": "Venezia",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874820",
+      "espn_mac": "Cagliari - Venezia",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "56d607f7a2c1f59158ac8ebddcad0d49",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-12T17:00:00Z",
+      "completed": true,
+      "home_team": "Lecce",
+      "away_team": "Sassuolo",
+      "scores": [
+        {
+          "name": "Lecce",
+          "score": "0"
+        },
+        {
+          "name": "Sassuolo",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874982",
+      "espn_mac": "Lecce - Sassuolo",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

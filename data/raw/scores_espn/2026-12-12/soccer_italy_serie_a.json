@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-12T19:30:45Z",
+  "fetched_at_utc": "2026-12-12T22:30:44Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401874982",
       "espn_mac": "Lecce - Sassuolo",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "2b8890e5bd604e0c0a81a306d2e26db5",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-12T19:45:00Z",
+      "completed": true,
+      "home_team": "Como",
+      "away_team": "Bologna",
+      "scores": [
+        {
+          "name": "Como",
+          "score": "2"
+        },
+        {
+          "name": "Bologna",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874821",
+      "espn_mac": "Como - Bologna",
       "espn_benzerlik": 1.0
     }
   ]

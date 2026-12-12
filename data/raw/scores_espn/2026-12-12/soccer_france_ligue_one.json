@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-12T19:30:45Z",
+  "fetched_at_utc": "2026-12-12T22:30:44Z",
   "league": "soccer_france_ligue_one",
   "endpoint": "espn/fra.1/scoreboard",
   "params": {
@@ -28,6 +28,94 @@
       "kaynak": "espn",
       "espn_id": "401876370",
       "espn_mac": "Paris Saint-Germain - Paris FC",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "937d5d2a271843f9e36240ad5adde19d",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-12T19:45:00Z",
+      "completed": true,
+      "home_team": "Angers",
+      "away_team": "Strasbourg",
+      "scores": [
+        {
+          "name": "Angers",
+          "score": "1"
+        },
+        {
+          "name": "Strasbourg",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876376",
+      "espn_mac": "Angers - Strasbourg",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "a8e014bd2e0d084e5f8aacd32f7e046f",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-12T19:45:00Z",
+      "completed": true,
+      "home_team": "Brest",
+      "away_team": "Troyes",
+      "scores": [
+        {
+          "name": "Brest",
+          "score": "0"
+        },
+        {
+          "name": "Troyes",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876374",
+      "espn_mac": "Brest - Troyes",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "3a0779ac46ba3e73bb7dda80861e555d",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-12T19:45:00Z",
+      "completed": true,
+      "home_team": "Le Havre",
+      "away_team": "Le Mans FC",
+      "scores": [
+        {
+          "name": "Le Havre",
+          "score": "2"
+        },
+        {
+          "name": "Le Mans FC",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876373",
+      "espn_mac": "Le Havre AC - Le Mans",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "bec1ad503aced23244a12656112a1292",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-12T19:45:00Z",
+      "completed": true,
+      "home_team": "Nice",
+      "away_team": "RC Lens",
+      "scores": [
+        {
+          "name": "Nice",
+          "score": "1"
+        },
+        {
+          "name": "RC Lens",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876371",
+      "espn_mac": "Nice - Lens",
       "espn_benzerlik": 1.0
     }
   ]

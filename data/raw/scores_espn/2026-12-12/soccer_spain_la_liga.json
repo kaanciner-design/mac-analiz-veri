@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-12T20:30:45Z",
+  "fetched_at_utc": "2026-12-12T22:30:44Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401882770",
       "espn_mac": "Málaga - Barcelona",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "52a005e23716872fc40b6471bdfcc80f",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-12T20:00:00Z",
+      "completed": true,
+      "home_team": "Real Betis",
+      "away_team": "Real Racing Club de Santander",
+      "scores": [
+        {
+          "name": "Real Betis",
+          "score": "1"
+        },
+        {
+          "name": "Real Racing Club de Santander",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882775",
+      "espn_mac": "Real Betis - Racing Santander",
       "espn_benzerlik": 1.0
     }
   ]
