@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-13T19:30:43Z",
+  "fetched_at_utc": "2026-12-13T22:30:45Z",
   "league": "soccer_france_ligue_one",
   "endpoint": "espn/fra.1/scoreboard",
   "params": {
@@ -51,6 +51,28 @@
       "espn_id": "401876369",
       "espn_mac": "Stade Rennais - AS Monaco",
       "espn_benzerlik": 0.76
+    },
+    {
+      "id": "db66ca98c55cc867b1bec7b9522dd070",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-13T19:45:00Z",
+      "completed": true,
+      "home_team": "Lyon",
+      "away_team": "Marseille",
+      "scores": [
+        {
+          "name": "Lyon",
+          "score": "1"
+        },
+        {
+          "name": "Marseille",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876368",
+      "espn_mac": "Lyon - Marseille",
+      "espn_benzerlik": 1.0
     }
   ]
 }

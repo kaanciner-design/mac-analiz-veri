@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-13T19:30:43Z",
+  "fetched_at_utc": "2026-12-13T22:30:45Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401874761",
       "espn_mac": "Parma - Fiorentina",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "39dfae8b536841370e74bd5579c9808b",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-13T19:45:00Z",
+      "completed": true,
+      "home_team": "Napoli",
+      "away_team": "AC Milan",
+      "scores": [
+        {
+          "name": "Napoli",
+          "score": "1"
+        },
+        {
+          "name": "AC Milan",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875028",
+      "espn_mac": "Napoli - AC Milan",
       "espn_benzerlik": 1.0
     }
   ]

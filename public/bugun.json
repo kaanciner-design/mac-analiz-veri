@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-13T21:30:44Z",
+  "guncelleme_utc": "2026-12-13T22:30:45Z",
   "mac_sayisi": 5,
   "maclar": [
     {
@@ -1133,8 +1133,8 @@
           "tahmin": "1",
           "olasilik": 0.8641,
           "guven": 0.7739,
-          "skor": null,
-          "tuttu": null
+          "skor": "5-0",
+          "tuttu": true
         },
         {
           "mac_id": "a58eaac8980a07528ed33f8cca1c581b",
@@ -1161,14 +1161,14 @@
           "tuttu": false
         }
       ],
-      "tutan": 0,
-      "sonuclanan": 2
+      "tutan": 1,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 26,
+      "gun": 27,
       "tam_isabet_gun": 15,
-      "tahmin": 78,
-      "tutan": 61
+      "tahmin": 81,
+      "tutan": 62
     }
   },
   "analiz_uclu": {
@@ -1529,8 +1529,8 @@
               "kod": "1",
               "etiket": "Real Madrid kazanır",
               "olasilik": 0.8641,
-              "skor": null,
-              "tuttu": null
+              "skor": "5-0",
+              "tuttu": true
             },
             {
               "mac_id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
@@ -1557,8 +1557,8 @@
               "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 2
+          "tuttu": true,
+          "tutan": 3
         },
         "dengeli": {
           "ad": "Dengeli",
@@ -1583,8 +1583,8 @@
               "kod": "1_fark2",
               "etiket": "Real Madrid en az 2 gol farkla kazanır",
               "olasilik": 0.7028,
-              "skor": null,
-              "tuttu": null
+              "skor": "5-0",
+              "tuttu": true
             },
             {
               "mac_id": "547d4be26857a5298eebdcb3e90b2ffa",
@@ -1623,8 +1623,8 @@
               "tuttu": false
             }
           ],
-          "tuttu": null,
-          "tutan": 2
+          "tuttu": false,
+          "tutan": 3
         },
         "cesur": {
           "ad": "Cesur",
@@ -1708,11 +1708,11 @@
     },
     "genel": {
       "saglam": {
-        "gun": 7,
-        "tuttu": 4
+        "gun": 8,
+        "tuttu": 5
       },
       "dengeli": {
-        "gun": 7,
+        "gun": 8,
         "tuttu": 3
       },
       "cesur": {

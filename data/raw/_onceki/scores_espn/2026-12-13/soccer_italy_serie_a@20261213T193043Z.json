@@ -1,0 +1,78 @@
+{
+  "fetched_at_utc": "2026-12-13T19:30:43Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-13"
+    ]
+  },
+  "response": [
+    {
+      "id": "e13b3fcbc90c658c72551d15ac24dbff",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-13T11:30:00Z",
+      "completed": true,
+      "home_team": "Lazio",
+      "away_team": "AS Roma",
+      "scores": [
+        {
+          "name": "Lazio",
+          "score": "2"
+        },
+        {
+          "name": "AS Roma",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875007",
+      "espn_mac": "Lazio - AS Roma",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "a58eaac8980a07528ed33f8cca1c581b",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-13T14:00:00Z",
+      "completed": true,
+      "home_team": "Inter Milan",
+      "away_team": "Torino",
+      "scores": [
+        {
+          "name": "Inter Milan",
+          "score": "3"
+        },
+        {
+          "name": "Torino",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874766",
+      "espn_mac": "Internazionale - Torino",
+      "espn_benzerlik": 0.78
+    },
+    {
+      "id": "f6f4ca507cfce97686f1805091e6e4d2",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-13T17:00:00Z",
+      "completed": true,
+      "home_team": "Parma",
+      "away_team": "Fiorentina",
+      "scores": [
+        {
+          "name": "Parma",
+          "score": "1"
+        },
+        {
+          "name": "Fiorentina",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874761",
+      "espn_mac": "Parma - Fiorentina",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
