@@ -41,6 +41,9 @@ ESPN_LEAGUES = {
     "soccer_england_league2": "eng.4",
     "soccer_spain_segunda_division": "esp.2",
     "soccer_brazil_campeonato": "bra.1",
+    "soccer_portugal_primeira_liga": "por.1",
+    "soccer_netherlands_eredivisie": "ned.1",
+    "soccer_saudi_arabia_pro_league": "ksa.1",
 }
 DAYS_BACK = 3                     # The Odds API de en fazla 3 gün geriye skor verir
 KICKOFF_TOLERANCE = timedelta(minutes=20)

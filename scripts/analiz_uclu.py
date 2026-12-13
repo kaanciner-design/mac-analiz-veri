@@ -45,6 +45,7 @@ LEAGUE_PRIORITY = {
     "soccer_fa_cup": 4, "soccer_spain_copa_del_rey": 4, "soccer_italy_coppa_italia": 4, "soccer_germany_dfb_pokal": 4,
     "soccer_france_coupe_de_france": 2, "soccer_england_efl_cup": 4,
     "soccer_uefa_europa_league": 8, "soccer_uefa_europa_conference_league": 6,
+    "soccer_portugal_primeira_liga": 6, "soccer_netherlands_eredivisie": 6, "soccer_saudi_arabia_pro_league": 5,
 }
 LABELS = {"1": "{ev} kazanır", "X": "Beraberlik", "2": "{dep} kazanır", "1X": "{ev} kaybetmez",
           "X2": "{dep} kaybetmez", "ust": "3 veya daha fazla gol", "alt": "En fazla 2 gol",

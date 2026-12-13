@@ -30,6 +30,9 @@ const LEAGUES = {
   soccer_france_coupe_de_france: "fra.coupe_de_france",
   soccer_uefa_europa_league: "uefa.europa",
   soccer_uefa_europa_conference_league: "uefa.europa.conf",
+  soccer_portugal_primeira_liga: "por.1",
+  soccer_netherlands_eredivisie: "ned.1",
+  soccer_saudi_arabia_pro_league: "ksa.1",
 };
 const LIVE_TTL = 30; // saniye
 const OUR_TTL = 300; // bizim maç listemiz daha seyrek değişir

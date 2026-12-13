@@ -120,6 +120,9 @@ LEAGUE_NAMES = {
     "soccer_france_coupe_de_france": "Fransa Kupası",
     "soccer_uefa_europa_league": "UEFA Avrupa Ligi",
     "soccer_uefa_europa_conference_league": "UEFA Konferans Ligi",
+    "soccer_portugal_primeira_liga": "Portekiz Ligi",
+    "soccer_netherlands_eredivisie": "Hollanda Ligi",
+    "soccer_saudi_arabia_pro_league": "Suudi Arabistan Ligi",
 }
 
 # AI bağlamı: lig ortalaması ve kendi başarı kaydımız ancak bu kadar örnekle anlamlı sayılır.
@@ -451,6 +454,9 @@ ESPN_LEAGUES = {
     "soccer_france_coupe_de_france": "fra.coupe_de_france",
     "soccer_uefa_europa_league": "uefa.europa",
     "soccer_uefa_europa_conference_league": "uefa.europa.conf",
+    "soccer_portugal_primeira_liga": "por.1",
+    "soccer_netherlands_eredivisie": "ned.1",
+    "soccer_saudi_arabia_pro_league": "ksa.1",
 }
 ESPN_KICKOFF_TOLERANCE = timedelta(minutes=20)
 ESPN_LOOKBACK_DAYS = 7  # The Odds API en fazla 3 gün geriye skor verir; ESPN'de birkaç günlük kesinti de telafi edilir
