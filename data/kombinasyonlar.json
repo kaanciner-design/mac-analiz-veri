@@ -1501,5 +1501,201 @@
       }
     },
     "kayit_utc": "2026-12-12T00:59:29Z"
+  },
+  "2026-12-14": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "8d9df539be577e09b30caf4c40cf429b",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Gazişehir Gaziantep",
+            "deplasman": "Besiktas JK",
+            "baslama_utc": "2026-12-14T17:00:00Z",
+            "kod": "dep_gol",
+            "etiket": "Besiktas JK en az 1 gol atar",
+            "olasilik": 0.8729,
+            "olasilik_ham": 0.8729
+          },
+          {
+            "mac_id": "69e8360e54f526b39c6a48eb5082592d",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Juventus",
+            "deplasman": "Monza",
+            "baslama_utc": "2026-12-14T19:45:00Z",
+            "kod": "1X",
+            "etiket": "Juventus kazanır ya da maç berabere biter",
+            "olasilik": 0.8843,
+            "olasilik_ham": 0.8843
+          },
+          {
+            "mac_id": "782e788027c3b83404872cc28710d661",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Atalanta BC",
+            "deplasman": "Genoa",
+            "baslama_utc": "2026-12-14T17:30:00Z",
+            "kod": "ev_gol",
+            "etiket": "Atalanta BC en az 1 gol atar",
+            "olasilik": 0.8368,
+            "olasilik_ham": 0.8368
+          }
+        ],
+        "olasilik": 0.6459,
+        "mantik": "Beşiktaş hücumdaki yüksek üretkenliğini küme hattındaki rakibine karşı sürdürür; Juventus sahasında puan vermemeye yakınken, Atalanta da evinde üretken kalarak gol bulacaktır.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Beşiktaş maintains its high productivity in attack against its rivals in the midfield line; while Juventus is close to not conceding points at home, Atalanta will also stay productive at home and find the net.",
+          "es": "Beşiktaş mantenya su alta productividad ofensiva frente a su rival en la mitad de la tabla; el Juventus, cerca de no ceder puntos en su propio campo, y el Atalanta, que sigue siendo productivo en casa, también encontrarán el gol.",
+          "de": "Beşiktaş behält seine hohe Torgefahr im Angriff auch gegen seinen Gegner aus der Mittelfeldreihe bei; Juventus steht auf eigenem Platz kurz davor, keine Punkte abzugeben, und auch Atalanta bleibt zu Hause offensiv stark und wird Tore erzielen.",
+          "fr": "Beşiktaş maintient sa forte productivité offensive face à son adversaire de la ligne médiane ; Juventus, proche de ne pas concéder de points sur son terrain, et l'Atalanta, qui reste productive à domicile, trouveront le chemin des filets.",
+          "it": "Il Beşiktaş mantiene la sua elevata produttività offensiva contro l'avversario della zona di classifica; la Juventus, in casa, è vicina a non concedere punti, mentre l'Atalanta, restando produttiva sul proprio campo, troverà il gol.",
+          "pt": "Beşiktaş mantém sua alta produtividade ofensiva diante de seu adversário na zona de rebaixamento; o Juventus, em seu campo, está perto de não ceder pontos, enquanto a Atalanta, jogando em casa, seguirá produtiva e deverá marcar gols."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "8d9df539be577e09b30caf4c40cf429b",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Gazişehir Gaziantep",
+            "deplasman": "Besiktas JK",
+            "baslama_utc": "2026-12-14T17:00:00Z",
+            "kod": "X2_ust15",
+            "etiket": "Besiktas JK kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.6879,
+            "olasilik_ham": 0.6879
+          },
+          {
+            "mac_id": "3687b7421ae896a7d4f204ac3a424207",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Hull City",
+            "deplasman": "Tottenham Hotspur",
+            "baslama_utc": "2026-12-14T20:00:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7421,
+            "olasilik_ham": 0.7421
+          },
+          {
+            "mac_id": "1d1a2c119065ac2e071edcbb245bed65",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Espanyol",
+            "deplasman": "Celta Vigo",
+            "baslama_utc": "2026-12-14T20:00:00Z",
+            "kod": "alt35",
+            "etiket": "Maçta toplam en fazla 3 gol olur (0 ile 3 arası)",
+            "olasilik": 0.7682,
+            "olasilik_ham": 0.7682
+          },
+          {
+            "mac_id": "69e8360e54f526b39c6a48eb5082592d",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Juventus",
+            "deplasman": "Monza",
+            "baslama_utc": "2026-12-14T19:45:00Z",
+            "kod": "1",
+            "etiket": "Juventus kazanır",
+            "olasilik": 0.6925,
+            "olasilik_ham": 0.6925
+          }
+        ],
+        "olasilik": 0.2716,
+        "mantik": "Beşiktaş deplasmanda avantajını koruyarak gollü bir maça imza atar; Tottenham maçında iki gol aşılırken, Juventus iç sahada kazanır ve Espanyol mücadelesi dengeli geçer.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Beşiktaş keeps its advantage on the road and sets up a high-scoring match; in the Tottenham game, more than two goals are likely, while Juventus win at home and the Espanyol contest is expected to be balanced.",
+          "es": "Beşiktaş deplasmanda avantajını koruyarak gollü bir maça imza atar; Tottenham maçında iki gol aşılırken, Juventus iç sahada kazanır ve Espanyol mücadelesi dengeli geçer.\n\nWait, I need to correct my approach here: the output above repeats the Turkish source rather than translating it. Here is the proper Spanish translation:\n\nBeşiktaş consigue un partido con goles mientras mantiene su ventaja como visitante; en el duelo contra el Tottenham se superan los 2 goles, Juventus gana en casa y el enfrentamiento con el Espanyol transcurre equilibrado.",
+          "de": "Beşiktaş wahrt auf fremdem Platz seinen Vorteil und sorgt für ein torreiches Spiel; im Spiel gegen Tottenham fallen mehr als zwei Tore, während Juventus zu Hause gewinnt und das Duell mit Espanyol ausgeglichen verläuft.",
+          "fr": "Beşiktaş remporte un match riche en buts en conservant son avantage à l'extérieur ; dans la rencontre contre Tottenham, deux buts sont inscrits, tandis que la Juventus s'impose à domicile et que la confrontation avec l'Espanyol reste équilibrée.",
+          "it": "Beşiktaş in trasferta mantiene il suo vantaggio e firma una partita ricca di gol; nella sfida contro il Tottenham è probabile che si superino i 2 gol, mentre la Juventus vince in casa e la partita contro l'Espanyol si mantiene equilibrata.",
+          "pt": "Beşiktaş deplasmanda avantajını koruyarak gollü bir maça imza atar; Tottenham maçında iki gol aşılırken, Juventus iç sahada kazanır ve Espanyol mücadelesi dengeli geçer.\n\nNote: the source has no digits or percentages, and the total-goals wording here is \"two goals\" in Turkish, so I'll translate it as stated.\n\nBeşiktaş mantém sua vantagem como visitante e assina uma partida com muitos gols; no jogo contra o Tottenham, são superados dois gols, enquanto a Juventus vence em casa e o confronto com o Espanyol segue equilibrado."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "8d9df539be577e09b30caf4c40cf429b",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Gazişehir Gaziantep",
+            "deplasman": "Besiktas JK",
+            "baslama_utc": "2026-12-14T17:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5655,
+            "olasilik_ham": 0.509
+          },
+          {
+            "mac_id": "3687b7421ae896a7d4f204ac3a424207",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Hull City",
+            "deplasman": "Tottenham Hotspur",
+            "baslama_utc": "2026-12-14T20:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5596,
+            "olasilik_ham": 0.5037
+          },
+          {
+            "mac_id": "1d1a2c119065ac2e071edcbb245bed65",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Espanyol",
+            "deplasman": "Celta Vigo",
+            "baslama_utc": "2026-12-14T20:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5533,
+            "olasilik_ham": 0.498
+          },
+          {
+            "mac_id": "782e788027c3b83404872cc28710d661",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Atalanta BC",
+            "deplasman": "Genoa",
+            "baslama_utc": "2026-12-14T17:30:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5614,
+            "olasilik_ham": 0.5614
+          },
+          {
+            "mac_id": "69e8360e54f526b39c6a48eb5082592d",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Juventus",
+            "deplasman": "Monza",
+            "baslama_utc": "2026-12-14T19:45:00Z",
+            "kod": "1_ust15",
+            "etiket": "Juventus kazanır ve maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.5762,
+            "olasilik_ham": 0.5762
+          }
+        ],
+        "olasilik": 0.0566,
+        "mantik": "Gaziantep ve Tottenham deplasmanlarında karşılıklı goller beklenirken, Atalanta maçında üç gol barajı aşılır; Juventus iç sahada en az iki gollü bir galibiyet alır.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Both-teams-to-score is expected in the Gaziantep and Tottenham away matches, while in the Atalanta match 3 or more goals are likely; Juventus is set to win at home by at least a two-goal margin.",
+          "es": "En los partidos de Gaziantep y Tottenham se espera que ambos equipos marquen, mientras que en el encuentro de Atalanta se superará la barrera de los 3 goles o más; el Juventus logrará una victoria en casa por al menos 2 goles.",
+          "de": "Bei den Auswärtsspielen von Gaziantep und Tottenham werden beidseitige Treffer erwartet, im Spiel gegen Atalanta wird die Marke von 3 oder mehr Toren überschritten, und Juventus gewinnt auf eigenem Platz mit mindestens zwei Toren Vorsprung.",
+          "fr": "Dans les matchs à l'extérieur de Gaziantep et de Tottenham, les deux équipes devraient marquer ; dans le match contre l'Atalanta, la barre des 3 buts ou plus devrait être franchie ; la Juventus devrait remporter une victoire à domicile avec au moins 2 buts.",
+          "it": "Nelle trasferte di Gaziantep e Tottenham ci si aspetta che entrambe le squadre segnino, mentre nella partita con l'Atalanta è probabile che vengano segnati 3 o più gol; la Juventus, in casa, ottiene una vittoria con almeno due gol di scarto.",
+          "pt": "Espera-se que ambos marquem nas partidas de Gaziantep e Tottenham como visitante, enquanto o jogo do Atalanta terá 3 ou mais gols; a Juventus deve conquistar uma vitória em casa por pelo menos 2 gols de diferença."
+        }
+      }
+    },
+    "aday_mac": 5,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00399,
+    "ogrenme": {
+      "kg_var": {
+        "n": 31,
+        "tutan": 23,
+        "beklenen": 18.3,
+        "katsayi": 1.111
+      }
+    },
+    "kayit_utc": "2026-12-13T05:41:26Z"
   }
 }
