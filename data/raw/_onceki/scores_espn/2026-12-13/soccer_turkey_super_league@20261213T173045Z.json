@@ -1,0 +1,78 @@
+{
+  "fetched_at_utc": "2026-12-13T17:30:45Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-13"
+    ]
+  },
+  "response": [
+    {
+      "id": "54b31bc083b69dd4ee852c07153fc05c",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-13T10:30:00Z",
+      "completed": true,
+      "home_team": "Kocaelispor",
+      "away_team": "Genclerbirligi SK",
+      "scores": [
+        {
+          "name": "Kocaelispor",
+          "score": "2"
+        },
+        {
+          "name": "Genclerbirligi SK",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888222",
+      "espn_mac": "Kocaelispor - Genclerbirligi",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "99d848d898eb91d58263d1667d614bf0",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-13T13:00:00Z",
+      "completed": true,
+      "home_team": "Goztepe",
+      "away_team": "Torku Konyaspor",
+      "scores": [
+        {
+          "name": "Goztepe",
+          "score": "3"
+        },
+        {
+          "name": "Torku Konyaspor",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888224",
+      "espn_mac": "Goztepe - Konyaspor",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "105017f62df20b24ece1e98dd16f65dc",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-13T13:00:00Z",
+      "completed": true,
+      "home_team": "Çaykur Rizespor",
+      "away_team": "Basaksehir",
+      "scores": [
+        {
+          "name": "Çaykur Rizespor",
+          "score": "2"
+        },
+        {
+          "name": "Basaksehir",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888225",
+      "espn_mac": "Caykur Rizespor - Istanbul Basaksehir",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

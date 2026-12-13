@@ -1,448 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-13T17:30:45Z",
-  "mac_sayisi": 10,
+  "guncelleme_utc": "2026-12-13T19:30:42Z",
+  "mac_sayisi": 8,
   "maclar": [
-    {
-      "mac_id": "142ab5c4e101ef1b5f5213d6d686ef2e",
-      "lig": "soccer_germany_bundesliga",
-      "ev_sahibi": "Werder Bremen",
-      "deplasman": "Bayer Leverkusen",
-      "baslama_utc": "2026-12-13T18:30:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.2475,
-        "X": 0.2293,
-        "2": 0.5232
-      },
-      "tahmin": "2",
-      "guven": 0.2757,
-      "alt_ust": null,
-      "ai_metin": "Bayer Leverkusen, lige 2 puan uzaklıkta üçüncü sırada olması ve son 5 maçta 5 galibiyet alması sayesinde bu maçta belirgin biçimde önde görünüyor; olasılık %52. Werder Bremen'in ise son 5 maçta 2 galibiyet ve 2 mağlubiyeti, iç sahadaki son 4 maçında yenilmemiş olması ev sahibi avantajını sınırlı kılıyor. Maç, Leverkusen'in hücum formunun Bremen'in savunmasıyla karşılaşması olarak öne çıkıyor. Bu maç güçlü tahmin listesine, bağlamda bu konuda bir eleme koşulu bulunmadığı ve olasılık seçim aralığında yer aldığı için alınmıştır.",
-      "ai_metinler": {
-        "en": "Bayer Leverkusen appears clearly ahead in this match thanks to sitting third in the table, just 2 points off the top, and winning 5 of its last 5 matches; the probability is 52%. Werder Bremen, however, has 2 wins and 2 defeats in its last 5 matches and has not lost any of its last 4 home matches, which limits the home advantage. The match stands out as Leverkusen's attacking form meeting Bremen's defence. This match has been included in the strong prediction list because the context contains no elimination condition on this point and the probability falls within the selection range.",
-        "es": "Bayer Leverkusen, lige 2 puntos de distancia en el tercer puesto y con 5 victorias en sus últimos 5 partidos, aparece claramente como favorito para este encuentro; probabilidad del 52%. Werder Bremen, con 2 victorias y 2 derrotas en sus últimos 5 partidos, y sin perder en sus últimos 4 partidos como local, ve limitada su ventaja de jugar en casa. El partido destaca como un enfrentamiento entre la ofensiva en buen momento del Leverkusen y la defensa del Bremen. Este partido se incluyó en la lista de pronósticos destacados porque, según el contexto, no existe ninguna condición de exclusión al respecto y la probabilidad se encuentra dentro del rango de selección.",
-        "de": "Bayer Leverkusen erscheint in diesem Spiel deutlich im Vorteil, da das Team auf dem dritten Tabellenplatz steht, nur 2 Punkte entfernt, und in den letzten 5 Spielen 5 Siege eingefahren hat; die Wahrscheinlichkeit liegt bei 52%. Werder Bremen hat in den letzten 5 Spielen 2 Siege und 2 Niederlagen verbucht und ist im Heimbereich seit 4 Spielen ungeschlagen, was den Heimvorteil jedoch begrenzt. Das Spiel sticht vor allem als Duell zwischen der Offensivform Leverkusens und der Defensive Bremens hervor. Diese Partie wurde in die Liste der starken Vorhersagen aufgenommen, da im Kontext keine Ausscheidungsbedingung vorliegt und die Wahrscheinlichkeit innerhalb des Auswahlbereichs liegt.",
-        "fr": "Bayer Leverkusen, qui occupe la troisième place à 2 points de distance et a remporté 5 victoires lors de ses 5 derniers matchs, apparaît nettement favori pour cette rencontre ; la probabilité est de 52 %. En revanche, Werder Brême n'a obtenu que 2 victoires et subi 2 défaites lors de ses 5 derniers matchs, et reste invaincu sur ses 4 derniers matchs à domicile, ce qui limite l'avantage du terrain. La rencontre se distingue par l'opposition entre la forme offensive de Leverkusen et la défense de Brême. Ce match a été retenu dans la liste des pronostics forts, car il n'existe aucune condition d'élimination à ce sujet dans le contexte et la probabilité se situe dans la plage de sélection.",
-        "it": "Bayer Leverkusen, lige 2 puan uzaklıkta üçüncü sırada olması ve son 5 maçta 5 galibiyet alması sayesinde bu maçta belirgin biçimde önde görünüyor; olasılık 52%. Werder Bremen'in ise son 5 maçta 2 galibiyet ve 2 mağlubiyeti, iç sahadaki son 4 maçında yenilmemiş olması ev sahibi avantajını sınırlı kılıyor. Maç, Leverkusen'in hücum formunun Bremen'in savunmasıyla karşılaşması olarak öne çıkıyor. Bu maç güçlü tahmin listesine, bağlamda bu konuda bir eleme koşulu bulunmadığı ve olasılık seçim aralığında yer aldığı için alınmıştır.",
-        "pt": "Bayer Leverkusen, ligde 2 puan geride üçüncü sırada olması ve son 5 maçta 5 galibiyet alması sayesinde bu maçta belirgin biçimde önde görünüyor; probabilidade de 52%. Werder Bremen'in ise son 5 maçta 2 galibiyet ve 2 mağlubiyeti, iç sahadaki son 4 maçında yenilmemiş olması ev sahibi avantajını sınırlı kılıyor. Maç, Leverkusen'in hücum formunun Bremen'in savunmasıyla karşılaşması olarak öne çıkıyor. Bu maç destaque da lista de previsões fortes, pois não há nenhuma condição de eliminação nesse contexto e a probabilidade está dentro da faixa de seleção."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Eintracht Frankfurt",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-27",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Borussia Monchengladbach",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 3,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Hamburger SV",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-07",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "VfB Stuttgart",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-10-31",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "TSG Hoffenheim",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 10,
-            "yenilen": 6,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 0,
-            "atilan": 11,
-            "yenilen": 5,
-            "ust25": 3
-          },
-          "deplasman": {
-            "mac": 3,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 4,
-            "yenilen": 5,
-            "ust25": 2
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-10",
-              "lig": "soccer_uefa_europa_league",
-              "rakip": "Besiktas JK",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Borussia Monchengladbach",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Borussia Dortmund",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "SC Paderborn",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "1. FC Köln",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 5,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 15,
-            "yenilen": 3,
-            "ust25": 5
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 15,
-            "yenilen": 6,
-            "ust25": 5
-          },
-          "deplasman": {
-            "mac": 3,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 4,
-            "yenilen": 5,
-            "ust25": 3
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-10T05:37:24Z",
-        "son_utc": "2026-12-13T05:37:19Z",
-        "ilk": {
-          "1": 0.2481,
-          "X": 0.2291,
-          "2": 0.5228
-        },
-        "son": {
-          "1": 0.251,
-          "X": 0.231,
-          "2": 0.518
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 7,
-          "puan": 19,
-          "kalan_mac": 22,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 4,
-          "puan": 25,
-          "kalan_mac": 22,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "547d4be26857a5298eebdcb3e90b2ffa",
-      "lig": "soccer_epl",
-      "ev_sahibi": "Crystal Palace",
-      "deplasman": "Manchester United",
-      "baslama_utc": "2026-12-13T19:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.2993,
-        "X": 0.2541,
-        "2": 0.4466
-      },
-      "tahmin": "2",
-      "guven": 0.1473,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.6132,
-          "alt": 0.3868
-        },
-        "tahmin": "ust",
-        "guven": 0.2264,
-        "kaynak_sayisi": 6
-      },
-      "ai_metin": "Deplasman takımı Manchester United, %45 ile hafif önde, ancak iki takımın da puan durumu (Palace 20., United 19.) ve son formları çok zayıf; United'ın deplasmanda son 5 maçta 14 gol yemesi bu üstünlüğün kırılganlığını gösteriyor. Üç veya daha fazla golün %61 olasılıkla geleceği tabloda, çünkü her iki takımın son maçlarında yüksek gollü sonuçlar sık görüldü. Bu maç, güçlü tahmin listesine, olasılıkların belirgin bir üstünlük taşımadığı ve geçmiş isabet oranının bu güven seviyesinde beklenenin altında kaldığı için alınmadı.",
-      "ai_metinler": {
-        "en": "The away side, Manchester United, is slightly ahead at 45%, but both teams' league positions (Palace 20th, United 19th) and recent form are very weak; United conceding 14 goals in their last 5 away matches shows how fragile this advantage is. The probability of 3 or more goals stands at 61%, since high-scoring results have been frequent in both teams' recent matches. This match was not included in the strong predictions list, because the probabilities do not show a clear edge and the historical hit rate at this confidence level has fallen below expectations.",
-        "es": "El equipo visitante, Manchester United, tiene una ligera ventaja con un 45%, pero la clasificación de ambos equipos (Palace 20.º, United 19.º) y su forma reciente son muy débiles; que el United haya encajado 14 goles en sus últimos 5 partidos como visitante muestra lo frágil de esa ventaja. Según la tabla, la probabilidad de que se marquen 3 goles o más es del 61%, ya que en los últimos partidos de ambos equipos los resultados con muchos goles han sido frecuentes. Este partido no se incluyó en la lista de predicciones fuertes, porque las probabilidades no muestran una ventaja clara y el porcentaje de acierto histórico con este nivel de confianza ha quedado por debajo de lo esperado.",
-        "de": "Die Gastmannschaft Manchester United liegt mit 45% leicht vorn, doch die Tabellensituation beider Teams (Palace auf Platz 20, United auf Platz 19) und ihre schwache Formkurve sind sehr schwach; dass United in den letzten 5 Auswärtsspielen 14 Gegentore kassiert hat, zeigt die Zerbrechlichkeit dieses Vorsprungs. Die Wahrscheinlichkeit für 3 oder mehr Tore liegt laut Übersicht bei 61%, da in den jüngsten Partien beider Mannschaften torreiche Ergebnisse häufig vorkamen. Diese Begegnung wurde nicht in die Liste der starken Prognosen aufgenommen, weil die Wahrscheinlichkeiten keinen deutlichen Vorsprung aufweisen und die bisherige Trefferquote bei diesem Vertrauensniveau unter den Erwartungen blieb.",
-        "fr": "L'équipe visiteuse, Manchester United, est légèrement favorite avec 45 %, mais le classement des deux équipes (Palace 20e, United 19e) et leur forme récente sont très faibles ; le fait que United ait encaissé 14 buts lors de ses 5 derniers matchs à l'extérieur montre la fragilité de cet avantage. La probabilité de 3 buts ou plus est de 61 %, car les derniers matchs des deux équipes ont souvent donné lieu à des résultats riches en buts. Ce match n'a pas été retenu dans la liste des pronostics forts, car les probabilités ne présentent pas d'avantage net et le taux de réussite passé est resté en deçà des attentes pour ce niveau de confiance.",
-        "it": "In trasferta c'è il Manchester United, con il 45% di probabilità e un leggero vantaggio, ma la classifica di entrambe le squadre (Palace 20°, United 19°) e la forma recente sono molto deboli; il fatto che lo United abbia subito 14 gol nelle ultime 5 partite in trasferta mostra quanto questo vantaggio sia fragile. Nella tabella la probabilità di 3 o più gol è del 61%, perché in entrambe le squadre le partite recenti hanno spesso visto risultati con molte reti. Questa partita non è stata inserita nell'elenco delle previsioni forti, perché le probabilità non mostrano un vantaggio netto e il tasso di successo storico, a questo livello di fiducia, è risultato inferiore alle attese.",
-        "pt": "O time visitante, Manchester United, está levemente à frente com 45%, mas a classificação de ambas as equipes (Palace em 20º, United em 19º) e suas formas recentes são muito fracas; o United ter sofrido 14 gols nos últimos 5 jogos fora de casa mostra a fragilidade dessa vantagem. A probabilidade de 3 ou mais gols é de 61%, já que jogos com muitos gols têm sido frequentes nas últimas partidas de ambas as equipes. Este jogo não foi incluído na lista de destaques fortes, pois as probabilidades não apresentam uma vantagem clara e a taxa de acerto histórica ficou abaixo do esperado para esse nível de confiança."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-10",
-              "lig": "soccer_uefa_europa_league",
-              "rakip": "Jagiellonia Białystok",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_epl",
-              "rakip": "Aston Villa",
-              "ic_saha": false,
-              "atilan": 3,
-              "yenilen": 3,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-02",
-              "lig": "soccer_epl",
-              "rakip": "Chelsea",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_epl",
-              "rakip": "Hull City",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_epl",
-              "rakip": "Coventry City",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 3,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 2,
-            "maglubiyet": 3,
-            "atilan": 10,
-            "yenilen": 13,
-            "ust25": 5
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 3,
-            "atilan": 6,
-            "yenilen": 9,
-            "ust25": 3
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 2,
-            "maglubiyet": 3,
-            "atilan": 8,
-            "yenilen": 12,
-            "ust25": 4
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-08",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "RB Leipzig",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_epl",
-              "rakip": "Coventry City",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-02",
-              "lig": "soccer_epl",
-              "rakip": "Newcastle United",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_epl",
-              "rakip": "Brentford",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 4,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-25",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Sporting Lisbon",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 7,
-            "yenilen": 10,
-            "ust25": 4
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 11,
-            "yenilen": 12,
-            "ust25": 4
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 4,
-            "atilan": 4,
-            "yenilen": 14,
-            "ust25": 4
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-06T05:37:19Z",
-        "son_utc": "2026-12-13T05:37:19Z",
-        "ilk": {
-          "1": 0.2823,
-          "X": 0.2561,
-          "2": 0.4616
-        },
-        "son": {
-          "1": 0.2957,
-          "X": 0.2527,
-          "2": 0.4516
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 20,
-          "puan": 8,
-          "kalan_mac": 24,
-          "durum": "kume_baskisi"
-        },
-        "deplasman": {
-          "sira": 19,
-          "puan": 11,
-          "kalan_mac": 24,
-          "durum": "kume_baskisi"
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "39dfae8b536841370e74bd5579c9808b",
       "lig": "soccer_italy_serie_a",
@@ -1976,13 +1535,13 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 10,
+          "sira": 11,
           "puan": 21,
           "kalan_mac": 24,
           "durum": null
         },
         "deplasman": {
-          "sira": 11,
+          "sira": 12,
           "puan": 20,
           "kalan_mac": 24,
           "durum": null
@@ -2382,8 +1941,8 @@
               "it": "Il potenziale offensivo del Bayern Monaco e la fragilità difensiva dell'Hoffenheim rafforzano la probabilità che nella partita si segnino 3 o più gol.",
               "pt": "A alta probabilidade de Bayern Munique marcar muitos gols e a fragilidade defensiva do Hoffenheim fortalecem a probabilidade de haver 3 ou mais gols na partida."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "3-1",
+            "tuttu": true
           }
         ],
         "elenenler": [
@@ -2436,8 +1995,8 @@
             }
           }
         ],
-        "tutan": 1,
-        "sonuclanan": 1
+        "tutan": 2,
+        "sonuclanan": 2
       }
     ],
     "dun": {
@@ -2682,8 +2241,8 @@
                 "kod": "kg_var",
                 "etiket": "İki takım da en az 1 gol atar",
                 "olasilik": 0.6586,
-                "skor": null,
-                "tuttu": null
+                "skor": "0-6",
+                "tuttu": false
               }
             ],
             "tuttu": null,
@@ -2712,8 +2271,8 @@
                 "kod": "ust",
                 "etiket": "Maçta toplam 3 veya daha fazla gol olur",
                 "olasilik": 0.5854,
-                "skor": null,
-                "tuttu": null
+                "skor": "0-6",
+                "tuttu": true
               },
               {
                 "mac_id": "547d4be26857a5298eebdcb3e90b2ffa",
@@ -2748,8 +2307,8 @@
                 "kod": "kg_var",
                 "etiket": "İki takım da en az 1 gol atar",
                 "olasilik": 0.5868,
-                "skor": null,
-                "tuttu": null
+                "skor": "1-1",
+                "tuttu": true
               },
               {
                 "mac_id": "54b31bc083b69dd4ee852c07153fc05c",
@@ -2765,7 +2324,7 @@
               }
             ],
             "tuttu": null,
-            "tutan": 2
+            "tutan": 4
           }
         }
       },

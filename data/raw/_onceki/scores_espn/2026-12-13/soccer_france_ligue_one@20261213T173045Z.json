@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-13T17:30:45Z",
+  "league": "soccer_france_ligue_one",
+  "endpoint": "espn/fra.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-13"
+    ]
+  },
+  "response": [
+    {
+      "id": "3403ebd7d24ba00a0205b0cca08611cf",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-13T14:00:00Z",
+      "completed": true,
+      "home_team": "Lorient",
+      "away_team": "Lille",
+      "scores": [
+        {
+          "name": "Lorient",
+          "score": "2"
+        },
+        {
+          "name": "Lille",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876372",
+      "espn_mac": "Lorient - Lille",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-13T17:30:45Z",
+  "fetched_at_utc": "2026-12-13T19:30:43Z",
   "league": "soccer_france_ligue_one",
   "endpoint": "espn/fra.1/scoreboard",
   "params": {
@@ -29,6 +29,28 @@
       "espn_id": "401876372",
       "espn_mac": "Lorient - Lille",
       "espn_benzerlik": 1.0
+    },
+    {
+      "id": "1500f530acbfb0418a5b192d23c0fb31",
+      "sport_key": "soccer_france_ligue_one",
+      "commence_time": "2026-12-13T16:15:00Z",
+      "completed": true,
+      "home_team": "Rennes",
+      "away_team": "AS Monaco",
+      "scores": [
+        {
+          "name": "Rennes",
+          "score": "4"
+        },
+        {
+          "name": "AS Monaco",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401876369",
+      "espn_mac": "Stade Rennais - AS Monaco",
+      "espn_benzerlik": 0.76
     }
   ]
 }
