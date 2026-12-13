@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-13T19:30:43Z",
+  "league": "soccer_germany_bundesliga",
+  "endpoint": "espn/ger.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-13"
+    ]
+  },
+  "response": [
+    {
+      "id": "dba24353ff38d17b5b91f4394c6fbec9",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-13T14:30:00Z",
+      "completed": true,
+      "home_team": "FSV Mainz 05",
+      "away_team": "SC Freiburg",
+      "scores": [
+        {
+          "name": "FSV Mainz 05",
+          "score": "1"
+        },
+        {
+          "name": "SC Freiburg",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884706",
+      "espn_mac": "Mainz - SC Freiburg",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "5f1e91629baa58dae637cf7083427401",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-13T16:30:00Z",
+      "completed": true,
+      "home_team": "TSG Hoffenheim",
+      "away_team": "Bayern Munich",
+      "scores": [
+        {
+          "name": "TSG Hoffenheim",
+          "score": "3"
+        },
+        {
+          "name": "Bayern Munich",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884707",
+      "espn_mac": "TSG Hoffenheim - Bayern Munich",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

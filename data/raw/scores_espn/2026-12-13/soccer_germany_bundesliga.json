@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-13T19:30:43Z",
+  "fetched_at_utc": "2026-12-13T21:30:44Z",
   "league": "soccer_germany_bundesliga",
   "endpoint": "espn/ger.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401884707",
       "espn_mac": "TSG Hoffenheim - Bayern Munich",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "142ab5c4e101ef1b5f5213d6d686ef2e",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-13T18:30:00Z",
+      "completed": true,
+      "home_team": "Werder Bremen",
+      "away_team": "Bayer Leverkusen",
+      "scores": [
+        {
+          "name": "Werder Bremen",
+          "score": "0"
+        },
+        {
+          "name": "Bayer Leverkusen",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884702",
+      "espn_mac": "Werder Bremen - Bayer Leverkusen",
       "espn_benzerlik": 1.0
     }
   ]

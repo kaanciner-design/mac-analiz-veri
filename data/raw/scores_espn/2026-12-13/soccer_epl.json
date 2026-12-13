@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-13T19:30:43Z",
+  "fetched_at_utc": "2026-12-13T21:30:44Z",
   "league": "soccer_epl",
   "endpoint": "espn/eng.1/scoreboard",
   "params": {
@@ -94,6 +94,28 @@
       "kaynak": "espn",
       "espn_id": "401879208",
       "espn_mac": "Coventry City - Aston Villa",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "547d4be26857a5298eebdcb3e90b2ffa",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-13T19:00:00Z",
+      "completed": true,
+      "home_team": "Crystal Palace",
+      "away_team": "Manchester United",
+      "scores": [
+        {
+          "name": "Crystal Palace",
+          "score": "2"
+        },
+        {
+          "name": "Manchester United",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879207",
+      "espn_mac": "Crystal Palace - Manchester United",
       "espn_benzerlik": 1.0
     }
   ]
