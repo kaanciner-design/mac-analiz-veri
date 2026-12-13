@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-13T14:30:52Z",
+  "fetched_at_utc": "2026-12-13T17:30:45Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -29,6 +29,28 @@
       "espn_id": "401875007",
       "espn_mac": "Lazio - AS Roma",
       "espn_benzerlik": 1.0
+    },
+    {
+      "id": "a58eaac8980a07528ed33f8cca1c581b",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-13T14:00:00Z",
+      "completed": true,
+      "home_team": "Inter Milan",
+      "away_team": "Torino",
+      "scores": [
+        {
+          "name": "Inter Milan",
+          "score": "3"
+        },
+        {
+          "name": "Torino",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874766",
+      "espn_mac": "Internazionale - Torino",
+      "espn_benzerlik": 0.78
     }
   ]
 }
