@@ -1,0 +1,1001 @@
+{
+  "fetched_at_utc": "2026-12-14T05:37:27Z",
+  "league": "soccer_italy_coppa_italia",
+  "endpoint": "/v4/sports/soccer_italy_coppa_italia/odds",
+  "params": {
+    "regions": "eu",
+    "markets": "h2h,totals",
+    "oddsFormat": "decimal"
+  },
+  "response": [
+    {
+      "id": "d7334e002b77c52a10dbab01c7ea4c8e",
+      "sport_key": "soccer_italy_coppa_italia",
+      "sport_title": "Coppa Italia",
+      "commence_time": "2026-12-15T20:00:00Z",
+      "home_team": "Bologna",
+      "away_team": "Palermo",
+      "bookmakers": [
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-12-14T05:36:34Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:34Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.46
+                },
+                {
+                  "name": "Palermo",
+                  "price": 4.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-14T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.5
+                },
+                {
+                  "name": "Palermo",
+                  "price": 6.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.75,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-12-14T05:35:14Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:35:14Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.5
+                },
+                {
+                  "name": "Palermo",
+                  "price": 6.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-14T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.5
+                },
+                {
+                  "name": "Palermo",
+                  "price": 6.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.75,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-12-14T05:36:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:41Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.5
+                },
+                {
+                  "name": "Palermo",
+                  "price": 5.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-14T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.47
+                },
+                {
+                  "name": "Palermo",
+                  "price": 5.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.75,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-12-14T05:36:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:23Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.44
+                },
+                {
+                  "name": "Palermo",
+                  "price": 5.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T05:36:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.68,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-12-14T05:36:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:27Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.5
+                },
+                {
+                  "name": "Palermo",
+                  "price": 5.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-12-14T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.55
+                },
+                {
+                  "name": "Palermo",
+                  "price": 5.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.76,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-14T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.59
+                },
+                {
+                  "name": "Palermo",
+                  "price": 6.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-14T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.63
+                },
+                {
+                  "name": "Palermo",
+                  "price": 7.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-14T05:36:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:48Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.53
+                },
+                {
+                  "name": "Palermo",
+                  "price": 5.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-14T05:36:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:24Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.53
+                },
+                {
+                  "name": "Palermo",
+                  "price": 5.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-14T05:37:13Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:37:13Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.56
+                },
+                {
+                  "name": "Palermo",
+                  "price": 5.82
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.19
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T05:37:13Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.02,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-12-14T05:36:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:48Z",
+              "outcomes": [
+                {
+                  "name": "Bologna",
+                  "price": 1.43
+                },
+                {
+                  "name": "Palermo",
+                  "price": 5.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d13f28ebaf146721743051a28a78e84e",
+      "sport_key": "soccer_italy_coppa_italia",
+      "sport_title": "Coppa Italia",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "home_team": "Napoli",
+      "away_team": "Fiorentina",
+      "bookmakers": [
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-12-14T05:36:34Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:34Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 3.55
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.66
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-14T05:37:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 4.3
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.76
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T05:37:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.96,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-14T05:37:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 4.41
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.91
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T05:37:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.15,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-12-14T05:35:14Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:35:14Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 4.4
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-14T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 4.3
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.76
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.96,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-12-14T05:36:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:41Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 3.7
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.72
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-12-14T05:36:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:48Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 3.8
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.63
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-14T05:36:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 4.1
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T05:36:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.96,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-12-14T05:36:23Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:23Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 4.0
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.68
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T05:36:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.65,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-12-14T05:36:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:27Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 3.83
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-12-14T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 4.0
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.78
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.61,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.12,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-14T05:37:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 4.4
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-14T05:37:22Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 5.0
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.88
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-14T05:37:13Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:37:13Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 4.32
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.76
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T05:37:13Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 2.75
+                },
+                {
+                  "name": "Under",
+                  "price": 2.03,
+                  "point": 2.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-14T05:36:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:48Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 4.2
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.73
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-14T05:36:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T05:36:24Z",
+              "outcomes": [
+                {
+                  "name": "Fiorentina",
+                  "price": 4.2
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.73
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

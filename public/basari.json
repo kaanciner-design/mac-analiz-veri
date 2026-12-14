@@ -1,10 +1,10 @@
 {
-  "guncelleme_utc": "2026-12-13T22:30:45Z",
+  "guncelleme_utc": "2026-12-14T05:37:26Z",
   "toplam_tahmin": 709,
   "tutan": 419,
   "isabet_orani": 0.591,
   "beklenen_isabet": 0.5441,
-  "sonuc_bekleyen": 13,
+  "sonuc_bekleyen": 17,
   "lig_bazinda": {
     "soccer_brazil_campeonato": {
       "toplam_tahmin": 17,
@@ -12,6 +12,13 @@
       "isabet_orani": 0.5882,
       "beklenen_isabet": 0.5187,
       "sonuc_bekleyen": 0
+    },
+    "soccer_england_efl_cup": {
+      "toplam_tahmin": 0,
+      "tutan": 0,
+      "isabet_orani": null,
+      "beklenen_isabet": null,
+      "sonuc_bekleyen": 1
     },
     "soccer_england_league1": {
       "toplam_tahmin": 6,
@@ -55,12 +62,33 @@
       "beklenen_isabet": 0.5464,
       "sonuc_bekleyen": 0
     },
+    "soccer_italy_coppa_italia": {
+      "toplam_tahmin": 0,
+      "tutan": 0,
+      "isabet_orani": null,
+      "beklenen_isabet": null,
+      "sonuc_bekleyen": 1
+    },
     "soccer_italy_serie_a": {
       "toplam_tahmin": 90,
       "tutan": 57,
       "isabet_orani": 0.6333,
       "beklenen_isabet": 0.5459,
       "sonuc_bekleyen": 2
+    },
+    "soccer_portugal_primeira_liga": {
+      "toplam_tahmin": 0,
+      "tutan": 0,
+      "isabet_orani": null,
+      "beklenen_isabet": null,
+      "sonuc_bekleyen": 1
+    },
+    "soccer_spain_copa_del_rey": {
+      "toplam_tahmin": 0,
+      "tutan": 0,
+      "isabet_orani": null,
+      "beklenen_isabet": null,
+      "sonuc_bekleyen": 1
     },
     "soccer_spain_la_liga": {
       "toplam_tahmin": 83,
@@ -132,7 +160,7 @@
       "tutan": 218,
       "isabet_orani": 0.7171,
       "beklenen_isabet": 0.6695,
-      "sonuc_bekleyen": 3
+      "sonuc_bekleyen": 7
     }
   },
   "lig_guven_bazinda": {
@@ -157,6 +185,29 @@
         "isabet_orani": 0.8571,
         "beklenen_isabet": 0.6332,
         "sonuc_bekleyen": 0
+      }
+    },
+    "soccer_england_efl_cup": {
+      "0-0.15": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 0
+      },
+      "0.15-0.30": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 0
+      },
+      "0.30+": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 1
       }
     },
     "soccer_england_league1": {
@@ -297,6 +348,29 @@
         "sonuc_bekleyen": 0
       }
     },
+    "soccer_italy_coppa_italia": {
+      "0-0.15": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 0
+      },
+      "0.15-0.30": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 0
+      },
+      "0.30+": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 1
+      }
+    },
     "soccer_italy_serie_a": {
       "0-0.15": {
         "toplam_tahmin": 23,
@@ -317,6 +391,52 @@
         "tutan": 30,
         "isabet_orani": 0.6977,
         "beklenen_isabet": 0.6526,
+        "sonuc_bekleyen": 1
+      }
+    },
+    "soccer_portugal_primeira_liga": {
+      "0-0.15": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 0
+      },
+      "0.15-0.30": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 0
+      },
+      "0.30+": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 1
+      }
+    },
+    "soccer_spain_copa_del_rey": {
+      "0-0.15": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 0
+      },
+      "0.15-0.30": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 0
+      },
+      "0.30+": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
         "sonuc_bekleyen": 1
       }
     },
@@ -489,7 +609,7 @@
         "tutan": 86,
         "isabet_orani": 0.4778,
         "beklenen_isabet": 0.5542,
-        "sonuc_bekleyen": 5
+        "sonuc_bekleyen": 9
       },
       "0-0.15": {
         "toplam_tahmin": 46,
@@ -510,7 +630,7 @@
         "tutan": 52,
         "isabet_orani": 0.642,
         "beklenen_isabet": 0.6773,
-        "sonuc_bekleyen": 2
+        "sonuc_bekleyen": 6
       }
     },
     "2026-11": {
@@ -579,7 +699,7 @@
     "tutan": 358,
     "isabet_orani": 0.5898,
     "beklenen_isabet": 0.5916,
-    "sonuc_bekleyen": 12,
+    "sonuc_bekleyen": 13,
     "lig_bazinda": {
       "soccer_brazil_campeonato": {
         "toplam_tahmin": 17,
@@ -629,6 +749,13 @@
         "isabet_orani": 0.6271,
         "beklenen_isabet": 0.6658,
         "sonuc_bekleyen": 0
+      },
+      "soccer_italy_coppa_italia": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 1
       },
       "soccer_italy_serie_a": {
         "toplam_tahmin": 83,
@@ -693,7 +820,7 @@
         "tutan": 154,
         "isabet_orani": 0.5256,
         "beklenen_isabet": 0.5365,
-        "sonuc_bekleyen": 11
+        "sonuc_bekleyen": 12
       },
       "0.15-0.30": {
         "toplam_tahmin": 205,
@@ -869,6 +996,29 @@
           "tutan": 21,
           "isabet_orani": 0.6774,
           "beklenen_isabet": 0.7161,
+          "sonuc_bekleyen": 0
+        }
+      },
+      "soccer_italy_coppa_italia": {
+        "0-0.15": {
+          "toplam_tahmin": 0,
+          "tutan": 0,
+          "isabet_orani": null,
+          "beklenen_isabet": null,
+          "sonuc_bekleyen": 1
+        },
+        "0.15-0.30": {
+          "toplam_tahmin": 0,
+          "tutan": 0,
+          "isabet_orani": null,
+          "beklenen_isabet": null,
+          "sonuc_bekleyen": 0
+        },
+        "0.30+": {
+          "toplam_tahmin": 0,
+          "tutan": 0,
+          "isabet_orani": null,
+          "beklenen_isabet": null,
           "sonuc_bekleyen": 0
         }
       },
@@ -1064,14 +1214,14 @@
           "tutan": 57,
           "isabet_orani": 0.5377,
           "beklenen_isabet": 0.5624,
-          "sonuc_bekleyen": 4
+          "sonuc_bekleyen": 5
         },
         "0-0.15": {
           "toplam_tahmin": 68,
           "tutan": 34,
           "isabet_orani": 0.5,
           "beklenen_isabet": 0.5351,
-          "sonuc_bekleyen": 4
+          "sonuc_bekleyen": 5
         },
         "0.15-0.30": {
           "toplam_tahmin": 33,
