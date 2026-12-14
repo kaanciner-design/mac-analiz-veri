@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-14T20:30:45Z",
+  "guncelleme_utc": "2026-12-14T21:30:46Z",
   "mac_sayisi": 6,
   "maclar": [
     {
@@ -915,49 +915,6 @@
   "en_guclu_3": {
     "gunler": [
       {
-        "tarih": "2026-12-14",
-        "maclar": [
-          {
-            "mac_id": "69e8360e54f526b39c6a48eb5082592d",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Juventus",
-            "deplasman": "Monza",
-            "baslama_utc": "2026-12-14T19:45:00Z",
-            "tahmin": "1",
-            "olasilik": 0.6925,
-            "guven": 0.5007,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "7f1ccd681d614d7a917e569c494ef297",
-            "lig": "soccer_portugal_primeira_liga",
-            "ev_sahibi": "Benfica",
-            "deplasman": "Braga",
-            "baslama_utc": "2026-12-14T20:15:00Z",
-            "tahmin": "1",
-            "olasilik": 0.6744,
-            "guven": 0.4849,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "8d9df539be577e09b30caf4c40cf429b",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Gazişehir Gaziantep",
-            "deplasman": "Besiktas JK",
-            "baslama_utc": "2026-12-14T17:00:00Z",
-            "tahmin": "2",
-            "olasilik": 0.6497,
-            "guven": 0.4482,
-            "skor": "1-3",
-            "tuttu": true
-          }
-        ],
-        "tutan": 1,
-        "sonuclanan": 1
-      },
-      {
         "tarih": "2026-12-15",
         "maclar": [
           {
@@ -1002,47 +959,47 @@
       }
     ],
     "dun": {
-      "tarih": "2026-12-13",
+      "tarih": "2026-12-14",
       "maclar": [
         {
-          "mac_id": "b0e098cb07f4916a905fbc0863b15492",
-          "lig": "soccer_spain_la_liga",
-          "ev_sahibi": "Real Madrid",
-          "deplasman": "CA Osasuna",
-          "baslama_utc": "2026-12-13T20:00:00Z",
-          "tahmin": "1",
-          "olasilik": 0.8641,
-          "guven": 0.7739,
-          "skor": "5-0",
-          "tuttu": true
-        },
-        {
-          "mac_id": "a58eaac8980a07528ed33f8cca1c581b",
+          "mac_id": "69e8360e54f526b39c6a48eb5082592d",
           "lig": "soccer_italy_serie_a",
-          "ev_sahibi": "Inter Milan",
-          "deplasman": "Torino",
-          "baslama_utc": "2026-12-13T14:00:00Z",
+          "ev_sahibi": "Juventus",
+          "deplasman": "Monza",
+          "baslama_utc": "2026-12-14T19:45:00Z",
           "tahmin": "1",
-          "olasilik": 0.7875,
-          "guven": 0.6535,
-          "skor": "3-3",
-          "tuttu": false
+          "olasilik": 0.6925,
+          "guven": 0.5007,
+          "skor": null,
+          "tuttu": null
         },
         {
-          "mac_id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
-          "lig": "soccer_spain_la_liga",
-          "ev_sahibi": "Atlético Madrid",
-          "deplasman": "Valencia",
-          "baslama_utc": "2026-12-13T13:00:00Z",
+          "mac_id": "7f1ccd681d614d7a917e569c494ef297",
+          "lig": "soccer_portugal_primeira_liga",
+          "ev_sahibi": "Benfica",
+          "deplasman": "Braga",
+          "baslama_utc": "2026-12-14T20:15:00Z",
           "tahmin": "1",
-          "olasilik": 0.7377,
-          "guven": 0.5671,
-          "skor": "2-2",
-          "tuttu": false
+          "olasilik": 0.6744,
+          "guven": 0.4849,
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "8d9df539be577e09b30caf4c40cf429b",
+          "lig": "soccer_turkey_super_league",
+          "ev_sahibi": "Gazişehir Gaziantep",
+          "deplasman": "Besiktas JK",
+          "baslama_utc": "2026-12-14T17:00:00Z",
+          "tahmin": "2",
+          "olasilik": 0.6497,
+          "guven": 0.4482,
+          "skor": "1-3",
+          "tuttu": true
         }
       ],
       "tutan": 1,
-      "sonuclanan": 3
+      "sonuclanan": 1
     },
     "genel": {
       "gun": 27,
@@ -1052,209 +1009,91 @@
     }
   },
   "analiz_uclu": {
-    "gunler": [
-      {
-        "tarih": "2026-12-14",
-        "secimler": [
-          {
-            "mac_id": "69e8360e54f526b39c6a48eb5082592d",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "Juventus",
-            "deplasman": "Monza",
-            "baslama_utc": "2026-12-14T19:45:00Z",
-            "kod": "1",
-            "olasilik": 0.6925,
-            "gerekce": "Juventus'un ev sahibi avantajı, Monza'nın kötü formu ve Juventus'un zirve mücadelesi, bu seçeneğin olasılığını yükseltiyor.",
-            "gerekce_ceviri": {
-              "en": "Juventus's home advantage, Monza's poor form, and Juventus's title race push the probability of this outcome higher.",
-              "es": "La ventaja de jugar en casa de la Juventus y la mala forma del Monza, junto con la lucha por la cima de la Juventus, aumentan la probabilidad de esta opción.",
-              "de": "Der Heimvorteil von Juventus, die schwache Form von Monza und der Kampf um die Spitze durch Juventus erhöhen die Wahrscheinlichkeit dieser Option.",
-              "fr": "L'avantage du terrain de la Juventus, la mauvaise forme du Monza et la lutte de la Juventus pour le haut du classement augmentent la probabilité de cette option.",
-              "it": "I vantaggi di giocare in casa per la Juventus, la cattiva forma del Monza e la lotta al vertice della Juventus aumentano la probabilità di questo esito.",
-              "pt": "A vantagem de jogar em casa da Juventus, a má fase do Monza e a disputa pelo topo da tabela da Juventus aumentam a probabilidade desta opção."
-            },
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "8d9df539be577e09b30caf4c40cf429b",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Gazişehir Gaziantep",
-            "deplasman": "Besiktas JK",
-            "baslama_utc": "2026-12-14T17:00:00Z",
-            "kod": "2",
-            "olasilik": 0.6497,
-            "gerekce": "Beşiktaş'ın ligdeki üstün konumu, Gaziantep FK'nın küme hattındaki zor durumu ve Beşiktaş'ın formda olması bu seçeneği öne çıkarıyor.",
-            "gerekce_ceviri": {
-              "en": "Beşiktaş's superior position in the league, Gaziantep FK's difficult situation in the relegation zone, and Beşiktaş being in good form make this option stand out.",
-              "es": "La posición superior del Beşiktaş en la liga, la situación complicada del Gaziantep FK en la zona de descenso y la buena forma del Beşiktaş destacan esta opción.",
-              "de": "Beşiktaş'ın Ligdeki üstün konumu, Gaziantep FK'nın Abstiegsrundenkampf... \n\nLet me correct that: here is the clean translation.\n\nDie überlegene Position von Beşiktaş in der Liga, die schwierige Lage von Gaziantep FK im Abstiegskampf und die gute Form von Beşiktaş machen diese Option besonders attraktiv.",
-              "fr": "La position supérieure de Beşiktaş en championnat, la situation difficile de Gaziantep FK dans la zone de relégation et la bonne forme de Beşiktaş mettent en avant cette option.",
-              "it": "La posizione di vantaggio del Beşiktaş in campionato, la difficile situazione del Gaziantep FK nella zona retrocessione e la buona forma del Beşiktaş rendono questa opzione particolarmente rilevante.",
-              "pt": "A posição superior do Beşiktaş no campeonato, a situação difícil do Gaziantep FK na zona de rebaixamento e a boa fase atual do Beşiktaş destacam essa opção."
-            },
-            "skor": "1-3",
-            "tuttu": true
-          },
-          {
-            "mac_id": "7f1ccd681d614d7a917e569c494ef297",
-            "lig": "soccer_portugal_primeira_liga",
-            "ev_sahibi": "Benfica",
-            "deplasman": "Braga",
-            "baslama_utc": "2026-12-14T20:15:00Z",
-            "kod": "ust",
-            "olasilik": 0.6355,
-            "gerekce": "Her iki takımın da gol atma eğilimi ve son maçlardaki gollü skorları, bu seçeneğin yüksek olasılıklı olduğunu gösteriyor.",
-            "gerekce_ceviri": {
-              "en": "Both teams' tendency to score and their recent high-scoring results indicate that this option has a high probability.",
-              "es": "Las tendencias de gol de ambos equipos y sus marcadores con goles en los últimos partidos indican que esta opción tiene una probabilidad alta.",
-              "de": "Die Tendenz beider Mannschaften, Tore zu erzielen, sowie die torreichen Ergebnisse in den letzten Spielen zeigen, dass diese Option eine hohe Wahrscheinlichkeit hat.",
-              "fr": "Les deux équipes ont une tendance marquée à marquer, et leurs derniers matchs à nombreux buts indiquent que cette option présente une probabilité élevée.",
-              "it": "Entrambe le squadre hanno una forte tendenza a segnare e i risultati con gol nelle partite recenti indicano che questa opzione ha un'alta probabilità.",
-              "pt": "Ambas as equipes têm tendência a marcar gols, e os placares com gols nas últimas partidas indicam que essa opção tem alta probabilidade."
-            },
-            "skor": null,
-            "tuttu": null
-          }
-        ],
-        "elenenler": [
-          {
-            "mac_id": "7f1ccd681d614d7a917e569c494ef297",
-            "lig": "soccer_portugal_primeira_liga",
-            "ev_sahibi": "Benfica",
-            "deplasman": "Braga",
-            "baslama_utc": "2026-12-14T20:15:00Z",
-            "neden": "Benfica'nın önemli oyuncu eksiklikleri ve yorgunluğu, galibiyet olasılığını düşürüyor.",
-            "neden_ceviri": {
-              "en": "Benfica's significant player absences and fatigue are lowering their probability of winning.",
-              "es": "Las importantes ausencias de jugadores y el cansancio del Benfica reducen su probabilidad de victoria.",
-              "de": "Die erheblichen Personalausfälle und die Müdigkeit bei Benfica verringern die Wahrscheinlichkeit eines Sieges.",
-              "fr": "Les absences importantes de joueurs et la fatigue de Benfica réduisent sa probabilité de victoire.",
-              "it": "Le significative assenze e la stanchezza dei giocatori del Benfica riducono la probabilità di vittoria.",
-              "pt": "Os desfalques importantes e o cansaço do Benfica reduzem a probabilidade de vitória."
-            }
-          }
-        ],
-        "tutan": 1,
-        "sonuclanan": 1
-      }
-    ],
+    "gunler": [],
     "dun": {
-      "tarih": "2026-12-13",
+      "tarih": "2026-12-14",
       "secimler": [
         {
-          "mac_id": "a58eaac8980a07528ed33f8cca1c581b",
+          "mac_id": "69e8360e54f526b39c6a48eb5082592d",
           "lig": "soccer_italy_serie_a",
-          "ev_sahibi": "Inter Milan",
-          "deplasman": "Torino",
-          "baslama_utc": "2026-12-13T14:00:00Z",
-          "kod": "ust",
-          "olasilik": 0.6928,
-          "gerekce": "Inter Milan'ın yüksek gol beklentisi ve Torino'nun son maçlardaki savunma zaafları göz önüne alındığında, maçta 3 veya daha fazla gol olması yüksek olasılık.",
+          "ev_sahibi": "Juventus",
+          "deplasman": "Monza",
+          "baslama_utc": "2026-12-14T19:45:00Z",
+          "kod": "1",
+          "olasilik": 0.6925,
+          "gerekce": "Juventus'un ev sahibi avantajı, Monza'nın kötü formu ve Juventus'un zirve mücadelesi, bu seçeneğin olasılığını yükseltiyor.",
           "gerekce_ceviri": {
-            "en": "Given Inter Milan's high expected goals and Torino's defensive weaknesses in recent matches, the probability of 3 or more goals in the match is high.",
-            "es": "Dado el alto promedio de goles esperados del Inter Milan y las debilidades defensivas del Torino en sus últimos partidos, la probabilidad de que haya 3 goles o más en el encuentro es alta.",
-            "de": "Angesichts der hohen Torerwartung bei Inter Mailand und der Abwehrschwächen von Torino in den letzten Spielen ist die Wahrscheinlichkeit für 3 oder mehr Tore in diesem Spiel hoch.",
-            "fr": "Compte tenu de la forte attente de buts d'Inter Milan et des faiblesses défensives de Torino lors des derniers matchs, la probabilité qu'il y ait 3 buts ou plus dans cette rencontre est élevée.",
-            "it": "Data l'alta attesa di gol dell'Inter Milan e le debolezze difensive del Torino nelle ultime partite, la probabilità che nella partita si segnino 3 o più gol è elevata.",
-            "pt": "Considerando a alta expectativa de gols da Inter de Milão e as fragilidades defensivas do Torino nas últimas partidas, é de alta probabilidade que a partida tenha 3 ou mais gols."
+            "en": "Juventus's home advantage, Monza's poor form, and Juventus's title race push the probability of this outcome higher.",
+            "es": "La ventaja de jugar en casa de la Juventus y la mala forma del Monza, junto con la lucha por la cima de la Juventus, aumentan la probabilidad de esta opción.",
+            "de": "Der Heimvorteil von Juventus, die schwache Form von Monza und der Kampf um die Spitze durch Juventus erhöhen die Wahrscheinlichkeit dieser Option.",
+            "fr": "L'avantage du terrain de la Juventus, la mauvaise forme du Monza et la lutte de la Juventus pour le haut du classement augmentent la probabilité de cette option.",
+            "it": "I vantaggi di giocare in casa per la Juventus, la cattiva forma del Monza e la lotta al vertice della Juventus aumentano la probabilità di questo esito.",
+            "pt": "A vantagem de jogar em casa da Juventus, a má fase do Monza e a disputa pelo topo da tabela da Juventus aumentam a probabilidade desta opção."
           },
-          "skor": "3-3",
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "8d9df539be577e09b30caf4c40cf429b",
+          "lig": "soccer_turkey_super_league",
+          "ev_sahibi": "Gazişehir Gaziantep",
+          "deplasman": "Besiktas JK",
+          "baslama_utc": "2026-12-14T17:00:00Z",
+          "kod": "2",
+          "olasilik": 0.6497,
+          "gerekce": "Beşiktaş'ın ligdeki üstün konumu, Gaziantep FK'nın küme hattındaki zor durumu ve Beşiktaş'ın formda olması bu seçeneği öne çıkarıyor.",
+          "gerekce_ceviri": {
+            "en": "Beşiktaş's superior position in the league, Gaziantep FK's difficult situation in the relegation zone, and Beşiktaş being in good form make this option stand out.",
+            "es": "La posición superior del Beşiktaş en la liga, la situación complicada del Gaziantep FK en la zona de descenso y la buena forma del Beşiktaş destacan esta opción.",
+            "de": "Beşiktaş'ın Ligdeki üstün konumu, Gaziantep FK'nın Abstiegsrundenkampf... \n\nLet me correct that: here is the clean translation.\n\nDie überlegene Position von Beşiktaş in der Liga, die schwierige Lage von Gaziantep FK im Abstiegskampf und die gute Form von Beşiktaş machen diese Option besonders attraktiv.",
+            "fr": "La position supérieure de Beşiktaş en championnat, la situation difficile de Gaziantep FK dans la zone de relégation et la bonne forme de Beşiktaş mettent en avant cette option.",
+            "it": "La posizione di vantaggio del Beşiktaş in campionato, la difficile situazione del Gaziantep FK nella zona retrocessione e la buona forma del Beşiktaş rendono questa opzione particolarmente rilevante.",
+            "pt": "A posição superior do Beşiktaş no campeonato, a situação difícil do Gaziantep FK na zona de rebaixamento e a boa fase atual do Beşiktaş destacam essa opção."
+          },
+          "skor": "1-3",
           "tuttu": true
         },
         {
-          "mac_id": "547d4be26857a5298eebdcb3e90b2ffa",
-          "lig": "soccer_epl",
-          "ev_sahibi": "Crystal Palace",
-          "deplasman": "Manchester United",
-          "baslama_utc": "2026-12-13T19:00:00Z",
-          "kod": "kg_var",
-          "olasilik": 0.6208,
-          "gerekce": "Crystal Palace ve Manchester United'ın son maçlarındaki savunma problemleri ve gol yeme eğilimleri, iki takımın da gol atma olasılığını artırıyor.",
-          "gerekce_ceviri": {
-            "en": "Crystal Palace and Manchester United's defensive problems and tendency to concede goals in their recent matches increase the probability that both teams will score.",
-            "es": "Los problemas defensivos y la tendencia a encajar goles en los últimos partidos del Crystal Palace y del Manchester United aumentan la probabilidad de que ambos equipos marquen.",
-            "de": "Die Abwehrprobleme und die Neigung zu Gegentoren in den letzten Spielen von Crystal Palace und Manchester United erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen.",
-            "fr": "Les problèmes défensifs et la tendance à encaisser des buts lors des derniers matchs de Crystal Palace et de Manchester United augmentent la probabilité que les deux équipes marquent.",
-            "it": "Le recenti partite di Crystal Palace e Manchester United evidenziano problemi difensivi e una tendenza a subire gol, elementi che aumentano la probabilità che entrambe le squadre segnino.",
-            "pt": "Os problemas defensivos e a tendência de sofrer gols nas últimas partidas do Crystal Palace e do Manchester United aumentam a probabilidade de os dois times marcarem."
-          },
-          "skor": "2-1",
-          "tuttu": true
-        },
-        {
-          "mac_id": "5f1e91629baa58dae637cf7083427401",
-          "lig": "soccer_germany_bundesliga",
-          "ev_sahibi": "TSG Hoffenheim",
-          "deplasman": "Bayern Munich",
-          "baslama_utc": "2026-12-13T16:30:00Z",
+          "mac_id": "7f1ccd681d614d7a917e569c494ef297",
+          "lig": "soccer_portugal_primeira_liga",
+          "ev_sahibi": "Benfica",
+          "deplasman": "Braga",
+          "baslama_utc": "2026-12-14T20:15:00Z",
           "kod": "ust",
-          "olasilik": 0.6505,
-          "gerekce": "Bayern Münih'in yüksek gol potansiyeli ve Hoffenheim'ın savunma zayıflığı, maçta 3 veya daha fazla gol olma ihtimalini güçlendiriyor.",
+          "olasilik": 0.6355,
+          "gerekce": "Her iki takımın da gol atma eğilimi ve son maçlardaki gollü skorları, bu seçeneğin yüksek olasılıklı olduğunu gösteriyor.",
           "gerekce_ceviri": {
-            "en": "Bayern Munich's high scoring potential and Hoffenheim's defensive weakness strengthen the probability of 3 or more goals in the match.",
-            "es": "El alto potencial goleador del Bayern Múnich y la debilidad defensiva del Hoffenheim refuerzan la probabilidad de que haya 3 o más goles en el partido.",
-            "de": "Die hohe Torgefahr des FC Bayern München und die Abwehrschwäche von Hoffenheim erhöhen die Wahrscheinlichkeit, dass das Spiel 3 oder mehr Tore bringt.",
-            "fr": "Le potentiel offensif élevé du Bayern Munich et la fragilité défensive de Hoffenheim renforcent la probabilité de 3 buts ou plus dans ce match.",
-            "it": "Il potenziale offensivo del Bayern Monaco e la fragilità difensiva dell'Hoffenheim rafforzano la probabilità che nella partita si segnino 3 o più gol.",
-            "pt": "A alta probabilidade de Bayern Munique marcar muitos gols e a fragilidade defensiva do Hoffenheim fortalecem a probabilidade de haver 3 ou mais gols na partida."
+            "en": "Both teams' tendency to score and their recent high-scoring results indicate that this option has a high probability.",
+            "es": "Las tendencias de gol de ambos equipos y sus marcadores con goles en los últimos partidos indican que esta opción tiene una probabilidad alta.",
+            "de": "Die Tendenz beider Mannschaften, Tore zu erzielen, sowie die torreichen Ergebnisse in den letzten Spielen zeigen, dass diese Option eine hohe Wahrscheinlichkeit hat.",
+            "fr": "Les deux équipes ont une tendance marquée à marquer, et leurs derniers matchs à nombreux buts indiquent que cette option présente une probabilité élevée.",
+            "it": "Entrambe le squadre hanno una forte tendenza a segnare e i risultati con gol nelle partite recenti indicano che questa opzione ha un'alta probabilità.",
+            "pt": "Ambas as equipes têm tendência a marcar gols, e os placares com gols nas últimas partidas indicam que essa opção tem alta probabilidade."
           },
-          "skor": "3-1",
-          "tuttu": true
+          "skor": null,
+          "tuttu": null
         }
       ],
       "elenenler": [
         {
-          "mac_id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
-          "lig": "soccer_spain_la_liga",
-          "ev_sahibi": "Atlético Madrid",
-          "deplasman": "Valencia",
-          "baslama_utc": "2026-12-13T13:00:00Z",
-          "neden": "Atlético Madrid'in Şampiyonlar Ligi'nde yorgunluğu ve Valencia'nın son maçlardaki iyi formu, favori gösterilen ev sahibinin işini zorlaştırabilir.",
+          "mac_id": "7f1ccd681d614d7a917e569c494ef297",
+          "lig": "soccer_portugal_primeira_liga",
+          "ev_sahibi": "Benfica",
+          "deplasman": "Braga",
+          "baslama_utc": "2026-12-14T20:15:00Z",
+          "neden": "Benfica'nın önemli oyuncu eksiklikleri ve yorgunluğu, galibiyet olasılığını düşürüyor.",
           "neden_ceviri": {
-            "en": "Atlético Madrid's fatigue from the Champions League and Valencia's good form in recent matches could make things harder for the home side, who are considered the favourite.",
-            "es": "El cansancio del Atlético de Madrid en la Liga de Campeones y la buena forma reciente del Valencia podrían complicarle la tarea al local, que aparece como favorito.",
-            "de": "Die Müdigkeit von Atletico Madrid in der Champions League und die gute Form von Valencia in den letzten Spielen könnten es dem als Favorit geltenden Gastgeber schwer machen.",
-            "fr": "Le fait qu'Atlético Madrid soit fatigué en Ligue des champions et que Valence soit en bonne forme ces derniers matchs pourrait compliquer la tâche de l'équipe à domicile, pourtant considérée comme favorite.",
-            "it": "L'eventuale stanchezza dell'Atlético Madrid in Champions League e la buona forma del Valencia nelle ultime partite potrebbero rendere più difficile il compito della squadra di casa, indicata come favorita.",
-            "pt": "O cansaço do Atlético de Madrid na Liga dos Campeões e a boa fase recente do Valencia podem dificultar a vida do mandante, que é apontado como favorito."
-          }
-        },
-        {
-          "mac_id": "b3903b03cf419718be3c7cdb35cc803d",
-          "lig": "soccer_spain_la_liga",
-          "ev_sahibi": "Real Sociedad",
-          "deplasman": "Getafe",
-          "baslama_utc": "2026-12-13T17:30:00Z",
-          "neden": "Real Sociedad'ın son lig maçlarındaki kötü formu ve Getafe'nin küme hattındaki motivasyonu, ev sahibinin galibiyetini riskli hale getiriyor.",
-          "neden_ceviri": {
-            "en": "Real Sociedad's poor form in recent league matches and Getafe's motivation in the relegation zone make a home win for the hosts a risky proposition.",
-            "es": "La mala forma reciente de la Real Sociedad en sus últimos partidos de liga y la motivación de un Getafe que lucha por evitar el descenso hacen que la victoria del local sea arriesgada.",
-            "de": "Die schwache Formkurve von Real Sociedad in den letzten Ligaspielen und die Motivation von Getafe im Abstiegskampf machen einen Heimsieg riskant.",
-            "fr": "La mauvaise forme récente de la Real Sociedad en championnat et la motivation de Getafe dans la zone de relégation rendent la victoire de l'équipe à domicile incertaine.",
-            "it": "Il cattivo momento della Real Sociedad nelle ultime partite di campionato e la motivazione del Getafe nella lotta per non retrocedere rendono la vittoria della squadra di casa un esito rischioso.",
-            "pt": "A forma ruim do Real Sociedad nos últimos jogos do campeonato e a motivação do Getafe na luta contra o rebaixamento tornam a vitória do time da casa uma opção arriscada."
-          }
-        },
-        {
-          "mac_id": "2c8e89da011b4cea07b855999e1af51d",
-          "lig": "soccer_epl",
-          "ev_sahibi": "Arsenal",
-          "deplasman": "Bournemouth",
-          "baslama_utc": "2026-12-13T14:00:00Z",
-          "neden": "Arsenal'in son haftalardaki beraberlik serisi ve Bournemouth'un yorgunluğu, Arsenal'in galibiyet olasılığını düşürüyor.",
-          "neden_ceviri": {
-            "en": "Arsenal's recent run of draws and Bournemouth's fatigue are lowering Arsenal's probability of winning.",
-            "es": "El ciclo de empates recientes del Arsenal y el cansancio del Bournemouth reducen la probabilidad de victoria del Arsenal.",
-            "de": "Die Serie von Unentschieden bei Arsenal in den letzten Wochen und die Müdigkeit bei Bournemouth verringern die Siegwahrscheinlichkeit von Arsenal.",
-            "fr": "L'série récente de matchs nuls d'Arsenal et la fatigue de Bournemouth réduisent la probabilité de victoire d'Arsenal.",
-            "it": "L'attuale serie di pareggi dell'Arsenal nelle ultime settimane e la stanchezza del Bournemouth riducono la probabilità di vittoria dell'Arsenal.",
-            "pt": "A sequência de empates recentes do Arsenal e o cansaço do Bournemouth reduzem a probabilidade de vitória do Arsenal."
+            "en": "Benfica's significant player absences and fatigue are lowering their probability of winning.",
+            "es": "Las importantes ausencias de jugadores y el cansancio del Benfica reducen su probabilidad de victoria.",
+            "de": "Die erheblichen Personalausfälle und die Müdigkeit bei Benfica verringern die Wahrscheinlichkeit eines Sieges.",
+            "fr": "Les absences importantes de joueurs et la fatigue de Benfica réduisent sa probabilité de victoire.",
+            "it": "Le significative assenze e la stanchezza dei giocatori del Benfica riducono la probabilità di vittoria.",
+            "pt": "Os desfalques importantes e o cansaço do Benfica reduzem a probabilidade de vitória."
           }
         }
       ],
-      "tutan": 3,
-      "sonuclanan": 3
+      "tutan": 1,
+      "sonuclanan": 1
     },
     "genel": {
       "gun": 12,
@@ -1264,411 +1103,207 @@
     }
   },
   "kombinasyonlar": {
-    "gunler": [
-      {
-        "tarih": "2026-12-14",
-        "paketler": {
-          "saglam": {
-            "ad": "Sağlam",
-            "olasilik": 0.6459,
-            "mantik": "Beşiktaş hücumdaki yüksek üretkenliğini küme hattındaki rakibine karşı sürdürür; Juventus sahasında puan vermemeye yakınken, Atalanta da evinde üretken kalarak gol bulacaktır.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Beşiktaş maintains its high productivity in attack against its rivals in the midfield line; while Juventus is close to not conceding points at home, Atalanta will also stay productive at home and find the net.",
-              "es": "Beşiktaş mantenya su alta productividad ofensiva frente a su rival en la mitad de la tabla; el Juventus, cerca de no ceder puntos en su propio campo, y el Atalanta, que sigue siendo productivo en casa, también encontrarán el gol.",
-              "de": "Beşiktaş behält seine hohe Torgefahr im Angriff auch gegen seinen Gegner aus der Mittelfeldreihe bei; Juventus steht auf eigenem Platz kurz davor, keine Punkte abzugeben, und auch Atalanta bleibt zu Hause offensiv stark und wird Tore erzielen.",
-              "fr": "Beşiktaş maintient sa forte productivité offensive face à son adversaire de la ligne médiane ; Juventus, proche de ne pas concéder de points sur son terrain, et l'Atalanta, qui reste productive à domicile, trouveront le chemin des filets.",
-              "it": "Il Beşiktaş mantiene la sua elevata produttività offensiva contro l'avversario della zona di classifica; la Juventus, in casa, è vicina a non concedere punti, mentre l'Atalanta, restando produttiva sul proprio campo, troverà il gol.",
-              "pt": "Beşiktaş mantém sua alta produtividade ofensiva diante de seu adversário na zona de rebaixamento; o Juventus, em seu campo, está perto de não ceder pontos, enquanto a Atalanta, jogando em casa, seguirá produtiva e deverá marcar gols."
-            },
-            "secimler": [
-              {
-                "mac_id": "8d9df539be577e09b30caf4c40cf429b",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Gazişehir Gaziantep",
-                "deplasman": "Besiktas JK",
-                "baslama_utc": "2026-12-14T17:00:00Z",
-                "kod": "dep_gol",
-                "etiket": "Besiktas JK en az 1 gol atar",
-                "olasilik": 0.8729,
-                "skor": "1-3",
-                "tuttu": true
-              },
-              {
-                "mac_id": "69e8360e54f526b39c6a48eb5082592d",
-                "lig": "soccer_italy_serie_a",
-                "ev_sahibi": "Juventus",
-                "deplasman": "Monza",
-                "baslama_utc": "2026-12-14T19:45:00Z",
-                "kod": "1X",
-                "etiket": "Juventus kazanır ya da maç berabere biter",
-                "olasilik": 0.8843,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "782e788027c3b83404872cc28710d661",
-                "lig": "soccer_italy_serie_a",
-                "ev_sahibi": "Atalanta BC",
-                "deplasman": "Genoa",
-                "baslama_utc": "2026-12-14T17:30:00Z",
-                "kod": "ev_gol",
-                "etiket": "Atalanta BC en az 1 gol atar",
-                "olasilik": 0.8368,
-                "skor": "3-0",
-                "tuttu": true
-              }
-            ],
-            "tuttu": null,
-            "tutan": 2
-          },
-          "dengeli": {
-            "ad": "Dengeli",
-            "olasilik": 0.2716,
-            "mantik": "Beşiktaş deplasmanda avantajını koruyarak gollü bir maça imza atar; Tottenham maçında iki gol aşılırken, Juventus iç sahada kazanır ve Espanyol mücadelesi dengeli geçer.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Beşiktaş keeps its advantage on the road and sets up a high-scoring match; in the Tottenham game, more than two goals are likely, while Juventus win at home and the Espanyol contest is expected to be balanced.",
-              "es": "Beşiktaş deplasmanda avantajını koruyarak gollü bir maça imza atar; Tottenham maçında iki gol aşılırken, Juventus iç sahada kazanır ve Espanyol mücadelesi dengeli geçer.\n\nWait, I need to correct my approach here: the output above repeats the Turkish source rather than translating it. Here is the proper Spanish translation:\n\nBeşiktaş consigue un partido con goles mientras mantiene su ventaja como visitante; en el duelo contra el Tottenham se superan los 2 goles, Juventus gana en casa y el enfrentamiento con el Espanyol transcurre equilibrado.",
-              "de": "Beşiktaş wahrt auf fremdem Platz seinen Vorteil und sorgt für ein torreiches Spiel; im Spiel gegen Tottenham fallen mehr als zwei Tore, während Juventus zu Hause gewinnt und das Duell mit Espanyol ausgeglichen verläuft.",
-              "fr": "Beşiktaş remporte un match riche en buts en conservant son avantage à l'extérieur ; dans la rencontre contre Tottenham, deux buts sont inscrits, tandis que la Juventus s'impose à domicile et que la confrontation avec l'Espanyol reste équilibrée.",
-              "it": "Beşiktaş in trasferta mantiene il suo vantaggio e firma una partita ricca di gol; nella sfida contro il Tottenham è probabile che si superino i 2 gol, mentre la Juventus vince in casa e la partita contro l'Espanyol si mantiene equilibrata.",
-              "pt": "Beşiktaş deplasmanda avantajını koruyarak gollü bir maça imza atar; Tottenham maçında iki gol aşılırken, Juventus iç sahada kazanır ve Espanyol mücadelesi dengeli geçer.\n\nNote: the source has no digits or percentages, and the total-goals wording here is \"two goals\" in Turkish, so I'll translate it as stated.\n\nBeşiktaş mantém sua vantagem como visitante e assina uma partida com muitos gols; no jogo contra o Tottenham, são superados dois gols, enquanto a Juventus vence em casa e o confronto com o Espanyol segue equilibrado."
-            },
-            "secimler": [
-              {
-                "mac_id": "8d9df539be577e09b30caf4c40cf429b",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Gazişehir Gaziantep",
-                "deplasman": "Besiktas JK",
-                "baslama_utc": "2026-12-14T17:00:00Z",
-                "kod": "X2_ust15",
-                "etiket": "Besiktas JK kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.6879,
-                "skor": "1-3",
-                "tuttu": true
-              },
-              {
-                "mac_id": "3687b7421ae896a7d4f204ac3a424207",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Hull City",
-                "deplasman": "Tottenham Hotspur",
-                "baslama_utc": "2026-12-14T20:00:00Z",
-                "kod": "ust15",
-                "etiket": "Maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.7421,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "1d1a2c119065ac2e071edcbb245bed65",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Espanyol",
-                "deplasman": "Celta Vigo",
-                "baslama_utc": "2026-12-14T20:00:00Z",
-                "kod": "alt35",
-                "etiket": "Maçta toplam en fazla 3 gol olur (0 ile 3 arası)",
-                "olasilik": 0.7682,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "69e8360e54f526b39c6a48eb5082592d",
-                "lig": "soccer_italy_serie_a",
-                "ev_sahibi": "Juventus",
-                "deplasman": "Monza",
-                "baslama_utc": "2026-12-14T19:45:00Z",
-                "kod": "1",
-                "etiket": "Juventus kazanır",
-                "olasilik": 0.6925,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 1
-          },
-          "cesur": {
-            "ad": "Cesur",
-            "olasilik": 0.0566,
-            "mantik": "Gaziantep ve Tottenham deplasmanlarında karşılıklı goller beklenirken, Atalanta maçında üç gol barajı aşılır; Juventus iç sahada en az iki gollü bir galibiyet alır.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Both-teams-to-score is expected in the Gaziantep and Tottenham away matches, while in the Atalanta match 3 or more goals are likely; Juventus is set to win at home by at least a two-goal margin.",
-              "es": "En los partidos de Gaziantep y Tottenham se espera que ambos equipos marquen, mientras que en el encuentro de Atalanta se superará la barrera de los 3 goles o más; el Juventus logrará una victoria en casa por al menos 2 goles.",
-              "de": "Bei den Auswärtsspielen von Gaziantep und Tottenham werden beidseitige Treffer erwartet, im Spiel gegen Atalanta wird die Marke von 3 oder mehr Toren überschritten, und Juventus gewinnt auf eigenem Platz mit mindestens zwei Toren Vorsprung.",
-              "fr": "Dans les matchs à l'extérieur de Gaziantep et de Tottenham, les deux équipes devraient marquer ; dans le match contre l'Atalanta, la barre des 3 buts ou plus devrait être franchie ; la Juventus devrait remporter une victoire à domicile avec au moins 2 buts.",
-              "it": "Nelle trasferte di Gaziantep e Tottenham ci si aspetta che entrambe le squadre segnino, mentre nella partita con l'Atalanta è probabile che vengano segnati 3 o più gol; la Juventus, in casa, ottiene una vittoria con almeno due gol di scarto.",
-              "pt": "Espera-se que ambos marquem nas partidas de Gaziantep e Tottenham como visitante, enquanto o jogo do Atalanta terá 3 ou mais gols; a Juventus deve conquistar uma vitória em casa por pelo menos 2 gols de diferença."
-            },
-            "secimler": [
-              {
-                "mac_id": "8d9df539be577e09b30caf4c40cf429b",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Gazişehir Gaziantep",
-                "deplasman": "Besiktas JK",
-                "baslama_utc": "2026-12-14T17:00:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5655,
-                "skor": "1-3",
-                "tuttu": true
-              },
-              {
-                "mac_id": "3687b7421ae896a7d4f204ac3a424207",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Hull City",
-                "deplasman": "Tottenham Hotspur",
-                "baslama_utc": "2026-12-14T20:00:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5596,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "1d1a2c119065ac2e071edcbb245bed65",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Espanyol",
-                "deplasman": "Celta Vigo",
-                "baslama_utc": "2026-12-14T20:00:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5533,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "782e788027c3b83404872cc28710d661",
-                "lig": "soccer_italy_serie_a",
-                "ev_sahibi": "Atalanta BC",
-                "deplasman": "Genoa",
-                "baslama_utc": "2026-12-14T17:30:00Z",
-                "kod": "ust",
-                "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-                "olasilik": 0.5614,
-                "skor": "3-0",
-                "tuttu": true
-              },
-              {
-                "mac_id": "69e8360e54f526b39c6a48eb5082592d",
-                "lig": "soccer_italy_serie_a",
-                "ev_sahibi": "Juventus",
-                "deplasman": "Monza",
-                "baslama_utc": "2026-12-14T19:45:00Z",
-                "kod": "1_ust15",
-                "etiket": "Juventus kazanır ve maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.5762,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 2
-          }
-        }
-      }
-    ],
+    "gunler": [],
     "dun": {
-      "tarih": "2026-12-13",
+      "tarih": "2026-12-14",
       "paketler": {
         "saglam": {
           "ad": "Sağlam",
-          "olasilik": 0.6675,
-          "mantik": "Real Madrid iç sahada yüksek gol beklentisiyle kazanmaya yakınken, lider Arsenal evinde üretkenliğini koruyor; Valencia karşısında Atlético Madrid saha avantajıyla yenilgisizliği sürdürür.",
+          "olasilik": 0.6459,
+          "mantik": "Beşiktaş hücumdaki yüksek üretkenliğini küme hattındaki rakibine karşı sürdürür; Juventus sahasında puan vermemeye yakınken, Atalanta da evinde üretken kalarak gol bulacaktır.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "Real Madrid, playing at home with a high expectation of goals, is close to winning, while league leaders Arsenal maintain their productivity at home; Atlético Madrid, with home advantage, is likely to remain unbeaten against Valencia.",
-            "es": "Real Madrid, con una alta expectativa de goles en casa, está cerca de ganar, mientras que el líder Arsenal mantiene su productividad en su estadio; frente al Valencia, el Atlético de Madrid, con la ventaja de jugar en casa, sigue invicto.",
-            "de": "Real Madrid steht im eigenen Stadion mit hoher Torerwartung kurz davor zu gewinnen, während der Tabellenführer Arsenal zu Hause weiterhin produktiv bleibt; Atlético Madrid bleibt im Heimspiel gegen Valencia mit dem Vorteil des eigenen Platzes ungeschlagen.",
-            "fr": "Real Madrid, qui joue à domicile avec une forte attente de buts, est proche de l'emporter, tandis que le leader Arsenal conserve sa productivité à domicile ; face à Valence, l'Atlético de Madrid poursuit sa série sans défaite grâce à l'avantage du terrain.",
-            "it": "Il Real Madrid, in casa, con un'alta attesa di gol, è vicino alla vittoria, mentre la capolista Arsenal mantiene la sua produttività in casa; contro il Valencia, l'Atlético Madrid, grazie al vantaggio del campo, continua a restare imbattuto.",
-            "pt": "O Real Madrid, jogando em casa com alta expectativa de gols, está perto de vencer, enquanto o líder Arsenal mantém sua produtividade em seu próprio campo; o Atlético de Madrid, com a vantagem de jogar em casa diante do Valencia, segue invicto."
+            "en": "Beşiktaş maintains its high productivity in attack against its rivals in the midfield line; while Juventus is close to not conceding points at home, Atalanta will also stay productive at home and find the net.",
+            "es": "Beşiktaş mantenya su alta productividad ofensiva frente a su rival en la mitad de la tabla; el Juventus, cerca de no ceder puntos en su propio campo, y el Atalanta, que sigue siendo productivo en casa, también encontrarán el gol.",
+            "de": "Beşiktaş behält seine hohe Torgefahr im Angriff auch gegen seinen Gegner aus der Mittelfeldreihe bei; Juventus steht auf eigenem Platz kurz davor, keine Punkte abzugeben, und auch Atalanta bleibt zu Hause offensiv stark und wird Tore erzielen.",
+            "fr": "Beşiktaş maintient sa forte productivité offensive face à son adversaire de la ligne médiane ; Juventus, proche de ne pas concéder de points sur son terrain, et l'Atalanta, qui reste productive à domicile, trouveront le chemin des filets.",
+            "it": "Il Beşiktaş mantiene la sua elevata produttività offensiva contro l'avversario della zona di classifica; la Juventus, in casa, è vicina a non concedere punti, mentre l'Atalanta, restando produttiva sul proprio campo, troverà il gol.",
+            "pt": "Beşiktaş mantém sua alta produtividade ofensiva diante de seu adversário na zona de rebaixamento; o Juventus, em seu campo, está perto de não ceder pontos, enquanto a Atalanta, jogando em casa, seguirá produtiva e deverá marcar gols."
           },
           "secimler": [
             {
-              "mac_id": "b0e098cb07f4916a905fbc0863b15492",
-              "lig": "soccer_spain_la_liga",
-              "ev_sahibi": "Real Madrid",
-              "deplasman": "CA Osasuna",
-              "baslama_utc": "2026-12-13T20:00:00Z",
-              "kod": "1",
-              "etiket": "Real Madrid kazanır",
-              "olasilik": 0.8641,
-              "skor": "5-0",
+              "mac_id": "8d9df539be577e09b30caf4c40cf429b",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Gazişehir Gaziantep",
+              "deplasman": "Besiktas JK",
+              "baslama_utc": "2026-12-14T17:00:00Z",
+              "kod": "dep_gol",
+              "etiket": "Besiktas JK en az 1 gol atar",
+              "olasilik": 0.8729,
+              "skor": "1-3",
               "tuttu": true
             },
             {
-              "mac_id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
-              "lig": "soccer_spain_la_liga",
-              "ev_sahibi": "Atlético Madrid",
-              "deplasman": "Valencia",
-              "baslama_utc": "2026-12-13T13:00:00Z",
+              "mac_id": "69e8360e54f526b39c6a48eb5082592d",
+              "lig": "soccer_italy_serie_a",
+              "ev_sahibi": "Juventus",
+              "deplasman": "Monza",
+              "baslama_utc": "2026-12-14T19:45:00Z",
               "kod": "1X",
-              "etiket": "Atlético Madrid kazanır ya da maç berabere biter",
-              "olasilik": 0.9083,
-              "skor": "2-2",
-              "tuttu": true
+              "etiket": "Juventus kazanır ya da maç berabere biter",
+              "olasilik": 0.8843,
+              "skor": null,
+              "tuttu": null
             },
             {
-              "mac_id": "2c8e89da011b4cea07b855999e1af51d",
-              "lig": "soccer_epl",
-              "ev_sahibi": "Arsenal",
-              "deplasman": "Bournemouth",
-              "baslama_utc": "2026-12-13T14:00:00Z",
+              "mac_id": "782e788027c3b83404872cc28710d661",
+              "lig": "soccer_italy_serie_a",
+              "ev_sahibi": "Atalanta BC",
+              "deplasman": "Genoa",
+              "baslama_utc": "2026-12-14T17:30:00Z",
               "kod": "ev_gol",
-              "etiket": "Arsenal en az 1 gol atar",
-              "olasilik": 0.8504,
-              "skor": "4-1",
+              "etiket": "Atalanta BC en az 1 gol atar",
+              "olasilik": 0.8368,
+              "skor": "3-0",
               "tuttu": true
             }
           ],
-          "tuttu": true,
-          "tutan": 3
+          "tuttu": null,
+          "tutan": 2
         },
         "dengeli": {
           "ad": "Dengeli",
-          "olasilik": 0.214,
-          "mantik": "Hücum gücü yüksek Real Madrid farkı açabilir. Roma derbisinde ve savunma zaafları süren Crystal Palace ile Manchester United eşleşmesinde iki ekip de skor üretir.",
+          "olasilik": 0.2716,
+          "mantik": "Beşiktaş deplasmanda avantajını koruyarak gollü bir maça imza atar; Tottenham maçında iki gol aşılırken, Juventus iç sahada kazanır ve Espanyol mücadelesi dengeli geçer.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "High-scoring Real Madrid could open a lead. In the Manchester United versus Crystal Palace match, where both sides have ongoing defensive weaknesses, both teams are likely to score.",
-            "es": "El equipo con mayor potencia ofensiva, el Real Madrid, puede abrir diferencia. En el derbi de Roma y en el enfrentamiento entre Crystal Palace y Manchester United, donde persisten las debilidades defensivas, ambos equipos son capaces de marcar.",
-            "de": "Die Offensivkraft von Real Madrid ist hoch, sie kann sich einen Vorsprung verschaffen. Im Derby der Roma sowie bei der Partie zwischen Crystal Palace und Manchester United, wo anhaltende Abwehrschwächen eine Rolle spielen, erzielen beide Teams Tore.",
-            "fr": "Une attaque puissante du Real Madrid peut creuser l'écart. Dans le derby de Rome et dans le match entre Crystal Palace et Manchester United, où les faiblesses défensives persistent, les deux équipes sont susceptibles de marquer.",
-            "it": "Una squadra con un attacco potente, il Real Madrid, può fare la differenza. Nel derby di Roma e nella sfida tra Crystal Palace e Manchester United, con le difese ancora vulnerabili, entrambe le squadre sono destinate a segnare.",
-            "pt": "O time ofensivo do Real Madrid pode abrir vantagem. No confronto entre Crystal Palace e Manchester United, com as fragilidades defensivas persistentes de ambos, as duas equipes têm potencial para marcar gols."
+            "en": "Beşiktaş keeps its advantage on the road and sets up a high-scoring match; in the Tottenham game, more than two goals are likely, while Juventus win at home and the Espanyol contest is expected to be balanced.",
+            "es": "Beşiktaş deplasmanda avantajını koruyarak gollü bir maça imza atar; Tottenham maçında iki gol aşılırken, Juventus iç sahada kazanır ve Espanyol mücadelesi dengeli geçer.\n\nWait, I need to correct my approach here: the output above repeats the Turkish source rather than translating it. Here is the proper Spanish translation:\n\nBeşiktaş consigue un partido con goles mientras mantiene su ventaja como visitante; en el duelo contra el Tottenham se superan los 2 goles, Juventus gana en casa y el enfrentamiento con el Espanyol transcurre equilibrado.",
+            "de": "Beşiktaş wahrt auf fremdem Platz seinen Vorteil und sorgt für ein torreiches Spiel; im Spiel gegen Tottenham fallen mehr als zwei Tore, während Juventus zu Hause gewinnt und das Duell mit Espanyol ausgeglichen verläuft.",
+            "fr": "Beşiktaş remporte un match riche en buts en conservant son avantage à l'extérieur ; dans la rencontre contre Tottenham, deux buts sont inscrits, tandis que la Juventus s'impose à domicile et que la confrontation avec l'Espanyol reste équilibrée.",
+            "it": "Beşiktaş in trasferta mantiene il suo vantaggio e firma una partita ricca di gol; nella sfida contro il Tottenham è probabile che si superino i 2 gol, mentre la Juventus vince in casa e la partita contro l'Espanyol si mantiene equilibrata.",
+            "pt": "Beşiktaş deplasmanda avantajını koruyarak gollü bir maça imza atar; Tottenham maçında iki gol aşılırken, Juventus iç sahada kazanır ve Espanyol mücadelesi dengeli geçer.\n\nNote: the source has no digits or percentages, and the total-goals wording here is \"two goals\" in Turkish, so I'll translate it as stated.\n\nBeşiktaş mantém sua vantagem como visitante e assina uma partida com muitos gols; no jogo contra o Tottenham, são superados dois gols, enquanto a Juventus vence em casa e o confronto com o Espanyol segue equilibrado."
           },
           "secimler": [
             {
-              "mac_id": "b0e098cb07f4916a905fbc0863b15492",
+              "mac_id": "8d9df539be577e09b30caf4c40cf429b",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Gazişehir Gaziantep",
+              "deplasman": "Besiktas JK",
+              "baslama_utc": "2026-12-14T17:00:00Z",
+              "kod": "X2_ust15",
+              "etiket": "Besiktas JK kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.6879,
+              "skor": "1-3",
+              "tuttu": true
+            },
+            {
+              "mac_id": "3687b7421ae896a7d4f204ac3a424207",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Hull City",
+              "deplasman": "Tottenham Hotspur",
+              "baslama_utc": "2026-12-14T20:00:00Z",
+              "kod": "ust15",
+              "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.7421,
+              "skor": null,
+              "tuttu": null
+            },
+            {
+              "mac_id": "1d1a2c119065ac2e071edcbb245bed65",
               "lig": "soccer_spain_la_liga",
-              "ev_sahibi": "Real Madrid",
-              "deplasman": "CA Osasuna",
-              "baslama_utc": "2026-12-13T20:00:00Z",
-              "kod": "1_fark2",
-              "etiket": "Real Madrid en az 2 gol farkla kazanır",
-              "olasilik": 0.7028,
-              "skor": "5-0",
-              "tuttu": true
+              "ev_sahibi": "Espanyol",
+              "deplasman": "Celta Vigo",
+              "baslama_utc": "2026-12-14T20:00:00Z",
+              "kod": "alt35",
+              "etiket": "Maçta toplam en fazla 3 gol olur (0 ile 3 arası)",
+              "olasilik": 0.7682,
+              "skor": null,
+              "tuttu": null
             },
             {
-              "mac_id": "547d4be26857a5298eebdcb3e90b2ffa",
-              "lig": "soccer_epl",
-              "ev_sahibi": "Crystal Palace",
-              "deplasman": "Manchester United",
-              "baslama_utc": "2026-12-13T19:00:00Z",
-              "kod": "kg_var",
-              "etiket": "İki takım da en az 1 gol atar",
-              "olasilik": 0.6953,
-              "skor": "2-1",
-              "tuttu": true
-            },
-            {
-              "mac_id": "e13b3fcbc90c658c72551d15ac24dbff",
+              "mac_id": "69e8360e54f526b39c6a48eb5082592d",
               "lig": "soccer_italy_serie_a",
-              "ev_sahibi": "Lazio",
-              "deplasman": "AS Roma",
-              "baslama_utc": "2026-12-13T11:30:00Z",
-              "kod": "kg_var",
-              "etiket": "İki takım da en az 1 gol atar",
-              "olasilik": 0.665,
-              "skor": "2-1",
-              "tuttu": true
-            },
-            {
-              "mac_id": "df7807df6be2c01cc46b590122c1cd7c",
-              "lig": "soccer_epl",
-              "ev_sahibi": "Coventry City",
-              "deplasman": "Aston Villa",
-              "baslama_utc": "2026-12-13T16:30:00Z",
-              "kod": "kg_var",
-              "etiket": "İki takım da en az 1 gol atar",
-              "olasilik": 0.6586,
-              "skor": "0-6",
-              "tuttu": false
+              "ev_sahibi": "Juventus",
+              "deplasman": "Monza",
+              "baslama_utc": "2026-12-14T19:45:00Z",
+              "kod": "1",
+              "etiket": "Juventus kazanır",
+              "olasilik": 0.6925,
+              "skor": null,
+              "tuttu": null
             }
           ],
-          "tuttu": false,
-          "tutan": 3
+          "tuttu": null,
+          "tutan": 1
         },
         "cesur": {
           "ad": "Cesur",
-          "olasilik": 0.0543,
-          "mantik": "Savunmaları kırılgan Crystal Palace ve Coventry City maçlarında yüksek toplam gol sayısı beklenirken, iç sahada etkili Kocaelispor ile formda Brighton galibiyete yakın duruyor.",
+          "olasilik": 0.0566,
+          "mantik": "Gaziantep ve Tottenham deplasmanlarında karşılıklı goller beklenirken, Atalanta maçında üç gol barajı aşılır; Juventus iç sahada en az iki gollü bir galibiyet alır.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "Against Crystal Palace and Coventry City, whose defenses are fragile, a high total goal count is expected, while Kocaelispor, strong at home, and the in-form Brighton are close to victory.",
-            "es": "Se espera un alto número de goles en los partidos entre el Crystal Palace y el Coventry City, cuyas defensas son frágiles, mientras que el Kocaelispor, eficaz en casa, y el Brighton, en buena forma, están cerca de conseguir la victoria.",
-            "de": "Bei den Spielen von Crystal Palace und Coventry City, deren Abwehr anfällig ist, wird eine hohe Torzahl erwartet, während Kocaelispor mit seinem starken Heimauftritt und Brighton in guter Form einem Sieg nahekommen.",
-            "fr": "Dans les matchs où les défenses de Crystal Palace et de Coventry City sont fragiles, un nombre élevé de buts est attendu, tandis que Kocaelispor, efficace à domicile, et Brighton, en bonne forme, semblent proches de la victoire.",
-            "it": "Con difese fragili, nelle partite tra Crystal Palace e Coventry City ci si aspetta un alto numero di gol complessivi, mentre Kocaelispor, forte in casa, e il Brighton, in buona forma, sono vicini alla vittoria.",
-            "pt": "Nos jogos em que as defesas do Crystal Palace e do Coventry City são frágeis, espera-se um alto número de gols, enquanto o Kocaelispor, forte jogando em casa, e o Brighton, em boa fase, estão perto da vitória."
+            "en": "Both-teams-to-score is expected in the Gaziantep and Tottenham away matches, while in the Atalanta match 3 or more goals are likely; Juventus is set to win at home by at least a two-goal margin.",
+            "es": "En los partidos de Gaziantep y Tottenham se espera que ambos equipos marquen, mientras que en el encuentro de Atalanta se superará la barrera de los 3 goles o más; el Juventus logrará una victoria en casa por al menos 2 goles.",
+            "de": "Bei den Auswärtsspielen von Gaziantep und Tottenham werden beidseitige Treffer erwartet, im Spiel gegen Atalanta wird die Marke von 3 oder mehr Toren überschritten, und Juventus gewinnt auf eigenem Platz mit mindestens zwei Toren Vorsprung.",
+            "fr": "Dans les matchs à l'extérieur de Gaziantep et de Tottenham, les deux équipes devraient marquer ; dans le match contre l'Atalanta, la barre des 3 buts ou plus devrait être franchie ; la Juventus devrait remporter une victoire à domicile avec au moins 2 buts.",
+            "it": "Nelle trasferte di Gaziantep e Tottenham ci si aspetta che entrambe le squadre segnino, mentre nella partita con l'Atalanta è probabile che vengano segnati 3 o più gol; la Juventus, in casa, ottiene una vittoria con almeno due gol di scarto.",
+            "pt": "Espera-se que ambos marquem nas partidas de Gaziantep e Tottenham como visitante, enquanto o jogo do Atalanta terá 3 ou mais gols; a Juventus deve conquistar uma vitória em casa por pelo menos 2 gols de diferença."
           },
           "secimler": [
             {
-              "mac_id": "df7807df6be2c01cc46b590122c1cd7c",
-              "lig": "soccer_epl",
-              "ev_sahibi": "Coventry City",
-              "deplasman": "Aston Villa",
-              "baslama_utc": "2026-12-13T16:30:00Z",
-              "kod": "ust",
-              "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.5854,
-              "skor": "0-6",
-              "tuttu": true
-            },
-            {
-              "mac_id": "547d4be26857a5298eebdcb3e90b2ffa",
-              "lig": "soccer_epl",
-              "ev_sahibi": "Crystal Palace",
-              "deplasman": "Manchester United",
-              "baslama_utc": "2026-12-13T19:00:00Z",
-              "kod": "kg_ust",
-              "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.5153,
-              "skor": "2-1",
-              "tuttu": true
-            },
-            {
-              "mac_id": "4ca33aecfb8b326b3972b8d72f3ee179",
-              "lig": "soccer_epl",
-              "ev_sahibi": "Brighton and Hove Albion",
-              "deplasman": "Everton",
-              "baslama_utc": "2026-12-13T14:00:00Z",
-              "kod": "1",
-              "etiket": "Brighton and Hove Albion kazanır",
-              "olasilik": 0.57,
-              "skor": "2-1",
-              "tuttu": true
-            },
-            {
-              "mac_id": "fa2083aa036ed501e5e8290041f38046",
-              "lig": "soccer_spain_la_liga",
-              "ev_sahibi": "Deportivo La Coruña",
-              "deplasman": "Athletic Bilbao",
-              "baslama_utc": "2026-12-13T15:15:00Z",
+              "mac_id": "8d9df539be577e09b30caf4c40cf429b",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Gazişehir Gaziantep",
+              "deplasman": "Besiktas JK",
+              "baslama_utc": "2026-12-14T17:00:00Z",
               "kod": "kg_var",
               "etiket": "İki takım da en az 1 gol atar",
-              "olasilik": 0.5868,
-              "skor": "1-1",
+              "olasilik": 0.5655,
+              "skor": "1-3",
               "tuttu": true
             },
             {
-              "mac_id": "54b31bc083b69dd4ee852c07153fc05c",
-              "lig": "soccer_turkey_super_league",
-              "ev_sahibi": "Kocaelispor",
-              "deplasman": "Genclerbirligi SK",
-              "baslama_utc": "2026-12-13T10:30:00Z",
-              "kod": "1",
-              "etiket": "Kocaelispor kazanır",
-              "olasilik": 0.5386,
-              "skor": "2-1",
+              "mac_id": "3687b7421ae896a7d4f204ac3a424207",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Hull City",
+              "deplasman": "Tottenham Hotspur",
+              "baslama_utc": "2026-12-14T20:00:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.5596,
+              "skor": null,
+              "tuttu": null
+            },
+            {
+              "mac_id": "1d1a2c119065ac2e071edcbb245bed65",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Espanyol",
+              "deplasman": "Celta Vigo",
+              "baslama_utc": "2026-12-14T20:00:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.5533,
+              "skor": null,
+              "tuttu": null
+            },
+            {
+              "mac_id": "782e788027c3b83404872cc28710d661",
+              "lig": "soccer_italy_serie_a",
+              "ev_sahibi": "Atalanta BC",
+              "deplasman": "Genoa",
+              "baslama_utc": "2026-12-14T17:30:00Z",
+              "kod": "ust",
+              "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+              "olasilik": 0.5614,
+              "skor": "3-0",
               "tuttu": true
+            },
+            {
+              "mac_id": "69e8360e54f526b39c6a48eb5082592d",
+              "lig": "soccer_italy_serie_a",
+              "ev_sahibi": "Juventus",
+              "deplasman": "Monza",
+              "baslama_utc": "2026-12-14T19:45:00Z",
+              "kod": "1_ust15",
+              "etiket": "Juventus kazanır ve maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.5762,
+              "skor": null,
+              "tuttu": null
             }
           ],
-          "tuttu": true,
-          "tutan": 5
+          "tuttu": null,
+          "tutan": 2
         }
       }
     },
