@@ -1,6 +1,6 @@
 {
   "tarih": "2026-12-14",
-  "zaman_utc": "2026-12-14T17:30:45Z",
+  "zaman_utc": "2026-12-14T19:30:50Z",
   "hatalar": [
     "soccer_saudi_arabia_pro_league oran: HTTP 429: {\"message\":\"Requests are too frequent\",\"error_code\":\"EXCEEDED_FREQ_LIMIT\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit\"}\n",
     "soccer_italy_serie_a oran: HTTP 429: {\"message\":\"Requests are too frequent\",\"error_code\":\"EXCEEDED_FREQ_LIMIT\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit\"}\n"
@@ -37,13 +37,13 @@
       "soccer_turkey_super_league",
       "soccer_italy_serie_a"
     ],
-    "espn_sonuc": 0,
+    "espn_sonuc": 1,
     "skor_ligleri": [],
     "ai_maliyet_usd": 0.02879,
     "yeni_tahmin": 4,
-    "sonuclanan": 709,
-    "tutan": 419,
-    "bekleyen": 17,
+    "sonuclanan": 710,
+    "tutan": 420,
+    "bekleyen": 16,
     "alt_ust_sonuclanan": 607,
     "alt_ust_tutan": 358,
     "baglam": {
@@ -119,7 +119,7 @@
         "katsayi": 1.0
       }
     },
-    "bugun_mac": 7,
+    "bugun_mac": 8,
     "kalan_kredi": 356,
     "harcanan_kredi": 10
   }
