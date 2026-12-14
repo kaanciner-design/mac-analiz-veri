@@ -1,6 +1,6 @@
 {
   "tarih": "2026-12-14",
-  "zaman_utc": "2026-12-14T21:30:46Z",
+  "zaman_utc": "2026-12-14T22:30:44Z",
   "hatalar": [
     "soccer_saudi_arabia_pro_league oran: HTTP 429: {\"message\":\"Requests are too frequent\",\"error_code\":\"EXCEEDED_FREQ_LIMIT\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit\"}\n",
     "soccer_italy_serie_a oran: HTTP 429: {\"message\":\"Requests are too frequent\",\"error_code\":\"EXCEEDED_FREQ_LIMIT\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit\"}\n"
@@ -37,15 +37,15 @@
       "soccer_turkey_super_league",
       "soccer_italy_serie_a"
     ],
-    "espn_sonuc": 0,
+    "espn_sonuc": 3,
     "skor_ligleri": [],
     "ai_maliyet_usd": 0.02879,
     "yeni_tahmin": 4,
-    "sonuclanan": 711,
+    "sonuclanan": 714,
     "tutan": 421,
-    "bekleyen": 15,
-    "alt_ust_sonuclanan": 608,
-    "alt_ust_tutan": 359,
+    "bekleyen": 12,
+    "alt_ust_sonuclanan": 611,
+    "alt_ust_tutan": 362,
     "baglam": {
       "guclu": 3,
       "net_favori": 2,
@@ -56,20 +56,26 @@
       "aktif": "en_olasi",
       "skorlar": {
         "en_olasi": {
-          "gun": 23,
+          "gun": 24,
           "tutan": 18
         },
         "en_guvenli": {
-          "gun": 23,
+          "gun": 24,
           "tutan": 18
         },
         "bant_50_75": {
-          "gun": 23,
+          "gun": 24,
           "tutan": 17
         }
       }
     },
     "kombinasyon_ogrenme": {
+      "1X": {
+        "n": 5,
+        "tutan": 3,
+        "beklenen": 4.5,
+        "katsayi": 1.0
+      },
       "ev_gol": {
         "n": 9,
         "tutan": 8,
@@ -77,15 +83,15 @@
         "katsayi": 1.0
       },
       "1": {
-        "n": 19,
+        "n": 21,
         "tutan": 15,
-        "beklenen": 12.7,
+        "beklenen": 14.1,
         "katsayi": 1.0
       },
       "kg_var": {
-        "n": 37,
-        "tutan": 28,
-        "beklenen": 21.8,
+        "n": 39,
+        "tutan": 29,
+        "beklenen": 22.8,
         "katsayi": 1.12
       },
       "ust": {
@@ -101,15 +107,21 @@
         "katsayi": 1.0
       },
       "ust15": {
-        "n": 6,
-        "tutan": 6,
-        "beklenen": 5.1,
+        "n": 7,
+        "tutan": 7,
+        "beklenen": 5.8,
         "katsayi": 1.0
       },
       "X2_ust15": {
         "n": 6,
         "tutan": 5,
         "beklenen": 4.1,
+        "katsayi": 1.0
+      },
+      "1_ust15": {
+        "n": 5,
+        "tutan": 2,
+        "beklenen": 3.4,
         "katsayi": 1.0
       },
       "2": {

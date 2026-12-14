@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-14T21:30:46Z",
+  "guncelleme_utc": "2026-12-14T22:30:44Z",
   "mac_sayisi": 6,
   "maclar": [
     {
@@ -970,8 +970,8 @@
           "tahmin": "1",
           "olasilik": 0.6925,
           "guven": 0.5007,
-          "skor": null,
-          "tuttu": null
+          "skor": "1-2",
+          "tuttu": false
         },
         {
           "mac_id": "7f1ccd681d614d7a917e569c494ef297",
@@ -999,7 +999,7 @@
         }
       ],
       "tutan": 1,
-      "sonuclanan": 1
+      "sonuclanan": 2
     },
     "genel": {
       "gun": 27,
@@ -1030,8 +1030,8 @@
             "it": "I vantaggi di giocare in casa per la Juventus, la cattiva forma del Monza e la lotta al vertice della Juventus aumentano la probabilità di questo esito.",
             "pt": "A vantagem de jogar em casa da Juventus, a má fase do Monza e a disputa pelo topo da tabela da Juventus aumentam a probabilidade desta opção."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "1-2",
+          "tuttu": false
         },
         {
           "mac_id": "8d9df539be577e09b30caf4c40cf429b",
@@ -1093,7 +1093,7 @@
         }
       ],
       "tutan": 1,
-      "sonuclanan": 1
+      "sonuclanan": 2
     },
     "genel": {
       "gun": 12,
@@ -1142,8 +1142,8 @@
               "kod": "1X",
               "etiket": "Juventus kazanır ya da maç berabere biter",
               "olasilik": 0.8843,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-2",
+              "tuttu": false
             },
             {
               "mac_id": "782e788027c3b83404872cc28710d661",
@@ -1158,7 +1158,7 @@
               "tuttu": true
             }
           ],
-          "tuttu": null,
+          "tuttu": false,
           "tutan": 2
         },
         "dengeli": {
@@ -1196,8 +1196,8 @@
               "kod": "ust15",
               "etiket": "Maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.7421,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-0",
+              "tuttu": true
             },
             {
               "mac_id": "1d1a2c119065ac2e071edcbb245bed65",
@@ -1208,8 +1208,8 @@
               "kod": "alt35",
               "etiket": "Maçta toplam en fazla 3 gol olur (0 ile 3 arası)",
               "olasilik": 0.7682,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-1",
+              "tuttu": true
             },
             {
               "mac_id": "69e8360e54f526b39c6a48eb5082592d",
@@ -1220,12 +1220,12 @@
               "kod": "1",
               "etiket": "Juventus kazanır",
               "olasilik": 0.6925,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-2",
+              "tuttu": false
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": false,
+          "tutan": 3
         },
         "cesur": {
           "ad": "Cesur",
@@ -1262,8 +1262,8 @@
               "kod": "kg_var",
               "etiket": "İki takım da en az 1 gol atar",
               "olasilik": 0.5596,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-0",
+              "tuttu": false
             },
             {
               "mac_id": "1d1a2c119065ac2e071edcbb245bed65",
@@ -1274,8 +1274,8 @@
               "kod": "kg_var",
               "etiket": "İki takım da en az 1 gol atar",
               "olasilik": 0.5533,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-1",
+              "tuttu": true
             },
             {
               "mac_id": "782e788027c3b83404872cc28710d661",
@@ -1298,26 +1298,26 @@
               "kod": "1_ust15",
               "etiket": "Juventus kazanır ve maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.5762,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-2",
+              "tuttu": false
             }
           ],
-          "tuttu": null,
-          "tutan": 2
+          "tuttu": false,
+          "tutan": 3
         }
       }
     },
     "genel": {
       "saglam": {
-        "gun": 8,
+        "gun": 9,
         "tuttu": 5
       },
       "dengeli": {
-        "gun": 8,
+        "gun": 9,
         "tuttu": 3
       },
       "cesur": {
-        "gun": 8,
+        "gun": 9,
         "tuttu": 2
       }
     }

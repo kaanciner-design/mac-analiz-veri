@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-14T22:30:45Z",
+  "league": "soccer_spain_la_liga",
+  "endpoint": "espn/esp.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-14"
+    ]
+  },
+  "response": [
+    {
+      "id": "1d1a2c119065ac2e071edcbb245bed65",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-14T20:00:00Z",
+      "completed": true,
+      "home_team": "Espanyol",
+      "away_team": "Celta Vigo",
+      "scores": [
+        {
+          "name": "Espanyol",
+          "score": "1"
+        },
+        {
+          "name": "Celta Vigo",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882772",
+      "espn_mac": "Espanyol - Celta Vigo",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
