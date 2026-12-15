@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-15T17:30:44Z",
+  "league": "soccer_saudi_arabia_pro_league",
+  "endpoint": "espn/ksa.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-15"
+    ]
+  },
+  "response": [
+    {
+      "id": "170e32e5c0094c39ceb17301c4b73875",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-15T14:50:00Z",
+      "completed": true,
+      "home_team": "Al-Hazem",
+      "away_team": "Al-Qadsiah",
+      "scores": [
+        {
+          "name": "Al-Hazem",
+          "score": "1"
+        },
+        {
+          "name": "Al-Qadsiah",
+          "score": "6"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900851",
+      "espn_mac": "Al Hazem - Al Qadsiah",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
