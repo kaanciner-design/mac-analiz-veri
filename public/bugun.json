@@ -1,246 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-15T17:30:44Z",
-  "mac_sayisi": 22,
+  "guncelleme_utc": "2026-12-15T19:30:45Z",
+  "mac_sayisi": 20,
   "maclar": [
-    {
-      "mac_id": "73092891c64fae82830a47ea5e80f5e5",
-      "lig": "soccer_spain_copa_del_rey",
-      "ev_sahibi": "CE Europa",
-      "deplasman": "Málaga",
-      "baslama_utc": "2026-12-15T18:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.2907,
-        "X": 0.2747,
-        "2": 0.4346
-      },
-      "tahmin": "2",
-      "guven": 0.1439,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.541,
-          "alt": 0.459
-        },
-        "tahmin": "ust",
-        "guven": 0.082,
-        "kaynak_sayisi": 7
-      },
-      "ai_metin": "Málaga, olasılıklarda %43 ile CE Europa'nın %29'unun belirgin biçimde önünde; ancak dengeli bir maç bekleniyor. Asıl hikâye Málaga'nın form tablosu: son 5 maçında hiç puan alamadı ve 19 gol yedi, bu maçların 4'ünde 3 veya daha fazla gol atıldı. Deplasmandaki zayıf performansı da düşünülürse, 3 veya daha fazla golün olasılığı %54 ile hafifçe öne çıkıyor. Maç, bu güven seviyesinde geçmiş tahminlerde %45 isabet oranıyla güçlü tahmin listesine alınmadı.",
-      "ai_metinler": {
-        "en": "Málaga leads CE Europa in the probabilities with 43% versus 29%, but a balanced match is expected. The real story is Málaga's recent form: they have failed to collect a single point in their last 5 matches and have conceded 19 goals, and in 4 of those matches 3 or more goals were scored. Considering their weak away performance as well, the probability of 3 or more goals stands out slightly at 54%. At this confidence level, the match was not included in the strong predictions list, given a 45% hit rate in past predictions.",
-        "es": "Málaga, las probabilidades sitúan a Málaga en un 43%, claramente por delante del CE Europa con un 29%; sin embargo, se espera un partido equilibrado. La verdadera historia es la racha de Málaga: en sus últimos 5 partidos no logró ningún punto y recibió 19 goles, y en 4 de esos encuentros se marcaron 3 goles o más. Si además se tiene en cuenta su flojo rendimiento como visitante, la probabilidad de 3 goles o más se sitúa ligeramente por encima, con un 54%. Con este nivel de confianza, el partido no fue incluido en la lista de pronósticos destacados, dado que la tasa de acierto en predicciones anteriores fue del 45%.",
-        "de": "Málaga liegt mit einer Wahrscheinlichkeit von 43% deutlich vor CE Europa, die bei 29% liegt; dennoch wird ein ausgeglichenes Spiel erwartet. Die eigentliche Geschichte ist die Formkurve von Málaga: In den letzten 5 Spielen gab es keinen einzigen Punkt, und es wurden 19 Gegentore kassiert. In 4 dieser Partien fielen 3 oder mehr Tore. Hinzu kommt die schwache Auswärtsleistung, weshalb die Wahrscheinlichkeit für 3 oder mehr Tore mit 54% leicht im Vorteil ist. Bei diesem Vertrauensniveau wurde das Spiel aufgrund einer Trefferquote von 45% in früheren Prognosen nicht in die Liste der starken Prognosen aufgenommen.",
-        "fr": "Málaga, selon les probabilités, prend nettement le dessus sur CE Europa avec 43 % contre 29 % ; un match équilibré est néanmoins attendu. Le véritable enjeu réside dans la forme récente de Málaga : sur ses 5 derniers matchs, l'équipe n'a récolté aucun point et a encaissé 19 buts, dont 4 de ces rencontres ont vu 3 buts ou plus. Compte tenu également de sa performance décevante à l'extérieur, la probabilité de 3 buts ou plus ressort légèrement en tête, à 54 %. Au vu de ce niveau de confiance, et sachant que les précédentes prévisions ont affiché un taux de réussite de 45 %, ce match n'a pas été retenu dans la liste des pronostics forts.",
-        "it": "Málaga è nettamente davanti al CE Europa nelle probabilità, con il 43% contro il 29%; tuttavia ci si aspetta una partita equilibrata. La vera storia è la forma del Málaga: nelle ultime 5 partite non ha conquistato alcun punto e ha subito 19 gol, e in 4 di queste gare sono stati segnati 3 o più gol. Considerando anche il rendimento deludente in trasferta, la probabilità di 3 o più gol si colloca leggermente in vantaggio, al 54%. La partita, con questo livello di fiducia, non è stata inserita nell'elenco delle previsioni forti, dato che il tasso di successo delle previsioni passate è del 45%.",
-        "pt": "Málaga, probabilidades de 43% contra 29% do CE Europa, ficando claramente à frente; ainda assim, espera-se uma partida equilibrada. A verdadeira história está na forma recente do Málaga: nos últimos 5 jogos não conquistou nenhum ponto e sofreu 19 gols, sendo que em 4 desses jogos foram marcados 3 ou mais gols. Considerando também o fraco desempenho fora de casa, a probabilidade de 3 ou mais gols se destaca levemente, com 54%. Com esse nível de confiança, o jogo não foi incluído na lista de destaques, já que a taxa de acerto em previsões anteriores foi de 45%."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Barcelona",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 6,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-07",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Sevilla",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 6,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Athletic Bilbao",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 4,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "CA Osasuna",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-07",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Racing Club de Santander",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 0,
-            "maglubiyet": 5,
-            "atilan": 5,
-            "yenilen": 19,
-            "ust25": 4
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 0,
-            "beraberlik": 0,
-            "maglubiyet": 4,
-            "atilan": 6,
-            "yenilen": 17,
-            "ust25": 4
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 3,
-            "yenilen": 10,
-            "ust25": 2
-          }
-        }
-      },
-      "hareket": null,
-      "baglam": null,
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "28cddf51f8629ee5b6b8b9925cf57fc8",
-      "lig": "soccer_spain_copa_del_rey",
-      "ev_sahibi": "Zamora CF",
-      "deplasman": "Real Betis",
-      "baslama_utc": "2026-12-15T18:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.1166,
-        "X": 0.1875,
-        "2": 0.6959
-      },
-      "tahmin": "2",
-      "guven": 0.5084,
-      "alt_ust": null,
-      "ai_metin": "Real Betis'in deplasmanda %70 olasılıkla kazanması, bu maçı net bir deplasman favorisi yapıyor; Zamora'nın ev sahibi olmasına rağmen olasılık dağılımı belirgin şekilde Betis lehine. Betis'in son 5 deplasman maçında 3 galibiyet alması ve 12 gol atıp 8 gol yemesi, bu üstünlüğü istatistiksel olarak destekliyor. Maç, güçlü tahmin listesine olasılığın seçim aralığında olması ve eleme koşullarına takılmaması nedeniyle alındı.",
-      "ai_metinler": {
-        "en": "Real Betis winning away at 70% probability makes this match a clear away favorite; despite Zamora being the home side, the probability distribution leans distinctly in Betis's favor. Betis's record of 3 wins in their last 5 away matches, scoring 12 goals while conceding 8, statistically supports this advantage. The match was included because its probability falls within the selection range and it does not trigger any exclusion criteria.",
-        "es": "Real Betis tiene un 70% de probabilidad de ganar como visitante, lo que convierte este partido en un claro favorito para el equipo visitante, a pesar de que el Zamora juega como local; la distribución de probabilidades se inclina de forma notable a favor del Betis. En sus últimos 5 partidos como visitante, el Betis ganó 3, marcó 12 goles y recibió 8, cifras que respaldan estadísticamente esta superioridad. El partido fue incluido en la lista de predicciones destacadas porque su probabilidad está dentro del rango de selección y no presenta condiciones de descarte.",
-        "de": "Real Betis gewinnt auswärts mit einer Wahrscheinlichkeit von 70%, wodurch dieses Spiel klar als Favorit für das Auswärtsteam einzuordnen ist; trotz des Heimvorteils von Zamora liegt die Wahrscheinlichkeitsverteilung deutlich zugunsten von Betis. Dass Betis in den letzten 5 Auswärtsspielen 3 Siege geholt sowie 12 Tore erzielt und 8 Gegentore kassiert hat, untermauert diese Überlegenheit statistisch. Die Partie wurde aufgenommen, weil ihre Wahrscheinlichkeit im vorgesehenen Auswahlbereich liegt und sie nicht an den Ausschlusskriterien hängen geblieben ist.",
-        "fr": "Real Betis gagne à l'extérieur avec une probabilité de 70 %, ce qui fait de cette rencontre un net favori pour l'équipe visiteuse ; malgré le fait que Zamora joue à domicile, la répartition des probabilités penche clairement en faveur de Betis. Les 3 victoires lors des 5 derniers déplacements de Betis, ainsi que ses 12 buts marqués et ses 8 buts encaissés sur cette période, appuient statistiquement cette supériorité. Ce match a été retenu dans la liste des pronostics forts car sa probabilité se situe dans la plage de sélection et qu'il ne se heurte à aucune condition d'élimination.",
-        "it": "Il Real Betis ha una probabilità del 70% di vincere in trasferta, il che rende questa partita un chiaro favorito per la squadra ospite, nonostante lo Zamora giochi in casa; la distribuzione delle probabilità è nettamente a favore del Betis. Negli ultimi 5 match in trasferta il Betis ha ottenuto 3 vittorie, segnando 12 gol e subendone 8, dati che sostengono statisticamente questa superiorità. La partita è stata inserita nella lista delle previsioni più solide perché la sua probabilità rientra nell'intervallo selezionato e non rientra nei criteri di esclusione.",
-        "pt": "O Real Betis ganhar como visitante com 70% de probabilidade torna esta partida claramente favorável ao time visitante; apesar de o Zamora jogar em casa, a distribuição de probabilidades pende de forma evidente para o Betis. As últimas 5 partidas fora de casa do Betis, com 3 vitórias, 12 gols marcados e 8 gols sofridos, sustentam estatisticamente essa superioridade. A partida foi incluída na lista de destaques porque sua probabilidade está dentro da faixa selecionada e não se enquadra nas condições de exclusão."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Racing Club de Santander",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-09",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Como",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Atlético Madrid",
-              "ic_saha": false,
-              "atilan": 6,
-              "yenilen": 5,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Rayo Vallecano",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "ŠK Slovan Bratislava",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 9,
-            "yenilen": 7,
-            "ust25": 1
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 4,
-            "yenilen": 3,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 12,
-            "yenilen": 8,
-            "ust25": 2
-          }
-        }
-      },
-      "hareket": null,
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "29491d82c4bf601a7416206316ceb66e",
       "lig": "soccer_england_efl_cup",
@@ -2812,8 +2573,8 @@
               "it": "L'elevata motivazione di Al-Ahli in campionato e la rosa al completo aumentano la probabilità di vittoria, di fronte alla possibilità di turnover e al momento di forma calante dell'Al-Ettifaq.",
               "pt": "A motivação do Al-Ahli no campeonato e seu elenco completo aumentam suas chances de vitória diante da possibilidade de rodízio no Al-Ettifaq e da queda de rendimento da equipe."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "3-1",
+            "tuttu": true
           }
         ],
         "elenenler": [
@@ -2866,8 +2627,8 @@
             }
           }
         ],
-        "tutan": 0,
-        "sonuclanan": 0
+        "tutan": 1,
+        "sonuclanan": 1
       },
       {
         "tarih": "2026-12-16",
@@ -3112,8 +2873,8 @@
                 "kod": "ev_gol",
                 "etiket": "Al-Ahli en az 1 gol atar",
                 "olasilik": 0.9115,
-                "skor": null,
-                "tuttu": null
+                "skor": "3-1",
+                "tuttu": true
               },
               {
                 "mac_id": "29491d82c4bf601a7416206316ceb66e",
@@ -3129,7 +2890,7 @@
               }
             ],
             "tuttu": null,
-            "tutan": 1
+            "tutan": 2
           },
           "dengeli": {
             "ad": "Dengeli",
@@ -3166,8 +2927,8 @@
                 "kod": "1X_ust15",
                 "etiket": "Al-Ahli kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
                 "olasilik": 0.7554,
-                "skor": null,
-                "tuttu": null
+                "skor": "3-1",
+                "tuttu": true
               },
               {
                 "mac_id": "29491d82c4bf601a7416206316ceb66e",
@@ -3195,7 +2956,7 @@
               }
             ],
             "tuttu": null,
-            "tutan": 1
+            "tutan": 2
           },
           "cesur": {
             "ad": "Cesur",

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-15T17:30:44Z",
+  "fetched_at_utc": "2026-12-15T19:30:45Z",
   "league": "soccer_saudi_arabia_pro_league",
   "endpoint": "espn/ksa.1/scoreboard",
   "params": {
@@ -28,6 +28,28 @@
       "kaynak": "espn",
       "espn_id": "401900851",
       "espn_mac": "Al Hazem - Al Qadsiah",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "b5b06a1d5561eae0f11dbedb71a20bf0",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-15T17:00:00Z",
+      "completed": true,
+      "home_team": "Al-Ahli",
+      "away_team": "Al-Ettifaq",
+      "scores": [
+        {
+          "name": "Al-Ahli",
+          "score": "3"
+        },
+        {
+          "name": "Al-Ettifaq",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900854",
+      "espn_mac": "Al Ahli - Al Ettifaq",
       "espn_benzerlik": 1.0
     }
   ]
