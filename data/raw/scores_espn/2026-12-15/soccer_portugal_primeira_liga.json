@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-15T04:00:11Z",
+  "league": "soccer_portugal_primeira_liga",
+  "endpoint": "espn/por.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-14"
+    ]
+  },
+  "response": [
+    {
+      "id": "7f1ccd681d614d7a917e569c494ef297",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "commence_time": "2026-12-14T20:15:00Z",
+      "completed": true,
+      "home_team": "Benfica",
+      "away_team": "Braga",
+      "scores": [
+        {
+          "name": "Benfica",
+          "score": "3"
+        },
+        {
+          "name": "Braga",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401885368",
+      "espn_mac": "Benfica - Braga",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

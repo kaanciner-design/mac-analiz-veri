@@ -1697,5 +1697,389 @@
       }
     },
     "kayit_utc": "2026-12-13T05:41:26Z"
+  },
+  "2026-12-15": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "170e32e5c0094c39ceb17301c4b73875",
+            "lig": "soccer_saudi_arabia_pro_league",
+            "ev_sahibi": "Al-Hazem",
+            "deplasman": "Al-Qadsiah",
+            "baslama_utc": "2026-12-15T14:50:00Z",
+            "kod": "dep_gol",
+            "etiket": "Al-Qadsiah en az 1 gol atar",
+            "olasilik": 0.9209,
+            "olasilik_ham": 0.9209
+          },
+          {
+            "mac_id": "b5b06a1d5561eae0f11dbedb71a20bf0",
+            "lig": "soccer_saudi_arabia_pro_league",
+            "ev_sahibi": "Al-Ahli",
+            "deplasman": "Al-Ettifaq",
+            "baslama_utc": "2026-12-15T17:00:00Z",
+            "kod": "ev_gol",
+            "etiket": "Al-Ahli en az 1 gol atar",
+            "olasilik": 0.9115,
+            "olasilik_ham": 0.9115
+          },
+          {
+            "mac_id": "29491d82c4bf601a7416206316ceb66e",
+            "lig": "soccer_england_efl_cup",
+            "ev_sahibi": "Manchester City",
+            "deplasman": "Bradford City",
+            "baslama_utc": "2026-12-15T20:00:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.9235,
+            "olasilik_ham": 0.9235
+          }
+        ],
+        "olasilik": 0.7752,
+        "mantik": "Zirve takibindeki formda Al-Qadsiah ve eksiksiz Al-Ahli hücumda üretken; Manchester City'nin kupa randevusunda ise yüksek gol beklentisi maçta toplam iki veya daha fazla golü öne çıkarıyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Both Al-Qadsiah and Al-Ahli, who are in good form at the top of the table, have been productive in attack, while in Manchester City's cup meeting the high expected goals points toward 2 or more goals in the match.",
+          "es": "En la forma propia de la cima de la tabla, Al-Qadsiah y un Al-Ahli en plenitud de forma son productivos en ataque; y en el encuentro copero del Manchester City, la alta expectativa de goles hace destacar que el partido tenga 3 o más goles en total... \n\nWait, I need to be careful: the source says \"iki veya daha fazla\" which means \"two or more\" goals, not three. I must keep the meaning exact.\n\nCorrected translation:\n\nEn la forma de la cima de la tabla, Al-Qadsiah y un Al-Ahli impecable son productivos en ataque; y en el duelo copero del Manchester City, la alta expectativa de goles destaca que el partido tenga al menos 2 goles en total.",
+          "de": "Im Spitzenkampf sind Al-Qadsiah in Topform und Al-Ahli in der Offensive produktiv; beim Pokalduell von Manchester City deutet die hohe Torerwartung darauf hin, dass im Spiel eher 2 oder mehr Tore fallen.",
+          "fr": "Al-Qadsiah et Al-Ahli, en forme au sommet du classement, sont tous deux productifs offensivement ; quant à la rencontre de Manchester City en coupe, la forte attente de buts met en avant une probabilité de 2 buts ou plus dans la partie.",
+          "it": "Nella forma che li vede al vertice della classifica, Al-Qadsiah e l'Al-Ahli al completo sono produttivi in attacco; nell'incontro di coppa del Manchester City, invece, l'alta attesa di gol mette in primo piano la probabilità di 2 o più gol complessivi nella partita.",
+          "pt": "Al-Qadsiah, que está em boa fase na parte de cima da tabela, e o Al-Ahli, com seu ataque completo, são produtivos no ataque; já no duelo do Manchester City pela copa, a alta expectativa de gols destaca a probabilidade de 3 ou mais gols na partida."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "170e32e5c0094c39ceb17301c4b73875",
+            "lig": "soccer_saudi_arabia_pro_league",
+            "ev_sahibi": "Al-Hazem",
+            "deplasman": "Al-Qadsiah",
+            "baslama_utc": "2026-12-15T14:50:00Z",
+            "kod": "X2_ust15",
+            "etiket": "Al-Qadsiah kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.772,
+            "olasilik_ham": 0.772
+          },
+          {
+            "mac_id": "b5b06a1d5561eae0f11dbedb71a20bf0",
+            "lig": "soccer_saudi_arabia_pro_league",
+            "ev_sahibi": "Al-Ahli",
+            "deplasman": "Al-Ettifaq",
+            "baslama_utc": "2026-12-15T17:00:00Z",
+            "kod": "1X_ust15",
+            "etiket": "Al-Ahli kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7554,
+            "olasilik_ham": 0.7554
+          },
+          {
+            "mac_id": "29491d82c4bf601a7416206316ceb66e",
+            "lig": "soccer_england_efl_cup",
+            "ev_sahibi": "Manchester City",
+            "deplasman": "Bradford City",
+            "baslama_utc": "2026-12-15T20:00:00Z",
+            "kod": "1_fark2",
+            "etiket": "Manchester City en az 2 gol farkla kazanır",
+            "olasilik": 0.7293,
+            "olasilik_ham": 0.7293
+          },
+          {
+            "mac_id": "a8fc604cfe02da4c75c10bbef929e0d9",
+            "lig": "soccer_spain_copa_del_rey",
+            "ev_sahibi": "Zaragoza",
+            "deplasman": "Barcelona",
+            "baslama_utc": "2026-12-15T20:00:00Z",
+            "kod": "2_fark2",
+            "etiket": "Barcelona en az 2 gol farkla kazanır",
+            "olasilik": 0.7222,
+            "olasilik_ham": 0.7222
+          }
+        ],
+        "olasilik": 0.3071,
+        "mantik": "Suudi liginde formda Al-Qadsiah ve Al-Ahli sahadan puanla ayrılırken gollü maçlar izletir; Manchester City ile Barcelona kupa mücadelelerinde kadro kaliteleriyle en az iki farklı kazanmaya yakın.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "In the Saudi league, Al-Qadsiah and Al-Ahli are in good form and tend to produce high-scoring matches, while in cup clashes Manchester City and Barcelona, with their squad quality, are close to winning by at least two different margins.",
+          "es": "En la liga saudí, Al-Qadsiah y Al-Ahli, que están en forma, suelen separarse en el campo con puntos y ofrecen partidos con muchos goles; en las copas, Manchester City y Barcelona, gracias a la calidad de sus plantillas, están cerca de ganar al menos dos encuentros diferentes.",
+          "de": "In der saudischen Liga trennen sich Al-Qadsiah und Al-Ahli in Form-Spielen meist mit Punkten, und die Partien bieten viele Tore. Manchester City und Barcelona liegen in Pokalduellen mit ihrer Kaderqualität nahe an mindestens zwei unterschiedlichen Siegen.",
+          "fr": "En Saudi Pro League, Al-Qadsiah et Al-Ahli, en forme, se quittent généralement sur un match nul, tout en offrant des rencontres riches en buts ; en coupe, Manchester City et Barcelone, grâce à la qualité de leurs effectifs, sont proches de remporter au moins deux victoires différentes.",
+          "it": "In Arabia Saudita, Al-Qadsiah e Al-Ahli, in forma in campionato, tendono a dividersi i punti quando giocano in casa, con partite ricche di gol; Manchester City e Barcellona, nelle sfide di coppa, sono vicini a vincere almeno due partite diverse grazie alla qualità delle rose.",
+          "pt": "Na liga saudita, Al-Qadsiah e Al-Ahli estão em boa forma e costumam dividir pontos em jogos com muitos gols. Já Manchester City e Barcelona, em disputas de copa, têm elencos de qualidade que os aproximam de pelo menos duas vitórias diferentes."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "73092891c64fae82830a47ea5e80f5e5",
+            "lig": "soccer_spain_copa_del_rey",
+            "ev_sahibi": "CE Europa",
+            "deplasman": "Málaga",
+            "baslama_utc": "2026-12-15T18:00:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.541,
+            "olasilik_ham": 0.541
+          },
+          {
+            "mac_id": "29491d82c4bf601a7416206316ceb66e",
+            "lig": "soccer_england_efl_cup",
+            "ev_sahibi": "Manchester City",
+            "deplasman": "Bradford City",
+            "baslama_utc": "2026-12-15T20:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5537,
+            "olasilik_ham": 0.4944
+          },
+          {
+            "mac_id": "4139e69887e9ea5cee349d6204f44e4c",
+            "lig": "soccer_spain_copa_del_rey",
+            "ev_sahibi": "Antequera CF",
+            "deplasman": "Villarreal",
+            "baslama_utc": "2026-12-15T20:00:00Z",
+            "kod": "ev_gol",
+            "etiket": "Antequera CF en az 1 gol atar",
+            "olasilik": 0.5726,
+            "olasilik_ham": 0.5726
+          },
+          {
+            "mac_id": "a8fc604cfe02da4c75c10bbef929e0d9",
+            "lig": "soccer_spain_copa_del_rey",
+            "ev_sahibi": "Zaragoza",
+            "deplasman": "Barcelona",
+            "baslama_utc": "2026-12-15T20:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5931,
+            "olasilik_ham": 0.5295
+          },
+          {
+            "mac_id": "6e5ac4c4e60803d4e046287e4b65cfdc",
+            "lig": "soccer_spain_copa_del_rey",
+            "ev_sahibi": "FC Cartagena",
+            "deplasman": "Sevilla",
+            "baslama_utc": "2026-12-15T20:00:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5876,
+            "olasilik_ham": 0.5876
+          }
+        ],
+        "olasilik": 0.0598,
+        "mantik": "Rotasyonlu favorilere karşı alt lig ekipleri Antequera, Zaragoza ve Bradford City gol bulabilir; Málaga ile Sevilla karşılaşmalarında tarafların hücum performansı maçlarda toplam üç veya daha fazla golü destekliyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Against rotated favorites, lower-division sides Antequera, Zaragoza and Bradford City can find the net; in Málaga and Sevilla matches, both teams' attacking performance supports 3 or more goals in total.",
+          "es": "Frente a favoritos con rotaciones, los equipos de categorías inferiores Antequera, Zaragoza y Bradford City pueden encontrar gol; en los partidos entre Málaga y Sevilla, el rendimiento ofensivo de ambos equipos respalda un total de 3 goles o más.",
+          "de": "Gegen rotierende Favoriten können die Teams aus den unteren Ligen Antequera, Zaragoza und Bradford City Tore erzielen; bei den Duellen zwischen Málaga und Sevilla spricht die Angriffsleistung beider Seiten dafür, dass insgesamt 3 oder mehr Tore fallen.",
+          "fr": "Contre des favoris qui font tourner leurs effectifs, les équipes de rang inférieur Antequera, Saragosse et Bradford City peuvent marquer ; dans les rencontres entre Málaga et Séville, la performance offensive des deux camps laisse prévoir en moyenne 3 buts ou plus dans le match.",
+          "it": "Contro i favoriti con rotazioni, le squadre di categorie inferiori Antequera, Zaragoza e Bradford City possono segnare; negli incontri tra Málaga e Siviglia, il rendimento offensivo di entrambe le squadre sostiene una probabilità di 3 o più gol totali nelle partite.",
+          "pt": "Contra os favoritos com rodízio, as equipes de divisões inferiores Antequera, Zaragoza e Bradford City podem marcar gols; nos confrontos entre Málaga e Sevilha, o desempenho ofensivo das duas equipes sustenta a probabilidade de 3 gols ou mais no jogo."
+        }
+      }
+    },
+    "aday_mac": 9,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00675,
+    "ogrenme": {
+      "kg_var": {
+        "n": 39,
+        "tutan": 29,
+        "beklenen": 22.8,
+        "katsayi": 1.12
+      }
+    },
+    "kayit_utc": "2026-12-15T04:08:52Z"
+  },
+  "2026-12-16": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "f5a85fcc3536fea2e496c940c45b775b",
+            "lig": "soccer_saudi_arabia_pro_league",
+            "ev_sahibi": "Al-Fayha",
+            "deplasman": "Al-Nassr",
+            "baslama_utc": "2026-12-16T17:30:00Z",
+            "kod": "dep_gol",
+            "etiket": "Al-Nassr en az 1 gol atar",
+            "olasilik": 0.9266,
+            "olasilik_ham": 0.9266
+          },
+          {
+            "mac_id": "fb79a90fb9fd381a5d8d65c8b5f23925",
+            "lig": "soccer_spain_copa_del_rey",
+            "ev_sahibi": "Reus FC Reddis",
+            "deplasman": "Real Sociedad",
+            "baslama_utc": "2026-12-16T18:00:00Z",
+            "kod": "dep_gol",
+            "etiket": "Real Sociedad en az 1 gol atar",
+            "olasilik": 0.9209,
+            "olasilik_ham": 0.9209
+          },
+          {
+            "mac_id": "130dd42bd25c17cb1cec6e32f76ccb59",
+            "lig": "soccer_spain_copa_del_rey",
+            "ev_sahibi": "Arosa",
+            "deplasman": "Atlético Madrid",
+            "baslama_utc": "2026-12-16T20:00:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.8693,
+            "olasilik_ham": 0.8693
+          }
+        ],
+        "olasilik": 0.7418,
+        "mantik": "Al-Nassr beş maçlık galibiyet serisiyle yüksek hücum gücüne sahip; Real Sociedad ve Atletico Madrid kupada güçsüz rakipleri önünde bol pozisyon üreterek gol barajını aşacaktır.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Al-Nassr enters with a five-match winning streak and strong attacking power; Real Sociedad and Atletico Madrid, facing weaker cup opponents, will create plenty of chances and are likely to pass the 3-or-more-goals mark.",
+          "es": "Al-Nassr llega con una racha de cinco victorias seguidas y una alta capacidad ofensiva; Real Sociedad y Atlético de Madrid, frente a rivales débiles en la copa, generarán muchas ocasiones y superarán la barrera de los 3 o más goles.",
+          "de": "Al-Nassr hat mit einer Siegesserie von fünf Spielen eine hohe Offensivstärke. Real Sociedad und Atletico Madrid werden im Pokal gegen schwächere Gegner zahlreiche Chancen herausspielen und die Marke von 3 oder mehr Toren überschreiten.",
+          "fr": "Al-Nassr, avec une série de cinq victoires consécutives, possède une forte puissance offensive ; Real Sociedad et Atletico Madrid, face à des adversaires faibles en coupe, créeront de nombreuses occasions et dépasseront la barre des 3 buts ou plus.",
+          "it": "Al-Nassr, con una serie di cinque vittorie consecutive, dispone di un'elevata capacità offensiva; Real Sociedad e Atletico Madrid, creando numerose occasioni davanti ad avversari deboli in coppa, dovrebbero superare la soglia dei 3 o più gol.",
+          "pt": "Al-Nassr vem de uma sequência de cinco vitórias e tem alto poder ofensivo; Real Sociedad e Atletico Madrid, diante de adversários fracos na copa, devem criar muitas chances e superar a marca de 3 ou mais gols."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "f5a85fcc3536fea2e496c940c45b775b",
+            "lig": "soccer_saudi_arabia_pro_league",
+            "ev_sahibi": "Al-Fayha",
+            "deplasman": "Al-Nassr",
+            "baslama_utc": "2026-12-16T17:30:00Z",
+            "kod": "2",
+            "etiket": "Al-Nassr kazanır",
+            "olasilik": 0.7454,
+            "olasilik_ham": 0.7454
+          },
+          {
+            "mac_id": "fb79a90fb9fd381a5d8d65c8b5f23925",
+            "lig": "soccer_spain_copa_del_rey",
+            "ev_sahibi": "Reus FC Reddis",
+            "deplasman": "Real Sociedad",
+            "baslama_utc": "2026-12-16T18:00:00Z",
+            "kod": "X2_ust15",
+            "etiket": "Real Sociedad kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7788,
+            "olasilik_ham": 0.7788
+          },
+          {
+            "mac_id": "8c1f815d46236f55d8535b7d0dfe9b2a",
+            "lig": "soccer_spain_copa_del_rey",
+            "ev_sahibi": "CD Castellón",
+            "deplasman": "Albacete",
+            "baslama_utc": "2026-12-16T18:00:00Z",
+            "kod": "1X_ust15",
+            "etiket": "CD Castellón kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.6777,
+            "olasilik_ham": 0.6777
+          },
+          {
+            "mac_id": "130dd42bd25c17cb1cec6e32f76ccb59",
+            "lig": "soccer_spain_copa_del_rey",
+            "ev_sahibi": "Arosa",
+            "deplasman": "Atlético Madrid",
+            "baslama_utc": "2026-12-16T20:00:00Z",
+            "kod": "2_ust15",
+            "etiket": "Atlético Madrid kazanır ve maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7563,
+            "olasilik_ham": 0.7563
+          }
+        ],
+        "olasilik": 0.2976,
+        "mantik": "Kupaya odaklanan Atletico Madrid ile Real Sociedad avantajlı konumda; Castellon evindeki müthiş kupa formunu korurken, liderlik peşindeki formda Al-Nassr kazanmaya oldukça yakın görünüyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Atletico Madrid and Real Sociedad, both focused on the cup, hold the advantage; while Castellon maintains its excellent cup form at home, Al-Nassr, in form and chasing the lead, looks very close to winning.",
+          "es": "Atlético Madrid y Real Sociedad, centradas en la copa, se encuentran en una posición ventajosa; mientras que el Castellón mantiene su excelente racha de copa en casa, el Al-Nassr, en su busca del liderato y con buena forma, parece muy cerca de ganar.",
+          "de": "Atletico Madrid und Real Sociedad sind mit Blick auf den Pokal im Vorteil; Castellón hält seine starke Pokalform zu Hause, während Al-Nassr, die in Form und auf der Jagd nach der Tabellenspitze sind, dem Sieg sehr nahe zu sein scheinen.",
+          "fr": "Atletico Madrid et Real Sociedad abordent la coupe avec un avantage, tandis que Castellon, fort de son excellente forme en coupe à domicile, conserve son élan ; Al-Nassr, en pleine course au sommet, semble tout près de la victoire.",
+          "it": "Atletico Madrid e Real Sociedad sono in una posizione di vantaggio, concentrate sulla coppa; mentre il Castellon mantiene la sua eccellente forma in coppa tra le mura di casa, l'Al-Nassr, in buona forma e in lotta per la vetta, sembra molto vicino alla vittoria.",
+          "pt": "Atlético Madrid e Real Sociedad, focados na copa, estão em posição vantajosa; o Castellón mantém a excelente forma em casa, enquanto o Al-Nassr, em boa fase na disputa pela liderança, parece bem próximo de vencer."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "f83e7ae648d3630d3faf7754b8928b19",
+            "lig": "soccer_saudi_arabia_pro_league",
+            "ev_sahibi": "Al-Fateh",
+            "deplasman": "Al-Kholood",
+            "baslama_utc": "2026-12-16T14:30:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5114,
+            "olasilik_ham": 0.5114
+          },
+          {
+            "mac_id": "74cf1b24b3733833e8559ceb41ad061f",
+            "lig": "soccer_england_efl_cup",
+            "ev_sahibi": "Liverpool",
+            "deplasman": "Bournemouth",
+            "baslama_utc": "2026-12-16T20:00:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.575,
+            "olasilik_ham": 0.575
+          },
+          {
+            "mac_id": "f639a408825a6c9a3649f0f59a154166",
+            "lig": "soccer_spain_copa_del_rey",
+            "ev_sahibi": "Rayo Majadahonda",
+            "deplasman": "CA Osasuna",
+            "baslama_utc": "2026-12-16T20:00:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5672,
+            "olasilik_ham": 0.5672
+          },
+          {
+            "mac_id": "d13f28ebaf146721743051a28a78e84e",
+            "lig": "soccer_italy_coppa_italia",
+            "ev_sahibi": "Napoli",
+            "deplasman": "Fiorentina",
+            "baslama_utc": "2026-12-16T20:00:00Z",
+            "kod": "1",
+            "etiket": "Napoli kazanır",
+            "olasilik": 0.546,
+            "olasilik_ham": 0.546
+          },
+          {
+            "mac_id": "f5a85fcc3536fea2e496c940c45b775b",
+            "lig": "soccer_saudi_arabia_pro_league",
+            "ev_sahibi": "Al-Fayha",
+            "deplasman": "Al-Nassr",
+            "baslama_utc": "2026-12-16T17:30:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5998,
+            "olasilik_ham": 0.5355
+          }
+        ],
+        "olasilik": 0.0546,
+        "mantik": null,
+        "kaynak": "yapay_zeka+kural"
+      }
+    },
+    "aday_mac": 13,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00838,
+    "ogrenme": {
+      "kg_var": {
+        "n": 39,
+        "tutan": 29,
+        "beklenen": 22.8,
+        "katsayi": 1.12
+      }
+    },
+    "kayit_utc": "2026-12-15T04:09:43Z"
   }
 }
