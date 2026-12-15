@@ -1,687 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-15T19:30:45Z",
-  "mac_sayisi": 20,
+  "guncelleme_utc": "2026-12-15T20:30:42Z",
+  "mac_sayisi": 16,
   "maclar": [
-    {
-      "mac_id": "29491d82c4bf601a7416206316ceb66e",
-      "lig": "soccer_england_efl_cup",
-      "ev_sahibi": "Manchester City",
-      "deplasman": "Bradford City",
-      "baslama_utc": "2026-12-15T20:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.8787,
-        "X": 0.0814,
-        "2": 0.04
-      },
-      "tahmin": "1",
-      "guven": 0.7973,
-      "alt_ust": null,
-      "ai_metin": "Manchester City, iç sahada oynayacağı bu maçta net biçimde önde: kazanma olasılığı %88 ve Bradford City'nin %4 seviyesinde kalıyor. Ancak City'nin son 5 maçta yalnızca 1 galibiyet alması ve 3 beraberlik yapması, favoriliğin tam bir üstünlüğe dönüşmediğini gösteriyor; bu yüzden maç, beklenenden daha dengeli geçebilir. Güçlü tahmin listesine alınmamasının nedeni, sonucun geniş ölçüde beklendiği ve belirsizliğin normalin üzerinde olmasıdır.",
-      "ai_metinler": {
-        "en": "Manchester City holds a clear advantage in this home match: their probability of winning is 88%, while Bradford City's stands at 4%. However, City's recent form, with just 1 win and 3 draws in their last 5 matches, suggests that their favouritism has not translated into complete dominance, so the match could be more balanced than expected. It has not been included in the strong picks list because the outcome is broadly anticipated, yet the level of uncertainty is higher than usual.",
-        "es": "Manchester City, ev sahibi olarak oynayacağı bu maçta net biçimde önde: galibiyet olasılığı %88, Bradford City'nin olasılığı ise %4. Ancak City'nin son 5 maçta yalnızca 1 galibiyet alması ve 3 beraberlik yapması, favoriliğin tam bir üstünlüğe dönüşmediğini gösteriyor; bu nedenle maç, beklenenden daha dengeli geçebilir. Maçın güçlü tahmin listesine alınmamasının nedeni, sonucun geniş ölçüde beklendiği ve belirsizliğin normalin üzerinde olmasıdır.",
-        "de": "Manchester City ist in diesem Spiel auf eigenem Platz klar im Vorteil: Die Wahrscheinlichkeit für einen Sieg liegt bei 88%, während Bradford City nur auf 4% kommt. Allerdings hat City in den letzten 5 Spielen nur 1 Sieg und 3 Unentschieden geholt, was zeigt, dass der Favoritenstatus keine klare Überlegenheit mehr bedeutet; die Partie könnte daher ausgeglichener verlaufen als erwartet. Dass das Spiel nicht in die Liste der starken Vorhersagen aufgenommen wurde, liegt daran, dass der Ausgang weitgehend erwartet wird und die Unsicherheit über dem Normalwert liegt.",
-        "fr": "Manchester City, qui jouera ce match à domicile, est nettement favori : la probabilité de victoire est de 88 % et celle de Bradford City reste à 4 %. Cependant, avec seulement 1 victoire et 3 matchs nuls lors de ses 5 dernières rencontres, City n'a pas affiché une supériorité totale, si bien que la rencontre pourrait être plus équilibrée que prévu. Si ce match n'a pas été retenu dans la liste des pronostics forts, c'est parce que le résultat est largement attendu tandis que l'incertitude reste supérieure à la normale.",
-        "it": "Manchester City, bu maçta iç sahada oynayacağı için net biçimde önde: galibiyet olasılığı %88, Bradford City'nin olasılığı ise %4. Ancak City'nin son 5 maçta yalnızca 1 galibiyet alıp 3 beraberlik yapması, favoriliğin tam bir üstünlüğe dönüşmediğini gösteriyor; bu nedenle maç beklenenden daha dengeli geçebilir. Maçın güçlü tahmin listesine alınmamasının nedeni, sonucun geniş ölçüde beklendiği ve belirsizliğin normalin üzerinde olmasıdır.",
-        "pt": "Manchester City, em casa, aparece claramente à frente nesta partida: a probabilidade de vitória é de 88%, enquanto a do Bradford City permanece em 4%. No entanto, o fato de o City ter vencido apenas 1 de seus últimos 5 jogos, com 3 empates, mostra que a vantagem de favorito não se transformou em domínio total; por isso, a partida pode ser mais equilibrada do que o esperado. O motivo de não ter sido incluído na lista de palpites fortes é que o resultado é amplamente previsto, mas a incerteza está acima do normal."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_epl",
-              "rakip": "Chelsea",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 3,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-08",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Barcelona",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_epl",
-              "rakip": "Brentford",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-02",
-              "lig": "soccer_epl",
-              "rakip": "Leeds United",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_epl",
-              "rakip": "Arsenal",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 3,
-            "maglubiyet": 1,
-            "atilan": 9,
-            "yenilen": 8,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 3,
-            "maglubiyet": 1,
-            "atilan": 8,
-            "yenilen": 7,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 8,
-            "yenilen": 10,
-            "ust25": 4
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_england_league1",
-              "rakip": "Doncaster Rovers",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 1,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 2,
-            "yenilen": 2,
-            "ust25": 1
-          },
-          "ic_saha": {
-            "mac": 1,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 2,
-            "yenilen": 2,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 0,
-            "galibiyet": 0,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 0,
-            "yenilen": 0,
-            "ust25": 0
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-14T05:37:27Z",
-        "son_utc": "2026-12-15T04:00:11Z",
-        "ilk": {
-          "1": 0.8787,
-          "X": 0.0814,
-          "2": 0.04
-        },
-        "son": {
-          "1": 0.8761,
-          "X": 0.0826,
-          "2": 0.0413
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": true,
-        "secildi": true,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": true
-    },
-    {
-      "mac_id": "4139e69887e9ea5cee349d6204f44e4c",
-      "lig": "soccer_spain_copa_del_rey",
-      "ev_sahibi": "Antequera CF",
-      "deplasman": "Villarreal",
-      "baslama_utc": "2026-12-15T20:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.1278,
-        "X": 0.1915,
-        "2": 0.6806
-      },
-      "tahmin": "2",
-      "guven": 0.4891,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.592,
-          "alt": 0.408
-        },
-        "tahmin": "ust",
-        "guven": 0.184,
-        "kaynak_sayisi": 4
-      },
-      "ai_metin": "Villarreal, deplasmanda da olsa bu Kral Kupası eşleşmesinde belirgin bir favori: kazanma olasılığı %68, Antequera'nın %13. Villarreal son 5 maçını kazandı ve bu maçların üçünde 3 veya daha fazla gol çıktığı için, golün çok olacağı bir karşılaşma bekleniyor. Maç güçlü tahmin listesine alındı; olasılık seçim aralığında ve eleme koşullarından hiçbiri yok, ancak görüş farkı yüksek olduğundan dikkatli okunmalı.",
-      "ai_metinler": {
-        "en": "Villarreal is a clear favorite in this Copa del Rey tie despite playing away: their probability of winning is 68%, compared with 13% for Antequera. Villarreal have won their last 5 matches, and in three of those matches there were 3 or more goals, so a high-scoring game is expected. The match has been included in the strong prediction list; the probability falls within the selection range and none of the elimination conditions apply, but because the disagreement in views is high, it should be read carefully.",
-        "es": "Villarreal, de visitante, es claramente el favorito en este partido de Copa del Rey: su probabilidad de ganar es del 68%, frente al 13% del Antequera. Villarreal ha ganado sus últimos 5 partidos y, como en tres de ellos se marcaron 3 goles o más, se espera un encuentro con muchos goles. El partido ha sido incluido en la lista de pronósticos fuertes; la probabilidad está dentro del rango de selección y no se cumple ninguna de las condiciones de eliminación, pero como la diferencia de opiniones es alta, debe leerse con cautela.",
-        "de": "Villarreal ist trotz Auswärtsspiel in diesem Copa-del-Rey-Duell ein klarer Favorit: Die Wahrscheinlichkeit für einen Sieg liegt bei 68%, für Antequera bei 13%. Villarreal hat die letzten 5 Spiele gewonnen, und da in drei dieser Partien 3 oder mehr Tore fielen, wird auch in dieser Begegnung mit vielen Treffern gerechnet. Das Spiel wurde in die Liste der starken Prognosen aufgenommen; die Wahrscheinlichkeit liegt im Auswahlbereich, und keine der Ausschlussbedingungen trifft zu. Da die Einschätzungen jedoch stark auseinandergehen, sollte man diese Bewertung mit Vorsicht lesen.",
-        "fr": "Villarreal, déplacement oblige, reste un favori net pour ce match de Coupe du Roi : probabilité de victoire de 68 %, contre 13 % pour Antequera. Villarreal a remporté ses 5 derniers matchs, et comme trois de ces rencontres ont vu 3 buts ou plus, une rencontre riche en buts est attendue. Le match a été inscrit dans la liste des pronostics forts ; la probabilité se situe dans la fourchette de sélection et aucune des conditions d'élimination ne s'applique. Toutefois, l'écart d'opinion étant élevé, cette évaluation doit être lue avec prudence.",
-        "it": "Villarreal, in trasferta, è comunque un chiaro favorito in questo match di Coppa del Re: probabilità di vittoria del 68%, contro il 13% dell'Antequera. Il Villarreal ha vinto le ultime 5 partite e, poiché in tre di queste sono usciti 3 o più gol, ci si aspetta un incontro ricco di reti. La partita è stata inserita nella lista delle previsioni forti; la probabilità rientra nell'intervallo di selezione e non ricorre nessuna delle condizioni di esclusione, ma poiché la divergenza di opinioni è elevata, va letta con attenzione.",
-        "pt": "Villarreal, deslocamento e tudo, é um claro favorito neste confronto da Copa do Rei: a probabilidade de vitória é de 68%, contra 13% do Antequera. O Villarreal venceu seus últimos 5 jogos e, como em três desses jogos saíram 3 ou mais gols, espera-se um confronto com muitos gols. A partida foi incluída na lista de previsões fortes; a probabilidade está dentro da faixa de seleção e nenhuma das condições de eliminação se aplica, mas, como a divergência de opiniões é alta, a leitura deve ser feita com cautela."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Rayo Vallecano",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-08",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Sabah FK",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Sociedad",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Celta Vigo",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-25",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Slavia Praha",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 5,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 12,
-            "yenilen": 4,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 11,
-            "yenilen": 9,
-            "ust25": 3
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 10,
-            "yenilen": 9,
-            "ust25": 4
-          }
-        }
-      },
-      "hareket": null,
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "a8fc604cfe02da4c75c10bbef929e0d9",
-      "lig": "soccer_spain_copa_del_rey",
-      "ev_sahibi": "Zaragoza",
-      "deplasman": "Barcelona",
-      "baslama_utc": "2026-12-15T20:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.0431,
-        "X": 0.086,
-        "2": 0.8709
-      },
-      "tahmin": "2",
-      "guven": 0.7849,
-      "alt_ust": null,
-      "ai_metin": "Barcelona, deplasmanda oynayacağı bu Kral Kupası maçında belirgin favori; olasılıklar Barça'nın %87 ile kazanacağına işaret ediyor. Barcelona'nın son beş maçtaki kusursuz seyri (5 galibiyet, 19 gol attı, 4 gol yedi) ve deplasmandaki güçlü formu bu tabloyu destekliyor. Maç bu kadar tek taraflı görünse de, güçlü tahmin listesine alınmamasının nedeni sonucun herkesçe beklenmesi; belirsizlik de normalden yüksek olduğu için sonucu kesin saymak doğru olmaz.",
-      "ai_metinler": {
-        "en": "Barcelona is the clear favorite in this away Copa del Rey match; the probabilities point to a 87% chance that Barça will win. Barcelona's flawless recent run (5 wins, 19 goals scored, 4 goals conceded in the last five matches) and strong away form support this picture. Even though the match looks so one-sided, it has not been included in the strong prediction list because the outcome is widely expected; and since uncertainty is higher than usual, it would not be right to treat the result as certain.",
-        "es": "Barcelona, deplasmanda oynayacağı bu Copa del Rey maçında claro favorito; las probabilidades indican que el Barça ganará con un 87%. La trayectoria impecable del Barcelona en los últimos cinco partidos (5 victorias, 19 goles marcados, 4 goles recibidos) y su sólida forma como visitante respaldan este panorama. Aunque el encuentro parezca tan unilateral, que no haya sido incluido en la lista de pronósticos destacados se debe a que el resultado es esperado por todos; y como la incertidumbre también es superior a lo normal, no sería correcto dar el resultado por seguro.",
-        "de": "Barcelona ist in diesem Auswärtsspiel des Königspokals klarer Favorit; die Wahrscheinlichkeiten deuten darauf hin, dass Barça das Spiel mit 87% gewinnen wird. Die makellose Serie Barcelonas in den letzten fünf Partien (5 Siege, 19 erzielte Tore, 4 Gegentore) und die starke Auswärtsform stützen dieses Bild. Auch wenn die Partie so einseitig wirkt, liegt der Grund dafür, dass sie nicht auf die Liste der starken Vorhersagen gesetzt wurde, darin, dass das Ergebnis von allen erwartet wird; da die Unsicherheit zudem höher als üblich ist, wäre es nicht richtig, das Ergebnis als sicher anzusehen.",
-        "fr": "Barcelone est le grand favori de ce match de Coupe du Roi qu'il joue à l'extérieur ; les probabilités indiquent que le Barça l'emportera à 87 %. La série sans faute du Barça lors de ses cinq derniers matchs (5 victoires, 19 buts marqués, 4 buts encaissés) et sa solide forme à l'extérieur soutiennent cette évaluation. Même si la rencontre semble aussi à sens unique, si elle n'a pas été retenue dans la liste des pronostics forts, c'est parce que l'issue est attendue de tous ; or, l'incertitude étant plus élevée que la normale, il ne serait pas juste de considérer le résultat comme acquis.",
-        "it": "Barcelona è nettamente favorita in questa partita di Coppa del Re giocata in trasferta; le probabilità indicano che il Barça vincerà con l'87%. Il percorso impeccabile del Barcellona nelle ultime cinque partite (5 vittorie, 19 gol segnati, 4 gol subiti) e la sua solida forma in trasferta sostengono questo quadro. Anche se la partita appare così a senso unico, non è stata inserita nell'elenco delle previsioni forti perché l'esito è dato per scontato da tutti; inoltre, poiché l'incertezza è superiore al normale, non sarebbe corretto considerare il risultato come certo.",
-        "pt": "Barcelona é o favorito claro nesta partida da Copa do Rei, que disputará como visitante; as probabilidades indicam que o Barça vencerá com 87%. A campanha impecável do Barcelona nas últimas cinco partidas (5 vitórias, 19 gols marcados, 4 gols sofridos) e a forte atuação fora de casa sustentam esse cenário. Embora a partida pareça tão unilateral, ela não foi incluída na lista de previsões fortes porque o resultado é amplamente esperado; como a incerteza também está acima do normal, não seria correto considerar o resultado como certo."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Málaga",
-              "ic_saha": false,
-              "atilan": 6,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-08",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Manchester City",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Celta Vigo",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-02",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Atlético Madrid",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Deportivo La Coruña",
-              "ic_saha": false,
-              "atilan": 5,
-              "yenilen": 1,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 5,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 19,
-            "yenilen": 4,
-            "ust25": 5
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 5,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 14,
-            "yenilen": 5,
-            "ust25": 5
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 19,
-            "yenilen": 7,
-            "ust25": 5
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-14T05:37:27Z",
-        "son_utc": "2026-12-15T04:00:11Z",
-        "ilk": {
-          "1": 0.0431,
-          "X": 0.086,
-          "2": 0.8709
-        },
-        "son": {
-          "1": 0.0504,
-          "X": 0.0918,
-          "2": 0.8578
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": true,
-        "secildi": true,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "6e5ac4c4e60803d4e046287e4b65cfdc",
-      "lig": "soccer_spain_copa_del_rey",
-      "ev_sahibi": "FC Cartagena",
-      "deplasman": "Sevilla",
-      "baslama_utc": "2026-12-15T20:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.1639,
-        "X": 0.2184,
-        "2": 0.6177
-      },
-      "tahmin": "2",
-      "guven": 0.3993,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5876,
-          "alt": 0.4124
-        },
-        "tahmin": "ust",
-        "guven": 0.1752,
-        "kaynak_sayisi": 6
-      },
-      "ai_metin": "Sevilla, deplasmanda Cartagena'yı 0.62 olasılıkla kazanmaya en yakın takım; bu, belirgin bir favori anlamına geliyor. Sevilla'nın son beş maçta yenilmemesi ve 11 gol atıp 4 gol yemesi güçlü formunu gösteriyor, ancak deplasmandaki son beş maçta iki mağlubiyeti ve 12 gol yemesi savunmasındaki dalgalanmayı akla getiriyor. Maç, 3 veya daha fazla gol ihtimalinin (%59) hafif üstünde olmasıyla gollü geçebilir. Bu tahmin, geçmişte bu güven seviyesindeki tahminlerin yüksek isabet oranına sahip olduğu için güçlü tahmin listesine alındı.",
-      "ai_metinler": {
-        "es": "Sevilla es el equipo más cercano a ganar a Cartagena como visitante, con una probabilidad de 0.62; esto significa que es un claro favorito. La forma reciente de Sevilla es sólida: no ha perdido en sus últimos cinco partidos y ha marcado 11 goles y recibido 4. Sin embargo, sus dos derrotas como visitante en los últimos cinco partidos y los 12 goles recibidos fuera de casa apuntan a cierta inestabilidad en su defensa. El partido podría ser goleado, ya que la probabilidad de 3 goles o más (59%) está ligeramente por encima de la mitad. Esta predicción se incluyó en la lista de predicciones sólidas porque, en el pasado, las predicciones con este nivel de confianza han tenido una alta tasa de acierto.",
-        "de": "Sevilla ist im Auswärtsspiel bei Cartagena mit einer Wahrscheinlichkeit von 0,62 der Mannschaft, die am ehesten gewinnt; das bedeutet einen deutlichen Favoriten. Dass Sevilla in den letzten fünf Spielen ungeschlagen blieb und dabei 11 Tore erzielte und 4 Gegentore kassierte, zeigt starke Form. Die zwei Niederlagen und 12 Gegentore in den letzten fünf Auswärtsspielen deuten jedoch auf Schwankungen in der Defensive hin. Die Partie könnte torreich verlaufen, da die Wahrscheinlichkeit für 3 oder mehr Tore mit 59% leicht über dem Mittelwert liegt. Diese Einschätzung wurde in die Liste der starken Vorhersagen aufgenommen, da Vorhersagen mit diesem Vertrauensniveau in der Vergangenheit eine hohe Trefferquote hatten.",
-        "fr": "Séville, en déplacement, est l'équipe la plus proche de la victoire face à Carthagène, avec une probabilité de 0,62 ; cela en fait un favori net. La belle forme de Séville se confirme par cinq matchs sans défaite lors des cinq dernières rencontres, avec 11 buts marqués et 4 encaissés, mais ses deux défaites et les 12 buts encaissés à l'extérieur sur les cinq derniers matchs à l'extérieur rappellent une défense irrégulière. La rencontre pourrait être riche en buts, la probabilité de 3 buts ou plus (59 %) étant légèrement supérieure à la moyenne. Cette prévision a été retenue dans la liste des pronostics solides, car les prévisions affichant ce niveau de confiance ont par le passé enregistré un taux de réussite élevé.",
-        "it": "Il Siviglia è la squadra più vicina a vincere in trasferta contro il Cartagena con una probabilità di 0.62, il che indica un chiaro favorito. L'imbattibilità del Siviglia nelle ultime cinque partite e i 11 gol segnati contro 4 subiti mostrano una forma solida, ma le due sconfitte e i 12 gol subiti nelle ultime cinque trasferte richiamano un'instabilità difensiva. La partita potrebbe essere ricca di gol, con una probabilità di 3 o più gol leggermente superiore (59%). Questa previsione è stata inserita nell'elenco delle previsioni forti perché, in passato, previsioni con questo livello di fiducia hanno avuto un alto tasso di successo.",
-        "pt": "O Sevilla é a equipe mais próxima de vencer o Cartagena como visitante, com probabilidade de 0,62; isso significa que ele é um claro favorito. A ausência de derrotas nos últimos cinco jogos e os 11 gols marcados contra 4 sofridos mostram a forte fase da equipe, mas as duas derrotas como visitante nos últimos cinco jogos e os 12 gols sofridos lembram a instabilidade defensiva fora de casa. A partida pode ter muitos gols, com probabilidade de 3 ou mais gols de 59%, um pouco acima da metade. Essa previsão foi incluída na lista de previsões fortes porque, no passado, previsões com este nível de confiança tiveram alta taxa de acerto.",
-        "en": "Sevilla is the team closest to winning the away match against Cartagena with a probability of 0.62; this points to a clear favorite. Sevilla's unbeaten run over its last five matches, scoring 11 goals and conceding 4, shows strong form, though two defeats and 12 goals conceded in its last five away matches suggest some inconsistency at the back. The match may well be high-scoring, with the probability of 3 or more goals at 59%, slightly above the midpoint. This prediction was placed on the strong predictions list because predictions at this confidence level have had a high accuracy rate in the past."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-11",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Elche CF",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-07",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Málaga",
-              "ic_saha": true,
-              "atilan": 6,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Sociedad",
-              "ic_saha": false,
-              "atilan": 4,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Betis",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-06",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Alavés",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 3,
-            "maglubiyet": 0,
-            "atilan": 11,
-            "yenilen": 4,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 0,
-            "atilan": 9,
-            "yenilen": 2,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 9,
-            "yenilen": 12,
-            "ust25": 4
-          }
-        }
-      },
-      "hareket": null,
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "d7334e002b77c52a10dbab01c7ea4c8e",
-      "lig": "soccer_italy_coppa_italia",
-      "ev_sahibi": "Bologna",
-      "deplasman": "Palermo",
-      "baslama_utc": "2026-12-15T20:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.622,
-        "X": 0.2255,
-        "2": 0.1525
-      },
-      "tahmin": "1",
-      "guven": 0.3965,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5238,
-          "alt": 0.4762
-        },
-        "tahmin": "ust",
-        "guven": 0.0476,
-        "kaynak_sayisi": 6
-      },
-      "ai_metin": "Bologna, iç sahada son dört maçında 2 galibiyet, 1 beraberlik ve 1 mağlubiyetle yakın bir form tutturuyor; bu nedenle %62 olasılıkla ev sahibi önde görünüyor, ancak Palermo'nun %15'lik ihtimali de göz ardı edilemez. Maçın güçlü tahmin listesine alınma nedeni, yüksek olasılık aralığında olması ve eleme koşullarının bulunmamasıdır.",
-      "ai_metinler": {
-        "en": "Bologna has put together a close home form over its last four matches, with 2 wins, 1 draw and 1 defeat, so the hosts appear to be ahead with a 62% probability, though Palermo's 15% chance cannot be ignored. The reason this match made the strong-probability list is that it falls within the high probability range and has no elimination conditions.",
-        "es": "En su últimos cuatro partidos como local, el Bolonia ha logrado 2 victorias, 1 empate y 1 derrota, por lo que mantiene una forma equilibrada; por ello, el equipo local aparece como favorito con una probabilidad del 62%, aunque la probabilidad del 15% del Palermo tampoco puede descartarse. La razón por la que el partido figura en la lista de pronósticos destacados es que se sitúa en un rango de alta probabilidad y no presenta condiciones de descarte.",
-        "de": "Bologna hat auf eigenem Platz in seinen letzten vier Spielen 2 Siege, 1 Unentschieden und 1 Niederlage erzielt und zeigt damit eine ausgeglichene Form; daher erscheint der Heimverein mit einer Wahrscheinlichkeit von 62% im Vorteil, doch auch die Wahrscheinlichkeit von 15% für Palermo darf nicht übersehen werden. Dass die Partie in die Liste der starken Einschätzungen aufgenommen wurde, liegt an ihrem hohen Wahrscheinlichkeitsbereich und daran, dass keine Ausschlussbedingungen vorliegen.",
-        "fr": "Bologne, à domicile, affiche une forme proche sur ses quatre derniers matchs avec 2 victoires, 1 match nul et 1 défaite ; ainsi, l'équipe locale apparaît devant avec une probabilité de 62 %, mais la probabilité de 15 % pour Palerme ne peut pas non plus être ignorée. La raison pour laquelle cette rencontre figure dans la liste des pronostics forts est sa probabilité élevée et l'absence de conditions d'élimination.",
-        "it": "Il Bologna, in casa, nelle ultime quattro partite ha registrato 2 vittorie, 1 pareggio e 1 sconfitta, mostrando una forma piuttosto equilibrata; per questo la squadra di casa appare in vantaggio con una probabilità del 62%, ma non si può ignorare la probabilità del 15% per il Palermo. La partita è stata inserita nell'elenco delle previsioni più solide perché rientra in un intervallo di probabilità elevato e non presenta condizioni di esclusione.",
-        "pt": "O Bologna, em casa, tem uma forma recente equilibrada: nos últimos quatro jogos, 2 vitórias, 1 empate e 1 derrota; por isso, com 62% de probabilidade, o time da casa aparece na frente, mas a chance de 15% do Palermo também não pode ser ignorada. A partida entrou na lista de destaques de alta probabilidade porque está dentro de uma faixa de probabilidade elevada e não há condições de eliminação."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Como",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-04",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "AS Roma",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-27",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Venezia",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Udinese",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-07",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Parma",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 5,
-            "yenilen": 4,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 5,
-            "yenilen": 5,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 9,
-            "yenilen": 5,
-            "ust25": 3
-          }
-        },
-        "deplasman": null
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-14T05:37:27Z",
-        "son_utc": "2026-12-15T04:00:11Z",
-        "ilk": {
-          "1": 0.622,
-          "X": 0.2255,
-          "2": 0.1525
-        },
-        "son": {
-          "1": 0.5892,
-          "X": 0.2405,
-          "2": 0.1703
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": true,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "f83e7ae648d3630d3faf7754b8928b19",
       "lig": "soccer_saudi_arabia_pro_league",
@@ -2370,6 +1690,164 @@
       "baglam": null,
       "secim": null,
       "ucretsiz": false
+    },
+    {
+      "mac_id": "55386e8f44342460292aa8ab6ad76735",
+      "lig": "soccer_england_efl_cup",
+      "ev_sahibi": "Fleetwood Town",
+      "deplasman": "Everton",
+      "baslama_utc": "2026-12-17T20:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_england_league2",
+              "rakip": "Crawley Town",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-14",
+              "lig": "soccer_england_league2",
+              "rakip": "Tranmere Rovers",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 2,
+            "yenilen": 2,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 1,
+            "yenilen": 2,
+            "ust25": 1
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-13",
+              "lig": "soccer_epl",
+              "rakip": "Brighton and Hove Albion",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_epl",
+              "rakip": "Fulham",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-02",
+              "lig": "soccer_epl",
+              "rakip": "Aston Villa",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_epl",
+              "rakip": "Liverpool",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-23",
+              "lig": "soccer_epl",
+              "rakip": "Brentford",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 4,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 0,
+            "beraberlik": 2,
+            "maglubiyet": 3,
+            "atilan": 5,
+            "yenilen": 11,
+            "ust25": 4
+          },
+          "ic_saha": {
+            "mac": 4,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 6,
+            "yenilen": 6,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 4,
+            "atilan": 3,
+            "yenilen": 10,
+            "ust25": 3
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-14T05:37:27Z",
+        "son_utc": "2026-12-15T04:00:11Z",
+        "ilk": {
+          "1": 0.0754,
+          "X": 0.1582,
+          "2": 0.7664
+        },
+        "son": {
+          "1": 0.0753,
+          "X": 0.1558,
+          "2": 0.769
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
@@ -2533,8 +2011,8 @@
               "it": "Nonostante gli infortuni del Real Betis e la buona forma dello Zamora, la probabilità che il Betis vinca è alta, grazie alla motivazione del club in coppa e alla qualità complessiva della rosa.",
               "pt": "Apesar das lesões do Real Betis e de o Zamora estar em boa forma, a probabilidade de vitória do Betis é alta, devido à motivação da equipe na copa e à qualidade geral do elenco."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "0-3",
+            "tuttu": true
           },
           {
             "mac_id": "4139e69887e9ea5cee349d6204f44e4c",
@@ -2627,8 +2105,8 @@
             }
           }
         ],
-        "tutan": 1,
-        "sonuclanan": 1
+        "tutan": 2,
+        "sonuclanan": 2
       },
       {
         "tarih": "2026-12-16",
@@ -2981,8 +2459,8 @@
                 "kod": "ust",
                 "etiket": "Maçta toplam 3 veya daha fazla gol olur",
                 "olasilik": 0.541,
-                "skor": null,
-                "tuttu": null
+                "skor": "1-0",
+                "tuttu": false
               },
               {
                 "mac_id": "29491d82c4bf601a7416206316ceb66e",
