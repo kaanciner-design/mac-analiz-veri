@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-15T20:30:42Z",
+  "fetched_at_utc": "2026-12-15T22:30:44Z",
   "league": "soccer_spain_copa_del_rey",
   "endpoint": "espn/esp.copa_del_rey/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401938071",
       "espn_mac": "Zamora CF - Real Betis",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "a8fc604cfe02da4c75c10bbef929e0d9",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "commence_time": "2026-12-15T20:00:00Z",
+      "completed": true,
+      "home_team": "Zaragoza",
+      "away_team": "Barcelona",
+      "scores": [
+        {
+          "name": "Zaragoza",
+          "score": "0"
+        },
+        {
+          "name": "Barcelona",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401938080",
+      "espn_mac": "Real Zaragoza - Barcelona",
       "espn_benzerlik": 1.0
     }
   ]

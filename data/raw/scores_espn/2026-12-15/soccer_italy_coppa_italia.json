@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-15T22:30:44Z",
+  "league": "soccer_italy_coppa_italia",
+  "endpoint": "espn/ita.coppa_italia/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-15"
+    ]
+  },
+  "response": [
+    {
+      "id": "d7334e002b77c52a10dbab01c7ea4c8e",
+      "sport_key": "soccer_italy_coppa_italia",
+      "commence_time": "2026-12-15T20:00:00Z",
+      "completed": true,
+      "home_team": "Bologna",
+      "away_team": "Palermo",
+      "scores": [
+        {
+          "name": "Bologna",
+          "score": "1"
+        },
+        {
+          "name": "Palermo",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401912258",
+      "espn_mac": "Bologna - Palermo",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
