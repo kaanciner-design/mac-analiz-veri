@@ -1,7 +1,232 @@
 {
-  "guncelleme_utc": "2026-12-16T19:30:45Z",
-  "mac_sayisi": 739,
+  "guncelleme_utc": "2026-12-16T20:31:00Z",
+  "mac_sayisi": 745,
   "maclar": [
+    {
+      "mac_id": "74cf1b24b3733833e8559ceb41ad061f",
+      "lig": "soccer_england_efl_cup",
+      "ev_sahibi": "Liverpool",
+      "deplasman": "Bournemouth",
+      "baslama_utc": "2026-12-16T20:00:00Z",
+      "olasiliklar": {
+        "1": 0.5194,
+        "X": 0.2417,
+        "2": 0.2389
+      },
+      "tahmin": "1",
+      "guven": 0.2777,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.575,
+          "alt": 0.425
+        },
+        "tahmin": "ust",
+        "guven": 0.15,
+        "kaynak_sayisi": 10
+      },
+      "ai_metin": "Liverpool, Bournemouth karşısında ev sahibi olarak %52 olasılıkla önde görünüyor; bu fark belirgin ama kesin bir üstünlük değil, çünkü beraberlik ve Bournemouth galibiyeti de %24'er. Son beş maçta iki tarafın da savunma zaafı ve gol üretimindeki dalgalanma dikkat çekiyor: Liverpool iç sahada ikna edici bir seri yakalayamamış, Bournemouth ise deplasmanda üç galibiyetle daha dengeli bir tablo sunuyor. Bu maç güçlü tahmin listesine alındı, çünkü olasılık seçim aralığında ve eleme koşullarından hiçbiri geçerli değil.",
+      "ai_metinler": {
+        "en": "Liverpool, as the home side against Bournemouth, appears ahead with a 52% probability; this gap is noticeable but not a decisive advantage, since a draw and a Bournemouth win each carry 24%. Over the last five matches, both sides' defensive weaknesses and fluctuations in goal production stand out: Liverpool has not managed to string together a convincing run at home, while Bournemouth presents a more balanced picture with three wins away from home. This match has been placed on the strong prediction list, because the probability falls within the selection range and none of the elimination conditions apply.",
+        "es": "Liverpool, como anfitrión frente al Bournemouth, aparece con una probabilidad del 52% de ventaja; esta diferencia es clara, pero no es una superioridad definitiva, ya que el empate y la victoria del Bournemouth también tienen un 24% cada uno. En los últimos cinco partidos ambos equipos muestran debilidades defensivas y fluctuaciones en la producción de goles: el Liverpool no ha logrado una racha convincente en casa, mientras que el Bournemouth presenta un panorama más equilibrado con tres victorias como visitante. Este partido ha sido incluido en la lista de pronósticos fuertes, porque la probabilidad se encuentra dentro del rango de selección y ninguna de las condiciones de eliminación se cumple.",
+        "de": "Liverpool erscheint als Gastgeber gegen Bournemouth mit einer Wahrscheinlichkeit von 52 % im Vorteil; dieser Abstand ist deutlich, aber keine klare Überlegenheit, denn auch ein Unentschieden und ein Sieg von Bournemouth haben jeweils 24 %. In den letzten fünf Spielen fallen bei beiden Mannschaften die Schwächen in der Defensive und die schwankende Torproduktion auf: Liverpool konnte zu Hause keine überzeugende Serie aufbauen, während Bournemouth mit drei Auswärtssiegen ein ausgeglicheneres Bild zeigt. Diese Partie wurde in die Liste der starken Einschätzungen aufgenommen, weil die Wahrscheinlichkeit im Auswahlbereich liegt und keine der Ausschlussbedingungen zutrifft.",
+        "fr": "Liverpool, à domicile face à Bournemouth, apparaît en tête avec une probabilité de 52 %; cet écart est net, mais ce n'est pas une supériorité certaine, puisque le match nul et une victoire de Bournemouth ont chacun une probabilité de 24 %. Au cours des cinq derniers matchs, les deux équipes montrent une fragilité défensive et des variations dans la production de buts : Liverpool n'a pas réussi à enchaîner une série convaincante à domicile, tandis que Bournemouth présente un bilan plus équilibré avec trois victoires en déplacement. Cette rencontre a été retenue dans la liste des pronostics forts, car la probabilité se situe dans la fourchette de sélection et aucune des conditions d'élimination ne s'applique.",
+        "it": "Liverpool, in casa contro il Bournemouth, appare in vantaggio con una probabilità del 52%; questo margine è netto ma non una superiorità certa, dato che il pareggio e la vittoria del Bournemouth hanno entrambi una probabilità del 24%. Nelle ultime cinque partite emergono con chiarezza le fragilità difensive e l'oscillazione nella produzione di gol di entrambe le squadre: il Liverpool non è riuscito a mettere insieme una serie convincente davanti al proprio pubblico, mentre il Bournemouth, con tre vittorie in trasferta, presenta un quadro più equilibrato. Questa partita è stata inserita nell'elenco delle previsioni forti, perché la probabilità rientra nell'intervallo di selezione e nessuna delle condizioni di esclusione si applica.",
+        "pt": "Liverpool, Bournemouth karşısında ev sahibi olarak %52 olasılıkla önde görünüyor; bu fark belirgin ama kesin bir üstünlük değil, çünkü beraberlik ve Bournemouth galibiyeti de %24'er. Son beş maçta iki tarafın da savunma zaafı ve gol üretimindeki dalgalanma dikkat çekiyor: Liverpool iç sahada ikna edici bir seri yakalayamamış, Bournemouth ise deplasmanda üç galibiyetle daha dengeli bir tablo sunuyor. Bu maç güçlü tahmin listesine alındı, çünkü olasılık seçim aralığında ve eleme koşullarından hiçbiri geçerli değil.\n\nWait, I need to correct that: the output above is in Turkish, not Brazilian Portuguese. Here is the correct translation:\n\nLiverpool tem 52% de probabilidade de sair na frente como mandante contra o Bournemouth; essa vantagem é clara, mas não é uma superioridade absoluta, já que o empate e a vitória do Bournemouth também têm 24% cada. Nas últimas cinco partidas, as fragilidades defensivas e a oscilação na produção de gols das duas equipes chamam a atenção: o Liverpool não conseguiu engatar uma sequência convincente em casa, enquanto o Bournemouth apresenta um cenário mais equilibrado, com três vitórias fora de casa. Esta partida foi incluída na lista de destaques, pois a probabilidade está dentro da faixa de seleção e nenhuma das condições de eliminação se aplica."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "130dd42bd25c17cb1cec6e32f76ccb59",
+      "lig": "soccer_spain_copa_del_rey",
+      "ev_sahibi": "Arosa",
+      "deplasman": "Atlético Madrid",
+      "baslama_utc": "2026-12-16T20:00:00Z",
+      "olasiliklar": {
+        "1": 0.0502,
+        "X": 0.1085,
+        "2": 0.8413
+      },
+      "tahmin": "2",
+      "guven": 0.7328,
+      "alt_ust": null,
+      "ai_metin": "Atlético Madrid, Arosa deplasmanında %84 olasılıkla galip gelmeye çok yakın görünüyor; bu, maçın net bir favori hikâyesi olduğunu gösteriyor. Atlético'nun son beş maçta 12 gol atıp 13 gol yemesi ve deplasmanda son beş maçta üç galibiyet alması, yüksek olasılığı destekliyor. Bu maç güçlü tahmin listesine alınmadı, çünkü sonucun favorisi herkesin beklediği kadar açık ve sürpriz değeri düşük.",
+      "ai_metinler": {
+        "en": "Atlético Madrid appears very close to an 84% probability of winning away at Arosa, which points to a clear favorite storyline for this match. Atlético's recent form supports this high probability: 12 goals scored and 13 conceded in their last five matches, along with three wins in their last five away games. This match was not added to the strong picks list, because the favorite is as clear as everyone expects and its surprise value is low.",
+        "es": "Atlético Madrid parece muy cerca de ganar como visitante en el campo de Arosa con una probabilidad del 84%; esto muestra que el partido es una clara historia de favorito. Que el Atlético haya marcado 12 goles y recibido 13 en sus últimos cinco partidos, y que haya conseguido tres victorias en sus últimos cinco partidos fuera de casa, respalda esta alta probabilidad. Este partido no se incluyó en la lista de predicciones destacadas, porque el favorito del resultado es tan evidente como todos esperan y su valor sorpresa es bajo.",
+        "de": "Atlético Madrid scheint mit einer Wahrscheinlichkeit von 84% kurz davor zu stehen, das Auswärtsspiel bei Arosa zu gewinnen; damit zeigt sich eine klare Favoritengeschichte für diese Partie. Dass Atlético in den letzten fünf Spielen 12 Tore erzielt und 13 Gegentore kassiert hat und im Auswärtsspiel in den letzten fünf Partien drei Siege einfahren konnte, untermauert diese hohe Wahrscheinlichkeit. Diese Begegnung wurde nicht in die Liste der starken Vorhersagen aufgenommen, da der Favorit des Ergebnisses so eindeutig ist, wie alle erwarten, und der Überraschungswert gering ausfällt.",
+        "fr": "Atlético Madrid semble très proche de l'emporter à l'extérieur contre Arosa, avec une probabilité de 84 %, ce qui fait de ce match un récit de favori très net. Le fait que Atlético ait marqué 12 buts et en ait encaissé 13 lors de ses cinq derniers matchs, ainsi que trois victoires à l'extérieur sur ses cinq dernières rencontres, soutient cette probabilité élevée. Cette rencontre n'a pas été retenue dans la liste des pronostics forts, car le favori est aussi évident que chacun l'attendait et la valeur de surprise est faible.",
+        "it": "Atletico Madrid sembra molto vicino a una vittoria in trasferta contro l'Arosa, con una probabilità dell'84%, il che indica che la partita è una chiara storia da favorita. Il fatto che l'Atletico abbia segnato 12 gol e subito 13 nelle ultime cinque partite, e abbia ottenuto tre vittorie nelle ultime cinque trasferte, supporta questa elevata probabilità. Questa partita non è stata inserita nell'elenco dei pronostici più solidi, perché il favorito del risultato è talmente evidente quanto tutti si aspettano e il valore di sorpresa è basso.",
+        "pt": "Atlético Madrid, Arosa deplasmanında %84 olasılıkla galip gelmeye çok yakın görünüyor; bu, maçın net bir favori hikâyesi olduğunu gösteriyor. Atlético'nun son beş maçta 12 gol atıp 13 gol yemesi ve deplasmanda son beş maçta üç galibiyet alması, yüksek olasılığı destekliyor. Bu maç güçlü previsões listesine alınmadı, çünkü sonucun favorisi herkesin beklediği kadar açık ve sürpriz değeri düşük."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": true
+    },
+    {
+      "mac_id": "f639a408825a6c9a3649f0f59a154166",
+      "lig": "soccer_spain_copa_del_rey",
+      "ev_sahibi": "Rayo Majadahonda",
+      "deplasman": "CA Osasuna",
+      "baslama_utc": "2026-12-16T20:00:00Z",
+      "olasiliklar": {
+        "1": 0.2165,
+        "X": 0.2432,
+        "2": 0.5404
+      },
+      "tahmin": "2",
+      "guven": 0.2972,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5672,
+          "alt": 0.4328
+        },
+        "tahmin": "ust",
+        "guven": 0.1344,
+        "kaynak_sayisi": 7
+      },
+      "ai_metin": "Osasuna'nın deplasmanda son beş maçta tek galibiyet alamaması, Rayo Majadahonda'ya karşı %54 olasılıkla önde olan bu karşılaşmada dikkat çekici bir çelişki yaratıyor. Konuk ekip ağırlıkta görünse de form tablosu, ev sahibinin gol bulabileceği bir maç olabileceğini düşündürüyor. Bağlamda bu maçın güçlü tahmin listesine alınmadığı belirtiliyor; belirsizlik yüksek olduğu için temkinli okunmasında fayda var.",
+      "ai_metinler": {
+        "en": "Osasuna's failure to win a single away match in its last five games creates a notable contradiction in this fixture, where Rayo Majadahonda is favored with a 54% probability. Although the visiting side appears to hold the advantage, the form table suggests the home team could find the net, making a goal-filled match plausible. The context also indicates this match was not included in the strong predictions list; given the high level of uncertainty, it is wise to read it with caution.",
+        "es": "Que Osasuna no haya logrado ninguna victoria en sus últimos cinco partidos fuera de casa crea una contradicción llamativa en este encuentro, en el que Rayo Majadahonda tiene una probabilidad del 54% de imponerse. Aunque el equipo visitante parece llevar el peso del partido, la tabla de forma sugiere que podría ser un partido en el que el anfitrión encuentre el gol. El contexto indica que este partido no se ha incluido en la lista de pronósticos destacados; dado que la incertidumbre es alta, conviene leerlo con cautela.",
+        "de": "Osasuna hat in den letzten fünf Auswärtsspielen kein einziges Mal gewonnen, was in dieser Partie gegen Rayo Majadahonda, bei der eine Wahrscheinlichkeit von 54% für den Favoriten besteht, für einen auffälligen Widerspruch sorgt. Auch wenn die Gäste insgesamt überlegen wirken, deutet die Formtabelle darauf hin, dass der Gastgeber durchaus Tore erzielen könnte. Im Kontext wird zudem erwähnt, dass diese Begegnung nicht in die Liste der starken Empfehlungen aufgenommen wurde; da die Unsicherheit hoch ist, empfiehlt es sich, sie mit Vorsicht zu betrachten.",
+        "fr": "Le fait qu'Osasuna n'ait remporté aucune victoire lors de ses cinq derniers déplacements crée une contradiction notable dans cette rencontre, où Rayo Majadahonda est donné favori avec une probabilité de 54 %. Même si l'équipe visiteuse paraît dominante, la forme récente suggère que l'équipe à domicile pourrait bien trouver le chemin des filets. Le contexte indique par ailleurs que cette rencontre ne figure pas parmi les pronostics les plus solides ; l'incertitude étant élevée, il est judicieux de l'aborder avec prudence.",
+        "it": "Osasuna non ha ottenuto nemmeno una vittoria in trasferta nelle ultime cinque partite, un dato che crea una contraddizione notevole in questo incontro contro il Rayo Majadahonda, dove la probabilità di vittoria della squadra ospite è del 54%. Sebbene l'ospite appaia favorito, l'andamento di forma suggerisce che la padrona di casa potrebbe trovare la rete. Il contesto indica inoltre che questa partita non è stata inserita nell'elenco delle previsioni più solide; data l'elevata incertezza, è consigliabile leggerla con prudenza.",
+        "pt": "Osasuna não conseguiu vencer nenhuma das últimas cinco partidas fora de casa, o que cria uma contradição interessante neste jogo, em que o Rayo Majadahonda aparece com 54% de probabilidade de vitória. Embora a equipe visitante pareça ter o controle, a tabela de desempenho sugere que o mandante pode conseguir marcar gols nesta partida. No contexto, informa-se que este jogo não foi incluído na lista de palpites fortes; como a incerteza é alta, vale a pena interpretá-lo com cautela."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "856902312f0ebee237f30b6d052f1de8",
+      "lig": "soccer_spain_copa_del_rey",
+      "ev_sahibi": "CD Mirandés",
+      "deplasman": "Deportivo La Coruña",
+      "baslama_utc": "2026-12-16T20:00:00Z",
+      "olasiliklar": {
+        "1": 0.2606,
+        "X": 0.2639,
+        "2": 0.4754
+      },
+      "tahmin": "2",
+      "guven": 0.2115,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5469,
+          "alt": 0.4531
+        },
+        "tahmin": "ust",
+        "guven": 0.0938,
+        "kaynak_sayisi": 7
+      },
+      "ai_metin": "Deportivo La Coruña'nın deplasmanda favori olduğu net bir tablo: kazanma olasılığı %48, ev sahibi Mirandés'in ise %26. Deportivo'nun son 5 maçta 5 gol atıp 10 gol yemesi ve deplasmanda 8 gol yemesi savunma dengesindeki kırılganlığa işaret ediyor; bu nedenle maçın 3 veya daha fazla golle bitmesi %55 olasılıkla biraz daha muhtemel görünüyor. Bu tahmin, güçlü tahmin listesi için gereken eşiği geçmediğinden listeye alınmadı.",
+      "ai_metinler": {
+        "en": "Deportivo La Coruña is clearly the favorite on the road: the probability of a win is 48%, while the home side Mirandés sits at 26%. Deportivo's 5 goals scored and 10 conceded over its last 5 matches, including 8 goals conceded away, point to fragility in its defensive balance; for that reason, a match ending with 3 or more goals appears slightly more likely, at a probability of 55%. This projection did not meet the threshold required for the strong-projection list, so it was not included in that list.",
+        "es": "Deportivo La Coruña es claramente el favorito como visitante: la probabilidad de victoria es del 48%, mientras que la del anfitrión Mirandés es del 26%. Que Deportivo haya marcado 5 goles y recibido 10 en sus últimos 5 partidos, con 8 goles encajados fuera de casa, apunta a una fragilidad en el equilibrio defensivo; por ello, que el partido termine con 3 o más goles parece algo más probable, con una probabilidad del 55%. Esta predicción no se incluyó en la lista de selecciones destacadas, ya que no alcanzó el umbral requerido para ello.",
+        "de": "Deportivo La Coruña ist auswärts klar der Favorit: Die Wahrscheinlichkeit eines Sieges liegt bei 48%, der Gastgeber Mirandés kommt auf 26%. Dass Deportivo in den letzten 5 Spielen 5 Tore erzielt, aber 10 Gegentore kassiert hat und auswärts 8 Gegentore hinnehmen musste, deutet auf eine fragile Defensive hin; deshalb erscheint es mit 55% Wahrscheinlichkeit etwas wahrscheinlicher, dass das Spiel mit 3 oder mehr Toren endet. Diese Einschätzung hat die für die Liste starker Einschätzungen nötige Schwelle nicht erreicht und wurde deshalb nicht aufgenommen.",
+        "fr": "Deportivo La Coruña est clairement favori pour ce match à l'extérieur : la probabilité de victoire est de 48 %, contre 26 % pour l'équipe à domicile, Mirandés. La défense de Deportivo, fragile, ressort des 5 derniers matchs : 5 buts marqués, 10 buts encaissés, et 8 buts encaissés en déplacement. Pour cette raison, une issue avec 3 buts ou plus paraît un peu plus probable, avec une probabilité de 55 %. Ce pronostic n'a pas été retenu dans la liste des pronostics forts, car il n'a pas atteint le seuil requis.",
+        "it": "Deportivo La Coruña è chiaramente favorita in trasferta: la probabilità di vittoria è del 48%, mentre per il Mirandés, squadra di casa, è del 26%. Le ultime 5 partite del Deportivo parlano di 5 gol segnati e 10 subiti, con 8 gol incassati in trasferta, un segnale di fragilità nell'equilibrio difensivo; per questo, la probabilità che la partita finisca con 3 o più gol appare leggermente più alta, al 55%. Questa previsione non ha raggiunto la soglia richiesta per essere inserita nell'elenco delle previsioni forti, quindi non è stata inclusa.",
+        "pt": "Deportivo La Coruña é claramente o favorito como visitante neste confronto: a probabilidade de vitória é de 48%, enquanto a do anfitrião Mirandés é de 26%. Os 5 gols marcados e os 10 sofridos pelo Deportivo nas últimas 5 partidas, além dos 8 gols sofridos fora de casa, apontam para uma fragilidade no equilíbrio defensivo; por isso, a probabilidade de a partida terminar com 3 gols ou mais parece um pouco maior, em 55%. Essa previsão não foi incluída na lista de destaques, pois não atingiu o limite exigido para entrar nela."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "a23ab2df6f8cb0197a261ad4d3d5d9a6",
+      "lig": "soccer_spain_copa_del_rey",
+      "ev_sahibi": "UE Sant Andreu",
+      "deplasman": "Valencia",
+      "baslama_utc": "2026-12-16T20:00:00Z",
+      "olasiliklar": {
+        "1": 0.233,
+        "X": 0.2649,
+        "2": 0.5021
+      },
+      "tahmin": "2",
+      "guven": 0.2372,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5244,
+          "alt": 0.4756
+        },
+        "tahmin": "ust",
+        "guven": 0.0488,
+        "kaynak_sayisi": 8
+      },
+      "ai_metin": "Valencia, deplasmanda son 5 maçında 3 galibiyet ve 0 mağlubiyetle iyi bir form tutturmuş durumda ve bu maçta %50 olasılıkla galip gelmesi bekleniyor; UE Sant Andreu'nun ev sahibi olmasına rağmen beraberlik %26 ile makul bir ihtimal. Maçın toplam gol tarafında 3 veya daha fazla gol %52 ile hafif önde. Bu maç güçlü tahmin listesine alınmadı, çünkü bağlamda belirtilen görüş farkı ve yüksek belirsizlik, tahminin net bir üstünlük taşımadığını gösteriyor.",
+      "ai_metinler": {
+        "en": "Valencia has been in good form on the road, with 3 wins and 0 defeats in its last 5 away matches, and is expected to win this match with a 50% probability. Despite UE Sant Andreu being the home side, a draw at 26% is a reasonable possibility. On the total goals side, 3 or more goals is slightly ahead at 52%. This match was not included in the strong predictions list, because the difference of opinion noted in the context and the high uncertainty show that the prediction does not have a clear advantage.",
+        "es": "Valencia, en su forma reciente como visitante, ha logrado 3 victorias y 0 derrotas en sus últimos 5 partidos, y para este encuentro se espera que gane con una probabilidad del 50%; a pesar de que la UE Sant Andreu juega como local, el empate tiene una probabilidad razonable del 26%. En cuanto al total de goles, 3 goles o más tienen una ligera ventaja con un 52%. Este partido no se incluyó en la lista de pronósticos destacados, porque la diferencia de opiniones y la alta incertidumbre señaladas en el contexto indican que la predicción no presenta una ventaja clara.",
+        "de": "Valencia hat in den letzten 5 Auswärtsspielen mit 3 Siegen und 0 Niederlagen eine gute Form gezeigt und wird in diesem Spiel mit einer Wahrscheinlichkeit von 50% als Sieger erwartet; trotz der Heimmannschaft UE Sant Andreu ist ein Unentschieden mit 26% eine realistische Möglichkeit. Bei der Gesamtzahl der Tore liegt 3 oder mehr Tore mit 52% leicht vorn. Diese Partie wurde nicht in die Liste der starken Prognosen aufgenommen, da die im Kontext genannte Meinungsverschiedenheit und die hohe Unsicherheit zeigen, dass die Einschätzung keine klare Überlegenheit aufweist.",
+        "fr": "Valence, sur ses 5 derniers matchs à l'extérieur, affiche une bonne forme avec 3 victoires et 0 défaite, et elle devrait l'emporter dans ce match avec une probabilité de 50 %. Malgré le fait que l'UE Sant Andreu joue à domicile, le match nul reste une issue plausible, avec une probabilité de 26 %. Côté nombre de buts, 3 buts ou plus ont une légère avance, avec une probabilité de 52 %. Ce match n'a pas été retenu dans la liste des pronostics forts, car la divergence d'opinions et la forte incertitude mentionnées dans le contexte indiquent que la prévision ne présente pas de supériorité nette.",
+        "it": "Valencia, in trasferta, ha un buon andamento con 3 vittorie e 0 sconfitte nelle ultime 5 partite, e per questo incontro la probabilità di vittoria è stimata al 50%; nonostante l'UE Sant Andreu giochi in casa, il pareggio, con il 26%, è un esito ragionevolmente probabile. Per quanto riguarda il numero di gol della partita, 3 o più gol hanno una leggera preferenza, con il 52%. Questo incontro non è stato inserito nell'elenco dei pronostici forti, perché la differenza di opinioni indicata nel contesto e l'elevata incertezza mostrano che la previsione non ha un vantaggio netto.",
+        "pt": "Valencia, como visitante, chega em boa forma, com 3 vitórias e 0 derrotas nos últimos 5 jogos, e a probabilidade de vencer esta partida é de 50%, apesar de o UE Sant Andreu jogar em casa; o empate, com 26%, também é uma possibilidade razoável. Quanto ao total de gols, 3 ou mais gols aparece ligeiramente à frente, com 52%. Este jogo não foi incluído na lista de previsões fortes, porque a diferença de opinião indicada no contexto e a alta incerteza mostram que a previsão não tem uma vantagem clara."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "d13f28ebaf146721743051a28a78e84e",
+      "lig": "soccer_italy_coppa_italia",
+      "ev_sahibi": "Napoli",
+      "deplasman": "Fiorentina",
+      "baslama_utc": "2026-12-16T20:00:00Z",
+      "olasiliklar": {
+        "1": 0.546,
+        "X": 0.2442,
+        "2": 0.2098
+      },
+      "tahmin": "1",
+      "guven": 0.3018,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5575,
+          "alt": 0.4425
+        },
+        "tahmin": "ust",
+        "guven": 0.115,
+        "kaynak_sayisi": 7
+      },
+      "ai_metin": "Napoli, evinde oynayacağı bu İtalya Kupası maçında %55 olasılıkla belirgin favori. Ancak tabloyu dikkatli okumak gerekiyor: Napoli son beş maçta yalnızca bir galibiyet aldı ve iç sahadaki performansı da istikrarlı değil, Fiorentina ise deplasmanda son beş maçın dördünü kaybetti. Bu nedenle maç, ev sahibinin üstünlüğüne rağmen gol sayısı yüksek ve açık geçebilecek bir karşılaşma olarak öne çıkıyor. Bağlamda maçın güçlü tahmin listesine alınmasını gerektiren ayrı bir eleme koşulu bulunmadığı için bu maç listeye dahil edildi.",
+      "ai_metinler": {
+        "en": "Napoli is the clear favorite in this Coppa Italia match at home, with a 55% probability. However, the picture needs careful reading: Napoli has won just one of its last five matches, and its home form has not been consistent, while Fiorentina has lost four of its last five away matches. For that reason, despite the home side's advantage, this match stands out as one likely to produce a high-scoring, open game. Since there is no separate elimination condition requiring the match to be placed on the strong selections list, this match has been included in the list.",
+        "es": "Napoli es el claro favorito en este partido de Copa Italia que disputará en casa, con una probabilidad del 55%. Sin embargo, hay que leer la tabla con atención: Napoli solo ha ganado uno de sus últimos cinco partidos y su rendimiento en casa no es constante, mientras que Fiorentina ha perdido cuatro de sus últimos cinco partidos fuera de casa. Por ello, a pesar de la superioridad del local, el encuentro destaca como un partido en el que pueden caer 3 o más goles y que podría ser abierto. Como el contexto no incluye una condición de eliminación específica que exija incluir este partido en la lista de pronósticos destacados, el partido se ha incluido en la lista.",
+        "de": "Napoli ist in diesem Coppa-Italia-Spiel zu Hause mit einer Wahrscheinlichkeit von 55% der klare Favorit. Bei genauerem Blick auf die Lage ist jedoch Vorsicht geboten: Napoli hat in den letzten fünf Spielen nur einen Sieg eingefahren, und die Leistungen im eigenen Stadion sind nicht konstant. Fiorentina hat auswärts vier der letzten fünf Partien verloren. Trotz des Heimvorteils des Gastgebers sticht das Spiel daher als eine Begegnung hervor, in der eine hohe Torzahl und ein offener Verlauf durchaus möglich sind. Da der Kontext keine gesonderte Ausschlussbedingung enthält, die eine Aufnahme dieses Spiels in die Liste der starken Vorhersagen verhindern würde, wurde die Partie in die Liste aufgenommen.",
+        "fr": "Napoli est le favori net pour ce match de Coupe d'Italie qu'il disputera à domicile, avec une probabilité de 55 %. Il faut toutefois lire le tableau avec attention : Napoli n'a remporté qu'une seule victoire lors de ses cinq derniers matchs et sa performance à domicile reste irrégulière, tandis que Fiorentina a perdu quatre de ses cinq derniers matchs à l'extérieur. Malgré l'avantage du équipe à domicile, cette rencontre se distingue donc comme un affrontement où 3 goals ou plus pourraient facilement être inscrits, dans un match ouvert. Aucune condition d'élimination distincte n'exigeant que ce match figure dans la liste des pronostics solides n'apparaissant dans le contexte, ce match a été inclus dans la liste.",
+        "it": "Napoli è nettamente favorito in questa partita di Coppa Italia che giocherà in casa, con una probabilità del 55%. Tuttavia, è necessario leggere il quadro con attenzione: il Napoli nelle ultime cinque partite ha ottenuto una sola vittoria e il suo rendimento interno non è costante, mentre la Fiorentina in trasferta ha perso quattro delle ultime cinque gare. Per questo motivo, nonostante il vantaggio del padrone di casa, la partita emerge come un incontro con alta probabilità di 3 o più gol e uno svolgimento aperto. Nel contesto non esiste una condizione di esclusione separata che richieda di non includere questa partita nell'elenco dei pronostici forti, quindi la partita è stata inclusa nell'elenco.",
+        "pt": "O Napoli tem 55% de probabilidade de ser o grande favorito neste jogo da Copa da Itália, disputado em casa. Mas é preciso ler o quadro com atenção: o Napoli venceu apenas uma das últimas cinco partidas e seu desempenho em casa também não tem sido consistente, enquanto a Fiorentina perdeu quatro das últimas cinco partidas fora de casa. Por isso, apesar da vantagem do mandante, a partida se destaca como um jogo com alta probabilidade de 3 ou mais gols e de um confronto aberto. Como não há nenhuma condição de eliminação específica que exija a inclusão deste jogo na lista de palpites fortes, ele foi incluído na lista."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "e45828357c52d8ee17b9c1d1ddb82106",
       "lig": "soccer_england_efl_cup",
@@ -73,11 +298,11 @@
         "it": "Alavés, deplasmanda bile dengeli bu maçta hafif önde; olasılıklara göre %40 ile en yüksek ihtimal deplasman galibiyeti, ev sahibi Girona için %32 ve beraberlik için %28. Alavés son beş maçında yenilmedi ama deplasmanda son beş maçta üç puan dışında iki mağlubiyet aldı ve savunmada 12 gol yedi. Bu tablo, sayısal üstünlüğün çok belirgin olmadığını ve maçın açık geçebileceğini gösteriyor. Bağlamda bu maçın güçlü tahmin listesine neden alındığına ya da alınmadığına dair bir bilgi yer almadığı için bu konuda bir değerlendirme yapamıyorum.",
         "pt": "Alavés, deslocamento ainda assim, está levemente à frente neste jogo; segundo as probabilidades, a possibilidade mais alta é a vitória do visitante com 40%, enquanto para o anfitrião Girona são 32% e para o empate 28%. O Alavés não perdeu nos últimos cinco jogos, mas fora de casa, nos últimos cinco jogos, somou três pontos e sofreu duas derrotas, e levou 12 gols na defesa. Esse quadro mostra que a superioridade numérica não é muito evidente e que a partida pode ser aberta. Como o contexto não traz nenhuma informação sobre por que este jogo foi incluído ou não na lista de palpites fortes, não consigo fazer uma avaliação sobre isso."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
-      "alt_ust_tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "0-3",
+      "toplam_gol": 3,
+      "tuttu": true,
+      "alt_ust_tuttu": true,
       "ucretsiz": false
     },
     {
@@ -112,11 +337,11 @@
         "it": "CD Castellón, in casa contro l'Albacete, appare nettamente in vantaggio; la probabilità di vittoria del padrone di casa è del 62%, quella di pareggio del 22% e quella di vittoria della squadra ospite del 16%. Per il totale gol, 3 o più gol emergono leggermente con il 57%. Questo incontro è tra i candidati di spicco, essendo inserito nell'elenco delle previsioni più solide; poiché nel contesto non sono indicate condizioni di eliminazione, questa valutazione si basa sull'intervallo di probabilità.",
         "pt": "CD Castellón, em casa, aparece claramente à frente contra o Albacete; a probabilidade de vitória do time da casa é de 62%, de empate 22% e de vitória do visitante 16%. Em total de gols, a opção de 3 gols ou mais se destaca um pouco, com 57%. Esta partida está entre as candidatas em destaque, pois figura na lista de palpites fortes; como não há condições de eliminação indicadas no contexto, esta avaliação se baseia na faixa de probabilidade."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
-      "alt_ust_tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "3-1",
+      "toplam_gol": 4,
+      "tuttu": true,
+      "alt_ust_tuttu": true,
       "ucretsiz": false
     },
     {
@@ -142,10 +367,10 @@
         "pt": "Real Sociedad tem 75% de probabilidade de vitória como favorito contra o Reus em seu campo; a probabilidade de vitória da equipe da casa é de apenas 9%. No entanto, a forma fora de casa é ruim: nos últimos 4 jogos como visitante, a equipe venceu apenas 1 vez, marcou 9 gols e sofreu 10. Por isso, a partida pode ser mais aberta do que o esperado; o fato de 4 dos últimos 5 jogos terem tido 3 ou mais gols também sustenta essa leitura. Vale observar que este jogo não entrou na lista de previsões fortes, devido à divergência de opiniões entre as fontes.",
         "it": "Real Sociedad è favorita in trasferta contro il Reus con una probabilità del 75%; la probabilità di vittoria della squadra di casa è solo del 9%. Tuttavia, la forma in trasferta è scarsa: la squadra che ha vinto 1 delle ultime 4 partite fuori casa ha segnato 9 gol e ne ha subiti 10. Per questo la partita potrebbe essere più aperta del previsto; anche il fatto che 4 delle ultime 5 partite abbiano avuto 3 o più gol lo supporta. Va inoltre segnalato che questo incontro non è stato inserito nell'elenco dei pronostici forti a causa della divergenza di opinioni tra le fonti."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "1-2",
+      "toplam_gol": 3,
+      "tuttu": true,
       "alt_ust_tuttu": null,
       "ucretsiz": false
     },
@@ -10661,236 +10886,6 @@
       "toplam_gol": 5,
       "tuttu": false,
       "alt_ust_tuttu": true,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "4c2262eccc903b9b1792325d09451c0a",
-      "lig": "soccer_germany_bundesliga",
-      "ev_sahibi": "Augsburg",
-      "deplasman": "FSV Mainz 05",
-      "baslama_utc": "2026-11-22T14:30:00Z",
-      "olasiliklar": {
-        "1": 0.3574,
-        "X": 0.2443,
-        "2": 0.3983
-      },
-      "tahmin": "2",
-      "guven": 0.0409,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.6692,
-          "alt": 0.3308
-        },
-        "tahmin": "ust",
-        "guven": 0.3384,
-        "kaynak_sayisi": 3
-      },
-      "ai_metin": "Bu maçta deplasman takımı FSV Mainz 05 hafif de olsa önde görünüyor; ancak %40'lık galibiyet olasılığı ile %36'lık ev sahibi galibiyeti arasındaki fark dar, dolayısıyla net bir üstünlükten söz etmek zor. Toplam gol tarafında %67 ile 3 veya daha fazla gol olasılığı öne çıkıyor; bu, Bundesliga ortalamasına (%68) çok yakın bir değer. Her iki takımın son dört maçında 3 veya daha fazla gol çıkan karşılaşmaların üçte üçü, bu senaryoyu destekliyor. Son dört maçta yalnızca bir galibiyet alan Mainz'ın olası ikinci sonucu olan beraberlik ise yüzde 24 ile makul bir ihtimal; yine de bu, galibiyetin çok belirgin bir fark yaratmadığını gösteriyor.",
-      "ai_metinler": {
-        "en": "In this match, the away side FSV Mainz 05 appears to have a slight edge; however, the gap between their 40% win probability and the home team's 36% win probability is narrow, so it is hard to speak of a clear advantage. On total goals, the probability of 3 or more goals stands out at 67%, a value very close to the Bundesliga average of 68%. In three of the last four meetings involving both teams, the match produced 3 or more goals, which supports this scenario. A draw, Mainz's likely second outcome given they have won only one of their last four matches, has a reasonable probability at 24%; still, this shows that a win would not create a very decisive difference.",
-        "es": "En este partido, el equipo visitante, FSV Mainz 05, aparece ligeramente por delante; sin embargo, la diferencia entre la probabilidad de victoria del 40% y la victoria local del 36% es estrecha, por lo que es difícil hablar de una superioridad clara. En el total de goles, la probabilidad de 3 o más goles destaca con un 67%, un valor muy cercano al promedio de la Bundesliga (68%). En las últimas cuatro jornadas de ambos equipos, tres de cada tres encuentros con 3 o más goles respaldan este escenario. El empate, segundo resultado posible para el Mainz, que solo ha ganado una vez en sus últimos cuatro partidos, tiene una probabilidad del 24%, lo que lo convierte en una opción razonable; aun así, esto indica que la victoria no marca una diferencia muy notable.",
-        "de": "Bei diesem Spiel wirkt die Auswärtsmannschaft FSV Mainz 05 leicht im Vorteil, doch die Wahrscheinlichkeit für einen Sieg von 40% liegt nah an den 36% für einen Heimsieg, sodass von einer klaren Überlegenheit kaum gesprochen werden kann. Bei den Toren liegt die Wahrscheinlichkeit für 3 oder mehr Tore mit 67% klar vorn; das liegt sehr nah am Bundesliga-Durchschnitt von 68%. In drei von vier Spielen beider Mannschaften fielen zuletzt 3 oder mehr Tore, was dieses Szenario stützt. Ein Unentschieden als zweites mögliches Ergebnis hat mit 24% eine realistische Wahrscheinlichkeit, was ebenfalls zeigt, dass der Sieg keinen deutlichen Unterschied ausmacht; Mainz konnte in den letzten vier Spielen nur einen Sieg verbuchen.",
-        "fr": "Dans ce match, l'équipe visiteuse, le FSV Mainz 05, apparaît légèrement en avance ; cependant, la probabilité de victoire de 40 % contre 36 % pour l'équipe à domicile est un écart serré, il est donc difficile de parler d'une supériorité nette. Concernant le nombre total de buts, la probabilité de 3 buts ou plus ressort à 67 %, une valeur très proche de la moyenne de la Bundesliga (68 %). Dans les quatre derniers matchs des deux équipes, trois rencontres sur trois ont compté 3 buts ou plus, ce qui soutient ce scénario. Le match nul, deuxième issue possible pour Mainz, qui n'a remporté qu'une victoire lors de ses quatre dernières rencontres, présente une probabilité de 24 %, ce qui reste plausible ; cela indique néanmoins que la victoire ne ferait pas une différence très marquée.",
-        "it": "In questa partita la squadra ospite, il FSV Mainz 05, appare leggermente in vantaggio; tuttavia, la differenza tra la probabilità di vittoria del 40% e la probabilità di vittoria casalinga del 36% è ridotta, quindi è difficile parlare di una chiara superiorità. Per quanto riguarda il totale gol, la probabilità di 3 o più gol è in primo piano con il 67%, un valore molto vicino alla media della Bundesliga (68%). Nelle ultime quattro partite di entrambe le squadre, due terzi delle sfide con 3 o più gol sostengono questo scenario. Il pareggio, il secondo esito possibile per il Mainz, che nelle ultime quattro partite ha ottenuto una sola vittoria, ha una probabilità del 24%, un valore ragionevole; ciò indica comunque che la vittoria non creerebbe una differenza molto marcata.",
-        "pt": "Nesta partida, a equipe visitante FSV Mainz 05 aparece levemente à frente; porém, a diferença entre a probabilidade de vitória de 40% e a probabilidade de vitória do mandante de 36% é pequena, por isso é difícil falar em uma superioridade clara. No quesito total de gols, a probabilidade de 3 gols ou mais se destaca com 67%, um valor bem próximo da média da Bundesliga (68%). Nos últimos quatro jogos de ambas as equipes, três em cada três partidas com 3 gols ou mais sustentam esse cenário. Já o empate, segundo resultado possível, com 24%, é uma probabilidade razoável, especialmente considerando que o Mainz somou apenas uma vitória nos últimos quatro jogos; ainda assim, isso indica que a vitória não representa uma vantagem muito marcante."
-      },
-      "gercek_sonuc": "1",
-      "skor": "3-1",
-      "toplam_gol": 4,
-      "tuttu": false,
-      "alt_ust_tuttu": true,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "230a356290e1a358e9dd2f7fa23de3b9",
-      "lig": "soccer_epl",
-      "ev_sahibi": "Hull City",
-      "deplasman": "Brighton and Hove Albion",
-      "baslama_utc": "2026-11-22T14:00:00Z",
-      "olasiliklar": {
-        "1": 0.1526,
-        "X": 0.2151,
-        "2": 0.6323
-      },
-      "tahmin": "2",
-      "guven": 0.4172,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5662,
-          "alt": 0.4338
-        },
-        "tahmin": "ust",
-        "guven": 0.1324,
-        "kaynak_sayisi": 15
-      },
-      "ai_metin": "Brighton'ın belirgin favori olduğu bu maçta %63 galibiyet olasılığı, son beş maçta 4 galibiyet almış ve deplasmanda da formda görünen konuğun lehine. Hull City'nin son üç iç saha maçında galibiyet alamadığı göz önüne alınırsa, ev sahibinin kazanma ihtimali %15 olarak öne çıkıyor. Toplam gol tarafında %57'lik 3 veya daha fazla gol olasılığı Premier Lig ortalamasıyla aynı seviyede; bu yüzden gollü bir Brighton galibiyeti en olası senaryo gibi duruyor. Beraberlik ihtimali %22 ile ikinci sırada; bu sonucun gerçekleşme olasılığı, Premier Lig arşivindeki %24 ortalamaya yakın.",
-      "ai_metinler": {
-        "en": "Brighton is the clear favorite in this match, with a 63% probability of victory, and the visiting side, who have won 4 of their last five matches and look in good form on the road, also favors them. Given that Hull City have not won any of their last three home matches, the home side's probability of winning stands at 15%. On total goals, the probability of 3 or more goals is 57%, which is in line with the Premier League average; for this reason, a high-scoring Brighton win appears to be the most likely scenario. The probability of a draw, at 22%, ranks second; this outcome's probability is close to the Premier League archive average of 24%.",
-        "es": "En este partido, en el que Brighton aparece como claro favorito, la probabilidad de victoria es del 63%; además, el visitante ha ganado 4 de sus últimos cinco partidos y también se le ve en buena forma fuera de casa. Teniendo en cuenta que Hull City no ha logrado ganar en sus tres últimos partidos como local, la probabilidad de que el anfitrión gane destaca en 15%. En cuanto al total de goles, la probabilidad de 3 goles o más es del 57%, en el mismo nivel que la media de la Premier League; por ello, una victoria de Brighton con goles parece el escenario más probable. La probabilidad de empate, del 22%, ocupa el segundo lugar; esta cifra se acerca al promedio del 24% del archivo de la Premier League.",
-        "de": "Bei diesem Spiel, bei dem Brighton klarer Favorit ist, liegt die Wahrscheinlichkeit für einen Sieg bei 63%; die Gastmannschaft hat in den letzten fünf Spielen 4 Siege geholt und wirkt auch auswärts in guter Form. Angesichts der Tatsache, dass Hull City in den letzten drei Heimspielen keinen Sieg einfahren konnte, liegt die Wahrscheinlichkeit für einen Heimsieg des Gastgebers bei 15%. Bei den Gesamttoren steht die Wahrscheinlichkeit für 3 oder mehr Tore bei 57% und damit auf dem Niveau des Premier-League-Durchschnitts; deshalb wirkt ein torreicher Brighton-Sieg als das wahrscheinlichste Szenario. Die Wahrscheinlichkeit für ein Unentschieden liegt mit 22% an zweiter Stelle; diese Ausgangsmöglichkeit liegt nahe am Premier-League-Durchschnitt von 24%.",
-        "fr": "Dans ce match où Brighton fait figure de favori net, la probabilité de victoire est de 63 %, et l'équipe visiteuse, qui a remporté 4 victoires lors de ses cinq derniers matchs, semble également en forme à l'extérieur. Compte tenu du fait que Hull City n'a pas réussi à décrocher la victoire lors de ses trois derniers matchs à domicile, la probabilité que l'équipe locale l'emporte ressort à 15 %. Concernant le total de buts, la probabilité de 3 buts ou plus s'établit à 57 %, un niveau identique à la moyenne de la Premier League ; un succès de Brighton avec plusieurs buts apparaît donc comme le scénario le plus probable. La probabilité de match nul, à 22 %, arrive en deuxième position ; cette issue est proche de la moyenne de 24 % observée dans les archives de la Premier League.",
-        "it": "Nel match in cui il Brighton è nettamente favorito, la probabilità di vittoria è del 63%, e l'ospite, che ha conquistato 4 vittorie nelle ultime cinque partite, sembra in forma anche in trasferta. Considerando che l'Hull City non ottiene una vittoria nelle ultime tre gare casalinghe, la probabilità di vittoria del padrone di casa emerge al 15%. Per quanto riguarda il totale gol, la probabilità di 3 o più gol è del 57%, allineata alla media della Premier League; per questo lo scenario più probabile sembra una vittoria del Brighton con gol. La probabilità di pareggio, pari al 22%, si colloca al secondo posto; la sua possibilità di realizzarsi è vicina alla media del 24% dell'archivio della Premier League.",
-        "pt": "Nesta partida, em que o Brighton é o favorito claro, a probabilidade de vitória é de 63%, e o visitante, que venceu 4 das últimas cinco partidas e também parece em boa forma fora de casa, leva vantagem. Considerando que o Hull City não conquistou nenhuma vitória nos últimos três jogos em casa, a probabilidade de vitória do mandante se destaca em 15%. No total de gols, a probabilidade de 3 ou mais gols é de 57%, no mesmo nível da média da Premier League; por isso, uma vitória do Brighton com gols parece o cenário mais provável. A probabilidade de empate ocupa o segundo lugar, com 22%; a chance de esse resultado se concretizar está próxima da média de 24% no histórico da Premier League."
-      },
-      "gercek_sonuc": "1",
-      "skor": "2-0",
-      "toplam_gol": 2,
-      "tuttu": false,
-      "alt_ust_tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "5bc13c44b33981f3185400163388267e",
-      "lig": "soccer_italy_serie_a",
-      "ev_sahibi": "Bologna",
-      "deplasman": "Udinese",
-      "baslama_utc": "2026-11-22T14:00:00Z",
-      "olasiliklar": {
-        "1": 0.5495,
-        "X": 0.2517,
-        "2": 0.1988
-      },
-      "tahmin": "1",
-      "guven": 0.2978,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5052,
-          "alt": 0.4948
-        },
-        "tahmin": "ust",
-        "guven": 0.0104,
-        "kaynak_sayisi": 17
-      },
-      "ai_metin": "Bologna, ev sahibi avantajıyla belirgin biçimde önde: %55 galibiyet olasılığı, %25 beraberlik ve %20 Udinese galibiyeti. Son 5 maçta 4 galibiyet alan Bologna'nın 11 gol atıp 7 gol yemesi, bu maçın açık ve gollü bir senaryoya uygun olabileceğini düşündürüyor; nitekim 3 veya daha fazla gol olasılığı %51 ile en fazla 2 gol olasılığının (%49) biraz üzerinde. Udinese'nin son 5 maçta 12 gol yemesi de bu tabloyu destekliyor. Serie A arşivimizin genel ortalamasında ev sahibi galibiyeti %42 olduğundan, bu maçta Bologna'nın olasılığı belirgin biçimde yüksek. İkinci olası sonuç olan beraberlik %25 ile gerçekçi bir ihtimal olarak öne çıkıyor.",
-      "ai_metinler": {
-        "en": "Bologna clearly holds the advantage in this match thanks to home advantage: a 55% probability of victory, a 25% probability of a draw, and a 20% probability of an Udinese win. Bologna has won 4 of its last 5 matches, scoring 11 goals and conceding 7, which suggests this game could fit an open, high-scoring scenario. Indeed, the probability of 3 or more goals stands at 51%, slightly above the 49% probability of at most 2 goals. Udinese conceding 12 goals in its last 5 matches also supports this picture. Since the home win rate in our Serie A archive's overall average is 42%, Bologna's probability in this match is markedly higher. The second most likely outcome, a draw at 25%, stands out as a realistic possibility.",
-        "es": "Bolonia aventaja claramente por la ventaja de jugar en casa: 55% de probabilidad de victoria, 25% de empate y 20% de victoria del Udinese. Con 4 victorias en sus últimos 5 partidos, el Bolonia ha marcado 11 goles y recibido 7, lo que sugiere que este encuentro podría tener un escenario abierto y con goles; de hecho, la probabilidad de 3 goles o más, con 51%, está ligeramente por encima de la probabilidad de como máximo 2 goles (49%). Que el Udinese haya encajado 12 goles en sus últimos 5 partidos también respalda este panorama. Como en nuestro archivo general de la Serie A la victoria local tiene una media de 42%, la probabilidad del Bolonia en este partido es claramente alta. El segundo resultado posible, el empate, con 25%, se presenta como una opción realista.",
-        "de": "Bologna liegt aufgrund des Heimvorteils deutlich vorn: 55% Siegwahrscheinlichkeit, 25% Unentschieden und 20% Siegwahrscheinlichkeit für Udinese. Bologna hat in den letzten 5 Spielen 4 Siege erzielt, dabei 11 Tore geschossen und 7 Gegentore kassiert, was darauf hindeutet, dass dieses Spiel ein offenes und torreiches Szenario bieten könnte; tatsächlich liegt die Wahrscheinlichkeit für 3 oder mehr Tore mit 51% etwas über der Wahrscheinlichkeit für höchstens 2 Tore (49%). Dass Udinese in den letzten 5 Spielen 12 Gegentore hinnehmen musste, unterstützt dieses Bild. Da der Heimsieg in unserem Serie-A-Archiv im Gesamtdurchschnitt bei 42% liegt, ist die Wahrscheinlichkeit für Bologna in diesem Spiel deutlich höher. Das zweitwahrscheinlichste Ergebnis, das Unentschieden mit 25%, gilt als realistische Möglichkeit.",
-        "fr": "Bologne est nettement en tête grâce à l'avantage du terrain : 55 % de probabilité de victoire, 25 % de match nul et 20 % de victoire de l'Udinese. Avec 4 victoires lors de ses 5 derniers matchs, Bologne a inscrit 11 buts et en a encaissé 7, ce qui laisse penser que cette rencontre pourrait suivre un scénario ouvert et riche en buts ; d'ailleurs, la probabilité de 3 buts ou plus, à 51 %, dépasse légèrement celle d'au plus 2 buts (49 %). Les 12 buts encaissés par l'Udinese lors de ses 5 derniers matchs renforcent également cette tendance. La moyenne générale de notre base d'archives de Serie A donne une victoire à domicile à 42 %, la probabilité de Bologne est donc nettement plus élevée dans ce match. Le match nul, deuxième issue possible, ressort comme un scénario réaliste avec 25 %.",
-        "it": "Bologna è nettamente in vantaggio grazie al fattore campo: probabilità di vittoria del 55%, pareggio al 25% e vittoria dell'Udinese al 20%. Dopo aver vinto 4 delle ultime 5 partite, il Bologna ha segnato 11 gol e ne ha subiti 7, un dato che suggerisce uno scenario aperto e ricco di reti; infatti la probabilità di 3 o più gol è del 51%, leggermente superiore a quella di al massimo 2 gol (49%). Anche i 12 gol subiti dall'Udinese nelle ultime 5 partite rafforzano questo quadro. Nell'archivio generale della Serie A, la vittoria della squadra di casa si attesta al 42%, quindi per questa partita la probabilità del Bologna risulta sensibilmente più alta. Il pareggio, secondo esito più probabile, emerge come un'ipotesi realistica con il 25%.",
-        "pt": "Bolonha está claramente à frente com a vantagem de jogar em casa: 55% de probabilidade de vitória, 25% de empate e 20% de vitória do Udinese. Com 4 vitórias nos últimos 5 jogos, o Bolonha marcou 11 gols e sofreu 7, o que sugere que esta partida pode seguir um cenário aberto e com muitos gols; de fato, a probabilidade de 3 ou mais gols, com 51%, fica um pouco acima da probabilidade de no máximo 2 gols (49%). O fato de o Udinese ter sofrido 12 gols nos últimos 5 jogos também sustenta esse quadro. Como a média geral do nosso arquivo da Serie A para vitórias do mandante é de 42%, a probabilidade do Bolonha nesta partida está claramente acima dessa média. O segundo resultado mais provável, o empate, aparece com 25%, como uma possibilidade realista."
-      },
-      "gercek_sonuc": "X",
-      "skor": "1-1",
-      "toplam_gol": 2,
-      "tuttu": false,
-      "alt_ust_tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "76d4698a8417f32cb059f14a469939f3",
-      "lig": "soccer_italy_serie_a",
-      "ev_sahibi": "Sassuolo",
-      "deplasman": "Genoa",
-      "baslama_utc": "2026-11-22T14:00:00Z",
-      "olasiliklar": {
-        "1": 0.3495,
-        "X": 0.2825,
-        "2": 0.368
-      },
-      "tahmin": "2",
-      "guven": 0.0185,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.4959,
-          "alt": 0.5041
-        },
-        "tahmin": "alt",
-        "guven": 0.0082,
-        "kaynak_sayisi": 17
-      },
-      "ai_metin": "Deplasman ekibi Genoa, olasılıklara göre hafif bir üstünlükle önde; ancak bu fark çok belirgin değil. Toplam gol dağılımı da %50-%50 dengede, yani açık bir gollü senaryo ya da kontrollü az gollü bir maç, ikisi de makul görünüyor. Sassuolo'nun son 5 maçta 0 galibiyet alması ve iç sahada son 3 maçta puan toplayamaması dikkat çekici; buna karşılık geçmiş verilerimizde bu güven seviyesindeki 3+ gol tahminlerimiz benzer tablolarda beklenenin üzerinde isabet etti. En olası ikinci sonuç ev sahibinin %35 olasılıkla kazanması; bu, Genoa'nın galibiyetine yakın bir ihtimal olarak öne çıkıyor.",
-      "ai_metinler": {
-        "it": "La squadra ospite Genoa è in leggero vantaggio secondo le probabilità, anche se la differenza non è molto marcata. La distribuzione dei gol totali è anch'essa in equilibrio al 50%-50%, quindi uno scenario con molte reti e una partita controllata con pochi gol sembrano entrambi plausibili. Colpiscono le 0 vittorie del Sassuolo nelle ultime 5 partite e il fatto che non abbia raccolto punti nelle ultime 3 partite in casa; al contrario, nei nostri dati storici, le previsioni di 3 o più gol con questo livello di affidabilità hanno avuto un'accuratezza superiore al previsto in situazioni simili. Il secondo esito più probabile è la vittoria della squadra di casa con una probabilità del 35%, che emerge come possibilità vicina alla vittoria del Genoa.",
-        "en": "The visiting side, Genoa, are slightly ahead according to the probabilities, though the gap is not very pronounced. The total goals distribution is also balanced at 50%-50%, so both an open, high-scoring scenario and a controlled match with fewer goals appear plausible. Sassuolo's 0 wins in their last 5 matches and failure to pick up points in their last 3 home games stand out; on the other hand, in our historical data, our 3 or more goals predictions at this confidence level have hit above expectations in similar situations. The second most likely outcome is a home win with a 35% probability, which stands out as a result close to Genoa's victory."
-      },
-      "gercek_sonuc": "2",
-      "skor": "0-2",
-      "toplam_gol": 2,
-      "tuttu": true,
-      "alt_ust_tuttu": true,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "9e5d4a91e379ddffa179b02bf9e09530",
-      "lig": "soccer_france_ligue_one",
-      "ev_sahibi": "Paris FC",
-      "deplasman": "Angers",
-      "baslama_utc": "2026-11-22T14:00:00Z",
-      "olasiliklar": {
-        "1": 0.7171,
-        "X": 0.1767,
-        "2": 0.1062
-      },
-      "tahmin": "1",
-      "guven": 0.5404,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5936,
-          "alt": 0.4064
-        },
-        "tahmin": "ust",
-        "guven": 0.1872,
-        "kaynak_sayisi": 6
-      },
-      "ai_metin": "Paris FC, ev sahibi olarak %72 ile net bir favori görünüyor; Angers'ın kazanma ihtimali yalnızca %11. Toplam gol tarafında 3 veya daha fazla gol %59 ile öne çıkıyor, bu da favorinin gollü bir galibiyet arayacağı bir senaryoya işaret ediyor. Paris FC'nin son 4 maçta 9 gol atıp 6 gol yediği, Angers'ın ise son 4 maçta sadece 2 gol attığı göz önüne alındığında bu senaryo veriyle uyumlu. Angers'ın beraberlik ihtimali %18 olsa da, geçmiş tahminlerimizde benzer güven seviyelerinde %77 isabet görülmesi, bu eşleşmede favorinin net kazanmasına dair güveni destekliyor. İkinci olası sonuç olan beraberlik %18 olasılıkla değerlendirilebilir.",
-      "ai_metinler": {
-        "en": "Paris FC, playing at home, appears to be a clear favorite at 72%; Angers' probability of winning is only 11%. On total goals, 3 or more goals stands out at 59%, pointing to a scenario in which the favorite looks for a high-scoring victory. Given that Paris FC scored 9 and conceded 6 in their last 4 matches, while Angers scored only 2 in their last 4, this scenario is consistent with the data. Angers' probability of a draw is 18%, but our past predictions at similar confidence levels have been right 77% of the time, which supports confidence in the favorite winning this match outright. The second most likely outcome, a draw, can be considered at an 18% probability.",
-        "es": "París FC, como equipo local, aparece como un claro favorito con un 72%; la probabilidad de victoria del Angers es de solo un 11%. En cuanto a los goles totales, 3 goles o más destaca con un 59%, lo que apunta a un escenario en el que el favorito buscará una victoria con goles. Teniendo en cuenta que el París FC marcó 9 goles y recibió 6 en sus últimos 4 partidos, mientras que el Angers solo anotó 2 goles en esos mismos 4 encuentros, este escenario concuerda con los datos. Aunque la probabilidad de empate del Angers es de un 18%, el registro de aciertos de nuestras predicciones anteriores con niveles de confianza similares, un 77%, respalda la confianza en una victoria neta del favorito en este enfrentamiento. El segundo resultado posible, el empate, puede considerarse con una probabilidad de 18%.",
-        "de": "Paris FC liegt als Heimmannschaft mit 72% klar vorn und gilt als deutlicher Favorit; die Wahrscheinlichkeit für einen Sieg von Angers beträgt nur 11%. Bei den Gesamttoren hebt sich die Option „3 oder mehr Tore“ mit 59% hervor, was auf ein Szenario hindeutet, in dem der Favorit einen torreichen Sieg anstrebt. Dieses Szenario passt zu den Daten: Paris FC hat in den letzten 4 Spielen 9 Tore erzielt und 6 Tore kassiert, während Angers in denselben 4 Spielen nur 2 Tore erzielt hat. Die Wahrscheinlichkeit eines Unentschiedens für Angers liegt bei 18%. Dass vergleichbare Einschätzungen in früheren Auswertungen mit ähnlichem Vertrauensniveau in 77% der Fälle zutrafen, stützt das Vertrauen in einen klaren Sieg des Favoriten in dieser Partie. Das zweitwahrscheinlichste Ergebnis, ein Unentschieden, lässt sich mit einer Wahrscheinlichkeit von 18% einordnen.",
-        "fr": "Paris FC, en tant qu'équipe à domicile, apparaît comme un favori net avec une probabilité de 72 %, tandis que la probabilité de victoire d'Angers n'est que de 11 %. Concernant le total de buts, la probabilité de 3 buts ou plus ressort à 59 %, ce qui correspond à un scénario où le favori cherchera une victoire riche en buts. Ce scénario est cohérent avec les données : sur ses 4 derniers matchs, Paris FC a marqué 9 buts et en a encaissé 6, tandis qu'Angers n'a marqué que 2 buts sur la même période. La probabilité d'un match nul pour Angers est de 18 %, et des niveaux de confiance similaires ont donné un taux de réussite de 77 % lors de nos évaluations précédentes, ce qui renforce la confiance dans une victoire nette du favori dans ce duel. Le second résultat possible, le match nul, peut être envisagé avec une probabilité de 18 %.",
-        "it": "Paris FC, ev sahibi olarak %72 ile net bir favori görünüyor; Angers'ın kazanma ihtimali yalnızca %11. Toplam gol tarafında 3 veya daha fazla gol %59 ile öne çıkıyor, bu da favorinin gollü bir galibiyet arayacağı bir senaryoya işaret ediyor. Paris FC'nin son 4 maçta 9 gol atıp 6 gol yediği, Angers'ın ise son 4 maçta sadece 2 gol attığı göz önüne alındığında bu senaryo veriyle uyumlu. Angers'ın beraberlik ihtimali %18 olsa da, geçmiş tahminlerimizde benzer güven seviyelerinde %77 isabet görülmesi, bu eşleşmede favorinin net kazanmasına dair güveni destekliyor. İkinci olası sonuç olan beraberlik %18 olasılıkla değerlendirilebilir.",
-        "pt": "Paris FC, ev sahibi olarak %72 ile net bir favori görünüyor; Angers'ın kazanma ihtimali yalnızca %11. Toplam gol tarafında 3 veya daha fazla gol %59 ile öne çıkıyor, bu da favorinin gollü bir galibiyet arayacağı bir senaryoya işaret ediyor. Paris FC'nin son 4 maçta 9 gol atıp 6 gol yediği, Angers'ın ise son 4 maçta sadece 2 gol attığı göz önüne alındığında bu senaryo veriyle uyumlu. Angers'ın beraberlik ihtimali %18 olsa da, geçmiş tahminlerimizde benzer güven seviyelerinde %77 isabet görülmesi, bu eşleşmede favorinin net kazanmasına dair güveni destekliyor. İkinci olası sonuç olan beraberlik %18 olasılıkla değerlendirilebilir."
-      },
-      "gercek_sonuc": "1",
-      "skor": "4-0",
-      "toplam_gol": 4,
-      "tuttu": true,
-      "alt_ust_tuttu": true,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "a968e1c9f7f2e05bace52a2dd77ea90a",
-      "lig": "soccer_turkey_super_league",
-      "ev_sahibi": "Kasimpasa SK",
-      "deplasman": "Alanyaspor",
-      "baslama_utc": "2026-11-22T13:00:00Z",
-      "olasiliklar": {
-        "1": 0.4726,
-        "X": 0.2722,
-        "2": 0.2552
-      },
-      "tahmin": "1",
-      "guven": 0.2004,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.4891,
-          "alt": 0.5109
-        },
-        "tahmin": "alt",
-        "guven": 0.0218,
-        "kaynak_sayisi": 14
-      },
-      "ai_metin": "Kasımpaşa, ev sahibi avantajıyla belirgin biçimde önde: %47 galibiyet olasılığına karşılık Alanyaspor'un %26'sı var. Kasımpaşa'nın son 4 maçta 3 galibiyeti ve sadece 3 golü yemesi, Alanyaspor'un son 5 maçta 4 mağlubiyet alıp 12 gol yemesiyle keskin bir kontrast oluşturuyor. Toplam gol tarafında olasılıklar neredeyse dengede (%49 üç ve üzeri, %51 en fazla iki), bu da Süper Lig ortalamasına (%53) yakın, ancak bir miktar daha az gollü bir senaryoya işaret ediyor. En olası ikinci sonuç olan beraberlik %27 ihtimalle değerlendirilebilir.",
-      "ai_metinler": {
-        "en": "Kasımpaşa holds a clear edge thanks to home advantage: a 47% probability of winning, compared with 26% for Alanyaspor. Kasımpaşa's 3 wins in their last 4 matches, while conceding only 3 goals, stand in sharp contrast to Alanyaspor's 4 defeats in their last 5 matches, in which they conceded 12 goals. On total goals, the probabilities are almost evenly balanced (49% for 3 or more goals, 51% for at most 2 goals), which is close to the Süper Lig average of 53% but points to a slightly lower-scoring scenario. A draw, the second most likely result, has a 27% probability.",
-        "es": "Kasimpasa, con la ventaja de jugar en casa, está claramente por delante: tiene una probabilidad de victoria del 47%, frente al 26% del Alanyaspor. Las 3 victorias de Kasimpasa en sus últimos 4 partidos, habiendo encajado solo 3 goles, contrastan fuertemente con las 4 derrotas del Alanyaspor en sus últimos 5 partidos, en los que ha recibido 12 goles. En cuanto a los goles totales, las probabilidades están casi equilibradas (49% de 3 goles o más, 51% de como máximo 2 goles), lo que se acerca a la media de la Süper Lig (53%), aunque apunta a un escenario algo menos goleador. El segundo resultado más probable, el empate, tiene una probabilidad del 27%.",
-        "de": "Kasımpaşa liegt durch den Heimvorteil deutlich vorn: Die Wahrscheinlichkeit eines Sieges liegt bei 47%, gegenüber 26% für Alanyaspor. Kasımpaşa hat in den letzten 4 Spielen 3 Siege geholt und dabei nur 3 Gegentore kassiert, während Alanyaspor in den letzten 5 Spielen 4 Niederlagen und 12 Gegentore hinnehmen musste, ein scharfer Kontrast. Bei den Torsummen sind die Wahrscheinlichkeiten nahezu ausgeglichen (49% für 3 oder mehr Tore, 51% für höchstens 2 Tore), was nahe am Süper-Lig-Durchschnitt (53%) liegt, aber auf ein etwas torärmeres Szenario hindeutet. Das zweitwahrscheinlichste Ergebnis, ein Unentschieden, hat eine Wahrscheinlichkeit von 27%.",
-        "fr": "Kasımpaşa, avantajı ev sahibi olmasından gelen belirgin bir üstünlükle önde : la probabilité de victoire est de 47 %, contre 26 % pour Alanyaspor. La série de Kasımpaşa, avec 3 victoires lors de ses 4 derniers matchs et seulement 3 buts encaissés, contraste nettement avec celle d'Alanyaspor, qui a subi 4 défaites lors de ses 5 derniers matchs et encaissé 12 buts. Concernant le total de buts, les probabilités sont presque équilibrées : 49 % pour 3 buts ou plus, contre 51 % pour au plus 2 buts. Cela reste proche de la moyenne de Süper Lig (53 %), mais indique un scénario un peu moins riche en buts. Le deuxième résultat le plus probable, le match nul, a une probabilité de 27 %.",
-        "it": "Kasımpaşa, ev sahibi avantajıyla belirgin biçimde önde: %47 galibiyet olasılığına karşılık Alanyaspor'un %26'sı var. Kasımpaşa'nın son 4 maçta 3 galibiyeti ve sadece 3 golü yemesi, Alanyaspor'un son 5 maçta 4 mağlubiyet alıp 12 gol yemesiyle keskin bir kontrast oluşturuyor. Toplam gol tarafında olasılıklar neredeyse dengede (%49 3 veya daha fazla gol, %51 en fazla 2 gol), bu da Süper Lig ortalamasına (%53) yakın, ancak bir miktar daha az gollü bir senaryoya işaret ediyor. En olası ikinci sonuç olan beraberlik %27 ihtimalle değerlendirilebilir.",
-        "pt": "Kasımpaşa, ev sahibi avantajıyla belirgin biçimde önde: %47 galibiyet olasılığına karşılık Alanyaspor'un %26'sı var. Kasımpaşa'nın son 4 maçta 3 galibiyeti ve sadece 3 golü yemesi, Alanyaspor'un son 5 maçta 4 mağlubiyet alıp 12 gol yemesiyle keskin bir kontrast oluşturuyor. Toplam gol tarafında olasılıklar neredeyse dengede (%49 para 3 gol ou mais, %51 para no máximo 2 gols); bu da Süper Lig ortalamasına (%53) yakın, ancak biraz daha az gollü bir cenário apontando. En olası ikinci sonuç olan beraberlik %27 probabilidade ile değerlendirilebilir."
-      },
-      "gercek_sonuc": "1",
-      "skor": "2-1",
-      "toplam_gol": 3,
-      "tuttu": true,
-      "alt_ust_tuttu": false,
       "ucretsiz": false
     }
   ]
