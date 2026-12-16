@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-16T17:30:48Z",
+  "league": "soccer_saudi_arabia_pro_league",
+  "endpoint": "espn/ksa.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-16"
+    ]
+  },
+  "response": [
+    {
+      "id": "f83e7ae648d3630d3faf7754b8928b19",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-16T14:30:00Z",
+      "completed": true,
+      "home_team": "Al-Fateh",
+      "away_team": "Al-Kholood",
+      "scores": [
+        {
+          "name": "Al-Fateh",
+          "score": "1"
+        },
+        {
+          "name": "Al-Kholood",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900853",
+      "espn_mac": "Al Fateh - Al Kholood",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "3d7902323a983254952cd6eb8ea963f6",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-16T14:45:00Z",
+      "completed": true,
+      "home_team": "Al-Shabab",
+      "away_team": "Neom",
+      "scores": [
+        {
+          "name": "Al-Shabab",
+          "score": "4"
+        },
+        {
+          "name": "Neom",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900847",
+      "espn_mac": "Al Shabab - Neom SC",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
