@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-16T20:31:00Z",
+  "fetched_at_utc": "2026-12-16T22:30:42Z",
   "league": "soccer_spain_copa_del_rey",
   "endpoint": "espn/esp.copa_del_rey/scoreboard",
   "params": {
@@ -116,6 +116,94 @@
       "kaynak": "espn",
       "espn_id": "401938082",
       "espn_mac": "Reus FC Reddis - Real Sociedad",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "130dd42bd25c17cb1cec6e32f76ccb59",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "completed": true,
+      "home_team": "Arosa",
+      "away_team": "Atlético Madrid",
+      "scores": [
+        {
+          "name": "Arosa",
+          "score": "0"
+        },
+        {
+          "name": "Atlético Madrid",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401938081",
+      "espn_mac": "Arosa - Atlético Madrid",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "f639a408825a6c9a3649f0f59a154166",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "completed": true,
+      "home_team": "Rayo Majadahonda",
+      "away_team": "CA Osasuna",
+      "scores": [
+        {
+          "name": "Rayo Majadahonda",
+          "score": "2"
+        },
+        {
+          "name": "CA Osasuna",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401938067",
+      "espn_mac": "Rayo Majadahonda - Osasuna",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "856902312f0ebee237f30b6d052f1de8",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "completed": true,
+      "home_team": "CD Mirandés",
+      "away_team": "Deportivo La Coruña",
+      "scores": [
+        {
+          "name": "CD Mirandés",
+          "score": "1"
+        },
+        {
+          "name": "Deportivo La Coruña",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401938084",
+      "espn_mac": "Mirandés - Deportivo",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "a23ab2df6f8cb0197a261ad4d3d5d9a6",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "completed": true,
+      "home_team": "UE Sant Andreu",
+      "away_team": "Valencia",
+      "scores": [
+        {
+          "name": "UE Sant Andreu",
+          "score": "1"
+        },
+        {
+          "name": "Valencia",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401938069",
+      "espn_mac": "Sant Andreu - Valencia",
       "espn_benzerlik": 1.0
     }
   ]

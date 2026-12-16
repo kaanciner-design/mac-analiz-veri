@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-16T22:30:42Z",
+  "league": "soccer_england_efl_cup",
+  "endpoint": "espn/eng.league_cup/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-16"
+    ]
+  },
+  "response": [
+    {
+      "id": "e45828357c52d8ee17b9c1d1ddb82106",
+      "sport_key": "soccer_england_efl_cup",
+      "commence_time": "2026-12-16T19:30:00Z",
+      "completed": true,
+      "home_team": "Crystal Palace",
+      "away_team": "Sunderland",
+      "scores": [
+        {
+          "name": "Crystal Palace",
+          "score": "1"
+        },
+        {
+          "name": "Sunderland",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401932163",
+      "espn_mac": "Crystal Palace - Sunderland",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "74cf1b24b3733833e8559ceb41ad061f",
+      "sport_key": "soccer_england_efl_cup",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "completed": true,
+      "home_team": "Liverpool",
+      "away_team": "Bournemouth",
+      "scores": [
+        {
+          "name": "Liverpool",
+          "score": "4"
+        },
+        {
+          "name": "Bournemouth",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401932187",
+      "espn_mac": "Liverpool - AFC Bournemouth",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

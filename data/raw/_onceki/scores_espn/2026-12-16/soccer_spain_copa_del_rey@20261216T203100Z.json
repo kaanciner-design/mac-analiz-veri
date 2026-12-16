@@ -1,0 +1,122 @@
+{
+  "fetched_at_utc": "2026-12-16T20:31:00Z",
+  "league": "soccer_spain_copa_del_rey",
+  "endpoint": "espn/esp.copa_del_rey/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-16"
+    ]
+  },
+  "response": [
+    {
+      "id": "4139e69887e9ea5cee349d6204f44e4c",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "commence_time": "2026-12-15T20:00:00Z",
+      "completed": true,
+      "home_team": "Antequera CF",
+      "away_team": "Villarreal",
+      "scores": [
+        {
+          "name": "Antequera CF",
+          "score": "1"
+        },
+        {
+          "name": "Villarreal",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401938087",
+      "espn_mac": "Antequera CF - Villarreal",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "6e5ac4c4e60803d4e046287e4b65cfdc",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "commence_time": "2026-12-15T20:00:00Z",
+      "completed": true,
+      "home_team": "FC Cartagena",
+      "away_team": "Sevilla",
+      "scores": [
+        {
+          "name": "FC Cartagena",
+          "score": "1"
+        },
+        {
+          "name": "Sevilla",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401938072",
+      "espn_mac": "FC Cartagena - Sevilla",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "15d5ff552f67238e6f5542b50b29e7cc",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "commence_time": "2026-12-16T18:00:00Z",
+      "completed": true,
+      "home_team": "Girona",
+      "away_team": "Alavés",
+      "scores": [
+        {
+          "name": "Girona",
+          "score": "0"
+        },
+        {
+          "name": "Alavés",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401938085",
+      "espn_mac": "Girona - Alavés",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "8c1f815d46236f55d8535b7d0dfe9b2a",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "commence_time": "2026-12-16T18:00:00Z",
+      "completed": true,
+      "home_team": "CD Castellón",
+      "away_team": "Albacete",
+      "scores": [
+        {
+          "name": "CD Castellón",
+          "score": "3"
+        },
+        {
+          "name": "Albacete",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401938088",
+      "espn_mac": "Castellón - Albacete",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "fb79a90fb9fd381a5d8d65c8b5f23925",
+      "sport_key": "soccer_spain_copa_del_rey",
+      "commence_time": "2026-12-16T18:00:00Z",
+      "completed": true,
+      "home_team": "Reus FC Reddis",
+      "away_team": "Real Sociedad",
+      "scores": [
+        {
+          "name": "Reus FC Reddis",
+          "score": "1"
+        },
+        {
+          "name": "Real Sociedad",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401938082",
+      "espn_mac": "Reus FC Reddis - Real Sociedad",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

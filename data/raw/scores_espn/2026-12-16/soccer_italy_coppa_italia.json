@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-16T22:30:42Z",
+  "league": "soccer_italy_coppa_italia",
+  "endpoint": "espn/ita.coppa_italia/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-16"
+    ]
+  },
+  "response": [
+    {
+      "id": "d13f28ebaf146721743051a28a78e84e",
+      "sport_key": "soccer_italy_coppa_italia",
+      "commence_time": "2026-12-16T20:00:00Z",
+      "completed": true,
+      "home_team": "Napoli",
+      "away_team": "Fiorentina",
+      "scores": [
+        {
+          "name": "Napoli",
+          "score": "1"
+        },
+        {
+          "name": "Fiorentina",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401912251",
+      "espn_mac": "Napoli - Fiorentina",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

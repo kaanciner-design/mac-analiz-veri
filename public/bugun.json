@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-16T21:30:44Z",
+  "guncelleme_utc": "2026-12-16T22:30:41Z",
   "mac_sayisi": 27,
   "maclar": [
     {
@@ -3778,8 +3778,8 @@
           "tahmin": "2",
           "olasilik": 0.8413,
           "guven": 0.7328,
-          "skor": null,
-          "tuttu": null
+          "skor": "0-5",
+          "tuttu": true
         },
         {
           "mac_id": "fb79a90fb9fd381a5d8d65c8b5f23925",
@@ -3806,14 +3806,14 @@
           "tuttu": true
         }
       ],
-      "tutan": 2,
-      "sonuclanan": 2
+      "tutan": 3,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 29,
-      "tam_isabet_gun": 15,
-      "tahmin": 87,
-      "tutan": 66
+      "gun": 30,
+      "tam_isabet_gun": 16,
+      "tahmin": 90,
+      "tutan": 69
     }
   },
   "analiz_uclu": {
@@ -3996,8 +3996,8 @@
             "it": "L'efficacia di Atlético Madrid sotto porta e la motivazione di Arosa in questa coppa sostengono la probabilità di 3 o più gol nella partita.",
             "pt": "A eficiência do Atlético de Madrid nas finalizações e a motivação do Arosa na copa apoiam a probabilidade de haver 3 gols ou mais na partida."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "0-5",
+          "tuttu": true
         }
       ],
       "elenenler": [
@@ -4043,14 +4043,14 @@
           }
         }
       ],
-      "tutan": 2,
-      "sonuclanan": 2
+      "tutan": 3,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 14,
-      "tam_isabet_gun": 5,
-      "tahmin": 42,
-      "tutan": 33
+      "gun": 15,
+      "tam_isabet_gun": 6,
+      "tahmin": 45,
+      "tutan": 36
     }
   },
   "kombinasyonlar": {
@@ -4309,12 +4309,12 @@
               "kod": "ust15",
               "etiket": "Maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.8693,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-5",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 2
+          "tuttu": true,
+          "tutan": 3
         },
         "dengeli": {
           "ad": "Dengeli",
@@ -4375,12 +4375,12 @@
               "kod": "2_ust15",
               "etiket": "Atlético Madrid kazanır ve maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.7563,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-5",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 3
+          "tuttu": true,
+          "tutan": 4
         },
         "cesur": {
           "ad": "Cesur",
@@ -4409,8 +4409,8 @@
               "kod": "ust",
               "etiket": "Maçta toplam 3 veya daha fazla gol olur",
               "olasilik": 0.575,
-              "skor": null,
-              "tuttu": null
+              "skor": "4-2",
+              "tuttu": true
             },
             {
               "mac_id": "f639a408825a6c9a3649f0f59a154166",
@@ -4421,8 +4421,8 @@
               "kod": "ust",
               "etiket": "Maçta toplam 3 veya daha fazla gol olur",
               "olasilik": 0.5672,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-1",
+              "tuttu": true
             },
             {
               "mac_id": "d13f28ebaf146721743051a28a78e84e",
@@ -4433,8 +4433,8 @@
               "kod": "1",
               "etiket": "Napoli kazanır",
               "olasilik": 0.546,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-1",
+              "tuttu": false
             },
             {
               "mac_id": "f5a85fcc3536fea2e496c940c45b775b",
@@ -4449,22 +4449,22 @@
               "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 2
+          "tuttu": false,
+          "tutan": 4
         }
       }
     },
     "genel": {
       "saglam": {
-        "gun": 10,
-        "tuttu": 6
+        "gun": 11,
+        "tuttu": 7
       },
       "dengeli": {
-        "gun": 10,
-        "tuttu": 4
+        "gun": 11,
+        "tuttu": 5
       },
       "cesur": {
-        "gun": 10,
+        "gun": 11,
         "tuttu": 2
       }
     }
