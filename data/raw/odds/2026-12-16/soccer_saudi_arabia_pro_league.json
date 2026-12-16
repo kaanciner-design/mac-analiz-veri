@@ -1,0 +1,3282 @@
+{
+  "fetched_at_utc": "2026-12-16T01:28:34Z",
+  "league": "soccer_saudi_arabia_pro_league",
+  "endpoint": "/v4/sports/soccer_saudi_arabia_pro_league/odds",
+  "params": {
+    "regions": "eu",
+    "markets": "h2h,totals",
+    "oddsFormat": "decimal"
+  },
+  "response": [
+    {
+      "id": "f83e7ae648d3630d3faf7754b8928b19",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "sport_title": "Saudi Pro League",
+      "commence_time": "2026-12-16T14:30:00Z",
+      "home_team": "Al-Fateh",
+      "away_team": "Al-Kholood",
+      "bookmakers": [
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.65
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.32
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.55,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.35,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-16T01:27:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.6
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.51,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.28,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-12-16T01:28:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.5
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.18
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.45,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.2,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-16T01:27:32Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.65
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.32
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.55,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.35,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-12-16T01:27:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.63
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-12-16T01:28:06Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:05Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.4
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.5
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-12-16T01:28:16Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:16Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.55
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-16T01:27:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.69
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.37
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.62
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.57,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.31,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.74
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.68
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.01,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.82,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.88
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.44
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 3.0
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.6
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-16T01:27:47Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.6
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-12-16T01:28:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:03Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fateh",
+                  "price": 2.75
+                },
+                {
+                  "name": "Al-Kholood",
+                  "price": 2.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.3,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.52,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3d7902323a983254952cd6eb8ea963f6",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "sport_title": "Saudi Pro League",
+      "commence_time": "2026-12-16T14:45:00Z",
+      "home_team": "Al-Shabab",
+      "away_team": "Neom",
+      "bookmakers": [
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-12-16T01:28:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 1.93
+                },
+                {
+                  "name": "Neom",
+                  "price": 2.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.51,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.08,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-16T01:27:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 2.0
+                },
+                {
+                  "name": "Neom",
+                  "price": 2.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.56,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.16,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-16T01:27:32Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 2.06
+                },
+                {
+                  "name": "Neom",
+                  "price": 3.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.62,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.23,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 2.06
+                },
+                {
+                  "name": "Neom",
+                  "price": 3.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.62,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.23,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-12-16T01:27:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 1.89
+                },
+                {
+                  "name": "Neom",
+                  "price": 3.28
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-12-16T01:28:16Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:16Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 1.84
+                },
+                {
+                  "name": "Neom",
+                  "price": 3.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-16T01:27:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 2.01
+                },
+                {
+                  "name": "Neom",
+                  "price": 3.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.66
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.67,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.12,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 2.03
+                },
+                {
+                  "name": "Neom",
+                  "price": 3.38
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.78
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 2.75
+                },
+                {
+                  "name": "Under",
+                  "price": 1.95,
+                  "point": 2.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-12-16T01:28:06Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:06Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 1.86
+                },
+                {
+                  "name": "Neom",
+                  "price": 2.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 1.94
+                },
+                {
+                  "name": "Neom",
+                  "price": 3.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 1.95
+                },
+                {
+                  "name": "Neom",
+                  "price": 3.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-16T01:27:47Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 1.95
+                },
+                {
+                  "name": "Neom",
+                  "price": 3.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 2.12
+                },
+                {
+                  "name": "Neom",
+                  "price": 3.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 2.16
+                },
+                {
+                  "name": "Neom",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-12-16T01:28:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:03Z",
+              "outcomes": [
+                {
+                  "name": "Al-Shabab",
+                  "price": 1.87
+                },
+                {
+                  "name": "Neom",
+                  "price": 3.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.6,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.15,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5a85fcc3536fea2e496c940c45b775b",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "sport_title": "Saudi Pro League",
+      "commence_time": "2026-12-16T16:00:00Z",
+      "home_team": "Al-Fayha",
+      "away_team": "Al-Nassr",
+      "bookmakers": [
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-16T01:27:32Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 9.5
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.24
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-16T01:27:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 9.0
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.21
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.75,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 9.5
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.24
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-12-16T01:28:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 8.5
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.17
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.7,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-12-16T01:28:16Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:16Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 7.6
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-12-16T01:27:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 7.75
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.24
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-16T01:27:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 9.1
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.18
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.05,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.72,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 7.9
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.29
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.37
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 3.25
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 3.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-12-16T01:28:06Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:06Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 6.5
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.23
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 7.5
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.26
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 9.8
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.4
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 10.5
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-12-16T01:28:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:03Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 8.0
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.8
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.72,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 7.5
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-16T01:27:47Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Al-Fayha",
+                  "price": 7.5
+                },
+                {
+                  "name": "Al-Nassr",
+                  "price": 1.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8be5c07b8fbafa3b87b636b099cef26b",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "sport_title": "Saudi Pro League",
+      "commence_time": "2026-12-17T14:45:00Z",
+      "home_team": "Al-Riyadh",
+      "away_team": "Al-Ittihad",
+      "bookmakers": [
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-16T01:27:32Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.53
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.5,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.48,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-12-16T01:28:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.43
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.42,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.33,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.53
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.5,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.48,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-16T01:27:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.49
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.45,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.4,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-12-16T01:28:16Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:16Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.38
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-12-16T01:27:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.44
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 5.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.47
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-12-16T01:28:06Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:06Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.4
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.45
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 5.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.93
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.81,
+                  "point": 3.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.99,
+                  "point": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-16T01:27:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.47
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 5.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.21,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.55,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.44
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-16T01:27:47Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.44
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.52
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 5.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.8
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.61
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 6.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-12-16T01:28:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:03Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.42
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 5.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.1,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.62,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f795e73880f0d8a14076876609f5157b",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "sport_title": "Saudi Pro League",
+      "commence_time": "2026-12-17T16:00:00Z",
+      "home_team": "Al-Hilal",
+      "away_team": "Abha Club",
+      "bookmakers": [
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-12-16T01:28:04Z",
+          "markets": [
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.35,
+                  "point": 4.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.4,
+                  "point": 4.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-16T01:27:32Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 23.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.06
+                },
+                {
+                  "name": "Draw",
+                  "price": 10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.5,
+                  "point": 4.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.5,
+                  "point": 4.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 23.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.06
+                },
+                {
+                  "name": "Draw",
+                  "price": 10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.5,
+                  "point": 4.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.5,
+                  "point": 4.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-16T01:27:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 23.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.03
+                },
+                {
+                  "name": "Draw",
+                  "price": 10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.43,
+                  "point": 4.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.44,
+                  "point": 4.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-12-16T01:27:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 19.75
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.05
+                },
+                {
+                  "name": "Draw",
+                  "price": 8.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-12-16T01:28:16Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:16Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 16.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.04
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-12-16T01:28:06Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:06Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 12.5
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.04
+                },
+                {
+                  "name": "Draw",
+                  "price": 8.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 18.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.07
+                },
+                {
+                  "name": "Draw",
+                  "price": 9.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-16T01:27:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 24.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.04
+                },
+                {
+                  "name": "Draw",
+                  "price": 14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.05,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 19.87
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.06
+                },
+                {
+                  "name": "Draw",
+                  "price": 14.46
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 3.75
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 3.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 23.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 14.5
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 32.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.12
+                },
+                {
+                  "name": "Draw",
+                  "price": 17.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 21.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.06
+                },
+                {
+                  "name": "Draw",
+                  "price": 11.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-16T01:27:47Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 21.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.07
+                },
+                {
+                  "name": "Draw",
+                  "price": 11.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-12-16T01:28:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:03Z",
+              "outcomes": [
+                {
+                  "name": "Abha Club",
+                  "price": 20.0
+                },
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.03
+                },
+                {
+                  "name": "Draw",
+                  "price": 13.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.67,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.0,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "031608049d93acb4e000b0a6b522003c",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "sport_title": "Saudi Pro League",
+      "commence_time": "2026-12-18T14:45:00Z",
+      "home_team": "Al-Taawoun",
+      "away_team": "Al-Faisaly KSA FC",
+      "bookmakers": [
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-16T01:27:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 3.35
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 1.89
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.68,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.97,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-12-16T01:28:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 3.25
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 1.83
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.62,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-16T01:27:32Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 3.45
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 1.94
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.04,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 3.45
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 1.94
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.04,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-12-16T01:28:16Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:16Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 3.25
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 1.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-12-16T01:27:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 3.28
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 1.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-12-16T01:28:06Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:06Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 2.9
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 1.82
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 3.2
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 1.94
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-16T01:27:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 3.45
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 2.01
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:35Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 3.56
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 1.98
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.57
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.84,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.95,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 3.3
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 1.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-16T01:27:47Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 3.3
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 1.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-12-16T01:28:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:03Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 3.5
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 1.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.75,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.9,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-16T01:28:15Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 3.65
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 1.98
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-16T01:28:15Z",
+              "outcomes": [
+                {
+                  "name": "Al-Faisaly KSA FC",
+                  "price": 4.4
+                },
+                {
+                  "name": "Al-Taawoun",
+                  "price": 2.22
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9fbf405130be6425fe8c14643dcee1bd",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "sport_title": "Saudi Pro League",
+      "commence_time": "2026-12-21T14:45:00Z",
+      "home_team": "Al-Riyadh",
+      "away_team": "Al-Hilal",
+      "bookmakers": [
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-12-16T01:28:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.06
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 14.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.12
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 14.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-16T01:27:32Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.12
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 14.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-16T01:27:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Al-Hilal",
+                  "price": 1.09
+                },
+                {
+                  "name": "Al-Riyadh",
+                  "price": 14.0
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:47Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.75,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beb2148fb9621e1601b8aa7ed0da2378",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "sport_title": "Saudi Pro League",
+      "commence_time": "2026-12-21T17:00:00Z",
+      "home_team": "Al-Ittihad",
+      "away_team": "Al-Shabab",
+      "bookmakers": [
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-12-16T01:28:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.83
+                },
+                {
+                  "name": "Al-Shabab",
+                  "price": 2.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:28:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.62,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-16T01:27:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.95
+                },
+                {
+                  "name": "Al-Shabab",
+                  "price": 3.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:33Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.05,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.72,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-16T01:27:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:48Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.91
+                },
+                {
+                  "name": "Al-Shabab",
+                  "price": 3.05
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:48Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.0,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.67,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-16T01:27:32Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Al-Ittihad",
+                  "price": 1.95
+                },
+                {
+                  "name": "Al-Shabab",
+                  "price": 3.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-16T01:27:32Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.05,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.72,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

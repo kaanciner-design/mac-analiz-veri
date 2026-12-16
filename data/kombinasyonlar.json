@@ -2081,5 +2081,201 @@
       }
     },
     "kayit_utc": "2026-12-15T04:09:43Z"
+  },
+  "2026-12-17": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "ed54680a77b530cac7b71cd152fb638d",
+            "lig": "soccer_uefa_europa_conference_league",
+            "ev_sahibi": "AS Monaco",
+            "deplasman": "Lincoln Red Imps FC",
+            "baslama_utc": "2026-12-17T20:00:00Z",
+            "kod": "1X_ust15",
+            "etiket": "AS Monaco kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.9206,
+            "olasilik_ham": 0.9206
+          },
+          {
+            "mac_id": "85570e402012366d07aac06816743d91",
+            "lig": "soccer_uefa_europa_conference_league",
+            "ev_sahibi": "FK Kauno Žalgiris",
+            "deplasman": "SC Freiburg",
+            "baslama_utc": "2026-12-17T20:00:00Z",
+            "kod": "dep_gol",
+            "etiket": "SC Freiburg en az 1 gol atar",
+            "olasilik": 0.9179,
+            "olasilik_ham": 0.9179
+          },
+          {
+            "mac_id": "10fd5c497504ede7ee05ca45e9a5beef",
+            "lig": "soccer_uefa_europa_conference_league",
+            "ev_sahibi": "FC Nordsjaelland",
+            "deplasman": "KuPS Kuopio",
+            "baslama_utc": "2026-12-17T20:00:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.8791,
+            "olasilik_ham": 0.8791
+          }
+        ],
+        "olasilik": 0.7428,
+        "mantik": "Monaco liderlik hedefiyle zayıf rakibi karşısında üretken olacaktır. Freiburg deplasmanda formunu korurken, formsuz KuPS karşısında Nordsjaelland maçında yüksek skor ihtimali öne çıkıyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Monaco, who are aiming for the league lead, are expected to be productive against a weak opponent. While Freiburg maintain their form away from home, the probability of a high-scoring match stands out in the Nordsjaelland game against an out-of-form KuPS.",
+          "es": "El Mónaco será productivo frente a un rival débil con el objetivo de liderar la clasificación. El Friburgo mantendrá su buena forma como visitante, mientras que en el partido del Nordsjaelland frente al KuPS, que atraviesa un mal momento de forma, destaca la alta probabilidad de un marcador abultado.",
+          "de": "Monaco wird mit dem Ziel der Tabellenführung gegen einen schwachen Gegner offensiv auftreten. Freiburg hält auswärts seine Form, während beim Spiel Nordsjaelland gegen das formschwache KuPS eine hohe Torwahrscheinlichkeit besonders hervorsticht.",
+          "fr": "Monaco devra être productif face à un adversaire faible, avec l'objectif de la tête du classement. Freiburg, en déplacement, maintient sa forme, tandis que dans le match Nordsjaelland contre KuPS, en méforme, une probabilité élevée de score important ressort.",
+          "it": "Il Monaco, con l'obiettivo di conquistare la vetta, sarà produttivo contro un avversario debole. Il Freiburg manterrà la propria forma in trasferta, mentre nella partita tra Nordsjaelland e KuPS, con una squadra fuori forma come il KuPS, spicca la probabilità di un risultato con molti gol.",
+          "pt": "Monaco, liderlik hedefiyle zayıf rakibi karşısında üretken olacaktır. Freiburg deplasmanda formunu korurken, formsuz KuPS karşısında Nordsjaelland maçında yüksek skor ihtimali öne çıkıyor.\n\nWait: the instructions say to translate, so the above is incorrect. Here is the proper translation:\n\nO Monaco, com a meta de liderar a tabela, deverá ser produtivo diante de um adversário fraco. O Freiburg mantém a boa fase fora de casa, enquanto no jogo do Nordsjaelland contra o KuPS, que está sem boa forma, a probabilidade de um placar com muitos gols se destaca."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "10fd5c497504ede7ee05ca45e9a5beef",
+            "lig": "soccer_uefa_europa_conference_league",
+            "ev_sahibi": "FC Nordsjaelland",
+            "deplasman": "KuPS Kuopio",
+            "baslama_utc": "2026-12-17T20:00:00Z",
+            "kod": "1_ust15",
+            "etiket": "FC Nordsjaelland kazanır ve maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7755,
+            "olasilik_ham": 0.7755
+          },
+          {
+            "mac_id": "6dc9acb91f2df51f94f63a8ddc2a6b3f",
+            "lig": "soccer_uefa_europa_conference_league",
+            "ev_sahibi": "Atalanta BC",
+            "deplasman": "Mjällby AIF",
+            "baslama_utc": "2026-12-17T20:00:00Z",
+            "kod": "1_ust15",
+            "etiket": "Atalanta BC kazanır ve maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7385,
+            "olasilik_ham": 0.7385
+          },
+          {
+            "mac_id": "85570e402012366d07aac06816743d91",
+            "lig": "soccer_uefa_europa_conference_league",
+            "ev_sahibi": "FK Kauno Žalgiris",
+            "deplasman": "SC Freiburg",
+            "baslama_utc": "2026-12-17T20:00:00Z",
+            "kod": "X2_ust15",
+            "etiket": "SC Freiburg kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7736,
+            "olasilik_ham": 0.7736
+          },
+          {
+            "mac_id": "227b2860f45200bd1ffd98bf92f1b785",
+            "lig": "soccer_uefa_europa_conference_league",
+            "ev_sahibi": "Ajax",
+            "deplasman": "Getafe",
+            "baslama_utc": "2026-12-17T20:00:00Z",
+            "kod": "1X_ust15",
+            "etiket": "Ajax kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7161,
+            "olasilik_ham": 0.7161
+          }
+        ],
+        "olasilik": 0.3172,
+        "mantik": "Atalanta ve Nordsjaelland formsuz rakipleri önünde hedefe odaklı. Getafe'deki ciddi eksikler Ajax'ı avantajlı kılarken, Freiburg deplasmanda oyun üstünlüğüyle sonuca gitmeye yakın.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Atalanta and Nordsjaelland are focused on goal against opponents in poor form. Getafe's serious absences give Ajax the advantage, while Freiburg are close to securing a result on the road through their control of the game.",
+          "es": "Atalanta y Nordsjaelland, con rivales en baja forma, están centrados en el objetivo. Las importantes bajas del Getafe dan ventaja al Ajax, mientras que el Friburgo, jugando fuera de casa, se acerca a conseguir el resultado gracias a su dominio del juego.",
+          "de": "Atalanta und Nordsjaelland sind gegen ihre formschwachen Gegner zielstrebig unterwegs. Die gravierenden Ausfälle bei Getafe verschaffen Ajax einen Vorteil, während Freiburg auswärts mit spielerischer Überlegenheit dem Ergebnis nahekommt.",
+          "fr": "Atalanta et Nordsjaelland sont concentrés sur leur objectif face à des adversaires en méforme. Les absences importantes à Getafe avantagent l'Ajax, tandis que Fribourg, en déplacement, est proche de conclure grâce à sa supériorité dans le jeu.",
+          "it": "L'Atalanta e il Nordsjaelland sono concentrati sull'obiettivo davanti ad avversari in forma calante. Le gravi assenze del Getafe rendono l'Ajax favorito, mentre il Freiburg, in trasferta, è vicino a ottenere il risultato grazie alla superiorità nel gioco.",
+          "pt": "Atalanta e Nordsjaelland, diante de adversários em má forma, estão focados em objetivos. Com as sérias ausências no Getafe, o Ajax fica em vantagem, enquanto o Freiburg, jogando fora de casa, está perto de chegar ao resultado com o domínio do jogo."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "85570e402012366d07aac06816743d91",
+            "lig": "soccer_uefa_europa_conference_league",
+            "ev_sahibi": "FK Kauno Žalgiris",
+            "deplasman": "SC Freiburg",
+            "baslama_utc": "2026-12-17T20:00:00Z",
+            "kod": "2_fark2",
+            "etiket": "SC Freiburg en az 2 gol farkla kazanır",
+            "olasilik": 0.5676,
+            "olasilik_ham": 0.5676
+          },
+          {
+            "mac_id": "3c1656f648edd2a10ed8707c55655af2",
+            "lig": "soccer_uefa_europa_conference_league",
+            "ev_sahibi": "FC Lugano",
+            "deplasman": "Sint Truiden",
+            "baslama_utc": "2026-12-17T20:00:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5175,
+            "olasilik_ham": 0.5175
+          },
+          {
+            "mac_id": "227b2860f45200bd1ffd98bf92f1b785",
+            "lig": "soccer_uefa_europa_conference_league",
+            "ev_sahibi": "Ajax",
+            "deplasman": "Getafe",
+            "baslama_utc": "2026-12-17T20:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5965,
+            "olasilik_ham": 0.5374
+          },
+          {
+            "mac_id": "51e2451bc77c91fa96dad326642e22a9",
+            "lig": "soccer_uefa_europa_conference_league",
+            "ev_sahibi": "Panathinaikos FC",
+            "deplasman": "Brighton and Hove Albion",
+            "baslama_utc": "2026-12-17T20:00:00Z",
+            "kod": "X2_ust15",
+            "etiket": "Brighton and Hove Albion kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.5968,
+            "olasilik_ham": 0.5968
+          },
+          {
+            "mac_id": "a0238702c5db76bd4be4524c5416f7e3",
+            "lig": "soccer_uefa_europa_conference_league",
+            "ev_sahibi": "FK Jablonec",
+            "deplasman": "FC Iberia 1999",
+            "baslama_utc": "2026-12-17T20:00:00Z",
+            "kod": "1_ust15",
+            "etiket": "FK Jablonec kazanır ve maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.5713,
+            "olasilik_ham": 0.5713
+          }
+        ],
+        "olasilik": 0.0597,
+        "mantik": "Freiburg kadro farkıyla rahat kazanabilir; savunma açıkları bulunan Ajax ve Lugano mücadelelerinde karşılıklı goller ve yüksek skor beklenirken Brighton deplasmanda dengeli ve üretken kalacaktır.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Freiburg can win comfortably thanks to its squad advantage; in the Ajax and Lugano matches, which feature defensive weaknesses, both teams scoring and a high-scoring game are expected, while Brighton will remain balanced and productive on the road.",
+          "es": "Freiburg puede ganar cómodamente gracias a la diferencia en la plantilla; en los partidos de Ajax y Lugano, que presentan fallos defensivos, se espera que ambos marquen y que el marcador sea alto, mientras que el Brighton, como visitante, se mantendrá equilibrado y productivo.",
+          "de": "Freiburg kann dank des Kaderunterschieds locker gewinnen; in den Duellen mit Ajax und Lugano, die Lücken in der Abwehr haben, sind beidseitige Treffer und ein torreiches Ergebnis zu erwarten, während Brighton auswärts ausgeglichen und offensiv produktiv bleiben wird.",
+          "fr": "Freiburg peut aisément s'imposer grâce à la supériorité de son effectif ; dans les rencontres face à Ajax et Lugano, où les défenses présentent des failles, on attend des buts des deux côtés et un score élevé, tandis que Brighton, en déplacement, restera équilibré et productif.",
+          "it": "Il Freiburg potrebbe vincere con facilità grazie al vantaggio di rosa; nelle sfide con Ajax e Lugano, dove le difese presentano falle, sono attesi goal da entrambe le parti e un punteggio alto, mentre il Brighton in trasferta resterà equilibrato e produttivo.",
+          "pt": "Freiburg pode vencer com tranquilidade graças à diferença de elenco; nas partidas contra Ajax e Lugano, com falhas defensivas, espera-se gols dos dois lados e placar alto, enquanto o Brighton, fora de casa, deverá se manter equilibrado e produtivo."
+        }
+      }
+    },
+    "aday_mac": 14,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00819,
+    "ogrenme": {
+      "kg_var": {
+        "n": 41,
+        "tutan": 29,
+        "beklenen": 23.8,
+        "katsayi": 1.11
+      }
+    },
+    "kayit_utc": "2026-12-16T01:37:05Z"
   }
 }
