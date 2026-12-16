@@ -1,44 +1,14 @@
 {
- "guncelleme_utc": "2026-12-16T19:33:16+00:00",
+ "guncelleme_utc": "2026-12-16T20:33:11+00:00",
  "ozet": {
   "uyumlu": 0,
   "UYUSMAZ": 0,
-  "sadece_espn": 13,
+  "sadece_espn": 10,
   "espn_bulamadi": 0,
-  "ikisinde_de_yok": 0
+  "ikisinde_de_yok": 1
  },
  "erisilemeyen": [],
  "maclar": [
-  {
-   "mac_id": "b0e098cb07f4916a905fbc0863b15492",
-   "mac": "Real Madrid - CA Osasuna",
-   "baslama_utc": "2026-12-13T20:00:00Z",
-   "odds_api": null,
-   "espn": "5-0",
-   "espn_mac": "Real Madrid - Osasuna",
-   "benzerlik": 1.0,
-   "durum": "sadece_espn"
-  },
-  {
-   "mac_id": "39dfae8b536841370e74bd5579c9808b",
-   "mac": "Napoli - AC Milan",
-   "baslama_utc": "2026-12-13T19:45:00Z",
-   "odds_api": null,
-   "espn": "1-1",
-   "espn_mac": "Napoli - AC Milan",
-   "benzerlik": 1.0,
-   "durum": "sadece_espn"
-  },
-  {
-   "mac_id": "db66ca98c55cc867b1bec7b9522dd070",
-   "mac": "Lyon - Marseille",
-   "baslama_utc": "2026-12-13T19:45:00Z",
-   "odds_api": null,
-   "espn": "1-2",
-   "espn_mac": "Lyon - Marseille",
-   "benzerlik": 1.0,
-   "durum": "sadece_espn"
-  },
   {
    "mac_id": "8d9df539be577e09b30caf4c40cf429b",
    "mac": "Gazişehir Gaziantep - Besiktas JK",
@@ -138,6 +108,16 @@
    "espn_mac": "Al Shabab - Neom SC",
    "benzerlik": 1.0,
    "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "f5a85fcc3536fea2e496c940c45b775b",
+   "mac": "Al-Fayha - Al-Nassr",
+   "baslama_utc": "2026-12-16T17:30:00Z",
+   "odds_api": null,
+   "espn": null,
+   "espn_mac": null,
+   "benzerlik": 0.0,
+   "durum": "ikisinde_de_yok"
   }
  ],
  "gecmis": [
@@ -514,9 +494,9 @@
    "tarih": "2026-12-16",
    "uyumlu": 0,
    "UYUSMAZ": 0,
-   "sadece_espn": 13,
+   "sadece_espn": 10,
    "espn_bulamadi": 0,
-   "ikisinde_de_yok": 0,
+   "ikisinde_de_yok": 1,
    "erisilemeyen": 0
   }
  ]
