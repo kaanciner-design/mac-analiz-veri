@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-16T17:30:48Z",
+  "fetched_at_utc": "2026-12-16T19:30:45Z",
   "league": "soccer_saudi_arabia_pro_league",
   "endpoint": "espn/ksa.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401900847",
       "espn_mac": "Al Shabab - Neom SC",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "f5a85fcc3536fea2e496c940c45b775b",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-16T16:00:00Z",
+      "completed": true,
+      "home_team": "Al-Fayha",
+      "away_team": "Al-Nassr",
+      "scores": [
+        {
+          "name": "Al-Fayha",
+          "score": "2"
+        },
+        {
+          "name": "Al-Nassr",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900852",
+      "espn_mac": "Al Fayha - Al Nassr",
       "espn_benzerlik": 1.0
     }
   ]
