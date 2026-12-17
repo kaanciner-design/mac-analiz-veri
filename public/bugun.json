@@ -1,122 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-17T14:30:46Z",
-  "mac_sayisi": 49,
+  "guncelleme_utc": "2026-12-17T17:30:49Z",
+  "mac_sayisi": 54,
   "maclar": [
-    {
-      "mac_id": "8be5c07b8fbafa3b87b636b099cef26b",
-      "lig": "soccer_saudi_arabia_pro_league",
-      "ev_sahibi": "Al-Riyadh",
-      "deplasman": "Al-Ittihad",
-      "baslama_utc": "2026-12-17T14:45:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.1659,
-        "X": 0.2055,
-        "2": 0.6285
-      },
-      "tahmin": "2",
-      "guven": 0.423,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.6227,
-          "alt": 0.3773
-        },
-        "tahmin": "ust",
-        "guven": 0.2454,
-        "kaynak_sayisi": 4
-      },
-      "ai_metin": "Al-Ittihad, deplasmanda Al-Riyadh karşısında belirgin biçimde önde; olasılık %63 ile net bir üstünlük sunuyor. Kaynaklar arasındaki görüş farkı yüksek, bu yüzden tabloyu tek bir sonuca bağlamadan okumak daha sağlıklı olur. Maçın güçlü tahmin listesinde yer almasının nedeni, olasılığın seçim eşiğinin üzerinde olması ve eleme koşullarının bulunmamasıdır.",
-      "ai_metinler": {
-        "en": "Al-Ittihad holds a clear advantage over Al-Riyadh in the away fixture; with a probability of 63%, they present a clear edge. Opinions across sources differ considerably, so it is healthier to read the picture without tying it to a single outcome. The match appears on the strong-prediction list because the probability is above the selection threshold and no elimination conditions apply.",
-        "es": "Al-Ittihad, como visitante, aparece claramente por delante frente a Al-Riyadh; la probabilidad del 63% ofrece una ventaja neta. La diferencia de opinión entre las fuentes es alta, por lo que resulta más prudente leer el cuadro sin vincularlo a un único resultado. La razón por la que el partido figura en la lista de pronósticos fuertes es que la probabilidad supera el umbral de selección y no existen condiciones de eliminación.",
-        "de": "Al-Ittihad liegt auswärts gegen Al-Riyadh deutlich vorn; die Wahrscheinlichkeit von 63% spricht eine klare Sprache. Die Einschätzungen der Quellen gehen stark auseinander, daher ist es sinnvoller, die Lage zu betrachten, ohne sie auf ein einziges Ergebnis festzulegen. Dass die Partie auf der Liste der starken Prognosen steht, liegt daran, dass die Wahrscheinlichkeit über der Auswahlschwelle liegt und keine Ausschlussbedingungen vorliegen.",
-        "fr": "Al-Ittihad, en déplacement face à Al-Riyadh, est nettement favori ; la probabilité de 63 % traduit un avantage net. Les sources divergent fortement sur ce point, il est donc plus prudent de lire ce tableau sans le rattacher à un résultat unique. Si ce match figure dans la liste des pronostics forts, c'est parce que la probabilité dépasse le seuil de sélection et qu'aucune condition d'élimination ne s'applique.",
-        "it": "Al-Ittihad, in trasferta contro l'Al-Riyadh, è nettamente in vantaggio; la probabilità del 63% indica una superiorità chiara. La divergenza di opinioni tra le fonti è elevata, quindi è più prudente leggere il quadro senza ricondurlo a un unico esito. La partita figura nell'elenco delle previsioni forti perché la probabilità supera la soglia di selezione e non sono presenti condizioni di esclusione.",
-        "pt": "Al-Ittihad, fora de casa, aparece claramente à frente do Al-Riyadh; a probabilidade de 63% oferece uma vantagem nítida. A divergência entre as fontes é alta, por isso é mais saudável ler o quadro sem vinculá-lo a um único resultado. A partida está na lista de previsões fortes por causa de dois fatores: a probabilidade está acima do limite de seleção e não há condições de eliminação."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": null
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-15T04:00:11Z",
-        "son_utc": "2026-12-17T05:37:22Z",
-        "ilk": {
-          "1": 0.1652,
-          "X": 0.2081,
-          "2": 0.6267
-        },
-        "son": {
-          "1": 0.1628,
-          "X": 0.202,
-          "2": 0.6352
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "f795e73880f0d8a14076876609f5157b",
-      "lig": "soccer_saudi_arabia_pro_league",
-      "ev_sahibi": "Al-Hilal",
-      "deplasman": "Abha Club",
-      "baslama_utc": "2026-12-17T16:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.8897,
-        "X": 0.074,
-        "2": 0.0363
-      },
-      "tahmin": "1",
-      "guven": 0.8157,
-      "alt_ust": null,
-      "ai_metin": "Al-Hilal'in evinde Abha Club karşısında %89 olasılıkla galip gelmesi bekleniyor; maç ev sahibinin lehine net biçimde açık. Bağlamda ek bilgi bulunmadığı için değerlendirme yalnızca bu olasılıklara dayanıyor. Maç güçlü tahmin listesine alınmadı, çünkü favori sonuç herkesin beklediği kadar belirgin ve kaynaklar arasında belirgin görüş farkı var.",
-      "ai_metinler": {
-        "en": "Al-Hilal is expected to beat Abha Club at home with an 89% probability; the match clearly leans in the home side's favor. Since there is no additional information in the context, this assessment rests solely on these probabilities. The match was not placed on the strong predictions list, because the favored outcome is not as clear-cut as everyone expects, and there is a notable difference of opinion among the sources.",
-        "es": "Se espera que Al-Hilal gane en casa ante Abha Club con una probabilidad del 89%; el partido se inclina claramente a favor del equipo local. Como en el contexto no hay información adicional, la valoración se basa únicamente en estas probabilidades. El partido no fue incluido en la lista de pronósticos destacados, porque el resultado favorito no es tan marcado como cabría esperar y existe una diferencia de opinión notable entre las fuentes.",
-        "de": "Al-Hilal wird im eigenen Stadion gegen Abha Club mit einer Wahrscheinlichkeit von 89% als Sieger erwartet; die Partie spricht deutlich zugunsten des Gastgebers. Da im Kontext keine weiteren Informationen vorliegen, stützt sich die Einschätzung ausschließlich auf diese Wahrscheinlichkeiten. Das Spiel wurde nicht in die Liste der starken Vorhersagen aufgenommen, denn das favorisierte Ergebnis ist nicht so eindeutig, wie alle erwarten, und zwischen den Quellen besteht ein deutlicher Meinungsunterschied.",
-        "fr": "Al-Hilal devrait l'emporter à domicile face à Abha Club avec une probabilité de 89 %; la rencontre est clairement ouverte en faveur de l'équipe locale. Faute d'informations supplémentaires dans le contexte, l'évaluation repose uniquement sur ces probabilités. Le match n'a pas été retenu dans la liste des pronostics forts, car le résultat favori n'est pas aussi marqué que ce que l'on pourrait attendre et les sources présentent des divergences d'opinion notables.",
-        "it": "Al-Hilal dovrebbe vincere in casa contro l'Abha Club con una probabilità dell'89%; la partita è nettamente a favore della squadra di casa. Poiché il contesto non contiene informazioni aggiuntive, la valutazione si basa esclusivamente su queste probabilità. La partita non è stata inserita nell'elenco dei pronostici forti, perché il risultato favorito non è così marcato come ci si aspetterebbe e tra le fonti esiste una divergenza di opinioni evidente.",
-        "pt": "Al-Hilal deve vencer o Abha Club em casa com probabilidade de 89%; a partida claramente pende para o lado do mandante. Como não há informações adicionais no contexto, a avaliação se baseia somente nessas probabilidades. A partida não foi incluída na lista de previsões fortes, porque o resultado favorito não é tão evidente quanto se esperaria e há diferenças significativas de opinião entre as fontes."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": null
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-15T04:00:11Z",
-        "son_utc": "2026-12-17T05:37:22Z",
-        "ilk": {
-          "1": 0.8852,
-          "X": 0.0744,
-          "2": 0.0404
-        },
-        "son": {
-          "1": 0.9007,
-          "X": 0.0661,
-          "2": 0.0332
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": true,
-        "secildi": true,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "1bd7aa1e3f60563a1a32de29f80587e9",
       "lig": "soccer_uefa_europa_conference_league",
@@ -3084,7 +2969,8 @@
         "es": "Amed SK, como anfitrión, aparece ligeramente por delante, aunque el partido luce bastante equilibrado. Amed ocupa el 4.º puesto en la liga, a 8 puntos del líder, y eso, junto con su racha de 7 goles en sus últimos cuatro partidos como local, mantiene la contienda viva; Göztepe, en cambio, ocupa el 10.º puesto y está a 16 puntos del líder, pero en calidad de visitante no ha perdido en sus últimos cinco partidos y ha ganado 4. La probabilidad de que se marquen 3 goles o más es cercana, lo que encaja con el rendimiento ofensivo de ambos equipos; por ello, el partido solo puede considerarse en el apartado de probabilidad de goles dentro de la lista de análisis más sólidos.",
         "it": "Amed SK è leggermente favorita in quanto squadra di casa, ma la partita appare molto equilibrata. Il fatto che Amed sia al 4° posto in classifica, a 8 punti dalla capolista, e abbia segnato 7 gol nelle ultime quattro partite casalinghe mantiene viva la sfida; il Goztepe, invece, è al 10° posto e a 16 punti dalla vetta, ma in trasferta non perde da cinque partite e ha ottenuto 4 vittorie. La probabilità che vengano segnati 3 gol o più è vicina, in linea con il rendimento offensivo delle due squadre; per questo la partita può essere valutata, nell'elenco dei pronostici più solidi, solo dal lato della probabilità di gol.",
         "pt": "Amed SK, ev sahibi olarak hafif önde, ancak maç oldukça dengeli görünüyor. Amed'in ligde 4. sırada olup lidere 8 puan mesafede olması, iç sahadaki 7 gollü son dört maçıyla birleşince mücadeleyi canlı tutuyor; Goztepe ise 10. sırada ve lidere 16 puan uzakta olmasına rağmen deplasmanda son beş maçta yenilmeden 4 galibiyet almış durumda. Maçta 3 veya daha fazla gol atılma olasılığının yüksek olması, iki takımın hücum performansıyla uyumlu; bu nedenle maç, güçlü tahmin listesine yalnızca gol olasılığı tarafında değerlendirilebilir.",
-        "de": "Amed SK geht als Heimmannschaft leicht im Vorteil ins Spiel, doch die Partie wirkt insgesamt sehr ausgeglichen. Amed belegt in der Liga den 4. Platz und liegt 8 Punkte hinter dem Spitzenreiter; zusammen mit den 7 Toren aus den letzten vier Heimspielen hält das den Wettkampf lebendig. Göztepe steht auf Platz 10 und liegt 16 Punkte hinter dem Tabellenführer, hat auf fremdem Platz aber in den letzten fünf Spielen ungeschlagen 4 Siege eingefahren. Dass die Wahrscheinlichkeit für 3 oder mehr Tore hoch ist, passt zur Offensivleistung beider Teams; daher kann die Partie in der Einschätzung der starken Vorhersagen nur auf der Seite der Torwahrscheinlichkeit berücksichtigt werden."
+        "de": "Amed SK geht als Heimmannschaft leicht im Vorteil ins Spiel, doch die Partie wirkt insgesamt sehr ausgeglichen. Amed belegt in der Liga den 4. Platz und liegt 8 Punkte hinter dem Spitzenreiter; zusammen mit den 7 Toren aus den letzten vier Heimspielen hält das den Wettkampf lebendig. Göztepe steht auf Platz 10 und liegt 16 Punkte hinter dem Tabellenführer, hat auf fremdem Platz aber in den letzten fünf Spielen ungeschlagen 4 Siege eingefahren. Dass die Wahrscheinlichkeit für 3 oder mehr Tore hoch ist, passt zur Offensivleistung beider Teams; daher kann die Partie in der Einschätzung der starken Vorhersagen nur auf der Seite der Torwahrscheinlichkeit berücksichtigt werden.",
+        "fr": "Amed SK, en tant qu'équipe à domicile, paraît légèrement favori, mais la rencontre semble très équilibrée. Classé 4e du championnat et à 8 points du leader, Amed a marqué 7 buts lors de ses quatre derniers matchs à domicile, ce qui maintient le suspense. Göztepe, de son côté, occupe la 10e place et accuse 16 points de retard sur le leader ; pourtant, à l'extérieur, l'équipe n'a pas perdu lors de ses cinq derniers matchs et a remporté 4 victoires. La probabilité de voir 3 buts ou plus dans cette rencontre est proche, ce qui correspond à la performance offensive des deux équipes ; cette rencontre ne peut donc être prise en compte, dans la liste des pronostics solides, que du côté de la probabilité de buts."
       },
       "form": {
         "ev_sahibi": {
@@ -6303,6 +6189,913 @@
         "deplasman": null
       },
       "hareket": null,
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "4803af2228ffc2b4511612e2caea5f11",
+      "lig": "soccer_netherlands_eredivisie",
+      "ev_sahibi": "Excelsior",
+      "deplasman": "AZ Alkmaar",
+      "baslama_utc": "2026-12-19T15:30:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": null,
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-10",
+              "lig": "soccer_uefa_europa_league",
+              "rakip": "SK Sturm Graz",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          }
+        }
+      },
+      "hareket": null,
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "e94f5c71026ade0f402b327edd012325",
+      "lig": "soccer_turkey_super_league",
+      "ev_sahibi": "Galatasaray",
+      "deplasman": "Alanyaspor",
+      "baslama_utc": "2026-12-19T16:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Eyüpspor",
+              "ic_saha": false,
+              "atilan": 4,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-08",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "AEK Athens",
+              "ic_saha": false,
+              "atilan": 3,
+              "yenilen": 3,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-04",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Çaykur Rizespor",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 2,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-30",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Besiktas JK",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Aston Villa",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 2,
+            "maglubiyet": 0,
+            "atilan": 12,
+            "yenilen": 6,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 5,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 12,
+            "yenilen": 6,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 2,
+            "maglubiyet": 0,
+            "atilan": 16,
+            "yenilen": 6,
+            "ust25": 4
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Samsunspor",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Amed SK",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-27",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Torku Konyaspor",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-22",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Kasimpasa SK",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-08",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Trabzonspor",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 4,
+            "atilan": 4,
+            "yenilen": 9,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 4,
+            "atilan": 3,
+            "yenilen": 8,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 4,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 3,
+            "atilan": 2,
+            "yenilen": 11,
+            "ust25": 3
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-13T05:37:18Z",
+        "son_utc": "2026-12-17T05:37:22Z",
+        "ilk": {
+          "1": 0.7893,
+          "X": 0.1369,
+          "2": 0.0738
+        },
+        "son": {
+          "1": 0.8087,
+          "X": 0.1251,
+          "2": 0.0662
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "63ec986b44f57f7b3ac8236fcb1f5436",
+      "lig": "soccer_italy_serie_a",
+      "ev_sahibi": "AC Milan",
+      "deplasman": "Como",
+      "baslama_utc": "2026-12-19T17:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-13",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Napoli",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-10",
+              "lig": "soccer_uefa_europa_league",
+              "rakip": "Sunderland",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Parma",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-30",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Cagliari",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-22",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Frosinone",
+              "ic_saha": true,
+              "atilan": 5,
+              "yenilen": 1,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 11,
+            "yenilen": 2,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 14,
+            "yenilen": 6,
+            "ust25": 4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 2,
+            "maglubiyet": 0,
+            "atilan": 7,
+            "yenilen": 3,
+            "ust25": 1
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Bologna",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-09",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Real Betis",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Monza",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_italy_serie_a",
+              "rakip": "Juventus",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "AEK Athens",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 6,
+            "yenilen": 3,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 5,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 9,
+            "yenilen": 1,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 1,
+            "maglubiyet": 2,
+            "atilan": 12,
+            "yenilen": 6,
+            "ust25": 2
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-10T05:37:24Z",
+        "son_utc": "2026-12-17T05:37:22Z",
+        "ilk": {
+          "1": 0.3486,
+          "X": 0.277,
+          "2": 0.3744
+        },
+        "son": {
+          "1": 0.3693,
+          "X": 0.2754,
+          "2": 0.3552
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "0fe3f3a0db484ba132d4aa84557f0064",
+      "lig": "soccer_france_coupe_de_france",
+      "ev_sahibi": "Cosne UCS",
+      "deplasman": "Auxerre",
+      "baslama_utc": "2026-12-19T17:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": null,
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-11",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Toulouse",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Lille",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Marseille",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "AS Monaco",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-07",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Paris FC",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 1,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 0,
+            "beraberlik": 3,
+            "maglubiyet": 2,
+            "atilan": 3,
+            "yenilen": 6,
+            "ust25": 0
+          },
+          "ic_saha": {
+            "mac": 4,
+            "galibiyet": 0,
+            "beraberlik": 2,
+            "maglubiyet": 2,
+            "atilan": 2,
+            "yenilen": 5,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 4,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 6,
+            "yenilen": 8,
+            "ust25": 2
+          }
+        }
+      },
+      "hareket": null,
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "6017e5d5feed92bce2181b86254d5d53",
+      "lig": "soccer_france_coupe_de_france",
+      "ev_sahibi": "Châteaubriant",
+      "deplasman": "Brest",
+      "baslama_utc": "2026-12-19T17:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": null,
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Troyes",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 1,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Rennes",
+              "ic_saha": false,
+              "atilan": 3,
+              "yenilen": 4,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-27",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Paris FC",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Strasbourg",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-08",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Lyon",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 7,
+            "yenilen": 5,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 4,
+            "galibiyet": 2,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 4,
+            "yenilen": 3,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 4,
+            "galibiyet": 2,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 7,
+            "yenilen": 5,
+            "ust25": 1
+          }
+        }
+      },
+      "hareket": null,
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "095c19f80bd35e205b1282593ac16f21",
+      "lig": "soccer_france_coupe_de_france",
+      "ev_sahibi": "Racing Club de France",
+      "deplasman": "Le Havre",
+      "baslama_utc": "2026-12-19T17:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": null,
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Le Mans FC",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "RC Lens",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-28",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Strasbourg",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-20",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Troyes",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-08",
+              "lig": "soccer_france_ligue_one",
+              "rakip": "Lorient",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 0,
+            "maglubiyet": 3,
+            "atilan": 5,
+            "yenilen": 8,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 4,
+            "atilan": 5,
+            "yenilen": 13,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 3,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 5,
+            "yenilen": 7,
+            "ust25": 2
+          }
+        }
+      },
+      "hareket": null,
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "97932228df42d4a81f22f3863058756c",
+      "lig": "soccer_germany_bundesliga",
+      "ev_sahibi": "RB Leipzig",
+      "deplasman": "Borussia Dortmund",
+      "baslama_utc": "2026-12-19T17:30:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_germany_bundesliga",
+              "rakip": "1. FC Köln",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 4,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-08",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Manchester United",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_germany_bundesliga",
+              "rakip": "FSV Mainz 05",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_germany_bundesliga",
+              "rakip": "SC Freiburg",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "RC Lens",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 1,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 2,
+            "atilan": 8,
+            "yenilen": 11,
+            "ust25": 4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 15,
+            "yenilen": 9,
+            "ust25": 5
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 11,
+            "yenilen": 8,
+            "ust25": 3
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_germany_bundesliga",
+              "rakip": "Augsburg",
+              "ic_saha": true,
+              "atilan": 4,
+              "yenilen": 2,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-09",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Inter Milan",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_germany_bundesliga",
+              "rakip": "FC Schalke 04",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_germany_bundesliga",
+              "rakip": "Bayer Leverkusen",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Arsenal",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 9,
+            "yenilen": 6,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 11,
+            "yenilen": 7,
+            "ust25": 5
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 2,
+            "maglubiyet": 0,
+            "atilan": 7,
+            "yenilen": 4,
+            "ust25": 2
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-10T05:37:24Z",
+        "son_utc": "2026-12-17T05:37:22Z",
+        "ilk": {
+          "1": 0.4232,
+          "X": 0.2461,
+          "2": 0.3307
+        },
+        "son": {
+          "1": 0.4294,
+          "X": 0.2366,
+          "2": 0.334
+        }
+      },
       "baglam": null,
       "secim": null,
       "ucretsiz": false
