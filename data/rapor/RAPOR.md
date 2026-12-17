@@ -1,6 +1,6 @@
 # Kalibrasyon raporu
 
-Oluşturma: 2026-12-17T17:33:13Z · Maç: 779 · Dönem: 2026-10-12 – 2026-12-17
+Oluşturma: 2026-12-17T19:33:00Z · Maç: 780 · Dönem: 2026-10-12 – 2026-12-17
 
 **Nasıl okunur:** "Beklenen", piyasanın o gruba verdiği ortalama olasılık. "Gerçekleşen", o grubun gerçekte tutma oranı. Fark artıysa piyasa o grubu hafife almış, eksiyse abartmış demektir. Bir satır ancak en az 30 gözlem varsa ve beklenen değer %95 aralığın dışında kalıyorsa **anlamlı** sayılır. Diğer farklar şans olabilir.
 
@@ -8,18 +8,18 @@ Oluşturma: 2026-12-17T17:33:13Z · Maç: 779 · Dönem: 2026-10-12 – 2026-12-
 
 | Kaynak | Maç | Brier (düşük iyi) | Log kaybı (düşük iyi) | Favori tuttu |
 |---|---:|---:|---:|---:|
-| piyasa ortalamasi | 779 | 0.5469 | 0.9298 | %58.4 |
-| pinnacle | 761 | 0.5439 | 0.9252 | %58.9 |
-| betfair borsa | 749 | 0.5398 | 0.9190 | %59.4 |
-| ilk goruntu piyasa | 779 | 0.5520 | 0.9375 | %57.4 |
-| yayinlanan tahminimiz | 738 | 0.5420 | 0.9228 | %59.5 |
+| piyasa ortalamasi | 780 | 0.5462 | 0.9288 | %58.5 |
+| pinnacle | 762 | 0.5432 | 0.9241 | %58.9 |
+| betfair borsa | 750 | 0.5390 | 0.9178 | %59.5 |
+| ilk goruntu piyasa | 780 | 0.5514 | 0.9365 | %57.4 |
+| yayinlanan tahminimiz | 739 | 0.5413 | 0.9217 | %59.5 |
 
 ## Olasılık dilimleri (bütün sonuçlar)
 
 | Dilim | Gözlem | Beklenen | Gerçekleşen | Fark | %95 aralık | |
 |---|---:|---:|---:|---:|---|---|
-| %00-05 | 9 | %4.1 | %0.0 | -4.1 | %0.0–%29.9 | az veri |
-| %05-10 | 78 | %7.9 | %9.0 | +1.1 | %4.4–%17.4 |  |
+| %00-05 | 10 | %4.1 | %0.0 | -4.1 | %0.0–%27.8 | az veri |
+| %05-10 | 79 | %7.9 | %8.9 | +1.0 | %4.4–%17.2 |  |
 | %10-15 | 139 | %12.8 | %10.8 | -2.1 | %6.7–%17.0 |  |
 | %15-20 | 233 | %17.5 | %13.7 | -3.8 | %9.9–%18.8 |  |
 | %20-25 | 396 | %22.9 | %20.4 | -2.4 | %16.8–%24.7 |  |
@@ -35,36 +35,36 @@ Oluşturma: 2026-12-17T17:33:13Z · Maç: 779 · Dönem: 2026-10-12 – 2026-12-
 | %70-75 | 33 | %72.6 | %78.8 | +6.2 | %62.3–%89.3 |  |
 | %75-80 | 40 | %77.2 | %92.5 | +15.3 | %80.1–%97.4 | **anlamlı** |
 | %80-85 | 20 | %82.7 | %85.0 | +2.3 | %64.0–%94.8 | az veri |
-| %85-90 | 10 | %86.5 | %80.0 | -6.5 | %49.0–%94.3 | az veri |
+| %85-90 | 11 | %86.7 | %81.8 | -4.9 | %52.3–%94.9 | az veri |
 | %90-95 | 1 | %92.1 | %100.0 | +7.9 | %20.6–%100.0 | az veri |
 
 ## Favori / ikinci / en zayıf ihtimal
 
 | Rol | Gözlem | Beklenen | Gerçekleşen | Fark | %95 aralık | |
 |---|---:|---:|---:|---:|---|---|
-| Favori | 779 | %54.1 | %58.4 | +4.3 | %54.9–%61.8 | **anlamlı** |
-| İkinci | 779 | %25.1 | %22.7 | -2.3 | %19.9–%25.8 |  |
-| En zayıf ihtimal | 779 | %20.8 | %18.9 | -2.0 | %16.3–%21.8 |  |
+| Favori | 780 | %54.1 | %58.5 | +4.3 | %55.0–%61.9 | **anlamlı** |
+| İkinci | 780 | %25.0 | %22.7 | -2.4 | %19.9–%25.8 |  |
+| En zayıf ihtimal | 780 | %20.8 | %18.9 | -2.0 | %16.3–%21.7 |  |
 
 ## Sonuç türü
 
 | Sonuç | Gözlem | Beklenen | Gerçekleşen | Fark | %95 aralık | |
 |---|---:|---:|---:|---:|---|---|
-| Ev sahibi | 779 | %43.6 | %45.6 | +2.0 | %42.1–%49.1 |  |
-| Beraberlik | 779 | %23.3 | %20.9 | -2.4 | %18.2–%23.9 |  |
-| Deplasman | 779 | %33.1 | %33.5 | +0.4 | %30.3–%36.9 |  |
+| Ev sahibi | 780 | %43.6 | %45.6 | +2.0 | %42.2–%49.1 |  |
+| Beraberlik | 780 | %23.3 | %20.9 | -2.4 | %18.2–%23.9 |  |
+| Deplasman | 780 | %33.1 | %33.5 | +0.4 | %30.2–%36.9 |  |
 
 ## Sonuç türü × dilim
 
 | Grup | Gözlem | Beklenen | Gerçekleşen | Fark | %95 aralık | |
 |---|---:|---:|---:|---:|---|---|
-| Beraberlik %05-10 | 12 | %8.6 | %16.7 | +8.0 | %4.7–%44.8 | az veri |
+| Beraberlik %05-10 | 13 | %8.5 | %15.4 | +6.9 | %4.3–%42.2 | az veri |
 | Beraberlik %10-15 | 48 | %12.8 | %2.1 | -10.7 | %0.4–%10.9 | **anlamlı** |
 | Beraberlik %15-20 | 104 | %17.6 | %14.4 | -3.2 | %8.9–%22.4 |  |
 | Beraberlik %20-25 | 262 | %22.9 | %20.6 | -2.3 | %16.2–%25.9 |  |
 | Beraberlik %25-30 | 330 | %26.9 | %26.1 | -0.9 | %21.6–%31.1 |  |
 | Beraberlik %30-35 | 23 | %30.9 | %21.7 | -9.2 | %9.7–%41.9 | az veri |
-| Deplasman %00-05 | 7 | %4.0 | %0.0 | -4.0 | %0.0–%35.4 | az veri |
+| Deplasman %00-05 | 8 | %4.0 | %0.0 | -4.0 | %0.0–%32.4 | az veri |
 | Deplasman %05-10 | 49 | %7.7 | %10.2 | +2.5 | %4.4–%21.8 |  |
 | Deplasman %10-15 | 63 | %12.9 | %17.5 | +4.6 | %10.0–%28.6 |  |
 | Deplasman %15-20 | 84 | %17.5 | %14.3 | -3.2 | %8.4–%23.3 |  |
@@ -99,7 +99,7 @@ Oluşturma: 2026-12-17T17:33:13Z · Maç: 779 · Dönem: 2026-10-12 – 2026-12-
 | Ev sahibi %70-75 | 23 | %72.4 | %73.9 | +1.5 | %53.5–%87.5 | az veri |
 | Ev sahibi %75-80 | 28 | %77.4 | %89.3 | +11.9 | %72.8–%96.3 | az veri |
 | Ev sahibi %80-85 | 16 | %82.5 | %81.2 | -1.2 | %57.0–%93.4 | az veri |
-| Ev sahibi %85-90 | 7 | %86.3 | %85.7 | -0.6 | %48.7–%97.4 | az veri |
+| Ev sahibi %85-90 | 8 | %86.6 | %87.5 | +0.9 | %52.9–%97.8 | az veri |
 | Ev sahibi %90-95 | 1 | %92.1 | %100.0 | +7.9 | %20.6–%100.0 | az veri |
 
 ## Ligde favoriler
@@ -119,7 +119,7 @@ Oluşturma: 2026-12-17T17:33:13Z · Maç: 779 · Dönem: 2026-10-12 – 2026-12-
 | Portekiz Ligi | 1 | %66.0 | %100.0 | +34.0 | %20.6–%100.0 | az veri |
 | Premier Lig | 91 | %51.1 | %47.2 | -3.9 | %37.3–%57.4 |  |
 | Serie A | 92 | %54.0 | %63.0 | +9.0 | %52.8–%72.2 |  |
-| Suudi Ligi | 6 | %60.0 | %100.0 | +40.1 | %61.0–%100.0 | az veri |
+| Suudi Ligi | 7 | %64.0 | %100.0 | +35.9 | %64.6–%100.0 | az veri |
 | Süper Lig | 73 | %53.4 | %71.2 | +17.8 | %60.0–%80.3 | **anlamlı** |
 | Uluslar Ligi | 54 | %57.2 | %70.4 | +13.1 | %57.2–%80.9 |  |
 | İngiltere Lig Kupası | 3 | %61.1 | %100.0 | +39.0 | %43.9–%100.0 | az veri |
@@ -149,14 +149,14 @@ Oluşturma: 2026-12-17T17:33:13Z · Maç: 779 · Dönem: 2026-10-12 – 2026-12-
 | Hareket | Gözlem | Beklenen | Gerçekleşen | Fark | %95 aralık | |
 |---|---:|---:|---:|---:|---|---|
 | Düşen (-3 puan ve altı) | 192 | %35.2 | %33.3 | -1.8 | %27.1–%40.3 |  |
-| Sabit | 1807 | %31.4 | %30.9 | -0.5 | %28.8–%33.1 |  |
+| Sabit | 1810 | %31.4 | %30.9 | -0.5 | %28.8–%33.1 |  |
 | Yükselen (+3 puan ve üstü) | 206 | %48.2 | %54.4 | +6.1 | %47.5–%61.0 |  |
 
 ## Bağlam katmanı: seçilen / elenen maçlarda favori tuttu mu
 
 | Grup | Gözlem | Beklenen | Gerçekleşen | Fark | %95 aralık | |
 |---|---:|---:|---:|---:|---|---|
-| Net favori (%80+) | 16 | %84.4 | %87.5 | +3.1 | %64.0–%96.5 | az veri |
+| Net favori (%80+) | 17 | %84.6 | %88.2 | +3.6 | %65.7–%96.7 | az veri |
 | Seçilebilir (bant içi, eleme yok) | 126 | %60.8 | %54.0 | -6.8 | %45.3–%62.4 |  |
 
 ## Takımlar: beklenenden fazla / az kazananlar (en az 3 maç)

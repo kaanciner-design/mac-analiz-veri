@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-17T17:30:49Z",
+  "fetched_at_utc": "2026-12-17T19:30:48Z",
   "league": "soccer_saudi_arabia_pro_league",
   "endpoint": "espn/ksa.1/scoreboard",
   "params": {
@@ -28,6 +28,28 @@
       "kaynak": "espn",
       "espn_id": "401900848",
       "espn_mac": "Al Riyadh - Al Ittihad",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "f795e73880f0d8a14076876609f5157b",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-17T16:00:00Z",
+      "completed": true,
+      "home_team": "Al-Hilal",
+      "away_team": "Abha Club",
+      "scores": [
+        {
+          "name": "Al-Hilal",
+          "score": "1"
+        },
+        {
+          "name": "Abha Club",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900850",
+      "espn_mac": "Al Hilal - Abha",
       "espn_benzerlik": 1.0
     }
   ]

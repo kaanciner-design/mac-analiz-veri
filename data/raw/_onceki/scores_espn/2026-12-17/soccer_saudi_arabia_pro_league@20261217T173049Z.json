@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-17T17:30:49Z",
+  "league": "soccer_saudi_arabia_pro_league",
+  "endpoint": "espn/ksa.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-17"
+    ]
+  },
+  "response": [
+    {
+      "id": "8be5c07b8fbafa3b87b636b099cef26b",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-17T14:45:00Z",
+      "completed": true,
+      "home_team": "Al-Riyadh",
+      "away_team": "Al-Ittihad",
+      "scores": [
+        {
+          "name": "Al-Riyadh",
+          "score": "0"
+        },
+        {
+          "name": "Al-Ittihad",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900848",
+      "espn_mac": "Al Riyadh - Al Ittihad",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
