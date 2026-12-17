@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-17T21:30:47Z",
+  "guncelleme_utc": "2026-12-17T22:30:48Z",
   "mac_sayisi": 41,
   "maclar": [
     {
@@ -4653,8 +4653,8 @@
           "tahmin": "1",
           "olasilik": 0.9364,
           "guven": 0.8893,
-          "skor": null,
-          "tuttu": null
+          "skor": "6-0",
+          "tuttu": true
         },
         {
           "mac_id": "f795e73880f0d8a14076876609f5157b",
@@ -4677,18 +4677,18 @@
           "tahmin": "1",
           "olasilik": 0.8554,
           "guven": 0.7556,
-          "skor": null,
-          "tuttu": null
+          "skor": "5-1",
+          "tuttu": true
         }
       ],
-      "tutan": 1,
-      "sonuclanan": 1
+      "tutan": 3,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 30,
-      "tam_isabet_gun": 16,
-      "tahmin": 90,
-      "tutan": 69
+      "gun": 31,
+      "tam_isabet_gun": 17,
+      "tahmin": 93,
+      "tutan": 72
     }
   },
   "analiz_uclu": {
@@ -4831,8 +4831,8 @@
             "it": "Le carenze di Monaco nelle conclusioni a rete e la scarsa potenza offensiva del Lincoln Red Imps aumentano la probabilità che almeno una delle due squadre non segni.",
             "pt": "As deficiências de Monaco nas jogadas que levam ao gol e a fraca força ofensiva do Lincoln Red Imps aumentam a probabilidade de que pelo menos uma das equipes não marque gols."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "6-0",
+          "tuttu": true
         },
         {
           "mac_id": "6dc9acb91f2df51f94f63a8ddc2a6b3f",
@@ -4851,8 +4851,8 @@
             "it": "L'alta attesa di gol dell'Atalanta e la motivazione del Mjällby aumentano la probabilità di una partita ricca di reti, con 3 o più gol.",
             "pt": "A expectativa alta de gols da Atalanta e a motivação do Mjällby aumentam a probabilidade de uma partida com muitos gols."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "4-0",
+          "tuttu": true
         },
         {
           "mac_id": "10fd5c497504ede7ee05ca45e9a5beef",
@@ -4871,8 +4871,8 @@
             "it": "Il alto numero di gol attesi dal Nordsjaelland e le debolezze difensive del KuPS rendono probabile che la partita registri 3 o più gol.",
             "pt": "O alto índice de gols esperados do Nordsjaelland e as fragilidades defensivas do KuPS tornam provável que a partida tenha 3 ou mais gols."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "5-1",
+          "tuttu": true
         }
       ],
       "elenenler": [
@@ -4925,14 +4925,14 @@
           }
         }
       ],
-      "tutan": 0,
-      "sonuclanan": 0
+      "tutan": 3,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 15,
-      "tam_isabet_gun": 6,
-      "tahmin": 45,
-      "tutan": 36
+      "gun": 16,
+      "tam_isabet_gun": 7,
+      "tahmin": 48,
+      "tutan": 39
     }
   },
   "kombinasyonlar": {
@@ -5167,8 +5167,8 @@
               "kod": "1X_ust15",
               "etiket": "AS Monaco kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.9206,
-              "skor": null,
-              "tuttu": null
+              "skor": "6-0",
+              "tuttu": true
             },
             {
               "mac_id": "85570e402012366d07aac06816743d91",
@@ -5179,8 +5179,8 @@
               "kod": "dep_gol",
               "etiket": "SC Freiburg en az 1 gol atar",
               "olasilik": 0.9179,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-3",
+              "tuttu": true
             },
             {
               "mac_id": "10fd5c497504ede7ee05ca45e9a5beef",
@@ -5191,12 +5191,12 @@
               "kod": "ust15",
               "etiket": "Maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.8791,
-              "skor": null,
-              "tuttu": null
+              "skor": "5-1",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 0
+          "tuttu": true,
+          "tutan": 3
         },
         "dengeli": {
           "ad": "Dengeli",
@@ -5221,8 +5221,8 @@
               "kod": "1_ust15",
               "etiket": "FC Nordsjaelland kazanır ve maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.7755,
-              "skor": null,
-              "tuttu": null
+              "skor": "5-1",
+              "tuttu": true
             },
             {
               "mac_id": "6dc9acb91f2df51f94f63a8ddc2a6b3f",
@@ -5233,8 +5233,8 @@
               "kod": "1_ust15",
               "etiket": "Atalanta BC kazanır ve maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.7385,
-              "skor": null,
-              "tuttu": null
+              "skor": "4-0",
+              "tuttu": true
             },
             {
               "mac_id": "85570e402012366d07aac06816743d91",
@@ -5245,8 +5245,8 @@
               "kod": "X2_ust15",
               "etiket": "SC Freiburg kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.7736,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-3",
+              "tuttu": true
             },
             {
               "mac_id": "227b2860f45200bd1ffd98bf92f1b785",
@@ -5257,12 +5257,12 @@
               "kod": "1X_ust15",
               "etiket": "Ajax kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.7161,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-2",
+              "tuttu": false
             }
           ],
-          "tuttu": null,
-          "tutan": 0
+          "tuttu": false,
+          "tutan": 3
         },
         "cesur": {
           "ad": "Cesur",
@@ -5287,8 +5287,8 @@
               "kod": "2_fark2",
               "etiket": "SC Freiburg en az 2 gol farkla kazanır",
               "olasilik": 0.5676,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-3",
+              "tuttu": true
             },
             {
               "mac_id": "3c1656f648edd2a10ed8707c55655af2",
@@ -5299,8 +5299,8 @@
               "kod": "kg_ust",
               "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
               "olasilik": 0.5175,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-0",
+              "tuttu": false
             },
             {
               "mac_id": "227b2860f45200bd1ffd98bf92f1b785",
@@ -5311,8 +5311,8 @@
               "kod": "kg_var",
               "etiket": "İki takım da en az 1 gol atar",
               "olasilik": 0.5965,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-2",
+              "tuttu": true
             },
             {
               "mac_id": "51e2451bc77c91fa96dad326642e22a9",
@@ -5323,8 +5323,8 @@
               "kod": "X2_ust15",
               "etiket": "Brighton and Hove Albion kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.5968,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-1",
+              "tuttu": true
             },
             {
               "mac_id": "a0238702c5db76bd4be4524c5416f7e3",
@@ -5335,26 +5335,26 @@
               "kod": "1_ust15",
               "etiket": "FK Jablonec kazanır ve maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.5713,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-0",
+              "tuttu": false
             }
           ],
-          "tuttu": null,
-          "tutan": 0
+          "tuttu": false,
+          "tutan": 3
         }
       }
     },
     "genel": {
       "saglam": {
-        "gun": 11,
-        "tuttu": 7
+        "gun": 12,
+        "tuttu": 8
       },
       "dengeli": {
-        "gun": 11,
+        "gun": 12,
         "tuttu": 5
       },
       "cesur": {
-        "gun": 11,
+        "gun": 12,
         "tuttu": 2
       }
     }
