@@ -1,0 +1,149 @@
+{
+  "tarih": "2026-12-17",
+  "zaman_utc": "2026-12-17T05:37:20Z",
+  "hatalar": [],
+  "uyarilar": [
+    "1 tahmin AI metni olmadan kaydedildi (OpenRouter hatası, anahtar ya da yasak kelime)",
+    "6 AI çevirisi yapılamadı"
+  ],
+  "sayilar": {
+    "kredi_plani": {
+      "zorunlu": [
+        "soccer_turkey_super_league",
+        "soccer_italy_serie_a",
+        "soccer_germany_bundesliga",
+        "soccer_france_coupe_de_france",
+        "soccer_netherlands_eredivisie",
+        "soccer_saudi_arabia_pro_league"
+      ],
+      "tazeleme": [
+        "soccer_england_efl_cup",
+        "soccer_uefa_europa_conference_league"
+      ],
+      "atlanan_tazeleme": [],
+      "kalan_kredi": 338,
+      "ay_sonuna_gun": 15,
+      "bugun_harcanan_onceden": 0,
+      "gunluk_pay": 16.5
+    },
+    "oran_ligleri": [
+      "soccer_turkey_super_league",
+      "soccer_italy_serie_a",
+      "soccer_germany_bundesliga",
+      "soccer_france_coupe_de_france",
+      "soccer_netherlands_eredivisie",
+      "soccer_saudi_arabia_pro_league",
+      "soccer_england_efl_cup",
+      "soccer_uefa_europa_conference_league"
+    ],
+    "espn_sonuc": 0,
+    "skor_ligleri": [],
+    "ai_maliyet_usd": 0.07798,
+    "yeni_tahmin": 15,
+    "sonuclanan": 737,
+    "tutan": 438,
+    "bekleyen": 44,
+    "alt_ust_sonuclanan": 625,
+    "alt_ust_tutan": 371,
+    "baglam": {
+      "guclu": 23,
+      "net_favori": 6,
+      "elenen": 0,
+      "surpriz": 0
+    },
+    "kural_yarisi": {
+      "aktif": "en_olasi",
+      "skorlar": {
+        "en_olasi": {
+          "gun": 24,
+          "tutan": 18
+        },
+        "en_guvenli": {
+          "gun": 24,
+          "tutan": 18
+        },
+        "bant_50_75": {
+          "gun": 24,
+          "tutan": 16
+        }
+      }
+    },
+    "kombinasyon_ogrenme": {
+      "1X": {
+        "n": 5,
+        "tutan": 3,
+        "beklenen": 4.5,
+        "katsayi": 1.0
+      },
+      "ev_gol": {
+        "n": 11,
+        "tutan": 10,
+        "beklenen": 9.1,
+        "katsayi": 1.0
+      },
+      "1": {
+        "n": 23,
+        "tutan": 16,
+        "beklenen": 15.3,
+        "katsayi": 1.0
+      },
+      "kg_var": {
+        "n": 42,
+        "tutan": 30,
+        "beklenen": 24.3,
+        "katsayi": 1.119
+      },
+      "ust": {
+        "n": 19,
+        "tutan": 17,
+        "beklenen": 12.1,
+        "katsayi": 1.0
+      },
+      "dep_gol": {
+        "n": 11,
+        "tutan": 10,
+        "beklenen": 9.5,
+        "katsayi": 1.0
+      },
+      "ust15": {
+        "n": 9,
+        "tutan": 9,
+        "beklenen": 7.6,
+        "katsayi": 1.0
+      },
+      "1X_ust15": {
+        "n": 5,
+        "tutan": 3,
+        "beklenen": 3.5,
+        "katsayi": 1.0
+      },
+      "X2_ust15": {
+        "n": 8,
+        "tutan": 7,
+        "beklenen": 5.7,
+        "katsayi": 1.0
+      },
+      "1_ust15": {
+        "n": 5,
+        "tutan": 2,
+        "beklenen": 3.4,
+        "katsayi": 1.0
+      },
+      "kg_ust": {
+        "n": 5,
+        "tutan": 4,
+        "beklenen": 2.6,
+        "katsayi": 1.0
+      },
+      "2": {
+        "n": 13,
+        "tutan": 9,
+        "beklenen": 9.0,
+        "katsayi": 1.0
+      }
+    },
+    "bugun_mac": 36,
+    "kalan_kredi": 322,
+    "harcanan_kredi": 16
+  }
+}

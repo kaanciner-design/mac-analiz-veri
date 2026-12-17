@@ -2277,5 +2277,201 @@
       }
     },
     "kayit_utc": "2026-12-16T01:37:05Z"
+  },
+  "2026-12-18": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "026080c40e97796947786400a5843ec9",
+            "lig": "soccer_germany_bundesliga",
+            "ev_sahibi": "Bayern Munich",
+            "deplasman": "Werder Bremen",
+            "baslama_utc": "2026-12-18T19:30:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.912,
+            "olasilik_ham": 0.912
+          },
+          {
+            "mac_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Lecce",
+            "deplasman": "Inter Milan",
+            "baslama_utc": "2026-12-18T19:45:00Z",
+            "kod": "dep_gol",
+            "etiket": "Inter Milan en az 1 gol atar",
+            "olasilik": 0.9229,
+            "olasilik_ham": 0.9229
+          },
+          {
+            "mac_id": "7f4c635944895fdc54597b4189201364",
+            "lig": "soccer_france_coupe_de_france",
+            "ev_sahibi": "Stade Bordelais",
+            "deplasman": "Lorient",
+            "baslama_utc": "2026-12-18T19:45:00Z",
+            "kod": "12",
+            "etiket": "Maç berabere bitmez, bir takım kazanır",
+            "olasilik": 0.9252,
+            "olasilik_ham": 0.9252
+          }
+        ],
+        "olasilik": 0.7787,
+        "mantik": "Bayern hücum gücüyle gollü maçlar vadediyor. Zirve takibindeki Inter zayıf Lecce deplasmanında gol bulur, kupada Lorient ile alt lig rakibinin maçı beraberlikle bitmez.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Bayern's attacking power promises a high-scoring match. Inter, chasing the leaders, should find the net on the road against a weak Lecce side, while in the cup, a match between Lorient and a lower-league opponent is unlikely to end in a draw.",
+          "es": "Bayern prometen partidos con muchos goles gracias a su poder ofensivo. El Inter, que persigue la cima, encuentra gol en su visita al débil Lecce, y en la copa el partido ante el Lorient, rival de categoría inferior, no termina en empate.",
+          "de": "Bayern verspricht mit seiner Offensivkraft torreiche Spiele. Der Verfolger Inter trifft auswärts bei der schwachen Mannschaft aus Lecce, und im Pokal endet das Duell mit dem unterklassigen Gegner Lorient nicht unentschieden.",
+          "fr": "Bayern promet des matchs riches en buts grâce à sa puissance offensive. L'Inter, à la poursuite du leader, devrait trouver le chemin des filets lors du déplacement chez le faible Lecce, tandis que, en coupe, la rencontre entre Lorient et son adversaire de division inférieure ne devrait pas se terminer sur un match nul.",
+          "it": "Il Bayern, con la sua forza offensiva, promette partite ricche di gol. L'Inter, che insegue la vetta, trova la rete in trasferta contro un Lecce in difficoltà, mentre nella coppa l'incontro tra Lorient e l'avversario di categoria inferiore non finisce in parità.",
+          "pt": "O Bayern promete jogos com muitos gols por causa do seu poder ofensivo. O Inter, na perseguição ao topo, deve marcar contra o fraco Lecce fora de casa, e o jogo contra o Lorient na copa dificilmente terminará empatado."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "f29d1de5158ec45a01d328bf59624bf1",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Kasimpasa SK",
+            "deplasman": "Fenerbahce",
+            "baslama_utc": "2026-12-18T17:00:00Z",
+            "kod": "X2_ust15",
+            "etiket": "Fenerbahce kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7117,
+            "olasilik_ham": 0.7117
+          },
+          {
+            "mac_id": "026080c40e97796947786400a5843ec9",
+            "lig": "soccer_germany_bundesliga",
+            "ev_sahibi": "Bayern Munich",
+            "deplasman": "Werder Bremen",
+            "baslama_utc": "2026-12-18T19:30:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.7691,
+            "olasilik_ham": 0.7691
+          },
+          {
+            "mac_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Lecce",
+            "deplasman": "Inter Milan",
+            "baslama_utc": "2026-12-18T19:45:00Z",
+            "kod": "2",
+            "etiket": "Inter Milan kazanır",
+            "olasilik": 0.7569,
+            "olasilik_ham": 0.7569
+          },
+          {
+            "mac_id": "7f4c635944895fdc54597b4189201364",
+            "lig": "soccer_france_coupe_de_france",
+            "ev_sahibi": "Stade Bordelais",
+            "deplasman": "Lorient",
+            "baslama_utc": "2026-12-18T19:45:00Z",
+            "kod": "2_fark2",
+            "etiket": "Lorient en az 2 gol farkla kazanır",
+            "olasilik": 0.7522,
+            "olasilik_ham": 0.7522
+          }
+        ],
+        "olasilik": 0.3116,
+        "mantik": "Fenerbahçe Kasımpaşa karşısında puan alırken maçta en az iki gol çıkar. Bayern maçında yüksek skor beklenirken, Inter ve Lorient rakiplerine karşı üstünlük sağlar.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Fenerbahçe is likely to earn points against Kasımpaşa, and the match is expected to produce at least two goals. While a high-scoring game is anticipated in the Bayern match, Inter and Lorient are likely to hold the advantage over their opponents.",
+          "es": "Fenerbahçe, Kasımpaşa karşısında puan alırken maçta 2 veya más goles son muy probables. Hmm, careful: \"en az iki gol\" means \"at least two goals\", which in Spanish is \"al menos dos goles\". Let me give the correct translation.\n\nFenerbahçe puntúa frente al Kasımpaşa y, en ese partido, se espera que haya al menos dos goles. Se prevé un marcador alto en el encuentro contra el Bayern, mientras que Inter y Lorient son los rivales frente a los que Fenerbahçe logra la superioridad.",
+          "de": "Fenerbahçe wird im Spiel gegen Kasımpaşa voraussichtlich Punkte holen, und dabei fallen mindestens zwei Tore. Beim Spiel gegen Bayern wird ein hohes Ergebnis erwartet, während Inter und Lorient gegenüber ihren Gegnern die Oberhand gewinnen.",
+          "fr": "Fenerbahçe, face à Kasımpaşa, a de bonnes chances de prendre des points, et le match devrait compter au moins deux buts. Face au Bayern, un score élevé est attendu, tandis qu'Inter et Lorient sont battus.",
+          "it": "Fenerbahçe, Kasımpaşa karşısında puan alırken maçta en az iki gol çıkar. Bayern maçında yüksek skor beklenirken, Inter ve Lorient rakiplerine karşı üstünlük sağlar.",
+          "pt": "Fenerbahçe, Kasımpaşa karşısında puan alırken maçta en az iki gol çıkar. Bayern maçında yüksek skor beklenirken, Inter ve Lorient rakiplerine karşı üstünlük sağlar.\n\nWait, I need to correct that: the translation should be in Brazilian Portuguese, not Turkish. Here it is:\n\nFenerbahçe pontua contra o Kasımpaşa, e a partida deve ter pelo menos 2 gols. Espera-se um placar alto no jogo contra o Bayern, enquanto o time leva vantagem contra Inter e Lorient."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "d1f98c3fc3a70c5b287e38df88abfb23",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Amed SK",
+            "deplasman": "Goztepe",
+            "baslama_utc": "2026-12-18T17:00:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5396,
+            "olasilik_ham": 0.5396
+          },
+          {
+            "mac_id": "f29d1de5158ec45a01d328bf59624bf1",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Kasimpasa SK",
+            "deplasman": "Fenerbahce",
+            "baslama_utc": "2026-12-18T17:00:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.46,
+            "olasilik_ham": 0.46
+          },
+          {
+            "mac_id": "026080c40e97796947786400a5843ec9",
+            "lig": "soccer_germany_bundesliga",
+            "ev_sahibi": "Bayern Munich",
+            "deplasman": "Werder Bremen",
+            "baslama_utc": "2026-12-18T19:30:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5847,
+            "olasilik_ham": 0.5847
+          },
+          {
+            "mac_id": "4a3565537d396a29ebffa3bfa59b1b41",
+            "lig": "soccer_france_coupe_de_france",
+            "ev_sahibi": "Nice",
+            "deplasman": "Toulouse",
+            "baslama_utc": "2026-12-18T17:00:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.4945,
+            "olasilik_ham": 0.4945
+          },
+          {
+            "mac_id": "7f4c635944895fdc54597b4189201364",
+            "lig": "soccer_france_coupe_de_france",
+            "ev_sahibi": "Stade Bordelais",
+            "deplasman": "Lorient",
+            "baslama_utc": "2026-12-18T19:45:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5192,
+            "olasilik_ham": 0.5192
+          }
+        ],
+        "olasilik": 0.0373,
+        "mantik": "Amedspor ve Kasımpaşa mücadelelerinde yüksek skor potansiyeli bulunuyor. Eksiklere rağmen Bayern, Nice ve Lorient maçlarında karşılıklı gollerle en az üç gol atılması muhtemeldir.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Amedspor and Kasımpaşa matches have high scoring potential. Despite the absences, a probability of 3 or more goals is likely in the Bayern, Nice and Lorient matches, with goals coming from both sides.",
+          "es": "Los enfrentamientos entre Amedspor y Kasımpaşa tienen potencial de goleada. A pesar de las ausencias, en los partidos de Bayern, Nice y Lorient es probable que se marquen 3 o más goles con ambos equipos anotando.",
+          "de": "Im Duell zwischen Amedspor und Kasımpaşa besteht ein hohes Torpotenzial. Trotz der Ausfälle ist in den Partien Bayern, Nice und Lorient mit beidseitigen Treffern mit einer Wahrscheinlichkeit für 3 oder mehr Tore zu rechnen.",
+          "fr": "Amedspor et Kasımpaşa présentent un potentiel de score élevé. Malgré les absences, il est probable que les matchs Bayern, Nice et Lorient voient au moins 3 buts, avec des buts des deux côtés.",
+          "it": "Nelle partite tra Amedspor e Kasımpaşa c'è un alto potenziale di gol. Nonostante le assenze, è probabile che nelle partite di Bayern, Nice e Lorient si segnino almeno tre gol con entrambe le squadre a segno.",
+          "pt": "Amedspor e Kasımpaşa têm potencial para um jogo com muitos gols. Apesar das ausências, nas partidas de Bayern, Nice e Lorient é provável que haja 3 ou mais gols, com ambas as equipes marcando."
+        }
+      }
+    },
+    "aday_mac": 14,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00871,
+    "ogrenme": {
+      "kg_var": {
+        "n": 42,
+        "tutan": 30,
+        "beklenen": 24.3,
+        "katsayi": 1.119
+      }
+    },
+    "kayit_utc": "2026-12-17T05:45:12Z"
   }
 }
