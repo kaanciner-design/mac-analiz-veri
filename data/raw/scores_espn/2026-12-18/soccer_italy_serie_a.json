@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-18T20:30:51Z",
+  "fetched_at_utc": "2026-12-18T22:30:48Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -29,6 +29,28 @@
       "espn_id": "401875016",
       "espn_mac": "Frosinone - Lazio",
       "espn_benzerlik": 1.0
+    },
+    {
+      "id": "2d1953b6e59e78fc4fa48b33501f0ed4",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-18T19:45:00Z",
+      "completed": true,
+      "home_team": "Lecce",
+      "away_team": "Inter Milan",
+      "scores": [
+        {
+          "name": "Lecce",
+          "score": "1"
+        },
+        {
+          "name": "Inter Milan",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874996",
+      "espn_mac": "Lecce - Internazionale",
+      "espn_benzerlik": 0.78
     }
   ]
 }

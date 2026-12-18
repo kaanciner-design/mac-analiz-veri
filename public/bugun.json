@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-18T21:30:46Z",
+  "guncelleme_utc": "2026-12-18T22:30:48Z",
   "mac_sayisi": 69,
   "maclar": [
     {
@@ -10498,8 +10498,8 @@
           "tahmin": "2",
           "olasilik": 0.8861,
           "guven": 0.8113,
-          "skor": null,
-          "tuttu": null
+          "skor": "1-5",
+          "tuttu": true
         },
         {
           "mac_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -10510,8 +10510,8 @@
           "tahmin": "2",
           "olasilik": 0.7569,
           "guven": 0.6069,
-          "skor": null,
-          "tuttu": null
+          "skor": "1-5",
+          "tuttu": true
         },
         {
           "mac_id": "026080c40e97796947786400a5843ec9",
@@ -10522,18 +10522,18 @@
           "tahmin": "1",
           "olasilik": 0.7331,
           "guven": 0.5819,
-          "skor": null,
-          "tuttu": null
+          "skor": "2-0",
+          "tuttu": true
         }
       ],
-      "tutan": 0,
-      "sonuclanan": 0
+      "tutan": 3,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 31,
-      "tam_isabet_gun": 17,
-      "tahmin": 93,
-      "tutan": 72
+      "gun": 32,
+      "tam_isabet_gun": 18,
+      "tahmin": 96,
+      "tutan": 75
     }
   },
   "analiz_uclu": {
@@ -10676,8 +10676,8 @@
             "it": "La posizione di classifica dell'Inter, il fatto che il Lecce sia in zona retrocessione e la ricerca della vittoria da parte dell'Inter mettono in evidenza questa opzione. Nonostante le assenze per infortunio, la profondità della rosa offre un vantaggio.",
             "pt": "A posição do Inter na liga, o fato de o Lecce estar na zona de rebaixamento e a busca da vitória pelo Inter destacam esta opção. Apesar das lesões, a profundidade do elenco oferece uma vantagem."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "1-5",
+          "tuttu": true
         },
         {
           "mac_id": "026080c40e97796947786400a5843ec9",
@@ -10696,8 +10696,8 @@
             "it": "Il vantaggio casalingo del Bayern Monaco e lo scarso rendimento del Werder Brema in trasferta aumentano la probabilità di vittoria del Bayern. Nonostante le assenze chiave, la qualità della rosa è decisiva.",
             "pt": "O mandante Bayern Munique e o fraco desempenho do Werder Bremen fora de casa aumentam a probabilidade de vitória do Bayern. Apesar das ausências importantes, a qualidade do elenco é decisiva."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "2-0",
+          "tuttu": true
         },
         {
           "mac_id": "e5c8e722a6d26191d87b28c3da889e9d",
@@ -10716,8 +10716,8 @@
             "it": "La motivazione del Saint-Étienne a qualificarsi al turno successivo della Coupe de France e il fatto che il CA Pontarlier non giochi in casa propria aumentano la probabilità di vittoria del Saint-Étienne.",
             "pt": "A motivação do Saint Etienne para avançar à fase seguinte da Coupe de France e o fato de o CA Pontarlier não jogar em seu próprio campo aumentam a probabilidade de vitória do Saint Etienne."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "1-2",
+          "tuttu": true
         }
       ],
       "elenenler": [
@@ -10770,14 +10770,14 @@
           }
         }
       ],
-      "tutan": 0,
-      "sonuclanan": 0
+      "tutan": 3,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 16,
-      "tam_isabet_gun": 7,
-      "tahmin": 48,
-      "tutan": 39
+      "gun": 17,
+      "tam_isabet_gun": 8,
+      "tahmin": 51,
+      "tutan": 42
     }
   },
   "kombinasyonlar": {
@@ -11012,8 +11012,8 @@
               "kod": "ust15",
               "etiket": "Maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.912,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-0",
+              "tuttu": true
             },
             {
               "mac_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -11024,8 +11024,8 @@
               "kod": "dep_gol",
               "etiket": "Inter Milan en az 1 gol atar",
               "olasilik": 0.9229,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-5",
+              "tuttu": true
             },
             {
               "mac_id": "7f4c635944895fdc54597b4189201364",
@@ -11036,12 +11036,12 @@
               "kod": "12",
               "etiket": "Maç berabere bitmez, bir takım kazanır",
               "olasilik": 0.9252,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-5",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 0
+          "tuttu": true,
+          "tutan": 3
         },
         "dengeli": {
           "ad": "Dengeli",
@@ -11078,8 +11078,8 @@
               "kod": "ust",
               "etiket": "Maçta toplam 3 veya daha fazla gol olur",
               "olasilik": 0.7691,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-0",
+              "tuttu": false
             },
             {
               "mac_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -11090,8 +11090,8 @@
               "kod": "2",
               "etiket": "Inter Milan kazanır",
               "olasilik": 0.7569,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-5",
+              "tuttu": true
             },
             {
               "mac_id": "7f4c635944895fdc54597b4189201364",
@@ -11102,12 +11102,12 @@
               "kod": "2_fark2",
               "etiket": "Lorient en az 2 gol farkla kazanır",
               "olasilik": 0.7522,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-5",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 0
+          "tuttu": false,
+          "tutan": 2
         },
         "cesur": {
           "ad": "Cesur",
@@ -11156,8 +11156,8 @@
               "kod": "kg_ust",
               "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
               "olasilik": 0.5847,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-0",
+              "tuttu": false
             },
             {
               "mac_id": "4a3565537d396a29ebffa3bfa59b1b41",
@@ -11180,26 +11180,26 @@
               "kod": "kg_ust",
               "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
               "olasilik": 0.5192,
-              "skor": null,
-              "tuttu": null
+              "skor": "1-5",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 2
+          "tuttu": false,
+          "tutan": 3
         }
       }
     },
     "genel": {
       "saglam": {
-        "gun": 12,
-        "tuttu": 8
+        "gun": 13,
+        "tuttu": 9
       },
       "dengeli": {
-        "gun": 12,
+        "gun": 13,
         "tuttu": 5
       },
       "cesur": {
-        "gun": 12,
+        "gun": 13,
         "tuttu": 2
       }
     }

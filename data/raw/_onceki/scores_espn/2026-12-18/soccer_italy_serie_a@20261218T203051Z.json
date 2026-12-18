@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-18T20:30:51Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-18"
+    ]
+  },
+  "response": [
+    {
+      "id": "a59c135ff20f24b122d68dc19653f8b5",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-18T17:30:00Z",
+      "completed": true,
+      "home_team": "Frosinone",
+      "away_team": "Lazio",
+      "scores": [
+        {
+          "name": "Frosinone",
+          "score": "2"
+        },
+        {
+          "name": "Lazio",
+          "score": "6"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875016",
+      "espn_mac": "Frosinone - Lazio",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

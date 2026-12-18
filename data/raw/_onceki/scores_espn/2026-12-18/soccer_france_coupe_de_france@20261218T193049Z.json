@@ -1,0 +1,78 @@
+{
+  "fetched_at_utc": "2026-12-18T19:30:49Z",
+  "league": "soccer_france_coupe_de_france",
+  "endpoint": "espn/fra.coupe_de_france/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-18"
+    ]
+  },
+  "response": [
+    {
+      "id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "completed": true,
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "scores": [
+        {
+          "name": "Nîmes Olympique",
+          "score": "1"
+        },
+        {
+          "name": "Cannes",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937562",
+      "espn_mac": "Nimes - AS Cannes",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "completed": true,
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "scores": [
+        {
+          "name": "Stade de Reims",
+          "score": "2"
+        },
+        {
+          "name": "FC Rouen",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937597",
+      "espn_mac": "Stade de Reims - Rouen",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "4a3565537d396a29ebffa3bfa59b1b41",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "completed": true,
+      "home_team": "Nice",
+      "away_team": "Toulouse",
+      "scores": [
+        {
+          "name": "Nice",
+          "score": "3"
+        },
+        {
+          "name": "Toulouse",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937565",
+      "espn_mac": "Nice - Toulouse",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-18T19:30:49Z",
+  "fetched_at_utc": "2026-12-18T22:30:48Z",
   "league": "soccer_france_coupe_de_france",
   "endpoint": "espn/fra.coupe_de_france/scoreboard",
   "params": {
@@ -72,6 +72,138 @@
       "kaynak": "espn",
       "espn_id": "401937565",
       "espn_mac": "Nice - Toulouse",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "5bc94b00c11fbbbb4bb7bc8e4f17685c",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-18T19:45:00Z",
+      "completed": true,
+      "home_team": "Aviron Bayonnais FC",
+      "away_team": "Angers",
+      "scores": [
+        {
+          "name": "Aviron Bayonnais FC",
+          "score": "3"
+        },
+        {
+          "name": "Angers",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937569",
+      "espn_mac": "Bayonne - Angers",
+      "espn_benzerlik": 0.76
+    },
+    {
+      "id": "aade37a549732a500c410e205ce8acb7",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-18T19:45:00Z",
+      "completed": true,
+      "home_team": "Clermont",
+      "away_team": "Red Star",
+      "scores": [
+        {
+          "name": "Clermont",
+          "score": "6"
+        },
+        {
+          "name": "Red Star",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937571",
+      "espn_mac": "Clermont Foot - Red Star FC 93",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "13d45bffdf3c58f1504d344e68d2a919",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-18T19:45:00Z",
+      "completed": true,
+      "home_team": "FC Versailles",
+      "away_team": "Nantes",
+      "scores": [
+        {
+          "name": "FC Versailles",
+          "score": "3"
+        },
+        {
+          "name": "Nantes",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937593",
+      "espn_mac": "Versailles 78 - Nantes",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "7f4c635944895fdc54597b4189201364",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-18T19:45:00Z",
+      "completed": true,
+      "home_team": "Stade Bordelais",
+      "away_team": "Lorient",
+      "scores": [
+        {
+          "name": "Stade Bordelais",
+          "score": "1"
+        },
+        {
+          "name": "Lorient",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937579",
+      "espn_mac": "Stade Bordelais - Lorient",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "e5c8e722a6d26191d87b28c3da889e9d",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-18T20:00:00Z",
+      "completed": true,
+      "home_team": "CA Pontarlier",
+      "away_team": "Saint Etienne",
+      "scores": [
+        {
+          "name": "CA Pontarlier",
+          "score": "1"
+        },
+        {
+          "name": "Saint Etienne",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937563",
+      "espn_mac": "Pontarlier - Saint-Étienne",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "9fb3ab6869cda00e04b83e55ee535a34",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-18T19:45:00Z",
+      "completed": true,
+      "home_team": "US Oberlauterbach",
+      "away_team": "Strasbourg",
+      "scores": [
+        {
+          "name": "US Oberlauterbach",
+          "score": "0"
+        },
+        {
+          "name": "Strasbourg",
+          "score": "8"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937581",
+      "espn_mac": "Oberlauterbach - Strasbourg",
       "espn_benzerlik": 1.0
     }
   ]
