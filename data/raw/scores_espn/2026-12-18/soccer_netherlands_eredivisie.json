@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-18T21:30:46Z",
+  "league": "soccer_netherlands_eredivisie",
+  "endpoint": "espn/ned.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-18"
+    ]
+  },
+  "response": [
+    {
+      "id": "986482be02b11ae3818dd624e2463771",
+      "sport_key": "soccer_netherlands_eredivisie",
+      "commence_time": "2026-12-18T19:00:00Z",
+      "completed": true,
+      "home_team": "SC Telstar",
+      "away_team": "Willem II",
+      "scores": [
+        {
+          "name": "SC Telstar",
+          "score": "2"
+        },
+        {
+          "name": "Willem II",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875503",
+      "espn_mac": "Telstar - Willem II",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
