@@ -2473,5 +2473,201 @@
       }
     },
     "kayit_utc": "2026-12-17T05:45:12Z"
+  },
+  "2026-12-19": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "409fc477840fe4437aac6b3bc58de234",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Torku Konyaspor",
+            "deplasman": "Eyüpspor",
+            "baslama_utc": "2026-12-19T10:30:00Z",
+            "kod": "1X",
+            "etiket": "Torku Konyaspor kazanır ya da maç berabere biter",
+            "olasilik": 0.9077,
+            "olasilik_ham": 0.9077
+          },
+          {
+            "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Manchester City",
+            "deplasman": "Hull City",
+            "baslama_utc": "2026-12-19T15:00:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.8791,
+            "olasilik_ham": 0.8791
+          },
+          {
+            "mac_id": "e94f5c71026ade0f402b327edd012325",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Galatasaray",
+            "deplasman": "Alanyaspor",
+            "baslama_utc": "2026-12-19T16:00:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.8872,
+            "olasilik_ham": 0.8872
+          }
+        ],
+        "olasilik": 0.7079,
+        "mantik": "Lider Galatasaray ve Manchester City hücumda son derece üretken bir dönem geçirirken, Eyüpspor ligin dibinde birçok eksikle Konyaspor deplasmanına çıkıyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "The league leaders Galatasaray and Manchester City are going through an extremely productive period in attack, while Eyüpspor, at the bottom of the table and missing several players, travel to face Konyaspor.",
+          "es": "El líder Galatasaray y el Manchester City atraviesan un periodo de gran productividad en ataque, mientras que el Eyüpspor, en el fondo de la liga y con numerosas bajas, viaja a enfrentarse al Konyaspor.",
+          "de": "Tabellenführer Galatasaray und Manchester City befinden sich in einer äußerst torgefährlichen Phase, während Eyüpspor mit zahlreichen Ausfällen und auf einem Abstiegsplatz die Auswärtsreise zu Konyaspor antritt.",
+          "fr": "Le leader Galatasaray et Manchester City traversent une période extrêmement productive en attaque, tandis qu'Eyüpspor, en bas du classement et avec de nombreuses absences, se déplace chez Konyaspor.",
+          "it": "Il leader Galatasaray e il Manchester City stanno attraversando un periodo estremamente produttivo in attacco, mentre l'Eyüpspor, ultimo in classifica e con numerose assenze, si reca in trasferta contro il Konyaspor.",
+          "pt": "O líder Galatasaray e o Manchester City vivem um período extremamente produtivo no ataque, enquanto o Eyüpspor, na lanterna da liga e com muitas ausências, viaja para enfrentar o Konyaspor."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "409fc477840fe4437aac6b3bc58de234",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Torku Konyaspor",
+            "deplasman": "Eyüpspor",
+            "baslama_utc": "2026-12-19T10:30:00Z",
+            "kod": "1",
+            "etiket": "Torku Konyaspor kazanır",
+            "olasilik": 0.7253,
+            "olasilik_ham": 0.7253
+          },
+          {
+            "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Manchester City",
+            "deplasman": "Hull City",
+            "baslama_utc": "2026-12-19T15:00:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.706,
+            "olasilik_ham": 0.706
+          },
+          {
+            "mac_id": "e94f5c71026ade0f402b327edd012325",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Galatasaray",
+            "deplasman": "Alanyaspor",
+            "baslama_utc": "2026-12-19T16:00:00Z",
+            "kod": "1_ust15",
+            "etiket": "Galatasaray kazanır ve maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7425,
+            "olasilik_ham": 0.7425
+          },
+          {
+            "mac_id": "c12d606772a0fb6a8391f1fb99b89f91",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Barcelona",
+            "deplasman": "Real Sociedad",
+            "baslama_utc": "2026-12-19T20:00:00Z",
+            "kod": "1_fark2",
+            "etiket": "Barcelona en az 2 gol farkla kazanır",
+            "olasilik": 0.723,
+            "olasilik_ham": 0.723
+          }
+        ],
+        "olasilik": 0.2748,
+        "mantik": "Zirvedeki Barcelona ile Galatasaray iç sahada yüksek skor üretiyor; eksiklerle boğuşan son sıradaki rakibi karşısında Konyaspor galibiyete yakın duruyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Barcelona and Galatasaray, both high-scoring at home, are leading the table; against a struggling last-place opponent dealing with injuries, Konyaspor appear close to a win.",
+          "es": "El Barcelona, líder de la clasificación, y el Galatasaray generan goles en casa con facilidad; el Konyaspor, último de la tabla y lastrado por las bajas, se acerca a la victoria frente a su rival.",
+          "de": "Der Spitzenreiter Barcelona und Galatasaray treffen auf heimischem Platz auf eine hohe Torerwartung; gegen den Tabellenletzten, der mit Ausfällen zu kämpfen hat, liegt ein Sieg für Konyaspor nahe.",
+          "fr": "Barcelone, leader du classement, et Galatasaray produisent beaucoup de buts à domicile ; face à son adversaire de fin de tableau, aux prises avec des absences, Konyaspor semble proche de la victoire.",
+          "it": "La capolista Barcellona e il Galatasaray in casa producono un gran numero di gol; contro un avversario in fondo alla classifica che lotta con le assenze, il Konyaspor è vicino alla vittoria.",
+          "pt": "O Barcelona, no topo da tabela, e o Galatasaray jogam em casa com alta produção de gols; diante do último colocado, que enfrenta muitos desfalques, o Konyaspor está perto da vitória."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "fc73f0c76cc7c7d2a4c371486578dddd",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Brentford",
+            "deplasman": "Newcastle United",
+            "baslama_utc": "2026-12-19T12:30:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5886,
+            "olasilik_ham": 0.5886
+          },
+          {
+            "mac_id": "8ac5b003b54f97671b2b630b57721a36",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Basaksehir",
+            "deplasman": "Erzurum BB",
+            "baslama_utc": "2026-12-19T13:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5927,
+            "olasilik_ham": 0.5292
+          },
+          {
+            "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Manchester City",
+            "deplasman": "Hull City",
+            "baslama_utc": "2026-12-19T15:00:00Z",
+            "kod": "1_fark2",
+            "etiket": "Manchester City en az 2 gol farkla kazanır",
+            "olasilik": 0.5916,
+            "olasilik_ham": 0.5916
+          },
+          {
+            "mac_id": "031ed5df797e224f00ff459e454c7013",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "CA Osasuna",
+            "deplasman": "Villarreal",
+            "baslama_utc": "2026-12-19T17:30:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.4607,
+            "olasilik_ham": 0.4607
+          },
+          {
+            "mac_id": "c12d606772a0fb6a8391f1fb99b89f91",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Barcelona",
+            "deplasman": "Real Sociedad",
+            "baslama_utc": "2026-12-19T20:00:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5457,
+            "olasilik_ham": 0.5457
+          }
+        ],
+        "olasilik": 0.0519,
+        "mantik": "Manchester City as oyuncularının dönüşüyle fark ararken, savunma zaafları bulunan takımların mücadelelerinde karşılıklı goller ve bol skorlu karşılaşmalar bekleniyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Manchester City, oyuncularının dönüşüyle fark yaratmaya çalışırken, savunmada zaaflar bulunan takımlar arasındaki mücadelelerde karşılıklı gollerin ve bol gollü maçların beklendiği görülüyor.",
+          "es": "Mientras Manchester City busca marcar diferencias con el regreso de sus jugadores, se espera que en los enfrentamientos de equipos con debilidades defensivas haya goles de ambos lados y partidos con muchos tantos.",
+          "de": "Während Manchester City mit der Rückkehr seiner Stammspieler nach Unterschieden sucht, wird in den Duellen von Mannschaften mit Abwehrschwächen mit gegenseitigen Treffern und torreichen Begegnungen gerechnet.",
+          "fr": "Manchester City cherchera à faire la différence grâce au retour de ses joueurs, tandis que dans ces affrontements entre équipes présentant des faiblesses défensives, on s'attend à des buts des deux côtés et à un match riche en réalisations.",
+          "it": "Manchester City, con il ritorno dei suoi giocatori chiave, cerca di fare la differenza, mentre nelle sfide tra squadre con evidenti debolezze difensive ci si aspettano reti da entrambe le parti e partite ricche di gol.",
+          "pt": "Enquanto o Manchester City busca diferença com o retorno de seus jogadores, em confrontos envolvendo equipes com fragilidades defensivas, espera-se gols para os dois lados e partidas com muitos gols."
+        }
+      }
+    },
+    "aday_mac": 14,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00986,
+    "ogrenme": {
+      "kg_var": {
+        "n": 43,
+        "tutan": 31,
+        "beklenen": 24.9,
+        "katsayi": 1.12
+      }
+    },
+    "kayit_utc": "2026-12-18T05:50:37Z"
   }
 }
