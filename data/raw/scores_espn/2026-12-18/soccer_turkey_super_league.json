@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-18T19:30:49Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-18"
+    ]
+  },
+  "response": [
+    {
+      "id": "d1f98c3fc3a70c5b287e38df88abfb23",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "completed": true,
+      "home_team": "Amed SK",
+      "away_team": "Goztepe",
+      "scores": [
+        {
+          "name": "Amed SK",
+          "score": "3"
+        },
+        {
+          "name": "Goztepe",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888363",
+      "espn_mac": "Amed SFK - Goztepe",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "completed": true,
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "scores": [
+        {
+          "name": "Kasimpasa SK",
+          "score": "0"
+        },
+        {
+          "name": "Fenerbahce",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888219",
+      "espn_mac": "Kasimpasa - Fenerbahce",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
