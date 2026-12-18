@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-18T17:30:50Z",
+  "league": "soccer_saudi_arabia_pro_league",
+  "endpoint": "espn/ksa.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-18"
+    ]
+  },
+  "response": [
+    {
+      "id": "d0a65caff1589d6a80ace525aa25abba",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-18T13:00:00Z",
+      "completed": true,
+      "home_team": "Al-Khaleej",
+      "away_team": "Diriyah Club",
+      "scores": [
+        {
+          "name": "Al-Khaleej",
+          "score": "1"
+        },
+        {
+          "name": "Diriyah Club",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900849",
+      "espn_mac": "Al Khaleej - Al Diriyah",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "031608049d93acb4e000b0a6b522003c",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-18T14:45:00Z",
+      "completed": true,
+      "home_team": "Al-Taawoun",
+      "away_team": "Al-Faisaly KSA FC",
+      "scores": [
+        {
+          "name": "Al-Taawoun",
+          "score": "2"
+        },
+        {
+          "name": "Al-Faisaly KSA FC",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900846",
+      "espn_mac": "Al Taawoun - Al Faisaly",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
