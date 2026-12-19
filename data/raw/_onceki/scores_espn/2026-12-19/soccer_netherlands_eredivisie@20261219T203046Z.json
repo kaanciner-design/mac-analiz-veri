@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-19T20:30:46Z",
+  "league": "soccer_netherlands_eredivisie",
+  "endpoint": "espn/ned.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-19"
+    ]
+  },
+  "response": [
+    {
+      "id": "4803af2228ffc2b4511612e2caea5f11",
+      "sport_key": "soccer_netherlands_eredivisie",
+      "commence_time": "2026-12-19T15:30:00Z",
+      "completed": true,
+      "home_team": "Excelsior",
+      "away_team": "AZ Alkmaar",
+      "scores": [
+        {
+          "name": "Excelsior",
+          "score": "1"
+        },
+        {
+          "name": "AZ Alkmaar",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875511",
+      "espn_mac": "Excelsior - AZ Alkmaar",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "f0f30a5f5ac0b01b1d2fdea1c2ab38b7",
+      "sport_key": "soccer_netherlands_eredivisie",
+      "commence_time": "2026-12-19T17:45:00Z",
+      "completed": true,
+      "home_team": "Fortuna Sittard",
+      "away_team": "Sparta Rotterdam",
+      "scores": [
+        {
+          "name": "Fortuna Sittard",
+          "score": "1"
+        },
+        {
+          "name": "Sparta Rotterdam",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875508",
+      "espn_mac": "Fortuna Sittard - Sparta Rotterdam",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

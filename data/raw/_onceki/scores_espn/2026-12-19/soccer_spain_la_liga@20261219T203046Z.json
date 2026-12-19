@@ -1,0 +1,78 @@
+{
+  "fetched_at_utc": "2026-12-19T20:30:46Z",
+  "league": "soccer_spain_la_liga",
+  "endpoint": "espn/esp.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-19"
+    ]
+  },
+  "response": [
+    {
+      "id": "4e063d889e9d5d8bc623315204500961",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-19T13:00:00Z",
+      "completed": true,
+      "home_team": "Sevilla",
+      "away_team": "Real Racing Club de Santander",
+      "scores": [
+        {
+          "name": "Sevilla",
+          "score": "4"
+        },
+        {
+          "name": "Real Racing Club de Santander",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882758",
+      "espn_mac": "Sevilla - Racing Santander",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "3e1b08cd98612c721defb58a375b1920",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-19T15:15:00Z",
+      "completed": true,
+      "home_team": "Valencia",
+      "away_team": "Espanyol",
+      "scores": [
+        {
+          "name": "Valencia",
+          "score": "0"
+        },
+        {
+          "name": "Espanyol",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882757",
+      "espn_mac": "Valencia - Espanyol",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "031ed5df797e224f00ff459e454c7013",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-19T17:30:00Z",
+      "completed": true,
+      "home_team": "CA Osasuna",
+      "away_team": "Villarreal",
+      "scores": [
+        {
+          "name": "CA Osasuna",
+          "score": "1"
+        },
+        {
+          "name": "Villarreal",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882760",
+      "espn_mac": "Osasuna - Villarreal",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

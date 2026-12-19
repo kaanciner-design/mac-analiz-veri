@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-19T20:30:46Z",
+  "fetched_at_utc": "2026-12-19T22:30:47Z",
   "league": "soccer_netherlands_eredivisie",
   "endpoint": "espn/ned.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401875508",
       "espn_mac": "Fortuna Sittard - Sparta Rotterdam",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "17eac1300540c6ee370a04dc0f45d6e0",
+      "sport_key": "soccer_netherlands_eredivisie",
+      "commence_time": "2026-12-19T20:00:00Z",
+      "completed": true,
+      "home_team": "FC Utrecht",
+      "away_team": "Heerenveen",
+      "scores": [
+        {
+          "name": "FC Utrecht",
+          "score": "0"
+        },
+        {
+          "name": "Heerenveen",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875510",
+      "espn_mac": "FC Utrecht - Heerenveen",
       "espn_benzerlik": 1.0
     }
   ]

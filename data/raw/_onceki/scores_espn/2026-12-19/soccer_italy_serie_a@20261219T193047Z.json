@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-19T19:30:47Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-19"
+    ]
+  },
+  "response": [
+    {
+      "id": "b857ec611e5bcede079ed808e01ddc22",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-19T14:00:00Z",
+      "completed": true,
+      "home_team": "Sassuolo",
+      "away_team": "Parma",
+      "scores": [
+        {
+          "name": "Sassuolo",
+          "score": "4"
+        },
+        {
+          "name": "Parma",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874973",
+      "espn_mac": "Sassuolo - Parma",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "63ec986b44f57f7b3ac8236fcb1f5436",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "completed": true,
+      "home_team": "AC Milan",
+      "away_team": "Como",
+      "scores": [
+        {
+          "name": "AC Milan",
+          "score": "1"
+        },
+        {
+          "name": "Como",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875044",
+      "espn_mac": "AC Milan - Como",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

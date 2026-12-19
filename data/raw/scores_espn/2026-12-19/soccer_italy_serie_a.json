@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-19T19:30:47Z",
+  "fetched_at_utc": "2026-12-19T22:30:47Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401875044",
       "espn_mac": "AC Milan - Como",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "609b2e14389497dc5d19d823b8afba64",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "completed": true,
+      "home_team": "AS Roma",
+      "away_team": "Juventus",
+      "scores": [
+        {
+          "name": "AS Roma",
+          "score": "0"
+        },
+        {
+          "name": "Juventus",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874813",
+      "espn_mac": "AS Roma - Juventus",
       "espn_benzerlik": 1.0
     }
   ]

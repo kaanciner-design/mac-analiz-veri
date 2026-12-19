@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-19T21:30:53Z",
+  "guncelleme_utc": "2026-12-19T22:30:46Z",
   "mac_sayisi": 42,
   "maclar": [
     {
@@ -6912,8 +6912,8 @@
           "tahmin": "2",
           "olasilik": 0.9356,
           "guven": 0.8931,
-          "skor": null,
-          "tuttu": null
+          "skor": "0-6",
+          "tuttu": true
         },
         {
           "mac_id": "0fe3f3a0db484ba132d4aa84557f0064",
@@ -6936,18 +6936,18 @@
           "tahmin": "1",
           "olasilik": 0.867,
           "guven": 0.7834,
-          "skor": null,
-          "tuttu": null
+          "skor": "3-0",
+          "tuttu": true
         }
       ],
-      "tutan": 0,
-      "sonuclanan": 1
+      "tutan": 2,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 32,
+      "gun": 33,
       "tam_isabet_gun": 18,
-      "tahmin": 96,
-      "tutan": 75
+      "tahmin": 99,
+      "tutan": 77
     }
   },
   "analiz_uclu": {
@@ -7516,12 +7516,12 @@
               "kod": "1_fark2",
               "etiket": "Barcelona en az 2 gol farkla kazanır",
               "olasilik": 0.723,
-              "skor": null,
-              "tuttu": null
+              "skor": "3-0",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 2
+          "tuttu": false,
+          "tutan": 3
         },
         "cesur": {
           "ad": "Cesur",
@@ -7594,11 +7594,11 @@
               "kod": "kg_ust",
               "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
               "olasilik": 0.5457,
-              "skor": null,
-              "tuttu": null
+              "skor": "3-0",
+              "tuttu": false
             }
           ],
-          "tuttu": null,
+          "tuttu": false,
           "tutan": 3
         }
       }
@@ -7609,11 +7609,11 @@
         "tuttu": 10
       },
       "dengeli": {
-        "gun": 13,
+        "gun": 14,
         "tuttu": 5
       },
       "cesur": {
-        "gun": 13,
+        "gun": 14,
         "tuttu": 2
       }
     }

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-19T20:30:46Z",
+  "fetched_at_utc": "2026-12-19T22:30:46Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401882760",
       "espn_mac": "Osasuna - Villarreal",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "c12d606772a0fb6a8391f1fb99b89f91",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-19T20:00:00Z",
+      "completed": true,
+      "home_team": "Barcelona",
+      "away_team": "Real Sociedad",
+      "scores": [
+        {
+          "name": "Barcelona",
+          "score": "3"
+        },
+        {
+          "name": "Real Sociedad",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882762",
+      "espn_mac": "Barcelona - Real Sociedad",
       "espn_benzerlik": 1.0
     }
   ]

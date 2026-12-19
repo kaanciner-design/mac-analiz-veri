@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-19T19:30:47Z",
+  "fetched_at_utc": "2026-12-19T22:30:47Z",
   "league": "soccer_france_coupe_de_france",
   "endpoint": "espn/fra.coupe_de_france/scoreboard",
   "params": {
@@ -204,6 +204,28 @@
       "kaynak": "espn",
       "espn_id": "401937576",
       "espn_mac": "Lannion - Le Mans",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "a90601b768f09fe6c95f4fbf5ff895cb",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-19T20:00:00Z",
+      "completed": true,
+      "home_team": "La Saint-Pierre Milizac",
+      "away_team": "Paris Saint Germain",
+      "scores": [
+        {
+          "name": "La Saint-Pierre Milizac",
+          "score": "0"
+        },
+        {
+          "name": "Paris Saint Germain",
+          "score": "6"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937577",
+      "espn_mac": "Saint-Pierre Milizac - Paris Saint-Germain",
       "espn_benzerlik": 1.0
     }
   ]
