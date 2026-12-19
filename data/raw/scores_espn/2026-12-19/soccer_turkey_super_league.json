@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-19T16:28:17Z",
+  "fetched_at_utc": "2026-12-19T19:30:47Z",
   "league": "soccer_turkey_super_league",
   "endpoint": "espn/tur.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401888218",
       "espn_mac": "Istanbul Basaksehir - Erzurum BB",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "e94f5c71026ade0f402b327edd012325",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-19T16:00:00Z",
+      "completed": true,
+      "home_team": "Galatasaray",
+      "away_team": "Alanyaspor",
+      "scores": [
+        {
+          "name": "Galatasaray",
+          "score": "1"
+        },
+        {
+          "name": "Alanyaspor",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888216",
+      "espn_mac": "Galatasaray - Alanyaspor",
       "espn_benzerlik": 1.0
     }
   ]

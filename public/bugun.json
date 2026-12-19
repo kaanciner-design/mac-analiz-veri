@@ -1,131 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-19T17:30:49Z",
-  "mac_sayisi": 45,
+  "guncelleme_utc": "2026-12-19T19:30:47Z",
+  "mac_sayisi": 44,
   "maclar": [
-    {
-      "mac_id": "f0f30a5f5ac0b01b1d2fdea1c2ab38b7",
-      "lig": "soccer_netherlands_eredivisie",
-      "ev_sahibi": "Fortuna Sittard",
-      "deplasman": "Sparta Rotterdam",
-      "baslama_utc": "2026-12-19T17:45:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.3702,
-        "X": 0.2668,
-        "2": 0.363
-      },
-      "tahmin": "1",
-      "guven": 0.0072,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5954,
-          "alt": 0.4046
-        },
-        "tahmin": "ust",
-        "guven": 0.1908,
-        "kaynak_sayisi": 9
-      },
-      "ai_metin": "Fortuna Sittard ile Sparta Rotterdam arasındaki maç olasılıklara göre dengeli: ev sahibi %37, konuk takım %36 ile neredeyse eşit. Toplam golde 3 veya daha fazla gol %60 ile daha olası görünüyor. Bu güven seviyesinde maç, olasılıklar arasındaki fark belirgin bir üstünlük oluşturmadığı için güçlü tahmin listesine alınmadı.",
-      "ai_metinler": {
-        "en": "The match between Fortuna Sittard and Sparta Rotterdam is balanced according to the probabilities: the home team stands at 37%, and the away team at 36%, which is nearly equal. In total goals, 3 or more goals appear more likely, at 60%. At this confidence level, the match was not included in the strong picks list, since the difference between the probabilities does not create a clear advantage.",
-        "es": "El partido entre Fortuna Sittard y Sparta Rotterdam está equilibrado según las probabilidades: el equipo local tiene un 37% y el visitante un 36%, prácticamente igual. En el total de goles, la opción de 3 o más goles parece más probable, con un 60%. Con este nivel de confianza, el partido no se incluyó en la lista de pronósticos destacados, ya que la diferencia entre las probabilidades no representa una ventaja clara.",
-        "de": "Das Spiel zwischen Fortuna Sittard und Sparta Rotterdam ist laut den Wahrscheinlichkeiten ausgeglichen: Der Heimverein hat eine Wahrscheinlichkeit von 37%, das Auswärtsteam von 36%, also nahezu gleich. Bei der Gesamtzahl der Tore erscheinen 3 oder mehr Tore mit 60% wahrscheinlicher. Auf diesem Vertrauensniveau wurde das Spiel nicht in die Liste der starken Prognosen aufgenommen, da der Unterschied zwischen den Wahrscheinlichkeiten keine deutliche Überlegenheit ergibt.",
-        "fr": "Le match entre Fortuna Sittard et Sparta Rotterdam est équilibré selon les probabilités : l'équipe à domicile affiche 37 %, et l'équipe visiteuse 36 %, un résultat presque identique. Pour le total de buts, 3 buts ou plus semblent plus probables, avec 60 %. À ce niveau de confiance, le match n'a pas été retenu dans la liste des pronostics forts, car l'écart entre les probabilités ne fait pas ressortir de supériorité nette.",
-        "it": "La partita tra Fortuna Sittard e Sparta Rotterdam è equilibrata secondo le probabilità: la squadra di casa ha il 37%, la squadra ospite il 36%, quasi alla pari. Per il totale gol, 3 o più gol appaiono più probabili con il 60%. Con questo livello di fiducia, la partita non è stata inserita nell'elenco delle previsioni forti, poiché la differenza tra le probabilità non indica una superiorità evidente.",
-        "pt": "O jogo entre Fortuna Sittard e Sparta Rotterdam está equilibrado segundo as probabilidades: o time da casa tem 37%, e o visitante, 36%, praticamente empatados. Para o total de gols, 3 gols ou mais aparecem como mais prováveis, com 60%. Nesse nível de confiança, a partida não foi incluída na lista de destaques, pois a diferença entre as probabilidades não representa uma vantagem clara."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": null
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-17T05:37:22Z",
-        "son_utc": "2026-12-19T05:37:31Z",
-        "ilk": {
-          "1": 0.3706,
-          "X": 0.2662,
-          "2": 0.3632
-        },
-        "son": {
-          "1": 0.3513,
-          "X": 0.2718,
-          "2": 0.3768
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "fe59758373b7846d56700630748200ca",
-      "lig": "soccer_portugal_primeira_liga",
-      "ev_sahibi": "Alverca",
-      "deplasman": "Gil Vicente",
-      "baslama_utc": "2026-12-19T18:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.3657,
-        "X": 0.3042,
-        "2": 0.3301
-      },
-      "tahmin": "1",
-      "guven": 0.0356,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.4374,
-          "alt": 0.5626
-        },
-        "tahmin": "alt",
-        "guven": 0.1252,
-        "kaynak_sayisi": 11
-      },
-      "ai_metin": "Alverca ile Gil Vicente arasında dengeli bir maç bekleniyor; ev sahibi Alverca %37 ile çok hafif önde, Gil Vicente %33 ve beraberlik %30. Bağlamda bu maçın güçlü tahmin listesine alınmadığı açıkça belirtiliyor. Toplamda 3 veya daha fazla gol olasılığı %44, en fazla 2 gol olasılığı %56 olduğu için maçın düşük skorlu geçme ihtimali biraz daha yüksek.",
-      "ai_metinler": {
-        "en": "A balanced match is expected between Alverca and Gil Vicente; the home side, Alverca, is very slightly ahead at 37%, Gil Vicente at 33%, and a draw at 30%. The context clearly states that this match has not been included in the strong prediction list. The probability of 3 or more goals in total is 44%, and the probability of at most 2 goals is 56%, so a low-scoring game is slightly more likely.",
-        "es": "Se espera un partido equilibrado entre Alverca y Gil Vicente; el equipo local, Alverca, tiene una ligera ventaja con un 37%, Gil Vicente un 33% y el empate un 30%. El contexto indica claramente que este partido no ha sido incluido en la lista de pronósticos destacados. La probabilidad de 3 goles o más es del 44%, mientras que la de como máximo 2 goles es del 56%, por lo que es algo más probable que el partido transcurra con pocos goles.",
-        "de": "Ein ausgeglichenes Spiel wird zwischen Alverca und Gil Vicente erwartet; der Gastgeber Alverca liegt mit 37% knapp vorne, Gil Vicente kommt auf 33% und ein Unentschieden auf 30%. Im Zusammenhang wird klar angegeben, dass diese Partie nicht in die Liste der starken Vorhersagen aufgenommen wurde. Die Wahrscheinlichkeit für 3 oder mehr Tore liegt bei 44%, die Wahrscheinlichkeit für höchstens 2 Tore bei 56%, sodass ein torarmer Spielverlauf etwas wahrscheinlicher ist.",
-        "fr": "Un match équilibré est attendu entre Alverca et Gil Vicente ; l'équipe à domicile, Alverca, est très légèrement favorite avec 37 %, contre 33 % pour Gil Vicente et 30 % pour le match nul. Le contexte indique clairement que cette rencontre n'a pas été retenue dans la liste des pronostics forts. La probabilité d'un total de 3 buts ou plus est de 44 %, tandis que la probabilité d'un total d'au plus 2 buts est de 56 %, ce qui rend un match à faible score légèrement plus probable.",
-        "it": "Ci si aspetta una partita equilibrata tra Alverca e Gil Vicente; la squadra di casa, Alverca, è leggermente in vantaggio con il 37%, Gil Vicente ha il 33% e il pareggio il 30%. Il contesto indica chiaramente che questa partita non è stata inserita nell'elenco delle previsioni più forti. La probabilità di 3 o più gol è del 44%, mentre quella di al massimo 2 gol è del 56%, quindi è leggermente più probabile che la partita si sviluppi con pochi gol.",
-        "pt": "Espera-se um jogo equilibrado entre Alverca e Gil Vicente; o mandante Alverca tem 37% de probabilidade, ligeiramente à frente, o Gil Vicente tem 33% e o empate tem 30%. O contexto deixa claro que esta partida não foi incluída na lista de palpites fortes. Como a probabilidade de 3 ou mais gols é de 44% e a de no máximo 2 gols é de 56%, a chance de um jogo de poucos gols é um pouco maior."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": null
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-14T05:37:27Z",
-        "son_utc": "2026-12-19T05:37:31Z",
-        "ilk": {
-          "1": 0.3489,
-          "X": 0.3073,
-          "2": 0.3438
-        },
-        "son": {
-          "1": 0.3834,
-          "X": 0.3068,
-          "2": 0.3098
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "609b2e14389497dc5d19d823b8afba64",
       "lig": "soccer_italy_serie_a",
@@ -550,7 +426,7 @@
           "durum": null
         },
         "deplasman": {
-          "sira": 6,
+          "sira": 7,
           "puan": 25,
           "kalan_mac": 21,
           "durum": null
@@ -2754,7 +2630,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 3,
+          "sira": 4,
           "puan": 27,
           "kalan_mac": 23,
           "durum": null
@@ -7171,6 +7047,89 @@
       "baglam": null,
       "secim": null,
       "ucretsiz": false
+    },
+    {
+      "mac_id": "70331a1e2004af674f62c3517c3839c5",
+      "lig": "soccer_portugal_primeira_liga",
+      "ev_sahibi": "Rio Ave FC",
+      "deplasman": "Benfica",
+      "baslama_utc": "2026-12-21T18:45:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": null,
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-14",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "Braga",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 2,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-10",
+              "lig": "soccer_uefa_europa_league",
+              "rakip": "OFI Crete",
+              "ic_saha": true,
+              "atilan": 6,
+              "yenilen": 1,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 2,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 9,
+            "yenilen": 3,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 2,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 9,
+            "yenilen": 3,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-18T05:37:26Z",
+        "son_utc": "2026-12-19T05:37:31Z",
+        "ilk": {
+          "1": 0.0482,
+          "X": 0.0976,
+          "2": 0.8541
+        },
+        "son": {
+          "1": 0.0477,
+          "X": 0.0963,
+          "2": 0.856
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
@@ -7199,8 +7158,8 @@
             "tahmin": "2",
             "olasilik": 0.9052,
             "guven": 0.844,
-            "skor": null,
-            "tuttu": null
+            "skor": "0-0",
+            "tuttu": false
           },
           {
             "mac_id": "c12d606772a0fb6a8391f1fb99b89f91",
@@ -7216,7 +7175,7 @@
           }
         ],
         "tutan": 0,
-        "sonuclanan": 0
+        "sonuclanan": 1
       },
       {
         "tarih": "2026-12-20",
@@ -7354,8 +7313,8 @@
               "it": "La leadership di Galatasaray in campionato e la sua forza offensiva, unite alle debolezze difensive dell'Alanyaspor, aumentano la probabilità di una partita con molti gol.",
               "pt": "A liderança do Galatasaray no campeonato e seu poder ofensivo, somados às fragilidades defensivas do Alanyaspor, aumentam a probabilidade de uma partida com muitos gols."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "1-1",
+            "tuttu": false
           },
           {
             "mac_id": "97932228df42d4a81f22f3863058756c",
@@ -7429,7 +7388,7 @@
           }
         ],
         "tutan": 1,
-        "sonuclanan": 1
+        "sonuclanan": 2
       },
       {
         "tarih": "2026-12-20",
@@ -7725,12 +7684,12 @@
                 "kod": "ust15",
                 "etiket": "Maçta toplam 2 veya daha fazla gol olur",
                 "olasilik": 0.8872,
-                "skor": null,
-                "tuttu": null
+                "skor": "1-1",
+                "tuttu": true
               }
             ],
-            "tuttu": null,
-            "tutan": 2
+            "tuttu": true,
+            "tutan": 3
           },
           "dengeli": {
             "ad": "Dengeli",
@@ -7779,8 +7738,8 @@
                 "kod": "1_ust15",
                 "etiket": "Galatasaray kazanır ve maçta toplam 2 veya daha fazla gol olur",
                 "olasilik": 0.7425,
-                "skor": null,
-                "tuttu": null
+                "skor": "1-1",
+                "tuttu": false
               },
               {
                 "mac_id": "c12d606772a0fb6a8391f1fb99b89f91",

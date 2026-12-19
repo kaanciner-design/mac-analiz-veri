@@ -1,0 +1,122 @@
+{
+  "fetched_at_utc": "2026-12-19T17:30:49Z",
+  "league": "soccer_france_coupe_de_france",
+  "endpoint": "espn/fra.coupe_de_france/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-19"
+    ]
+  },
+  "response": [
+    {
+      "id": "981c806c81bee58c0b0f6ee7fa041e1a",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-19T12:00:00Z",
+      "completed": true,
+      "home_team": "Les Ulis",
+      "away_team": "Saint-Ouen-l'Aumône",
+      "scores": [
+        {
+          "name": "Les Ulis",
+          "score": "1"
+        },
+        {
+          "name": "Saint-Ouen-l'Aumône",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937598",
+      "espn_mac": "Les Ulis - St-Ouen L'Aumone",
+      "espn_benzerlik": 0.96
+    },
+    {
+      "id": "642cc1cc4af12fd1c035d2032fb9e56b",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "completed": true,
+      "home_team": "FC Limonest",
+      "away_team": "Annecy FC",
+      "scores": [
+        {
+          "name": "FC Limonest",
+          "score": "1"
+        },
+        {
+          "name": "Annecy FC",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937575",
+      "espn_mac": "FC Limonest - Annecy",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "3add2b0849d274730c90f9efa0dbbfcb",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "completed": true,
+      "home_team": "FC Chambly Oise",
+      "away_team": "SAS Épinal",
+      "scores": [
+        {
+          "name": "FC Chambly Oise",
+          "score": "4"
+        },
+        {
+          "name": "SAS Épinal",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937595",
+      "espn_mac": "FC Chambly - Epinal",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "07ca7499be5410330e97fdfe8c1006fe",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "completed": true,
+      "home_team": "Saint-Pryvé Saint-Hilaire",
+      "away_team": "Orléans",
+      "scores": [
+        {
+          "name": "Saint-Pryvé Saint-Hilaire",
+          "score": "1"
+        },
+        {
+          "name": "Orléans",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937567",
+      "espn_mac": "Saint-Pryvé Saint Hilaire - Orléans",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "5bafa1b758a20126ef088dbf3846ab74",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "completed": true,
+      "home_team": "Thaon",
+      "away_team": "US Quevilly-Rouen",
+      "scores": [
+        {
+          "name": "Thaon",
+          "score": "2"
+        },
+        {
+          "name": "US Quevilly-Rouen",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937594",
+      "espn_mac": "ES Thaon - US Quevilly",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-19T16:28:17Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-19"
+    ]
+  },
+  "response": [
+    {
+      "id": "409fc477840fe4437aac6b3bc58de234",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-19T10:30:00Z",
+      "completed": true,
+      "home_team": "Torku Konyaspor",
+      "away_team": "Eyüpspor",
+      "scores": [
+        {
+          "name": "Torku Konyaspor",
+          "score": "1"
+        },
+        {
+          "name": "Eyüpspor",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888217",
+      "espn_mac": "Konyaspor - Eyupspor",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "8ac5b003b54f97671b2b630b57721a36",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-19T13:00:00Z",
+      "completed": true,
+      "home_team": "Basaksehir",
+      "away_team": "Erzurum BB",
+      "scores": [
+        {
+          "name": "Basaksehir",
+          "score": "1"
+        },
+        {
+          "name": "Erzurum BB",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888218",
+      "espn_mac": "Istanbul Basaksehir - Erzurum BB",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

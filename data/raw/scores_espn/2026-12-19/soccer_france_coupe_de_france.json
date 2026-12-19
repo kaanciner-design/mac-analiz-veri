@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-19T17:30:49Z",
+  "fetched_at_utc": "2026-12-19T19:30:47Z",
   "league": "soccer_france_coupe_de_france",
   "endpoint": "espn/fra.coupe_de_france/scoreboard",
   "params": {
@@ -116,6 +116,94 @@
       "kaynak": "espn",
       "espn_id": "401937594",
       "espn_mac": "ES Thaon - US Quevilly",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "0fe3f3a0db484ba132d4aa84557f0064",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "completed": true,
+      "home_team": "Cosne UCS",
+      "away_team": "Auxerre",
+      "scores": [
+        {
+          "name": "Cosne UCS",
+          "score": "0"
+        },
+        {
+          "name": "Auxerre",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937564",
+      "espn_mac": "Union Cosnoise - AJ Auxerre",
+      "espn_benzerlik": 0.72
+    },
+    {
+      "id": "6017e5d5feed92bce2181b86254d5d53",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "completed": true,
+      "home_team": "Châteaubriant",
+      "away_team": "Brest",
+      "scores": [
+        {
+          "name": "Châteaubriant",
+          "score": "0"
+        },
+        {
+          "name": "Brest",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937572",
+      "espn_mac": "Chateaubriant - Brest",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "095c19f80bd35e205b1282593ac16f21",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "completed": true,
+      "home_team": "Racing Club de France",
+      "away_team": "Le Havre",
+      "scores": [
+        {
+          "name": "Racing Club de France",
+          "score": "1"
+        },
+        {
+          "name": "Le Havre",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937582",
+      "espn_mac": "Racing Club de France - Le Havre AC",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "724a9fdbbc06a202742f814919025c8f",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "completed": true,
+      "home_team": "Lannion FC",
+      "away_team": "Le Mans FC",
+      "scores": [
+        {
+          "name": "Lannion FC",
+          "score": "0"
+        },
+        {
+          "name": "Le Mans FC",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937576",
+      "espn_mac": "Lannion - Le Mans",
       "espn_benzerlik": 1.0
     }
   ]
