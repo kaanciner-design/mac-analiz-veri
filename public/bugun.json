@@ -1,6 +1,6 @@
 {
-  "guncelleme_utc": "2026-12-19T20:30:46Z",
-  "mac_sayisi": 41,
+  "guncelleme_utc": "2026-12-19T21:30:53Z",
+  "mac_sayisi": 42,
   "maclar": [
     {
       "mac_id": "6fdd4538821eefca9fd66cd4626e5a69",
@@ -6817,53 +6817,45 @@
       "baglam": null,
       "secim": null,
       "ucretsiz": false
+    },
+    {
+      "mac_id": "31348cffd76312794d62f735906f8617",
+      "lig": "soccer_portugal_primeira_liga",
+      "ev_sahibi": "Famalicão",
+      "deplasman": "FC Porto",
+      "baslama_utc": "2026-12-21T20:45:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": null,
+        "deplasman": null
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-18T05:37:26Z",
+        "son_utc": "2026-12-19T05:37:31Z",
+        "ilk": {
+          "1": 0.124,
+          "X": 0.2145,
+          "2": 0.6614
+        },
+        "son": {
+          "1": 0.1245,
+          "X": 0.2119,
+          "2": 0.6636
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
     "gunler": [
-      {
-        "tarih": "2026-12-19",
-        "maclar": [
-          {
-            "mac_id": "a90601b768f09fe6c95f4fbf5ff895cb",
-            "lig": "soccer_france_coupe_de_france",
-            "ev_sahibi": "La Saint-Pierre Milizac",
-            "deplasman": "Paris Saint Germain",
-            "baslama_utc": "2026-12-19T20:00:00Z",
-            "tahmin": "2",
-            "olasilik": 0.9356,
-            "guven": 0.8931,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "0fe3f3a0db484ba132d4aa84557f0064",
-            "lig": "soccer_france_coupe_de_france",
-            "ev_sahibi": "Cosne UCS",
-            "deplasman": "Auxerre",
-            "baslama_utc": "2026-12-19T17:00:00Z",
-            "tahmin": "2",
-            "olasilik": 0.9052,
-            "guven": 0.844,
-            "skor": "0-0",
-            "tuttu": false
-          },
-          {
-            "mac_id": "c12d606772a0fb6a8391f1fb99b89f91",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Barcelona",
-            "deplasman": "Real Sociedad",
-            "baslama_utc": "2026-12-19T20:00:00Z",
-            "tahmin": "1",
-            "olasilik": 0.867,
-            "guven": 0.7834,
-            "skor": null,
-            "tuttu": null
-          }
-        ],
-        "tutan": 0,
-        "sonuclanan": 1
-      },
       {
         "tarih": "2026-12-20",
         "maclar": [
@@ -6909,47 +6901,47 @@
       }
     ],
     "dun": {
-      "tarih": "2026-12-18",
+      "tarih": "2026-12-19",
       "maclar": [
         {
-          "mac_id": "7f4c635944895fdc54597b4189201364",
+          "mac_id": "a90601b768f09fe6c95f4fbf5ff895cb",
           "lig": "soccer_france_coupe_de_france",
-          "ev_sahibi": "Stade Bordelais",
-          "deplasman": "Lorient",
-          "baslama_utc": "2026-12-18T19:45:00Z",
+          "ev_sahibi": "La Saint-Pierre Milizac",
+          "deplasman": "Paris Saint Germain",
+          "baslama_utc": "2026-12-19T20:00:00Z",
           "tahmin": "2",
-          "olasilik": 0.8861,
-          "guven": 0.8113,
-          "skor": "1-5",
-          "tuttu": true
+          "olasilik": 0.9356,
+          "guven": 0.8931,
+          "skor": null,
+          "tuttu": null
         },
         {
-          "mac_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
-          "lig": "soccer_italy_serie_a",
-          "ev_sahibi": "Lecce",
-          "deplasman": "Inter Milan",
-          "baslama_utc": "2026-12-18T19:45:00Z",
+          "mac_id": "0fe3f3a0db484ba132d4aa84557f0064",
+          "lig": "soccer_france_coupe_de_france",
+          "ev_sahibi": "Cosne UCS",
+          "deplasman": "Auxerre",
+          "baslama_utc": "2026-12-19T17:00:00Z",
           "tahmin": "2",
-          "olasilik": 0.7569,
-          "guven": 0.6069,
-          "skor": "1-5",
-          "tuttu": true
+          "olasilik": 0.9052,
+          "guven": 0.844,
+          "skor": "0-0",
+          "tuttu": false
         },
         {
-          "mac_id": "026080c40e97796947786400a5843ec9",
-          "lig": "soccer_germany_bundesliga",
-          "ev_sahibi": "Bayern Munich",
-          "deplasman": "Werder Bremen",
-          "baslama_utc": "2026-12-18T19:30:00Z",
+          "mac_id": "c12d606772a0fb6a8391f1fb99b89f91",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Barcelona",
+          "deplasman": "Real Sociedad",
+          "baslama_utc": "2026-12-19T20:00:00Z",
           "tahmin": "1",
-          "olasilik": 0.7331,
-          "guven": 0.5819,
-          "skor": "2-0",
-          "tuttu": true
+          "olasilik": 0.867,
+          "guven": 0.7834,
+          "skor": null,
+          "tuttu": null
         }
       ],
-      "tutan": 3,
-      "sonuclanan": 3
+      "tutan": 0,
+      "sonuclanan": 1
     },
     "genel": {
       "gun": 32,
@@ -6960,123 +6952,6 @@
   },
   "analiz_uclu": {
     "gunler": [
-      {
-        "tarih": "2026-12-19",
-        "secimler": [
-          {
-            "mac_id": "93366399c3dcfe51628430ae56bb543d",
-            "lig": "soccer_germany_bundesliga",
-            "ev_sahibi": "Bayer Leverkusen",
-            "deplasman": "Eintracht Frankfurt",
-            "baslama_utc": "2026-12-19T14:30:00Z",
-            "kod": "ust",
-            "olasilik": 0.743,
-            "gerekce": "Bayer Leverkusen'in yüksek gol beklentisi ve Eintracht Frankfurt'un son maçlarındaki gol yollarındaki etkinliği, bu maçta bol gollü bir mücadeleye işaret ediyor.",
-            "gerekce_ceviri": {
-              "en": "Bayer Leverkusen's high expected-goals figures and Eintracht Frankfurt's effectiveness in scoring in their recent matches point to a high-scoring contest in this game.",
-              "es": "El alto promedio de goles esperados del Bayer Leverkusen y la eficacia del Eintracht Frankfurt en sus recientes vías de gol apuntan a un partido con muchos goles.",
-              "de": "Die hohe Torerwartung von Bayer Leverkusen und die Treffsicherheit von Eintracht Frankfurt in ihren jüngsten Spielen deuten auf ein torreiches Duell in dieser Partie hin.",
-              "fr": "Le haut potentiel offensif du Bayer Leverkusen et l'efficacité de l'Eintracht Francfort dans ses derniers matchs laissent présager une rencontre riche en buts.",
-              "it": "Il alto numero di gol attesi del Bayer Leverkusen e l'efficacia dell'Eintracht Francoforte nelle ultime partite nel trovare la via della rete indicano una sfida ricca di reti.",
-              "pt": "O alto índice de gols esperados do Bayer Leverkusen e a eficiência do Eintracht Frankfurt nas suas últimas partidas indicam um confronto com muitos gols."
-            },
-            "skor": "4-1",
-            "tuttu": true
-          },
-          {
-            "mac_id": "e94f5c71026ade0f402b327edd012325",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Galatasaray",
-            "deplasman": "Alanyaspor",
-            "baslama_utc": "2026-12-19T16:00:00Z",
-            "kod": "ust",
-            "olasilik": 0.7208,
-            "gerekce": "Galatasaray'ın ligdeki liderliği ve gol yollarındaki gücü ile Alanyaspor'un savunma zaafları, yüksek skorlu bir maç olasılığını artırıyor.",
-            "gerekce_ceviri": {
-              "en": "Galatasaray's league leadership and its strength in scoring, combined with Alanyaspor's defensive weaknesses, increase the probability of a high-scoring match.",
-              "es": "El liderato de Galatasaray en la liga y su potencia en la producción de goles, junto con las debilidades defensivas de Alanyaspor, aumentan la probabilidad de un partido con muchos goles.",
-              "de": "Die Tabellenführung von Galatasaray und seine Offensivstärke sowie die Abwehrschwächen von Alanyaspor erhöhen die Wahrscheinlichkeit eines torreichen Spiels.",
-              "fr": "La position de leader de Galatasaray en championnat et sa force offensive, combinées aux faiblesses défensives d'Alanyaspor, augmentent la probabilité d'un match à nombreux buts, soit 3 buts ou plus.",
-              "it": "La leadership di Galatasaray in campionato e la sua forza offensiva, unite alle debolezze difensive dell'Alanyaspor, aumentano la probabilità di una partita con molti gol.",
-              "pt": "A liderança do Galatasaray no campeonato e seu poder ofensivo, somados às fragilidades defensivas do Alanyaspor, aumentam a probabilidade de uma partida com muitos gols."
-            },
-            "skor": "1-1",
-            "tuttu": false
-          },
-          {
-            "mac_id": "97932228df42d4a81f22f3863058756c",
-            "lig": "soccer_germany_bundesliga",
-            "ev_sahibi": "RB Leipzig",
-            "deplasman": "Borussia Dortmund",
-            "baslama_utc": "2026-12-19T17:30:00Z",
-            "kod": "kg_var",
-            "olasilik": 0.6225,
-            "gerekce": "RB Leipzig ve Borussia Dortmund'un hem gol atma hem de gol yeme eğilimleri, iki takımın da skor üreteceği bir karşılaşma öngörüsünü destekliyor.",
-            "gerekce_ceviri": {
-              "en": "RB Leipzig and Borussia Dortmund's tendencies to both score and concede goals support a prediction that both teams will find the net in this match.",
-              "es": "RB Leipzig y Borussia Dortmund tienen tanto una tendencia a marcar goles como a recibirlos, lo que respalda la previsión de un partido en el que ambos equipos producirán goles.",
-              "de": "RB Leipzig und Borussia Dortmund neigen beide dazu, selbst Tore zu erzielen und auch Gegentore zu kassieren, was auf eine Begegnung hindeutet, in der beide Teams treffen werden.",
-              "fr": "RB Leipzig et Borussia Dortmund présentent tous deux une tendance à marquer comme à encaisser des buts, ce qui laisse présager une rencontre où les deux équipes devraient trouver le chemin des filets.",
-              "it": "La tendenza di RB Leipzig e Borussia Dortmund sia a segnare sia a subire gol sostiene la previsione di un incontro in cui entrambe le squadre sono destinate a realizzare reti.",
-              "pt": "O RB Leipzig e o Borussia Dortmund têm tendência tanto a marcar gols quanto a sofrer gols, o que sustenta a previsão de um confronto em que as duas equipes devem balançar as redes."
-            },
-            "skor": "2-0",
-            "tuttu": false
-          }
-        ],
-        "elenenler": [
-          {
-            "mac_id": "409fc477840fe4437aac6b3bc58de234",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Torku Konyaspor",
-            "deplasman": "Eyüpspor",
-            "baslama_utc": "2026-12-19T10:30:00Z",
-            "neden": "Her iki takımın da küme hattında olması ve Eyüpspor'un son maçlardaki kötü formu, Torku Konyaspor'un galibiyet olasılığını düşürüyor.",
-            "neden_ceviri": {
-              "en": "Both teams being in the relegation zone and Eyüpspor's poor form in recent matches lower Torku Konyaspor's probability of winning.",
-              "es": "Que ambos equipos estén en la zona de descenso y la mala forma reciente del Eyüpspor reducen la probabilidad de victoria del Torku Konyaspor.",
-              "de": "Da beide Mannschaften im Abstiegskampf stecken und Eyüpspor in den letzten Spielen schwach in Form war, sinkt die Wahrscheinlichkeit eines Siegs für Torku Konyaspor.",
-              "fr": "Le fait que les deux équipes soient dans la zone de relégation, et la mauvaise forme récente d'Eyüpspor, réduisent la probabilité de victoire de Torku Konyaspor.",
-              "it": "Il fatto che entrambe le squadre siano in zona retrocessione e che l'Eyüpspor stia attraversando un momento di forma negativo nelle ultime partite riduce la probabilità di vittoria del Torku Konyaspor.",
-              "pt": "O fato de as duas equipes estarem na zona de rebaixamento e o mau momento recente do Eyüpspor reduzem a probabilidade de vitória do Torku Konyaspor."
-            }
-          },
-          {
-            "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Manchester City",
-            "deplasman": "Hull City",
-            "baslama_utc": "2026-12-19T15:00:00Z",
-            "neden": "Manchester City'nin son lig maçlarındaki beraberlik serisi ve Hull City'nin formda olması, Manchester City'nin galibiyetini riskli hale getiriyor.",
-            "neden_ceviri": {
-              "en": "Manchester City's recent streak of draws in league matches and Hull City's current good form make a Manchester City win a risky proposition.",
-              "es": "El reciente ciclo de empates del Manchester City en sus últimos partidos de liga, junto con la buena forma del Hull City, hace que la victoria del Manchester City sea arriesgada.",
-              "de": "Die Serie der Unentschieden von Manchester City in den letzten Ligaspielen und die gute Form von Hull City machen einen Sieg von Manchester City riskant.",
-              "fr": "La série récente de matchs nuls de Manchester City en championnat et la bonne forme de Hull City rendent une victoire de Manchester City plus incertaine.",
-              "it": "La serie di pareggi recenti del Manchester City nelle ultime partite di campionato e la buona forma dell'Hull City rendono la vittoria del Manchester City un risultato più incerto.",
-              "pt": "A sequência recente de empates do Manchester City nos jogos da liga e a boa fase do Hull City tornam a vitória do Manchester City uma situação arriscada."
-            }
-          },
-          {
-            "mac_id": "f5e520d67f4c776f3b24ba967e835d4c",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Bournemouth",
-            "deplasman": "Coventry City",
-            "baslama_utc": "2026-12-19T15:00:00Z",
-            "neden": "Bournemouth'un son maçlardaki galibiyet alamaması ve Coventry City'nin deplasmanlardaki zayıf performansı, Bournemouth'un galibiyetini belirsiz kılıyor.",
-            "neden_ceviri": {
-              "en": "Bournemouth's failure to win in recent matches and Coventry City's weak away performances make a Bournemouth victory uncertain.",
-              "es": "Que el Bournemouth no haya logrado victorias en sus últimos partidos y el mal rendimiento del Coventry City como visitante hacen que la victoria del Bournemouth sea incierta.",
-              "de": "Bournemouths ausbleibende Siege in den letzten Spielen und die schwache Auswärtsbilanz von Coventry City machen einen Sieg für Bournemouth ungewiss.",
-              "fr": "Bournemouth ayant échoué à remporter ses derniers matchs et Coventry City affichant de faibles performances à l'extérieur, la victoire de Bournemouth reste incertaine.",
-              "it": "Il mancato successo del Bournemouth nelle ultime partite e il debole rendimento del Coventry City in trasferta rendono incerta la vittoria del Bournemouth.",
-              "pt": "Bournemouth fora de casa em jogos recentes sem conseguir vencer e o fraco desempenho do Coventry City como visitante tornam incerta a vitória do Bournemouth."
-            }
-          }
-        ],
-        "tutan": 1,
-        "sonuclanan": 3
-      },
       {
         "tarih": "2026-12-20",
         "secimler": [
@@ -7196,334 +7071,131 @@
       }
     ],
     "dun": {
-      "tarih": "2026-12-18",
+      "tarih": "2026-12-19",
       "secimler": [
         {
-          "mac_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
-          "lig": "soccer_italy_serie_a",
-          "ev_sahibi": "Lecce",
-          "deplasman": "Inter Milan",
-          "baslama_utc": "2026-12-18T19:45:00Z",
-          "kod": "2",
-          "olasilik": 0.7569,
-          "gerekce": "Inter Milan'ın ligdeki konumu, Lecce'nin küme hattında olması ve Inter'in galibiyet arayışı bu seçeneği öne çıkarıyor. Sakatlıklar olsa da kadro derinliği avantaj sağlıyor.",
+          "mac_id": "93366399c3dcfe51628430ae56bb543d",
+          "lig": "soccer_germany_bundesliga",
+          "ev_sahibi": "Bayer Leverkusen",
+          "deplasman": "Eintracht Frankfurt",
+          "baslama_utc": "2026-12-19T14:30:00Z",
+          "kod": "ust",
+          "olasilik": 0.743,
+          "gerekce": "Bayer Leverkusen'in yüksek gol beklentisi ve Eintracht Frankfurt'un son maçlarındaki gol yollarındaki etkinliği, bu maçta bol gollü bir mücadeleye işaret ediyor.",
           "gerekce_ceviri": {
-            "en": "Inter Milan's league position, Lecce's place in the relegation zone, and Inter's drive for a win make this outcome stand out. Despite the injuries, the depth of the squad gives an advantage.",
-            "es": "La posición de Inter Milan en la liga, el hecho de que Lecce esté en la zona de descenso y la búsqueda de victoria del Inter destacan esta opción. A pesar de las lesiones, la profundidad de la plantilla proporciona una ventaja.",
-            "de": "Die Tabellenposition von Inter Mailand, die Tatsache, dass Lecce im Abstiegskampf steckt, und Inters Streben nach einem Sieg rücken diese Option in den Vordergrund. Trotz einiger Verletzungen verschafft die Kaderbreite dem Team einen Vorteil.",
-            "fr": "Le classement d'Inter Milan en championnat, la position de Lecce dans la zone de relégation et la volonté d'Inter de décrocher la victoire mettent en avant cette option. Malgré les blessures, la profondeur de l'effectif constitue un avantage.",
-            "it": "La posizione di classifica dell'Inter, il fatto che il Lecce sia in zona retrocessione e la ricerca della vittoria da parte dell'Inter mettono in evidenza questa opzione. Nonostante le assenze per infortunio, la profondità della rosa offre un vantaggio.",
-            "pt": "A posição do Inter na liga, o fato de o Lecce estar na zona de rebaixamento e a busca da vitória pelo Inter destacam esta opção. Apesar das lesões, a profundidade do elenco oferece uma vantagem."
+            "en": "Bayer Leverkusen's high expected-goals figures and Eintracht Frankfurt's effectiveness in scoring in their recent matches point to a high-scoring contest in this game.",
+            "es": "El alto promedio de goles esperados del Bayer Leverkusen y la eficacia del Eintracht Frankfurt en sus recientes vías de gol apuntan a un partido con muchos goles.",
+            "de": "Die hohe Torerwartung von Bayer Leverkusen und die Treffsicherheit von Eintracht Frankfurt in ihren jüngsten Spielen deuten auf ein torreiches Duell in dieser Partie hin.",
+            "fr": "Le haut potentiel offensif du Bayer Leverkusen et l'efficacité de l'Eintracht Francfort dans ses derniers matchs laissent présager une rencontre riche en buts.",
+            "it": "Il alto numero di gol attesi del Bayer Leverkusen e l'efficacia dell'Eintracht Francoforte nelle ultime partite nel trovare la via della rete indicano una sfida ricca di reti.",
+            "pt": "O alto índice de gols esperados do Bayer Leverkusen e a eficiência do Eintracht Frankfurt nas suas últimas partidas indicam um confronto com muitos gols."
           },
-          "skor": "1-5",
+          "skor": "4-1",
           "tuttu": true
         },
         {
-          "mac_id": "026080c40e97796947786400a5843ec9",
-          "lig": "soccer_germany_bundesliga",
-          "ev_sahibi": "Bayern Munich",
-          "deplasman": "Werder Bremen",
-          "baslama_utc": "2026-12-18T19:30:00Z",
-          "kod": "1",
-          "olasilik": 0.7331,
-          "gerekce": "Bayern Münih'in ev sahibi avantajı ve Werder Bremen'in deplasmanlardaki zayıf performansı, Bayern'in kazanma olasılığını artırıyor. Kilit eksiklere rağmen kadro kalitesi belirleyici.",
+          "mac_id": "e94f5c71026ade0f402b327edd012325",
+          "lig": "soccer_turkey_super_league",
+          "ev_sahibi": "Galatasaray",
+          "deplasman": "Alanyaspor",
+          "baslama_utc": "2026-12-19T16:00:00Z",
+          "kod": "ust",
+          "olasilik": 0.7208,
+          "gerekce": "Galatasaray'ın ligdeki liderliği ve gol yollarındaki gücü ile Alanyaspor'un savunma zaafları, yüksek skorlu bir maç olasılığını artırıyor.",
           "gerekce_ceviri": {
-            "en": "Bayern Munich's home advantage and Werder Bremen's weak away performances increase Bayern's probability of winning. Despite key absences, squad quality is the decisive factor.",
-            "es": "El local de Bayern Múnich y el mal rendimiento de Werder Bremen fuera de casa aumentan la probabilidad de victoria del Bayern. Pese a las ausencias clave, la calidad de la plantilla es decisiva.",
-            "de": "Bayerns Heimvorteil und die schwachen Auswärtsleistungen von Werder Bremen erhöhen die Wahrscheinlichkeit eines Bayern-Sieges. Trotz wichtiger Ausfälle ist die Qualität des Kaders entscheidend.",
-            "fr": "L'avantage du terrain du Bayern Munich et la faible performance de Werder Brême à l'extérieur augmentent la probabilité de victoire du Bayern. Malgré les absences clés, la qualité de l'effectif est déterminante.",
-            "it": "Il vantaggio casalingo del Bayern Monaco e lo scarso rendimento del Werder Brema in trasferta aumentano la probabilità di vittoria del Bayern. Nonostante le assenze chiave, la qualità della rosa è decisiva.",
-            "pt": "O mandante Bayern Munique e o fraco desempenho do Werder Bremen fora de casa aumentam a probabilidade de vitória do Bayern. Apesar das ausências importantes, a qualidade do elenco é decisiva."
+            "en": "Galatasaray's league leadership and its strength in scoring, combined with Alanyaspor's defensive weaknesses, increase the probability of a high-scoring match.",
+            "es": "El liderato de Galatasaray en la liga y su potencia en la producción de goles, junto con las debilidades defensivas de Alanyaspor, aumentan la probabilidad de un partido con muchos goles.",
+            "de": "Die Tabellenführung von Galatasaray und seine Offensivstärke sowie die Abwehrschwächen von Alanyaspor erhöhen die Wahrscheinlichkeit eines torreichen Spiels.",
+            "fr": "La position de leader de Galatasaray en championnat et sa force offensive, combinées aux faiblesses défensives d'Alanyaspor, augmentent la probabilité d'un match à nombreux buts, soit 3 buts ou plus.",
+            "it": "La leadership di Galatasaray in campionato e la sua forza offensiva, unite alle debolezze difensive dell'Alanyaspor, aumentano la probabilità di una partita con molti gol.",
+            "pt": "A liderança do Galatasaray no campeonato e seu poder ofensivo, somados às fragilidades defensivas do Alanyaspor, aumentam a probabilidade de uma partida com muitos gols."
+          },
+          "skor": "1-1",
+          "tuttu": false
+        },
+        {
+          "mac_id": "97932228df42d4a81f22f3863058756c",
+          "lig": "soccer_germany_bundesliga",
+          "ev_sahibi": "RB Leipzig",
+          "deplasman": "Borussia Dortmund",
+          "baslama_utc": "2026-12-19T17:30:00Z",
+          "kod": "kg_var",
+          "olasilik": 0.6225,
+          "gerekce": "RB Leipzig ve Borussia Dortmund'un hem gol atma hem de gol yeme eğilimleri, iki takımın da skor üreteceği bir karşılaşma öngörüsünü destekliyor.",
+          "gerekce_ceviri": {
+            "en": "RB Leipzig and Borussia Dortmund's tendencies to both score and concede goals support a prediction that both teams will find the net in this match.",
+            "es": "RB Leipzig y Borussia Dortmund tienen tanto una tendencia a marcar goles como a recibirlos, lo que respalda la previsión de un partido en el que ambos equipos producirán goles.",
+            "de": "RB Leipzig und Borussia Dortmund neigen beide dazu, selbst Tore zu erzielen und auch Gegentore zu kassieren, was auf eine Begegnung hindeutet, in der beide Teams treffen werden.",
+            "fr": "RB Leipzig et Borussia Dortmund présentent tous deux une tendance à marquer comme à encaisser des buts, ce qui laisse présager une rencontre où les deux équipes devraient trouver le chemin des filets.",
+            "it": "La tendenza di RB Leipzig e Borussia Dortmund sia a segnare sia a subire gol sostiene la previsione di un incontro in cui entrambe le squadre sono destinate a realizzare reti.",
+            "pt": "O RB Leipzig e o Borussia Dortmund têm tendência tanto a marcar gols quanto a sofrer gols, o que sustenta a previsão de um confronto em que as duas equipes devem balançar as redes."
           },
           "skor": "2-0",
-          "tuttu": true
-        },
-        {
-          "mac_id": "e5c8e722a6d26191d87b28c3da889e9d",
-          "lig": "soccer_france_coupe_de_france",
-          "ev_sahibi": "CA Pontarlier",
-          "deplasman": "Saint Etienne",
-          "baslama_utc": "2026-12-18T20:00:00Z",
-          "kod": "2",
-          "olasilik": 0.7417,
-          "gerekce": "Saint Etienne'in Coupe de France'da üst tura çıkma motivasyonu ve CA Pontarlier'in kendi sahasında olmaması, Saint Etienne'in galibiyet olasılığını yükseltiyor.",
-          "gerekce_ceviri": {
-            "en": "Saint Etienne's motivation to advance in the Coupe de France and the fact that CA Pontarlier is not playing at home raise Saint Etienne's probability of winning.",
-            "es": "La motivación del Saint-Étienne por avanzar a la siguiente ronda de la Coupe de France y el hecho de que el CA Pontarlier no juegue en su propio estadio elevan la probabilidad de victoria del Saint-Étienne.",
-            "de": "Saint-Étienne's motivation to advance in the Coupe de France and the fact that CA Pontarlier is not playing at home increase Saint-Étienne's probability of winning.",
-            "fr": "La motivation de Saint-Étienne à se qualifier pour le tour suivant de la Coupe de France, ainsi que l'absence de CA Pontarlier sur son propre terrain, augmentent la probabilité de victoire de Saint-Étienne.",
-            "it": "La motivazione del Saint-Étienne a qualificarsi al turno successivo della Coupe de France e il fatto che il CA Pontarlier non giochi in casa propria aumentano la probabilità di vittoria del Saint-Étienne.",
-            "pt": "A motivação do Saint Etienne para avançar à fase seguinte da Coupe de France e o fato de o CA Pontarlier não jogar em seu próprio campo aumentam a probabilidade de vitória do Saint Etienne."
-          },
-          "skor": "1-2",
-          "tuttu": true
+          "tuttu": false
         }
       ],
       "elenenler": [
         {
-          "mac_id": "f29d1de5158ec45a01d328bf59624bf1",
+          "mac_id": "409fc477840fe4437aac6b3bc58de234",
           "lig": "soccer_turkey_super_league",
-          "ev_sahibi": "Kasimpasa SK",
-          "deplasman": "Fenerbahce",
-          "baslama_utc": "2026-12-18T17:00:00Z",
-          "neden": "Kasimpasa'daki kilit oyuncu eksiklikleri ve Fenerbahçe'nin deplasmanlardaki istikrarsızlığı, yüksek olasılığa rağmen risk taşıyor.",
+          "ev_sahibi": "Torku Konyaspor",
+          "deplasman": "Eyüpspor",
+          "baslama_utc": "2026-12-19T10:30:00Z",
+          "neden": "Her iki takımın da küme hattında olması ve Eyüpspor'un son maçlardaki kötü formu, Torku Konyaspor'un galibiyet olasılığını düşürüyor.",
           "neden_ceviri": {
-            "en": "Key player absences at Kasimpasa and Fenerbahçe's inconsistency away from home carry risk despite the high probability.",
-            "es": "Las ausencias clave en Kasımpaşa y la inestabilidad de Fenerbahçe como visitante, a pesar de la alta probabilidad, conllevan cierto riesgo.",
-            "de": "Die wichtigen Ausfälle bei Kasımpaşa und die Unbeständigkeit von Fenerbahçe auf fremden Plätzen bergen trotz der hohen Wahrscheinlichkeit ein Risiko.",
-            "fr": "Les absences de joueurs clés à Kasimpasa et l'instabilité de Fenerbahçe à l'extérieur présentent des risques, malgré une probabilité élevée.",
-            "it": "Le assenze chiave al Kasımpaşa e l'incostanza del Fenerbahçe in trasferta rendono lo scenario più incerto, nonostante la probabilità elevata.",
-            "pt": "As ausências de jogadores-chave no Kasimpasa e a instabilidade do Fenerbahçe em jogos fora de casa, apesar da alta probabilidade, representam um risco."
+            "en": "Both teams being in the relegation zone and Eyüpspor's poor form in recent matches lower Torku Konyaspor's probability of winning.",
+            "es": "Que ambos equipos estén en la zona de descenso y la mala forma reciente del Eyüpspor reducen la probabilidad de victoria del Torku Konyaspor.",
+            "de": "Da beide Mannschaften im Abstiegskampf stecken und Eyüpspor in den letzten Spielen schwach in Form war, sinkt die Wahrscheinlichkeit eines Siegs für Torku Konyaspor.",
+            "fr": "Le fait que les deux équipes soient dans la zone de relégation, et la mauvaise forme récente d'Eyüpspor, réduisent la probabilité de victoire de Torku Konyaspor.",
+            "it": "Il fatto che entrambe le squadre siano in zona retrocessione e che l'Eyüpspor stia attraversando un momento di forma negativo nelle ultime partite riduce la probabilità di vittoria del Torku Konyaspor.",
+            "pt": "O fato de as duas equipes estarem na zona de rebaixamento e o mau momento recente do Eyüpspor reduzem a probabilidade de vitória do Torku Konyaspor."
           }
         },
         {
-          "mac_id": "a59c135ff20f24b122d68dc19653f8b5",
-          "lig": "soccer_italy_serie_a",
-          "ev_sahibi": "Frosinone",
-          "deplasman": "Lazio",
-          "baslama_utc": "2026-12-18T17:30:00Z",
-          "neden": "Lazio'nun liderliği ve namağlup olması cazip olsa da, Frosinone'nin evindeki gücü ve Lazio'nun yorgunluğu belirsizlik yaratıyor.",
+          "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Manchester City",
+          "deplasman": "Hull City",
+          "baslama_utc": "2026-12-19T15:00:00Z",
+          "neden": "Manchester City'nin son lig maçlarındaki beraberlik serisi ve Hull City'nin formda olması, Manchester City'nin galibiyetini riskli hale getiriyor.",
           "neden_ceviri": {
-            "en": "Lazio's leadership and unbeaten run are appealing, but Frosinone's strength at home and Lazio's fatigue create uncertainty.",
-            "es": "Aunque el liderato de la Lazio y su condición de equipo invicto resultan atractivos, la fortaleza de Frosinone en casa y el cansancio de la Lazio generan incertidumbre.",
-            "de": "Die Führung Lazios und die Tatsache, dass die Mannschaft ungeschlagen ist, wirken verlockend, doch die Stärke Frosinones auf eigenem Platz und die Müdigkeit Lazios sorgen für Unsicherheit.",
-            "fr": "Bien que la première place de la Lazio et son invincibilité soient séduisantes, la force de Frosinone à domicile et la fatigue de la Lazio créent de l'incertitude.",
-            "it": "Anche se la vetta della classifica della Lazio e il fatto che non abbia perso sono un dato allettante, la forza del Frosinone in casa e la stanchezza della Lazio creano incertezza.",
-            "pt": "Embora a liderança da Lazio e sua invencibilidade sejam atraentes, a força do Frosinone em casa e o cansaço da Lazio criam incerteza."
+            "en": "Manchester City's recent streak of draws in league matches and Hull City's current good form make a Manchester City win a risky proposition.",
+            "es": "El reciente ciclo de empates del Manchester City en sus últimos partidos de liga, junto con la buena forma del Hull City, hace que la victoria del Manchester City sea arriesgada.",
+            "de": "Die Serie der Unentschieden von Manchester City in den letzten Ligaspielen und die gute Form von Hull City machen einen Sieg von Manchester City riskant.",
+            "fr": "La série récente de matchs nuls de Manchester City en championnat et la bonne forme de Hull City rendent une victoire de Manchester City plus incertaine.",
+            "it": "La serie di pareggi recenti del Manchester City nelle ultime partite di campionato e la buona forma dell'Hull City rendono la vittoria del Manchester City un risultato più incerto.",
+            "pt": "A sequência recente de empates do Manchester City nos jogos da liga e a boa fase do Hull City tornam a vitória do Manchester City uma situação arriscada."
           }
         },
         {
-          "mac_id": "986482be02b11ae3818dd624e2463771",
-          "lig": "soccer_netherlands_eredivisie",
-          "ev_sahibi": "SC Telstar",
-          "deplasman": "Willem II",
-          "baslama_utc": "2026-12-18T19:00:00Z",
-          "neden": "İki takımın da alt sıralarda yer alması ve sakatlıklar nedeniyle belirsizlik, yüksek olasılığa rağmen riskli bir tercih.",
+          "mac_id": "f5e520d67f4c776f3b24ba967e835d4c",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Bournemouth",
+          "deplasman": "Coventry City",
+          "baslama_utc": "2026-12-19T15:00:00Z",
+          "neden": "Bournemouth'un son maçlardaki galibiyet alamaması ve Coventry City'nin deplasmanlardaki zayıf performansı, Bournemouth'un galibiyetini belirsiz kılıyor.",
           "neden_ceviri": {
-            "en": "The fact that both teams are in the lower half of the table, combined with injury issues, creates uncertainty, making this a risky choice despite its high probability.",
-            "es": "La ausencia de equipos en la parte alta de la tabla y las lesiones generan incertidumbre, por lo que, a pesar de su alta probabilidad, es una elección arriesgada.",
-            "de": "Die Tatsache, dass beide Mannschaften in der unteren Tabellenregion stehen und Verletzungen die Lage unklar machen, macht diese Einschätzung trotz hoher Wahrscheinlichkeit zu einer riskanten Wahl.",
-            "fr": "L'incertitude liée au classement bas des deux équipes et aux blessures rend ce choix risqué, malgré une probabilité élevée.",
-            "it": "La presenza di entrambe le squadre nella parte bassa della classifica e le assenze per infortunio creano incertezza, rendendo questa scelta rischiosa nonostante l'alta probabilità.",
-            "pt": "A equipe de ambas as partes estarem na parte de baixo da tabela e as lesões tornam a situação incerta, o que faz desta uma escolha arriscada, apesar da alta probabilidade."
+            "en": "Bournemouth's failure to win in recent matches and Coventry City's weak away performances make a Bournemouth victory uncertain.",
+            "es": "Que el Bournemouth no haya logrado victorias en sus últimos partidos y el mal rendimiento del Coventry City como visitante hacen que la victoria del Bournemouth sea incierta.",
+            "de": "Bournemouths ausbleibende Siege in den letzten Spielen und die schwache Auswärtsbilanz von Coventry City machen einen Sieg für Bournemouth ungewiss.",
+            "fr": "Bournemouth ayant échoué à remporter ses derniers matchs et Coventry City affichant de faibles performances à l'extérieur, la victoire de Bournemouth reste incertaine.",
+            "it": "Il mancato successo del Bournemouth nelle ultime partite e il debole rendimento del Coventry City in trasferta rendono incerta la vittoria del Bournemouth.",
+            "pt": "Bournemouth fora de casa em jogos recentes sem conseguir vencer e o fraco desempenho do Coventry City como visitante tornam incerta a vitória do Bournemouth."
           }
         }
       ],
-      "tutan": 3,
+      "tutan": 1,
       "sonuclanan": 3
     },
     "genel": {
-      "gun": 17,
+      "gun": 18,
       "tam_isabet_gun": 8,
-      "tahmin": 51,
-      "tutan": 42
+      "tahmin": 54,
+      "tutan": 43
     }
   },
   "kombinasyonlar": {
     "gunler": [
-      {
-        "tarih": "2026-12-19",
-        "paketler": {
-          "saglam": {
-            "ad": "Sağlam",
-            "olasilik": 0.7079,
-            "mantik": "Lider Galatasaray ve Manchester City hücumda son derece üretken bir dönem geçirirken, Eyüpspor ligin dibinde birçok eksikle Konyaspor deplasmanına çıkıyor.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "The league leaders Galatasaray and Manchester City are going through an extremely productive period in attack, while Eyüpspor, at the bottom of the table and missing several players, travel to face Konyaspor.",
-              "es": "El líder Galatasaray y el Manchester City atraviesan un periodo de gran productividad en ataque, mientras que el Eyüpspor, en el fondo de la liga y con numerosas bajas, viaja a enfrentarse al Konyaspor.",
-              "de": "Tabellenführer Galatasaray und Manchester City befinden sich in einer äußerst torgefährlichen Phase, während Eyüpspor mit zahlreichen Ausfällen und auf einem Abstiegsplatz die Auswärtsreise zu Konyaspor antritt.",
-              "fr": "Le leader Galatasaray et Manchester City traversent une période extrêmement productive en attaque, tandis qu'Eyüpspor, en bas du classement et avec de nombreuses absences, se déplace chez Konyaspor.",
-              "it": "Il leader Galatasaray e il Manchester City stanno attraversando un periodo estremamente produttivo in attacco, mentre l'Eyüpspor, ultimo in classifica e con numerose assenze, si reca in trasferta contro il Konyaspor.",
-              "pt": "O líder Galatasaray e o Manchester City vivem um período extremamente produtivo no ataque, enquanto o Eyüpspor, na lanterna da liga e com muitas ausências, viaja para enfrentar o Konyaspor."
-            },
-            "secimler": [
-              {
-                "mac_id": "409fc477840fe4437aac6b3bc58de234",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Torku Konyaspor",
-                "deplasman": "Eyüpspor",
-                "baslama_utc": "2026-12-19T10:30:00Z",
-                "kod": "1X",
-                "etiket": "Torku Konyaspor kazanır ya da maç berabere biter",
-                "olasilik": 0.9077,
-                "skor": "1-0",
-                "tuttu": true
-              },
-              {
-                "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Manchester City",
-                "deplasman": "Hull City",
-                "baslama_utc": "2026-12-19T15:00:00Z",
-                "kod": "ust15",
-                "etiket": "Maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.8791,
-                "skor": "2-1",
-                "tuttu": true
-              },
-              {
-                "mac_id": "e94f5c71026ade0f402b327edd012325",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Galatasaray",
-                "deplasman": "Alanyaspor",
-                "baslama_utc": "2026-12-19T16:00:00Z",
-                "kod": "ust15",
-                "etiket": "Maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.8872,
-                "skor": "1-1",
-                "tuttu": true
-              }
-            ],
-            "tuttu": true,
-            "tutan": 3
-          },
-          "dengeli": {
-            "ad": "Dengeli",
-            "olasilik": 0.2748,
-            "mantik": "Zirvedeki Barcelona ile Galatasaray iç sahada yüksek skor üretiyor; eksiklerle boğuşan son sıradaki rakibi karşısında Konyaspor galibiyete yakın duruyor.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Barcelona and Galatasaray, both high-scoring at home, are leading the table; against a struggling last-place opponent dealing with injuries, Konyaspor appear close to a win.",
-              "es": "El Barcelona, líder de la clasificación, y el Galatasaray generan goles en casa con facilidad; el Konyaspor, último de la tabla y lastrado por las bajas, se acerca a la victoria frente a su rival.",
-              "de": "Der Spitzenreiter Barcelona und Galatasaray treffen auf heimischem Platz auf eine hohe Torerwartung; gegen den Tabellenletzten, der mit Ausfällen zu kämpfen hat, liegt ein Sieg für Konyaspor nahe.",
-              "fr": "Barcelone, leader du classement, et Galatasaray produisent beaucoup de buts à domicile ; face à son adversaire de fin de tableau, aux prises avec des absences, Konyaspor semble proche de la victoire.",
-              "it": "La capolista Barcellona e il Galatasaray in casa producono un gran numero di gol; contro un avversario in fondo alla classifica che lotta con le assenze, il Konyaspor è vicino alla vittoria.",
-              "pt": "O Barcelona, no topo da tabela, e o Galatasaray jogam em casa com alta produção de gols; diante do último colocado, que enfrenta muitos desfalques, o Konyaspor está perto da vitória."
-            },
-            "secimler": [
-              {
-                "mac_id": "409fc477840fe4437aac6b3bc58de234",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Torku Konyaspor",
-                "deplasman": "Eyüpspor",
-                "baslama_utc": "2026-12-19T10:30:00Z",
-                "kod": "1",
-                "etiket": "Torku Konyaspor kazanır",
-                "olasilik": 0.7253,
-                "skor": "1-0",
-                "tuttu": true
-              },
-              {
-                "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Manchester City",
-                "deplasman": "Hull City",
-                "baslama_utc": "2026-12-19T15:00:00Z",
-                "kod": "ust",
-                "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-                "olasilik": 0.706,
-                "skor": "2-1",
-                "tuttu": true
-              },
-              {
-                "mac_id": "e94f5c71026ade0f402b327edd012325",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Galatasaray",
-                "deplasman": "Alanyaspor",
-                "baslama_utc": "2026-12-19T16:00:00Z",
-                "kod": "1_ust15",
-                "etiket": "Galatasaray kazanır ve maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.7425,
-                "skor": "1-1",
-                "tuttu": false
-              },
-              {
-                "mac_id": "c12d606772a0fb6a8391f1fb99b89f91",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Barcelona",
-                "deplasman": "Real Sociedad",
-                "baslama_utc": "2026-12-19T20:00:00Z",
-                "kod": "1_fark2",
-                "etiket": "Barcelona en az 2 gol farkla kazanır",
-                "olasilik": 0.723,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 2
-          },
-          "cesur": {
-            "ad": "Cesur",
-            "olasilik": 0.0519,
-            "mantik": "Manchester City as oyuncularının dönüşüyle fark ararken, savunma zaafları bulunan takımların mücadelelerinde karşılıklı goller ve bol skorlu karşılaşmalar bekleniyor.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Manchester City, oyuncularının dönüşüyle fark yaratmaya çalışırken, savunmada zaaflar bulunan takımlar arasındaki mücadelelerde karşılıklı gollerin ve bol gollü maçların beklendiği görülüyor.",
-              "es": "Mientras Manchester City busca marcar diferencias con el regreso de sus jugadores, se espera que en los enfrentamientos de equipos con debilidades defensivas haya goles de ambos lados y partidos con muchos tantos.",
-              "de": "Während Manchester City mit der Rückkehr seiner Stammspieler nach Unterschieden sucht, wird in den Duellen von Mannschaften mit Abwehrschwächen mit gegenseitigen Treffern und torreichen Begegnungen gerechnet.",
-              "fr": "Manchester City cherchera à faire la différence grâce au retour de ses joueurs, tandis que dans ces affrontements entre équipes présentant des faiblesses défensives, on s'attend à des buts des deux côtés et à un match riche en réalisations.",
-              "it": "Manchester City, con il ritorno dei suoi giocatori chiave, cerca di fare la differenza, mentre nelle sfide tra squadre con evidenti debolezze difensive ci si aspettano reti da entrambe le parti e partite ricche di gol.",
-              "pt": "Enquanto o Manchester City busca diferença com o retorno de seus jogadores, em confrontos envolvendo equipes com fragilidades defensivas, espera-se gols para os dois lados e partidas com muitos gols."
-            },
-            "secimler": [
-              {
-                "mac_id": "fc73f0c76cc7c7d2a4c371486578dddd",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Brentford",
-                "deplasman": "Newcastle United",
-                "baslama_utc": "2026-12-19T12:30:00Z",
-                "kod": "ust",
-                "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-                "olasilik": 0.5886,
-                "skor": "1-4",
-                "tuttu": true
-              },
-              {
-                "mac_id": "8ac5b003b54f97671b2b630b57721a36",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Basaksehir",
-                "deplasman": "Erzurum BB",
-                "baslama_utc": "2026-12-19T13:00:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5927,
-                "skor": "1-1",
-                "tuttu": true
-              },
-              {
-                "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Manchester City",
-                "deplasman": "Hull City",
-                "baslama_utc": "2026-12-19T15:00:00Z",
-                "kod": "1_fark2",
-                "etiket": "Manchester City en az 2 gol farkla kazanır",
-                "olasilik": 0.5916,
-                "skor": "2-1",
-                "tuttu": false
-              },
-              {
-                "mac_id": "031ed5df797e224f00ff459e454c7013",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "CA Osasuna",
-                "deplasman": "Villarreal",
-                "baslama_utc": "2026-12-19T17:30:00Z",
-                "kod": "kg_ust",
-                "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
-                "olasilik": 0.4607,
-                "skor": "1-3",
-                "tuttu": true
-              },
-              {
-                "mac_id": "c12d606772a0fb6a8391f1fb99b89f91",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Barcelona",
-                "deplasman": "Real Sociedad",
-                "baslama_utc": "2026-12-19T20:00:00Z",
-                "kod": "kg_ust",
-                "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
-                "olasilik": 0.5457,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 3
-          }
-        }
-      },
       {
         "tarih": "2026-12-20",
         "paketler": {
@@ -7729,56 +7401,56 @@
       }
     ],
     "dun": {
-      "tarih": "2026-12-18",
+      "tarih": "2026-12-19",
       "paketler": {
         "saglam": {
           "ad": "Sağlam",
-          "olasilik": 0.7787,
-          "mantik": "Bayern hücum gücüyle gollü maçlar vadediyor. Zirve takibindeki Inter zayıf Lecce deplasmanında gol bulur, kupada Lorient ile alt lig rakibinin maçı beraberlikle bitmez.",
+          "olasilik": 0.7079,
+          "mantik": "Lider Galatasaray ve Manchester City hücumda son derece üretken bir dönem geçirirken, Eyüpspor ligin dibinde birçok eksikle Konyaspor deplasmanına çıkıyor.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "Bayern's attacking power promises a high-scoring match. Inter, chasing the leaders, should find the net on the road against a weak Lecce side, while in the cup, a match between Lorient and a lower-league opponent is unlikely to end in a draw.",
-            "es": "Bayern prometen partidos con muchos goles gracias a su poder ofensivo. El Inter, que persigue la cima, encuentra gol en su visita al débil Lecce, y en la copa el partido ante el Lorient, rival de categoría inferior, no termina en empate.",
-            "de": "Bayern verspricht mit seiner Offensivkraft torreiche Spiele. Der Verfolger Inter trifft auswärts bei der schwachen Mannschaft aus Lecce, und im Pokal endet das Duell mit dem unterklassigen Gegner Lorient nicht unentschieden.",
-            "fr": "Bayern promet des matchs riches en buts grâce à sa puissance offensive. L'Inter, à la poursuite du leader, devrait trouver le chemin des filets lors du déplacement chez le faible Lecce, tandis que, en coupe, la rencontre entre Lorient et son adversaire de division inférieure ne devrait pas se terminer sur un match nul.",
-            "it": "Il Bayern, con la sua forza offensiva, promette partite ricche di gol. L'Inter, che insegue la vetta, trova la rete in trasferta contro un Lecce in difficoltà, mentre nella coppa l'incontro tra Lorient e l'avversario di categoria inferiore non finisce in parità.",
-            "pt": "O Bayern promete jogos com muitos gols por causa do seu poder ofensivo. O Inter, na perseguição ao topo, deve marcar contra o fraco Lecce fora de casa, e o jogo contra o Lorient na copa dificilmente terminará empatado."
+            "en": "The league leaders Galatasaray and Manchester City are going through an extremely productive period in attack, while Eyüpspor, at the bottom of the table and missing several players, travel to face Konyaspor.",
+            "es": "El líder Galatasaray y el Manchester City atraviesan un periodo de gran productividad en ataque, mientras que el Eyüpspor, en el fondo de la liga y con numerosas bajas, viaja a enfrentarse al Konyaspor.",
+            "de": "Tabellenführer Galatasaray und Manchester City befinden sich in einer äußerst torgefährlichen Phase, während Eyüpspor mit zahlreichen Ausfällen und auf einem Abstiegsplatz die Auswärtsreise zu Konyaspor antritt.",
+            "fr": "Le leader Galatasaray et Manchester City traversent une période extrêmement productive en attaque, tandis qu'Eyüpspor, en bas du classement et avec de nombreuses absences, se déplace chez Konyaspor.",
+            "it": "Il leader Galatasaray e il Manchester City stanno attraversando un periodo estremamente produttivo in attacco, mentre l'Eyüpspor, ultimo in classifica e con numerose assenze, si reca in trasferta contro il Konyaspor.",
+            "pt": "O líder Galatasaray e o Manchester City vivem um período extremamente produtivo no ataque, enquanto o Eyüpspor, na lanterna da liga e com muitas ausências, viaja para enfrentar o Konyaspor."
           },
           "secimler": [
             {
-              "mac_id": "026080c40e97796947786400a5843ec9",
-              "lig": "soccer_germany_bundesliga",
-              "ev_sahibi": "Bayern Munich",
-              "deplasman": "Werder Bremen",
-              "baslama_utc": "2026-12-18T19:30:00Z",
+              "mac_id": "409fc477840fe4437aac6b3bc58de234",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Torku Konyaspor",
+              "deplasman": "Eyüpspor",
+              "baslama_utc": "2026-12-19T10:30:00Z",
+              "kod": "1X",
+              "etiket": "Torku Konyaspor kazanır ya da maç berabere biter",
+              "olasilik": 0.9077,
+              "skor": "1-0",
+              "tuttu": true
+            },
+            {
+              "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Manchester City",
+              "deplasman": "Hull City",
+              "baslama_utc": "2026-12-19T15:00:00Z",
               "kod": "ust15",
               "etiket": "Maçta toplam 2 veya daha fazla gol olur",
-              "olasilik": 0.912,
-              "skor": "2-0",
+              "olasilik": 0.8791,
+              "skor": "2-1",
               "tuttu": true
             },
             {
-              "mac_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
-              "lig": "soccer_italy_serie_a",
-              "ev_sahibi": "Lecce",
-              "deplasman": "Inter Milan",
-              "baslama_utc": "2026-12-18T19:45:00Z",
-              "kod": "dep_gol",
-              "etiket": "Inter Milan en az 1 gol atar",
-              "olasilik": 0.9229,
-              "skor": "1-5",
-              "tuttu": true
-            },
-            {
-              "mac_id": "7f4c635944895fdc54597b4189201364",
-              "lig": "soccer_france_coupe_de_france",
-              "ev_sahibi": "Stade Bordelais",
-              "deplasman": "Lorient",
-              "baslama_utc": "2026-12-18T19:45:00Z",
-              "kod": "12",
-              "etiket": "Maç berabere bitmez, bir takım kazanır",
-              "olasilik": 0.9252,
-              "skor": "1-5",
+              "mac_id": "e94f5c71026ade0f402b327edd012325",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Galatasaray",
+              "deplasman": "Alanyaspor",
+              "baslama_utc": "2026-12-19T16:00:00Z",
+              "kod": "ust15",
+              "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.8872,
+              "skor": "1-1",
               "tuttu": true
             }
           ],
@@ -7787,154 +7459,154 @@
         },
         "dengeli": {
           "ad": "Dengeli",
-          "olasilik": 0.3116,
-          "mantik": "Fenerbahçe Kasımpaşa karşısında puan alırken maçta en az iki gol çıkar. Bayern maçında yüksek skor beklenirken, Inter ve Lorient rakiplerine karşı üstünlük sağlar.",
+          "olasilik": 0.2748,
+          "mantik": "Zirvedeki Barcelona ile Galatasaray iç sahada yüksek skor üretiyor; eksiklerle boğuşan son sıradaki rakibi karşısında Konyaspor galibiyete yakın duruyor.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "Fenerbahçe is likely to earn points against Kasımpaşa, and the match is expected to produce at least two goals. While a high-scoring game is anticipated in the Bayern match, Inter and Lorient are likely to hold the advantage over their opponents.",
-            "es": "Fenerbahçe, Kasımpaşa karşısında puan alırken maçta 2 veya más goles son muy probables. Hmm, careful: \"en az iki gol\" means \"at least two goals\", which in Spanish is \"al menos dos goles\". Let me give the correct translation.\n\nFenerbahçe puntúa frente al Kasımpaşa y, en ese partido, se espera que haya al menos dos goles. Se prevé un marcador alto en el encuentro contra el Bayern, mientras que Inter y Lorient son los rivales frente a los que Fenerbahçe logra la superioridad.",
-            "de": "Fenerbahçe wird im Spiel gegen Kasımpaşa voraussichtlich Punkte holen, und dabei fallen mindestens zwei Tore. Beim Spiel gegen Bayern wird ein hohes Ergebnis erwartet, während Inter und Lorient gegenüber ihren Gegnern die Oberhand gewinnen.",
-            "fr": "Fenerbahçe, face à Kasımpaşa, a de bonnes chances de prendre des points, et le match devrait compter au moins deux buts. Face au Bayern, un score élevé est attendu, tandis qu'Inter et Lorient sont battus.",
-            "it": "Fenerbahçe, Kasımpaşa karşısında puan alırken maçta en az iki gol çıkar. Bayern maçında yüksek skor beklenirken, Inter ve Lorient rakiplerine karşı üstünlük sağlar.",
-            "pt": "Fenerbahçe, Kasımpaşa karşısında puan alırken maçta en az iki gol çıkar. Bayern maçında yüksek skor beklenirken, Inter ve Lorient rakiplerine karşı üstünlük sağlar.\n\nWait, I need to correct that: the translation should be in Brazilian Portuguese, not Turkish. Here it is:\n\nFenerbahçe pontua contra o Kasımpaşa, e a partida deve ter pelo menos 2 gols. Espera-se um placar alto no jogo contra o Bayern, enquanto o time leva vantagem contra Inter e Lorient."
+            "en": "Barcelona and Galatasaray, both high-scoring at home, are leading the table; against a struggling last-place opponent dealing with injuries, Konyaspor appear close to a win.",
+            "es": "El Barcelona, líder de la clasificación, y el Galatasaray generan goles en casa con facilidad; el Konyaspor, último de la tabla y lastrado por las bajas, se acerca a la victoria frente a su rival.",
+            "de": "Der Spitzenreiter Barcelona und Galatasaray treffen auf heimischem Platz auf eine hohe Torerwartung; gegen den Tabellenletzten, der mit Ausfällen zu kämpfen hat, liegt ein Sieg für Konyaspor nahe.",
+            "fr": "Barcelone, leader du classement, et Galatasaray produisent beaucoup de buts à domicile ; face à son adversaire de fin de tableau, aux prises avec des absences, Konyaspor semble proche de la victoire.",
+            "it": "La capolista Barcellona e il Galatasaray in casa producono un gran numero di gol; contro un avversario in fondo alla classifica che lotta con le assenze, il Konyaspor è vicino alla vittoria.",
+            "pt": "O Barcelona, no topo da tabela, e o Galatasaray jogam em casa com alta produção de gols; diante do último colocado, que enfrenta muitos desfalques, o Konyaspor está perto da vitória."
           },
           "secimler": [
             {
-              "mac_id": "f29d1de5158ec45a01d328bf59624bf1",
+              "mac_id": "409fc477840fe4437aac6b3bc58de234",
               "lig": "soccer_turkey_super_league",
-              "ev_sahibi": "Kasimpasa SK",
-              "deplasman": "Fenerbahce",
-              "baslama_utc": "2026-12-18T17:00:00Z",
-              "kod": "X2_ust15",
-              "etiket": "Fenerbahce kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-              "olasilik": 0.7117,
-              "skor": "0-0",
-              "tuttu": false
+              "ev_sahibi": "Torku Konyaspor",
+              "deplasman": "Eyüpspor",
+              "baslama_utc": "2026-12-19T10:30:00Z",
+              "kod": "1",
+              "etiket": "Torku Konyaspor kazanır",
+              "olasilik": 0.7253,
+              "skor": "1-0",
+              "tuttu": true
             },
             {
-              "mac_id": "026080c40e97796947786400a5843ec9",
-              "lig": "soccer_germany_bundesliga",
-              "ev_sahibi": "Bayern Munich",
-              "deplasman": "Werder Bremen",
-              "baslama_utc": "2026-12-18T19:30:00Z",
+              "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Manchester City",
+              "deplasman": "Hull City",
+              "baslama_utc": "2026-12-19T15:00:00Z",
               "kod": "ust",
               "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.7691,
-              "skor": "2-0",
+              "olasilik": 0.706,
+              "skor": "2-1",
+              "tuttu": true
+            },
+            {
+              "mac_id": "e94f5c71026ade0f402b327edd012325",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Galatasaray",
+              "deplasman": "Alanyaspor",
+              "baslama_utc": "2026-12-19T16:00:00Z",
+              "kod": "1_ust15",
+              "etiket": "Galatasaray kazanır ve maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.7425,
+              "skor": "1-1",
               "tuttu": false
             },
             {
-              "mac_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
-              "lig": "soccer_italy_serie_a",
-              "ev_sahibi": "Lecce",
-              "deplasman": "Inter Milan",
-              "baslama_utc": "2026-12-18T19:45:00Z",
-              "kod": "2",
-              "etiket": "Inter Milan kazanır",
-              "olasilik": 0.7569,
-              "skor": "1-5",
-              "tuttu": true
-            },
-            {
-              "mac_id": "7f4c635944895fdc54597b4189201364",
-              "lig": "soccer_france_coupe_de_france",
-              "ev_sahibi": "Stade Bordelais",
-              "deplasman": "Lorient",
-              "baslama_utc": "2026-12-18T19:45:00Z",
-              "kod": "2_fark2",
-              "etiket": "Lorient en az 2 gol farkla kazanır",
-              "olasilik": 0.7522,
-              "skor": "1-5",
-              "tuttu": true
+              "mac_id": "c12d606772a0fb6a8391f1fb99b89f91",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Barcelona",
+              "deplasman": "Real Sociedad",
+              "baslama_utc": "2026-12-19T20:00:00Z",
+              "kod": "1_fark2",
+              "etiket": "Barcelona en az 2 gol farkla kazanır",
+              "olasilik": 0.723,
+              "skor": null,
+              "tuttu": null
             }
           ],
-          "tuttu": false,
+          "tuttu": null,
           "tutan": 2
         },
         "cesur": {
           "ad": "Cesur",
-          "olasilik": 0.0373,
-          "mantik": "Amedspor ve Kasımpaşa mücadelelerinde yüksek skor potansiyeli bulunuyor. Eksiklere rağmen Bayern, Nice ve Lorient maçlarında karşılıklı gollerle en az üç gol atılması muhtemeldir.",
+          "olasilik": 0.0519,
+          "mantik": "Manchester City as oyuncularının dönüşüyle fark ararken, savunma zaafları bulunan takımların mücadelelerinde karşılıklı goller ve bol skorlu karşılaşmalar bekleniyor.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "Amedspor and Kasımpaşa matches have high scoring potential. Despite the absences, a probability of 3 or more goals is likely in the Bayern, Nice and Lorient matches, with goals coming from both sides.",
-            "es": "Los enfrentamientos entre Amedspor y Kasımpaşa tienen potencial de goleada. A pesar de las ausencias, en los partidos de Bayern, Nice y Lorient es probable que se marquen 3 o más goles con ambos equipos anotando.",
-            "de": "Im Duell zwischen Amedspor und Kasımpaşa besteht ein hohes Torpotenzial. Trotz der Ausfälle ist in den Partien Bayern, Nice und Lorient mit beidseitigen Treffern mit einer Wahrscheinlichkeit für 3 oder mehr Tore zu rechnen.",
-            "fr": "Amedspor et Kasımpaşa présentent un potentiel de score élevé. Malgré les absences, il est probable que les matchs Bayern, Nice et Lorient voient au moins 3 buts, avec des buts des deux côtés.",
-            "it": "Nelle partite tra Amedspor e Kasımpaşa c'è un alto potenziale di gol. Nonostante le assenze, è probabile che nelle partite di Bayern, Nice e Lorient si segnino almeno tre gol con entrambe le squadre a segno.",
-            "pt": "Amedspor e Kasımpaşa têm potencial para um jogo com muitos gols. Apesar das ausências, nas partidas de Bayern, Nice e Lorient é provável que haja 3 ou mais gols, com ambas as equipes marcando."
+            "en": "Manchester City, oyuncularının dönüşüyle fark yaratmaya çalışırken, savunmada zaaflar bulunan takımlar arasındaki mücadelelerde karşılıklı gollerin ve bol gollü maçların beklendiği görülüyor.",
+            "es": "Mientras Manchester City busca marcar diferencias con el regreso de sus jugadores, se espera que en los enfrentamientos de equipos con debilidades defensivas haya goles de ambos lados y partidos con muchos tantos.",
+            "de": "Während Manchester City mit der Rückkehr seiner Stammspieler nach Unterschieden sucht, wird in den Duellen von Mannschaften mit Abwehrschwächen mit gegenseitigen Treffern und torreichen Begegnungen gerechnet.",
+            "fr": "Manchester City cherchera à faire la différence grâce au retour de ses joueurs, tandis que dans ces affrontements entre équipes présentant des faiblesses défensives, on s'attend à des buts des deux côtés et à un match riche en réalisations.",
+            "it": "Manchester City, con il ritorno dei suoi giocatori chiave, cerca di fare la differenza, mentre nelle sfide tra squadre con evidenti debolezze difensive ci si aspettano reti da entrambe le parti e partite ricche di gol.",
+            "pt": "Enquanto o Manchester City busca diferença com o retorno de seus jogadores, em confrontos envolvendo equipes com fragilidades defensivas, espera-se gols para os dois lados e partidas com muitos gols."
           },
           "secimler": [
             {
-              "mac_id": "d1f98c3fc3a70c5b287e38df88abfb23",
-              "lig": "soccer_turkey_super_league",
-              "ev_sahibi": "Amed SK",
-              "deplasman": "Goztepe",
-              "baslama_utc": "2026-12-18T17:00:00Z",
+              "mac_id": "fc73f0c76cc7c7d2a4c371486578dddd",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Brentford",
+              "deplasman": "Newcastle United",
+              "baslama_utc": "2026-12-19T12:30:00Z",
               "kod": "ust",
               "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.5396,
-              "skor": "3-0",
+              "olasilik": 0.5886,
+              "skor": "1-4",
               "tuttu": true
             },
             {
-              "mac_id": "f29d1de5158ec45a01d328bf59624bf1",
+              "mac_id": "8ac5b003b54f97671b2b630b57721a36",
               "lig": "soccer_turkey_super_league",
-              "ev_sahibi": "Kasimpasa SK",
-              "deplasman": "Fenerbahce",
-              "baslama_utc": "2026-12-18T17:00:00Z",
-              "kod": "kg_ust",
-              "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.46,
-              "skor": "0-0",
-              "tuttu": false
-            },
-            {
-              "mac_id": "026080c40e97796947786400a5843ec9",
-              "lig": "soccer_germany_bundesliga",
-              "ev_sahibi": "Bayern Munich",
-              "deplasman": "Werder Bremen",
-              "baslama_utc": "2026-12-18T19:30:00Z",
-              "kod": "kg_ust",
-              "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.5847,
-              "skor": "2-0",
-              "tuttu": false
-            },
-            {
-              "mac_id": "4a3565537d396a29ebffa3bfa59b1b41",
-              "lig": "soccer_france_coupe_de_france",
-              "ev_sahibi": "Nice",
-              "deplasman": "Toulouse",
-              "baslama_utc": "2026-12-18T17:00:00Z",
-              "kod": "kg_ust",
-              "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.4945,
-              "skor": "3-1",
+              "ev_sahibi": "Basaksehir",
+              "deplasman": "Erzurum BB",
+              "baslama_utc": "2026-12-19T13:00:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.5927,
+              "skor": "1-1",
               "tuttu": true
             },
             {
-              "mac_id": "7f4c635944895fdc54597b4189201364",
-              "lig": "soccer_france_coupe_de_france",
-              "ev_sahibi": "Stade Bordelais",
-              "deplasman": "Lorient",
-              "baslama_utc": "2026-12-18T19:45:00Z",
+              "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Manchester City",
+              "deplasman": "Hull City",
+              "baslama_utc": "2026-12-19T15:00:00Z",
+              "kod": "1_fark2",
+              "etiket": "Manchester City en az 2 gol farkla kazanır",
+              "olasilik": 0.5916,
+              "skor": "2-1",
+              "tuttu": false
+            },
+            {
+              "mac_id": "031ed5df797e224f00ff459e454c7013",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "CA Osasuna",
+              "deplasman": "Villarreal",
+              "baslama_utc": "2026-12-19T17:30:00Z",
               "kod": "kg_ust",
               "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.5192,
-              "skor": "1-5",
+              "olasilik": 0.4607,
+              "skor": "1-3",
               "tuttu": true
+            },
+            {
+              "mac_id": "c12d606772a0fb6a8391f1fb99b89f91",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Barcelona",
+              "deplasman": "Real Sociedad",
+              "baslama_utc": "2026-12-19T20:00:00Z",
+              "kod": "kg_ust",
+              "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
+              "olasilik": 0.5457,
+              "skor": null,
+              "tuttu": null
             }
           ],
-          "tuttu": false,
+          "tuttu": null,
           "tutan": 3
         }
       }
     },
     "genel": {
       "saglam": {
-        "gun": 13,
-        "tuttu": 9
+        "gun": 14,
+        "tuttu": 10
       },
       "dengeli": {
         "gun": 13,

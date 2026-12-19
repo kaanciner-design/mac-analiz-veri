@@ -1,6 +1,6 @@
 {
   "tarih": "2026-12-19",
-  "zaman_utc": "2026-12-19T20:30:46Z",
+  "zaman_utc": "2026-12-19T21:30:53Z",
   "hatalar": [],
   "uyarilar": [
     "7 AI çevirisi yapılamadı",
@@ -37,7 +37,7 @@
       "soccer_portugal_primeira_liga",
       "soccer_netherlands_eredivisie"
     ],
-    "espn_sonuc": 5,
+    "espn_sonuc": 0,
     "skor_ligleri": [],
     "ai_maliyet_usd": 0.0003,
     "yeni_tahmin": 36,
@@ -56,12 +56,12 @@
       "aktif": "en_olasi",
       "skorlar": {
         "en_olasi": {
-          "gun": 25,
-          "tutan": 19
+          "gun": 24,
+          "tutan": 18
         },
         "en_guvenli": {
-          "gun": 25,
-          "tutan": 19
+          "gun": 24,
+          "tutan": 18
         },
         "bant_50_75": {
           "gun": 25,
@@ -71,9 +71,9 @@
     },
     "kombinasyon_ogrenme": {
       "1X": {
-        "n": 5,
-        "tutan": 3,
-        "beklenen": 4.5,
+        "n": 6,
+        "tutan": 4,
+        "beklenen": 5.4,
         "katsayi": 1.0
       },
       "ev_gol": {
@@ -89,22 +89,22 @@
         "katsayi": 1.0
       },
       "1": {
-        "n": 24,
-        "tutan": 17,
-        "beklenen": 16.1,
-        "katsayi": 1.0
+        "n": 25,
+        "tutan": 18,
+        "beklenen": 16.8,
+        "katsayi": 1.028
       },
       "kg_var": {
-        "n": 43,
-        "tutan": 31,
-        "beklenen": 24.9,
+        "n": 45,
+        "tutan": 32,
+        "beklenen": 26.0,
         "katsayi": 1.12
       },
       "ust": {
-        "n": 23,
-        "tutan": 20,
-        "beklenen": 14.8,
-        "katsayi": 1.0
+        "n": 27,
+        "tutan": 23,
+        "beklenen": 17.6,
+        "katsayi": 1.12
       },
       "dep_gol": {
         "n": 13,
@@ -113,9 +113,9 @@
         "katsayi": 1.0
       },
       "ust15": {
-        "n": 11,
-        "tutan": 11,
-        "beklenen": 9.4,
+        "n": 13,
+        "tutan": 13,
+        "beklenen": 11.2,
         "katsayi": 1.0
       },
       "1X_ust15": {
@@ -131,15 +131,15 @@
         "katsayi": 1.0
       },
       "1_ust15": {
-        "n": 8,
+        "n": 9,
         "tutan": 4,
-        "beklenen": 5.5,
+        "beklenen": 6.2,
         "katsayi": 1.0
       },
       "kg_ust": {
-        "n": 10,
-        "tutan": 6,
-        "beklenen": 5.2,
+        "n": 11,
+        "tutan": 7,
+        "beklenen": 5.6,
         "katsayi": 1.0
       },
       "2": {
@@ -155,7 +155,7 @@
         "katsayi": 1.0
       }
     },
-    "bugun_mac": 41,
+    "bugun_mac": 42,
     "kalan_kredi": 290,
     "harcanan_kredi": 16
   }
