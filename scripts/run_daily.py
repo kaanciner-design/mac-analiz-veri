@@ -1084,6 +1084,19 @@ BANNED_FOREIGN = re.compile(
 )
 
 
+# Model bazen metni çevirmeden Türkçe geri veriyor (19 Ara testi: 30'da 2). Takım adlarında Türkçe harf
+# olabildiği için harfe değil, yorumlarda geçen Türkçe kelimelere bakılır.
+TURKISH_WORDS = re.compile(
+    r"\b(olasılı\w*|maç(?:ın|ı|ta|lar\w*)?|galibiyet\w*|beraberli\w*|göster\w*|nedeniyle|ancak|çünkü|için|"
+    r"tahmin\w*|deplasman\w*|sahibi\w*|görünü\w*|yüksek|düşük)\b",
+    re.IGNORECASE,
+)
+
+
+def is_turkish(text: str) -> bool:
+    return bool(TURKISH_WORDS.search(text))  # tek kelime de yeter: yarım çeviriler de yakalansın
+
+
 def _numbers(text: str) -> set[str]:
     """Çeviride korunması gereken sayılar. Gol sınırını anlatan 2 ve 3 yazıyla da yazılabildiği için
     ("üç veya daha fazla gol" -> "3 or more goals") karşılaştırmaya alınmaz; olasılıklar ve maç sayıları alınır."""
@@ -1134,10 +1147,12 @@ def translate_ai(text: str, lang: str, cfg: dict, mac_id: str = "") -> str | Non
             continue
         banned = BANNED_FOREIGN.search(out)
         complete = body["choices"][0].get("finish_reason") in (None, "stop") and out.endswith((".", "!", "?", "…"))
-        if out and not banned and complete and _numbers(out) == _numbers(text):
+        turkish = is_turkish(out)
+        if out and not banned and not turkish and complete and _numbers(out) == _numbers(text):
             log(f"{mac_id}: AI çevirisi {lang}, maliyet ${cost:.5f}")
             return out
-        why = f"yasak kelime '{banned.group(0)}'" if banned else ("yarım" if not complete else "sayılar değişti")
+        why = (f"yasak kelime '{banned.group(0)}'" if banned else "çevrilmemiş" if turkish
+               else "yarım" if not complete else "sayılar değişti")
         log(f"{mac_id}: AI çevirisi {lang} kurallara uymadı: {why} (deneme {attempt + 1})")
     return None
 
@@ -1160,6 +1175,9 @@ def fill_ai_translations(cfg: dict) -> None:
             have = p.setdefault("ai_metinler", {})
             tries = p.setdefault("ceviri_deneme", {})
             for lang in langs:
+                if have.get(lang) and is_turkish(have[lang]):
+                    del have[lang]  # eski çevrilmemiş kayıt: yeniden çevrilsin
+                    changed = True
                 if have.get(lang) or tries.get(lang, 0) >= AI_MAX_ATTEMPTS:
                     continue
                 if not ai_budget_ok(cfg):
