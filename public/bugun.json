@@ -1,1406 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-19T16:28:16Z",
-  "mac_sayisi": 51,
+  "guncelleme_utc": "2026-12-19T17:30:49Z",
+  "mac_sayisi": 45,
   "maclar": [
-    {
-      "mac_id": "63ec986b44f57f7b3ac8236fcb1f5436",
-      "lig": "soccer_italy_serie_a",
-      "ev_sahibi": "AC Milan",
-      "deplasman": "Como",
-      "baslama_utc": "2026-12-19T17:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.3691,
-        "X": 0.2752,
-        "2": 0.3557
-      },
-      "tahmin": "1",
-      "guven": 0.0134,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5429,
-          "alt": 0.4571
-        },
-        "tahmin": "ust",
-        "guven": 0.0858,
-        "kaynak_sayisi": 16
-      },
-      "ai_metin": "AC Milan, ev sahibi avantajıyla hafifçe önde ancak fark çok dar: ev sahibi %37, deplasman %36, beraberlik %28. İki takım da zirveye yakın olduğu için puan kaybı göze alınamayacak bir maç. Milan'ın son beş maçta yenilmemesi ve iç sahada güçlü formu tabloyu biraz dengeliyor, Como ise deplasmanda henüz istikrarlı değil. Maç, 3 veya daha fazla gol olasılığının %54 ile hafif önde olduğu, açık geçecek bir karşılaşma ihtimaline işaret ediyor.",
-      "ai_metinler": {
-        "en": "AC Milan holds a slight edge thanks to home advantage, but the margin is very narrow: home win 37%, away win 36%, draw 28%. Since both teams are close to the top of the table, this is a match where dropping points cannot be afforded. Milan's unbeaten run over the last five matches and strong home form balance the picture somewhat, while Como has not yet been consistent on the road. The probability of 3 or more goals stands at 54%, slightly ahead, pointing to a match likely to be open.",
-        "es": "AC Milan, ventaja de local, ligeramente por delante pero la diferencia es muy estrecha: local 37%, visitante 36%, empate 28%. Como ambos equipos están cerca de la cima, es un partido en el que no se puede permitir perder puntos. La ausencia de derrotas del Milan en los últimos cinco partidos y su buena forma en casa equilibran un poco la balanza, mientras que el Como todavía no es regular como visitante. El partido apunta a un encuentro abierto, con una probabilidad de 54% de que se marquen 3 goles o más.",
-        "de": "AC Milan liegt dank des Heimvorteils leicht vorn, der Abstand ist jedoch sehr knapp: Heimsieg 37%, Auswärtssieg 36%, Unentschieden 28%. Da beide Teams nah an der Spitze stehen, ist es ein Spiel, in dem Punktverluste kaum zu verantworten sind. Dass Milan in den letzten fünf Spielen ungeschlagen blieb und zu Hause stark auftritt, gleicht das Bild etwas aus, während Como auswärts noch nicht stabil ist. Die Wahrscheinlichkeit für 3 oder mehr Tore liegt mit 54% leicht vorn, was auf eine offene Partie hindeutet.",
-        "fr": "AC Milan, à domicile, est légèrement devant grâce à l'avantage du terrain, mais l'écart est très serré : domicile 37 %, extérieur 36 %, match nul 28 %. Les deux équipes étant proches du sommet, aucune des deux ne peut se permettre de perdre des points dans ce match. La série de cinq matchs sans défaite de Milan et sa solide forme à domicile équilibrent quelque peu la balance, tandis que Como n'a pas encore trouvé de régularité en déplacement. La probabilité de 3 buts ou plus, à 54 %, est légèrement en tête, ce qui laisse présager une rencontre ouverte.",
-        "it": "Il Milan, grazie al vantaggio del fattore campo, è leggermente in vantaggio ma la differenza è davvero minima: casa 37%, trasferta 36%, pareggio 28%. Poiché entrambe le squadre sono vicine alla vetta, non ci si può permettere di perdere punti in questa partita. L'assenza di sconfitte del Milan nelle ultime cinque gare e la sua solida forma in casa riequilibrano un po' il quadro, mentre il Como non è ancora costante in trasferta. La partita indica una probabilità del 54% di 3 o più gol, con una leggera prevalenza di un incontro aperto.",
-        "pt": "AC Milan, mandante com a vantagem de jogar em casa, está levemente à frente, mas a diferença é muito pequena: mandante 37%, visitante 36%, empate 28%. Como as duas equipes estão perto do topo, é uma partida em que não dá para se dar ao luxo de perder pontos. O fato de o Milan não ter perdido nos últimos cinco jogos e ter uma forte campanha em casa equilibra um pouco o cenário, enquanto o Como ainda não é consistente fora de casa. A probabilidade de 3 ou mais gols está ligeiramente à frente, com 54%, o que aponta para um jogo aberto."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-13",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Napoli",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-10",
-              "lig": "soccer_uefa_europa_league",
-              "rakip": "Sunderland",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Parma",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-30",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Cagliari",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Frosinone",
-              "ic_saha": true,
-              "atilan": 5,
-              "yenilen": 1,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 11,
-            "yenilen": 2,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 14,
-            "yenilen": 6,
-            "ust25": 4
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 2,
-            "maglubiyet": 0,
-            "atilan": 7,
-            "yenilen": 3,
-            "ust25": 1
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Bologna",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-09",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Real Betis",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Monza",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Juventus",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "AEK Athens",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 6,
-            "yenilen": 3,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 5,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 9,
-            "yenilen": 1,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 12,
-            "yenilen": 6,
-            "ust25": 2
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-12T00:46:48Z",
-        "son_utc": "2026-12-19T05:37:30Z",
-        "ilk": {
-          "1": 0.3595,
-          "X": 0.2772,
-          "2": 0.3634
-        },
-        "son": {
-          "1": 0.3632,
-          "X": 0.2776,
-          "2": 0.3592
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 3,
-          "puan": 34,
-          "kalan_mac": 23,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 5,
-          "puan": 32,
-          "kalan_mac": 23,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "0fe3f3a0db484ba132d4aa84557f0064",
-      "lig": "soccer_france_coupe_de_france",
-      "ev_sahibi": "Cosne UCS",
-      "deplasman": "Auxerre",
-      "baslama_utc": "2026-12-19T17:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.0337,
-        "X": 0.0612,
-        "2": 0.9052
-      },
-      "tahmin": "2",
-      "guven": 0.844,
-      "alt_ust": null,
-      "ai_metin": "Auxerre, deplasmanda Cosne UCS'yi yenerek Fransa Kupası'nda turu geçmeye çok yakın görünüyor; olasılıklar %91 galibiyet ihtimali ile çok net bir üstünlük gösteriyor. Ancak Auxerre'nin son 5 maçta galibiyetsiz kalması ve deplasmandaki düşük gol üretimi, sürprizin tamamen dışlanamayacağını hatırlatıyor. Bu maç güçlü tahmin listesine alınmadı, çünkü sonucu herkes zaten bekliyor ve bağlamda öne çıkan ek bir sinyal bulunmuyor.",
-      "ai_metinler": {
-        "en": "Auxerre looks very close to advancing in the Coupe de France by beating Cosne UCS away from home, with the probabilities showing a clear edge at a 91% chance of victory. However, Auxerre's failure to win any of their last 5 matches and their low goal output on the road are a reminder that an upset cannot be ruled out entirely. This match was not included in the strong predictions list, because the result is already widely expected and the context offers no standout additional signal.",
-        "es": "Auxerre parece muy cerca de pasar a la siguiente ronda de la Copa de Francia tras vencer a Cosne UCS como visitante; las probabilidades muestran una superioridad muy clara, con una probabilidad de victoria del 91%. Sin embargo, que Auxerre no haya ganado en sus últimos 5 partidos y su baja producción de goles a domicilio recuerdan que la sorpresa no puede descartarse por completo. Este partido no se incluyó en la lista de pronósticos destacados, porque el resultado es algo que todo el mundo ya espera y el contexto no muestra ninguna señal adicional destacable.",
-        "de": "Auxerre steht auswärts kurz davor, sich gegen Cosne UCS durchzusetzen und in den Französischen Pokal einzuziehen; die Wahrscheinlichkeiten zeigen mit einer Siegwahrscheinlichkeit von 91% eine sehr klare Überlegenheit. Dennoch zeigt die Tatsache, dass Auxerre in den letzten 5 Spielen sieglos blieb und auswärts nur wenige Tore erzielt, dass eine Überraschung nicht völlig ausgeschlossen werden kann. Diese Partie wurde nicht in die Liste der starken Vorhersagen aufgenommen, da das Ergebnis ohnehin allgemein erwartet wird und im Kontext kein zusätzliches herausstechendes Signal vorliegt.",
-        "fr": "Auxerre semble très proche de qualifier pour le tour suivant de la Coupe de France en battant Cosne UCS en déplacement ; les probabilités traduisent une nette supériorité, avec une probabilité de victoire de 91 %. Cependant, l'absence de victoire d'Auxerre lors de ses 5 derniers matchs et sa faible production offensive à l'extérieur rappellent que la surprise ne peut pas être totalement écartée. Ce match n'a pas été retenu dans la liste des pronostics forts, car l'issue est déjà largement anticipée et le contexte ne fait ressortir aucun signal supplémentaire notable.",
-        "it": "Auxerre sta per superare in trasferta il Cosne UCS e avanzare in Coppa di Francia; le probabilità indicano un netto predominio, con una probabilità di vittoria del 91%. Tuttavia, il fatto che l'Auxerre non vinca da 5 partite e la scarsa produzione di gol in trasferta ricordano che una sorpresa non può essere del tutto esclusa. Questa partita non è stata inserita nell'elenco dei pronostici forti, perché il risultato è già atteso da tutti e nel contesto non emerge alcun segnale aggiuntivo rilevante.",
-        "pt": "Auxerre, na partida fora de casa contra o Cosne UCS, parece muito perto de avançar na Copa da França; as probabilidades mostram uma superioridade muito clara, com 91% de probabilidade de vitória. No entanto, o fato de o Auxerre não vencer há 5 jogos e a baixa produção de gols como visitante lembram que a surpresa não pode ser totalmente descartada. Este jogo não foi incluído na lista de destaques, pois o resultado já é esperado por todos e não há nenhum sinal adicional relevante no contexto."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-11",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Toulouse",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Lille",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Marseille",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "AS Monaco",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-07",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Paris FC",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 3,
-            "maglubiyet": 2,
-            "atilan": 3,
-            "yenilen": 6,
-            "ust25": 0
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 0,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 2,
-            "yenilen": 5,
-            "ust25": 0
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 6,
-            "yenilen": 8,
-            "ust25": 2
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-17T05:37:22Z",
-        "son_utc": "2026-12-19T05:37:30Z",
-        "ilk": {
-          "1": 0.027,
-          "X": 0.0571,
-          "2": 0.9159
-        },
-        "son": {
-          "1": 0.0285,
-          "X": 0.0608,
-          "2": 0.9107
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": true,
-        "secildi": true,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "6017e5d5feed92bce2181b86254d5d53",
-      "lig": "soccer_france_coupe_de_france",
-      "ev_sahibi": "Châteaubriant",
-      "deplasman": "Brest",
-      "baslama_utc": "2026-12-19T17:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.0915,
-        "X": 0.1536,
-        "2": 0.7549
-      },
-      "tahmin": "2",
-      "guven": 0.6013,
-      "alt_ust": null,
-      "ai_metin": "Brest, deplasmanda Châteaubriant'a karşı belirgin bir favori: olasılıklar Brest'in kazanma ihtimalini %75 gösteriyor, ev sahibinin galibiyeti ise %9. Brest'in son 5 maçta 3 galibiyeti ve deplasmanda son 4 maçta 2 galibiyeti var, ancak son 5 maçta 5 gol yemesi savunmada hâlâ dikkat edilmesi gereken bir nokta. Bağlamda bu maçın güçlü tahmin listesine alınıp alınmadığına dair bir bilgi bulunmadığı için bu konuda bir değerlendirme yapamıyorum.",
-      "ai_metinler": {
-        "en": "Brest is a clear favorite in this away match against Châteaubriant: the probabilities put Brest's chance of winning at 75%, while the home team's win probability is 9%. Brest has won 3 of its last 5 matches and 2 of its last 4 away matches, but conceding 5 goals in its last 5 matches remains a point of concern for its defense. Since the context contains no information on whether this match was included in the strong prediction list, I am unable to make an assessment on that point.",
-        "de": "Brest ist im Auswärtsspiel bei Châteaubriant ein deutlicher Favorit: Die Wahrscheinlichkeiten sehen einen Sieg für Brest bei 75 % und einen Heimsieg bei 9 %. Brest hat in den letzten 5 Spielen 3 Siege und in den letzten 4 Auswärtsspielen 2 Siege geholt, doch 5 Gegentore in den letzten 5 Spielen sind weiterhin ein Punkt, auf den in der Defensive geachtet werden sollte. Ob diese Partie in die Liste der starken Prognosen aufgenommen wurde, geht aus dem Kontext nicht hervor, daher kann ich dazu keine Einschätzung abgeben.",
-        "fr": "Brest, déplacement, est un favori net face à Châteaubriant : les probabilités donnent à Brest une probabilité de victoire de 75 %, tandis que la victoire de l'équipe à domicile ressort à 9 %. Brest compte 3 victoires lors de ses 5 derniers matchs et 2 victoires lors de ses 4 derniers matchs à l'extérieur, mais l'encaissement de 5 buts lors de ses 5 derniers matchs reste un point de vigilance défensive. Le contexte ne contient aucune information indiquant si ce match a été retenu dans une liste de pronostics forts, je ne peux donc pas formuler d'évaluation sur ce point.",
-        "it": "Brest è nettamente favorito in trasferta contro il Châteaubriant: le probabilità indicano una probabilità di vittoria del Brest del 75%, mentre la vittoria della squadra di casa ha una probabilità del 9%. Il Brest ha vinto 3 delle ultime 5 partite e 2 delle ultime 4 in trasferta, ma aver subito 5 gol nelle ultime 5 partite resta un aspetto da tenere d'occhio in difesa. Non disponendo di informazioni sul fatto che questa partita sia stata inserita nell'elenco delle previsioni più solide, non posso fare una valutazione su questo punto.",
-        "pt": "Brest, deslocamento contra o Châteaubriant é um claro favorito: as probabilidades indicam uma probabilidade de vitória do Brest de 75%, enquanto a vitória do time da casa tem probabilidade de 9%. O Brest venceu 3 dos últimos 5 jogos e 2 dos últimos 4 jogos como visitante, mas ter sofrido 5 gols nos últimos 5 jogos continua sendo um ponto que exige atenção na defesa. Como o contexto não traz nenhuma informação sobre se essa partida foi incluída na lista de palpites fortes, não posso fazer uma avaliação sobre isso.",
-        "es": "Brest es el claro favorito contra Châteaubriant a domicilio: la probabilidad indica un 75% de posibilidades de victoria para Brest, mientras que la victoria del equipo local tiene un 9%. Brest ha ganado 3 de sus últimos 5 partidos y 2 de sus últimos 4 partidos fuera de casa, pero ha encajado 5 goles en sus últimos 5 partidos, lo que sigue siendo un punto a tener en cuenta en defensa. Dado que no hay información sobre si este partido está incluido en la lista de predicciones fuertes, no puedo hacer una evaluación al respecto."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Troyes",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Rennes",
-              "ic_saha": false,
-              "atilan": 3,
-              "yenilen": 4,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-27",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Paris FC",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Strasbourg",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Lyon",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 7,
-            "yenilen": 5,
-            "ust25": 1
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 4,
-            "yenilen": 3,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 7,
-            "yenilen": 5,
-            "ust25": 1
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-17T05:37:22Z",
-        "son_utc": "2026-12-19T05:37:30Z",
-        "ilk": {
-          "1": 0.0833,
-          "X": 0.1448,
-          "2": 0.7719
-        },
-        "son": {
-          "1": 0.094,
-          "X": 0.1561,
-          "2": 0.7499
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "724a9fdbbc06a202742f814919025c8f",
-      "lig": "soccer_france_coupe_de_france",
-      "ev_sahibi": "Lannion FC",
-      "deplasman": "Le Mans FC",
-      "baslama_utc": "2026-12-19T17:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.0293,
-        "X": 0.0633,
-        "2": 0.9074
-      },
-      "tahmin": "2",
-      "guven": 0.8441,
-      "alt_ust": null,
-      "ai_metin": "Le Mans FC, Lannion FC'ye karşı belirgin biçimde önde; olasılıklar deplasman takımının galibiyetine %91 diyor. Son beş maçta Le Mans'ın deplasmandaki performansı (1 galibiyet, 2 beraberlik, 2 mağlubiyet) bu üstünlüğü tam olarak yansıtmıyor, bu yüzden tablo güçlü olsa da tek yönlü bir senaryo beklemek erken olur. Maç, güçlü tahmin listesine alınmadı; çünkü sonucun büyük ölçüde herkes tarafından bekleniyor olması ve bağlamda sayılar dışında belirleyici bir ayrıntı bulunmaması bunun nedeni.",
-      "ai_metinler": {
-        "en": "Le Mans FC is clearly ahead of Lannion FC; the probability of an away win for Le Mans is 91%. Le Mans' away form over their last five matches (1 win, 2 draws, 2 defeats) does not fully reflect this advantage, so although the picture is strong, expecting a one-sided scenario would be premature. The match was not added to the strong prediction list, because the result is widely expected and the context contains no decisive detail beyond the numbers.",
-        "es": "Le Mans FC está claramente por delante de Lannion FC; las probabilidades otorgan un 91% a la victoria del equipo visitante. Sin embargo, el rendimiento de Le Mans como visitante en los últimos cinco partidos (1 victoria, 2 empates, 2 derrotas) no refleja del todo esa superioridad, por lo que, aunque el panorama sea favorable, sería prematuro esperar un escenario de un solo sentido. El partido no se incluyó en la lista de pronósticos destacados, ya que el resultado es muy esperado por todos y, más allá de las cifras, el contexto no ofrece ningún detalle decisivo.",
-        "de": "Le Mans FC liegt deutlich vorn gegenüber Lannion FC; die Wahrscheinlichkeit für einen Sieg der Auswärtsmannschaft liegt bei 91%. Die Auswärtsbilanz von Le Mans in den letzten fünf Spielen (1 Sieg, 2 Unentschieden, 2 Niederlagen) spiegelt diese Überlegenheit jedoch nicht vollständig wider. Deshalb ist es trotz der starken Ausgangslage zu früh, mit einem eindeutig einseitigen Spielverlauf zu rechnen. Die Partie wurde nicht in die Liste der starken Prognosen aufgenommen, da das Ergebnis von den meisten ohnehin erwartet wird und im Kontext abgesehen von den Zahlen kein entscheidendes Detail vorliegt.",
-        "fr": "Le Mans FC est nettement favori face à Lannion FC ; les probabilités accordent à l'équipe visiteuse une victoire à 91 %. Cependant, sur leurs cinq derniers matchs, les performances de Le Mans à l'extérieur (1 victoire, 2 nuls, 2 défaites) ne reflètent pas totalement cette supériorité ; ainsi, même si le tableau est solide, il serait prématuré d'attendre un scénario à sens unique. Ce match n'a pas été retenu dans la liste des pronostics forts, car le résultat est largement anticipé par tous et que le contexte ne contient aucun élément déterminant au-delà des chiffres.",
-        "it": "Le Mans FC è nettamente favorito contro il Lannion FC; le probabilità assegnano alla vittoria della squadra in trasferta il 91%. Nelle ultime cinque partite, però, il rendimento di Le Mans in trasferta (1 vittoria, 2 pareggi, 2 sconfitte) non riflette pienamente questa superiorità, quindi, pur essendo il quadro solido, sarebbe prematuro aspettarsi uno scenario a senso unico. La partita non è stata inserita nell'elenco delle previsioni più forti, perché il risultato è in gran parte considerato scontato da tutti e nel contesto non c'è alcun dettaglio decisivo oltre ai numeri.",
-        "pt": "Le Mans FC está claramente à frente do Lannion FC; as probabilidades apontam para uma vitória do time visitante em 91%. No entanto, o desempenho recente do Le Mans fora de casa nas últimas cinco partidas (1 vitória, 2 empates, 2 derrotas) não reflete totalmente essa superioridade, por isso, embora o quadro seja forte, seria precipitado esperar um cenário de mão única. A partida não foi incluída na lista de destaques de alta probabilidade, pois o resultado é amplamente esperado por todos e o contexto não traz nenhum detalhe decisivo além dos números."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Le Havre",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Paris FC",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Lille",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Marseille",
-              "ic_saha": false,
-              "atilan": 3,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "AS Monaco",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 6,
-            "yenilen": 6,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 3,
-            "yenilen": 5,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 4,
-            "yenilen": 7,
-            "ust25": 1
-          }
-        }
-      },
-      "hareket": null,
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": true,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "095c19f80bd35e205b1282593ac16f21",
-      "lig": "soccer_france_coupe_de_france",
-      "ev_sahibi": "Racing Club de France",
-      "deplasman": "Le Havre",
-      "baslama_utc": "2026-12-19T17:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.2116,
-        "X": 0.2469,
-        "2": 0.5414
-      },
-      "tahmin": "2",
-      "guven": 0.2945,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.544,
-          "alt": 0.456
-        },
-        "tahmin": "ust",
-        "guven": 0.088,
-        "kaynak_sayisi": 6
-      },
-      "ai_metin": "Le Havre, Racing Club de France karşısında %54 olasılıkla galibiyete daha yakın görünüyor; ev sahibinin %21'lik ihtimali ise sınırlı kalıyor. Konuk ekibin son 5 maçta 2 galibiyet alması ve deplasmanda son 3 maçta 1 galibiyet, 2 mağlubiyet kaydetmesi bu üstünlüğü tam olarak desteklemiyor, bu yüzden farkın kesin bir üstünlük değil, orta düzeyde bir eğilim olduğunu söyleyebiliriz. Bu maç güçlü tahmin listesine, olasılığın seçim aralığında olması ve eleme koşullarından hiçbirinin bulunmaması nedeniyle alındı.",
-      "ai_metinler": {
-        "en": "Le Havre appears closer to a win against Racing Club de France with a 54% probability, while the home side's 21% chance remains limited. The visiting side's record of 2 wins in their last 5 matches and 1 win with 2 defeats in their last 3 away matches does not fully support this advantage, so we can say the edge is a moderate tendency rather than a clear superiority. This match was included in the strong prediction list because its probability falls within the selection range and none of the exclusion criteria apply.",
-        "es": "Le Havre parece tener más opciones de ganar frente a Racing Club de France, con una probabilidad del 54%, mientras que la probabilidad de victoria del equipo local se queda en un 21%. Sin embargo, las 2 victorias del equipo visitante en sus últimos 5 partidos y su registro fuera de casa de 1 victoria y 2 derrotas en los últimos 3 encuentros no respaldan del todo esta ventaja, por lo que podemos decir que la diferencia no es una superioridad clara, sino una tendencia de nivel medio. Este partido fue incluido en la lista de pronósticos destacados, ya que su probabilidad se encuentra dentro del rango de selección y no se presenta ninguno de los criterios de exclusión.",
-        "de": "Le Havre sieht gegen Racing Club de France mit einer Wahrscheinlichkeit von 54% eher nach einem Sieg aus; die Wahrscheinlichkeit für den Heimsieg von 21% bleibt dagegen begrenzt. Dass die Gästemannschaft in den letzten 5 Spielen 2 Siege geholt hat und auswärts in den letzten 3 Spielen 1 Sieg und 2 Niederlagen verbuchte, stützt diese Überlegenheit nicht vollständig, daher lässt sich sagen, dass der Vorteil keine klare Überlegenheit, sondern eine moderate Tendenz ist. Diese Partie wurde in die Liste der starken Prognosen aufgenommen, da die Wahrscheinlichkeit im Auswahlbereich liegt und keine der Ausschlussbedingungen zutrifft.",
-        "fr": "Le Havre semble plus proche de la victoire face au Racing Club de France avec une probabilité de 54 %, tandis que la probabilité de victoire de l'équipe à domicile, à 21 %, reste limitée. Les 2 victoires de l'équipe visiteuse lors de ses 5 derniers matchs et sa 1 victoire, 2 défaites lors de ses 3 derniers déplacements ne soutiennent pas pleinement cet avantage ; on peut donc dire que l'écart n'est pas une supériorité certaine, mais une tendance modérée. Ce match a été retenu dans la liste des pronostics forts, car sa probabilité se situe dans la plage de sélection et qu'aucune des conditions d'élimination n'est présente.",
-        "it": "Le Havre sembra più vicina alla vittoria contro il Racing Club de France con una probabilità del 54%, mentre la probabilità di vittoria della squadra di casa, pari al 21%, resta limitata. Il fatto che la squadra ospite abbia vinto 2 delle ultime 5 partite e, in trasferta, abbia ottenuto 1 vittoria e 2 sconfitte nelle ultime 3 gare non sostiene pienamente questo vantaggio, quindi possiamo dire che la differenza non è una superiorità netta, ma una tendenza di medio livello. Questa partita è stata inserita nell'elenco delle previsioni forti perché la probabilità rientra nell'intervallo selezionato e non ricorre nessuna delle condizioni di esclusione.",
-        "pt": "Le Havre parece ter mais chances de vitória sobre o Racing Club de France, com 54% de probabilidade, enquanto a chance do mandante fica limitada a 21%. O fato de o visitante ter vencido 2 das últimas 5 partidas e apenas 1 das últimas 3 partidas fora de casa, com 2 derrotas, não sustenta totalmente essa vantagem, por isso podemos dizer que a diferença não é uma superioridade definitiva, mas uma tendência de nível intermediário. Esta partida foi incluída na lista de destaques fortes porque a probabilidade está dentro da faixa de seleção e nenhuma das condições de eliminação está presente."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Le Mans FC",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "RC Lens",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Strasbourg",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-20",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Troyes",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Lorient",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 3,
-            "atilan": 5,
-            "yenilen": 8,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 4,
-            "atilan": 5,
-            "yenilen": 13,
-            "ust25": 3
-          },
-          "deplasman": {
-            "mac": 3,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 5,
-            "yenilen": 7,
-            "ust25": 2
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-17T05:37:22Z",
-        "son_utc": "2026-12-19T05:37:30Z",
-        "ilk": {
-          "1": 0.2216,
-          "X": 0.2516,
-          "2": 0.5269
-        },
-        "son": {
-          "1": 0.2204,
-          "X": 0.2436,
-          "2": 0.536
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
-      "lig": "soccer_epl",
-      "ev_sahibi": "Liverpool",
-      "deplasman": "Tottenham Hotspur",
-      "baslama_utc": "2026-12-19T17:30:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.5229,
-        "X": 0.2471,
-        "2": 0.23
-      },
-      "tahmin": "1",
-      "guven": 0.2758,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5795,
-          "alt": 0.4205
-        },
-        "tahmin": "ust",
-        "guven": 0.159,
-        "kaynak_sayisi": 11
-      },
-      "ai_metin": "Liverpool, ev sahibi avantajıyla belirgin biçimde önde: kazanma olasılığı %52, Tottenham'ın %23'ü. Puan durumunda Liverpool 4. sırada ve lidere 8 puan uzakta, Tottenham ise 12. sırada ve lidere 14 puan uzakta; bu fark, Liverpool'un iç sahada son 5 maçta 3 galibiyet alması ve Tottenham'ın deplasmanda son 5 maçta yalnızca 2 galibiyetle kalmasıyla da örtüşüyor. Maç, 3 veya daha fazla gol için %58 olasılıkla eğilimli görünüyor, ancak Tottenham'ın son 5 maçında bu sınırın hiç aşılmaması bu eğilimi zayıflatıyor.",
-      "ai_metinler": {
-        "en": "Liverpool holds a clear lead thanks to home advantage: a win probability of 52%, compared with 23% for Tottenham. In the league table, Liverpool sits 4th, 8 points behind the leader, while Tottenham is 12th, 14 points behind the leader. This gap is also reflected in Liverpool's record of 3 wins in their last 5 home matches, against Tottenham's 2 wins in their last 5 away matches. The match shows a probability of 58% for 3 or more goals, although the fact that this threshold was not exceeded in any of Tottenham's last 5 matches weakens this tendency.",
-        "es": "Liverpool, local ventaja, se muestra claramente por delante: probabilidad de victoria del 52%, frente al 23% de Tottenham. En la tabla de posiciones, Liverpool ocupa el 4.º puesto y está a 8 puntos del líder, mientras que Tottenham está en el 12.º puesto y a 14 puntos del líder; esta diferencia coincide también con que Liverpool haya ganado 3 de sus últimos 5 partidos en casa, mientras que Tottenham solo ha ganado 2 de sus últimos 5 partidos como visitante. El partido muestra una tendencia del 58% de probabilidad de 3 goles o más, aunque el hecho de que en los últimos 5 partidos de Tottenham nunca se haya superado ese límite debilita esta tendencia.",
-        "de": "Liverpool ist dank des Heimvorteils deutlich im Vorteil: Die Wahrscheinlichkeit eines Sieges liegt bei 52 %, die von Tottenham bei 23 %. In der Tabelle belegt Liverpool Platz 4 und liegt 8 Punkte hinter dem Spitzenreiter, Tottenham steht auf Platz 12 und liegt 14 Punkte zurück; dieser Unterschied deckt sich auch damit, dass Liverpool in seinen letzten 5 Heimspielen 3 Siege holte, während Tottenham in seinen letzten 5 Auswärtsspielen nur 2 Siege erzielte. Für 3 oder mehr Tore spricht die Wahrscheinlichkeit von 58 %, allerdings schwächt sich diese Tendenz ab, weil in Tottenhams letzten 5 Spielen diese Grenze kein einziges Mal überschritten wurde.",
-        "pt": "Liverpool, mandante, aparece claramente à frente: probabilidade de vitória de 52%, contra 23% do Tottenham. Na classificação, o Liverpool está em 4º lugar, a 8 pontos do líder, enquanto o Tottenham está em 12º, a 14 pontos do líder; essa diferença também se reflete no fato de o Liverpool ter vencido 3 dos últimos 5 jogos em casa, e o Tottenham ter vencido apenas 2 dos últimos 5 jogos fora. A partida apresenta probabilidade de 58% de terminar com 3 ou mais gols, mas o fato de nenhum dos últimos 5 jogos do Tottenham ter ultrapassado esse limite enfraquece essa tendência.",
-        "fr": "Liverpool est clairement favori avec l'avantage du terrain : probabilité de victoire de 52 %, contre 23 % pour Tottenham. Au classement, Liverpool est 4ème et accuse 8 points de retard sur le leader, tandis que Tottenham est 12ème et accuse 14 points de retard sur le leader ; cet écart est également corroboré par le fait que Liverpool a remporté 3 de ses 5 derniers matchs à domicile, et Tottenham n'a obtenu que 2 victoires lors de ses 5 derniers matchs à l'extérieur. Le match semble pencher vers 3 buts ou plus avec une probabilité de 58 %, mais le fait que cette limite n'ait jamais été dépassée lors des 5 derniers matchs de Tottenham affaiblit cette tendance.",
-        "it": "Liverpool è nettamente favorito con il vantaggio di giocare in casa: probabilità di vittoria del 52%, contro il 23% del Tottenham. In classifica, il Liverpool è al 4° posto, a 8 punti dalla vetta, mentre il Tottenham è al 12° posto, a 14 punti dalla vetta; questo divario è confermato dalle 3 vittorie casalinghe del Liverpool nelle ultime 5 partite e dalle sole 2 vittorie esterne del Tottenham nelle ultime 5 partite. La partita sembra orientata verso 3 o più gol con una probabilità del 58%, ma il fatto che questo limite non sia mai stato superato nelle ultime 5 partite del Tottenham indebolisce questa tendenza."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-16",
-              "lig": "soccer_england_efl_cup",
-              "rakip": "Bournemouth",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_epl",
-              "rakip": "Leeds United",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-09",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Porto",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_epl",
-              "rakip": "Chelsea",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-02",
-              "lig": "soccer_epl",
-              "rakip": "Sunderland",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 7,
-            "yenilen": 8,
-            "ust25": 4
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 11,
-            "yenilen": 5,
-            "ust25": 4
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 9,
-            "yenilen": 8,
-            "ust25": 4
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-14",
-              "lig": "soccer_epl",
-              "rakip": "Hull City",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_epl",
-              "rakip": "Arsenal",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-03",
-              "lig": "soccer_epl",
-              "rakip": "Fulham",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_epl",
-              "rakip": "Sunderland",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_epl",
-              "rakip": "Ipswich Town",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 6,
-            "yenilen": 4,
-            "ust25": 0
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 2,
-            "maglubiyet": 0,
-            "atilan": 9,
-            "yenilen": 3,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 5,
-            "yenilen": 4,
-            "ust25": 0
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-12T00:46:48Z",
-        "son_utc": "2026-12-19T05:37:30Z",
-        "ilk": {
-          "1": 0.5412,
-          "X": 0.2374,
-          "2": 0.2214
-        },
-        "son": {
-          "1": 0.5184,
-          "X": 0.2487,
-          "2": 0.2329
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 4,
-          "puan": 26,
-          "kalan_mac": 23,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 12,
-          "puan": 20,
-          "kalan_mac": 23,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "031ed5df797e224f00ff459e454c7013",
-      "lig": "soccer_spain_la_liga",
-      "ev_sahibi": "CA Osasuna",
-      "deplasman": "Villarreal",
-      "baslama_utc": "2026-12-19T17:30:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.2963,
-        "X": 0.2706,
-        "2": 0.4331
-      },
-      "tahmin": "2",
-      "guven": 0.1368,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5518,
-          "alt": 0.4482
-        },
-        "tahmin": "ust",
-        "guven": 0.1036,
-        "kaynak_sayisi": 12
-      },
-      "ai_metin": "Villarreal, Osasuna deplasmanında %43 ile hafif önde; ancak iki takım da puan durumunda orta sıralarda ve zirveden uzak olduğu için ortaya dengeli, açık bir maç çıkıyor. Villarreal'in son beş maçta 12 gol atması ve deplasmanda yedi maçta 3 veya daha fazla gol çıkan olasılığı, %55'lik üst ihtimali destekliyor. Bu maç, güçlü tahmin listesinde yer almıyor çünkü iki takımın olasılıkları birbirine yakın ve geçmiş tahminlerimizin bu güven seviyesindeki isabeti beklenenin altında kaldı.",
-      "ai_metinler": {
-        "en": "Villarreal holds a slight edge away at Osasuna with a 43% probability, but both teams sit in the middle of the table, far from the summit, so the match looks balanced and open. Villarreal's 12 goals in their last five matches, and the fact that 3 or more goals were scored in seven of their away matches, support a 55% probability for 3 or more goals. This match is not on our strong picks list, because the two teams' probabilities are close together, and our past picks at this confidence level have performed below expectations.",
-        "es": "Villarreal tiene una ligera ventaja con un 43% en su visita a Osasuna; sin embargo, como ambos equipos están en la zona media de la tabla y lejos de la cima, se perfila un partido equilibrado y abierto. El hecho de que Villarreal haya marcado 12 goles en sus últimos cinco partidos y que, en siete partidos como visitante, se hayan dado 3 goles o más respalda una probabilidad del 55% para 3 goles o más. Este partido no aparece en la lista de pronósticos destacados, porque las probabilidades de ambos equipos están muy cerca y el acierto de nuestros pronósticos anteriores con este nivel de confianza ha quedado por debajo de lo esperado.",
-        "de": "Villarreal liegt im Auswärtsspiel bei Osasuna mit 43% leicht vorne; da beide Teams in der Tabelle im Mittelfeld stehen und weit von der Spitze entfernt sind, entsteht eine ausgeglichene, offene Partie. Dass Villarreal in den letzten fünf Spielen 12 Tore erzielt hat und auswärts in sieben Spielen 3 oder mehr Tore fielen, stützt die Wahrscheinlichkeit von 55% für 3 oder mehr Tore. Diese Partie steht nicht auf der Liste der stark eingeschätzten Vorhersagen, weil die Wahrscheinlichkeiten beider Teams nah beieinander liegen und unsere bisherigen Vorhersagen mit diesem Vertrauensniveau hinter den Erwartungen zurückgeblieben sind.",
-        "fr": "Villarreal est légèrement favori avec 43 % lors de son déplacement chez Osasuna ; cependant, comme les deux équipes occupent des places au milieu du classement et sont loin du sommet, il s'agit d'un match équilibré et ouvert. Le fait que Villarreal ait marqué 12 buts lors de ses cinq derniers matchs, et que sur sept déplacements, 3 buts ou plus aient été inscrits à sept reprises, appuie une probabilité de 55 % pour 3 buts ou plus. Ce match ne figure pas dans la liste des pronostics forts, car les probabilités des deux équipes sont proches et la précision de nos précédentes prévisions à ce niveau de confiance est restée inférieure aux attentes.",
-        "pt": "Villarreal, na partida fora de casa contra o Osasuna, está levemente à frente com 43%; porém, como as duas equipes estão na zona intermediária da tabela e longe do topo, o jogo se apresenta equilibrado e aberto. O Villarreal marcou 12 gols nos últimos cinco jogos, e a probabilidade de 3 ou mais gols ocorrerem em seus sete jogos como visitante sustenta a probabilidade de 55% para esse cenário. Esta partida não aparece na lista de destaques mais fortes, pois as probabilidades das duas equipes estão próximas, e a precisão de nossas previsões anteriores nesse nível de confiança ficou abaixo do esperado.",
-        "it": "Villarreal è leggermente favorito in trasferta contro l'Osasuna con una probabilità del 43%; tuttavia, poiché entrambe le squadre si trovano a metà classifica e lontane dalla vetta, ci aspettiamo una partita equilibrata e aperta. La recente forma del Villarreal, con 12 gol segnati nelle ultime cinque partite, e la probabilità del 55% che vengano segnati 3 o più gol in sette delle loro partite in trasferta, supportano l'ipotesi di un numero elevato di reti. Questa partita non rientra tra le nostre previsioni più solide, poiché le probabilità delle due squadre sono molto vicine e la precisione storica delle nostre previsioni a questo livello di confidenza è stata inferiore alle aspettative."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-16",
-              "lig": "soccer_spain_copa_del_rey",
-              "rakip": "Rayo Majadahonda",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Madrid",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 5,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Elche CF",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Valencia",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Málaga",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 5,
-            "yenilen": 8,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 6,
-            "yenilen": 1,
-            "ust25": 0
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 4,
-            "atilan": 3,
-            "yenilen": 12,
-            "ust25": 3
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-15",
-              "lig": "soccer_spain_copa_del_rey",
-              "rakip": "Antequera CF",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Rayo Vallecano",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-08",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Sabah FK",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Sociedad",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Celta Vigo",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 12,
-            "yenilen": 5,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 11,
-            "yenilen": 9,
-            "ust25": 3
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 8,
-            "yenilen": 6,
-            "ust25": 3
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-12T00:46:48Z",
-        "son_utc": "2026-12-19T05:37:30Z",
-        "ilk": {
-          "1": 0.3346,
-          "X": 0.2688,
-          "2": 0.3966
-        },
-        "son": {
-          "1": 0.2952,
-          "X": 0.2676,
-          "2": 0.4373
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 12,
-          "puan": 19,
-          "kalan_mac": 22,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 8,
-          "puan": 24,
-          "kalan_mac": 22,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "97932228df42d4a81f22f3863058756c",
-      "lig": "soccer_germany_bundesliga",
-      "ev_sahibi": "RB Leipzig",
-      "deplasman": "Borussia Dortmund",
-      "baslama_utc": "2026-12-19T17:30:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.4812,
-        "X": 0.2293,
-        "2": 0.2895
-      },
-      "tahmin": "1",
-      "guven": 0.1917,
-      "alt_ust": null,
-      "ai_metin": "RB Leipzig ev sahibi olarak %48 olasılıkla önde görünüyor, ancak fark sınırlı; Dortmund ise ligde lider ve deplasmanda son beş maçta yenilmedi, bu da %29'luk olasılığını anlamlı kılıyor. Leipzig'in puan durumu ve son form dalgalanması, maçı açık bir üstünlük olmaktan çıkarıyor. Bu tabloda maç güçlü tahmin listesine alınmadı, çünkü ev sahibi olasılığı Bundesliga ortalamasına yakın ve geçmiş tahminlerin isabeti bu güven seviyesinde beklenenin altında kaldı.",
-      "ai_metinler": {
-        "en": "RB Leipzig appears to be ahead as the home side with a 48% probability, but the margin is limited; Dortmund, meanwhile, are league leaders and have not lost in their last five away matches, which makes their 29% probability meaningful. Leipzig's league position and the fluctuation in their recent form prevent this from being a clear advantage for either side. This match was not included in the strong predictions list in this table, because the home side's probability is close to the Bundesliga average, and the accuracy of past predictions at this confidence level fell below expectations.",
-        "es": "RB Leipzig como local aparece con un 48% de probabilidad de ganar, aunque la ventaja es limitada; el Dortmund, por su parte, lidera la liga y no ha perdido en los últimos cinco partidos como visitante, lo que da sentido a su probabilidad del 29%. La clasificación de Leipzig y la irregularidad de su forma reciente impiden considerar el partido como una superioridad clara. En esta tabla, el encuentro no se ha incluido en la lista de pronósticos destacados, ya que la probabilidad de victoria local se acerca a la media de la Bundesliga y el acierto de los pronósticos anteriores quedó por debajo de lo esperado con este nivel de confianza.",
-        "de": "RB Leipzig erscheint als Heimmannschaft mit einer Wahrscheinlichkeit von 48% im Vorteil, der Abstand ist jedoch begrenzt. Dortmund ist Tabellenführer und ist in den letzten fünf Auswärtsspielen ungeschlagen, was seiner Wahrscheinlichkeit von 29% Gewicht verleiht. Die Tabellenposition von Leipzig und die schwankende Form der letzten Spiele verhindern, dass das Spiel als klarer Vorteil gilt. In dieser Übersicht wurde die Partie nicht in die Liste der starken Vorhersagen aufgenommen, da die Heimwahrscheinlichkeit nahe am Bundesliga-Durchschnitt liegt und die Trefferquote früherer Vorhersagen auf diesem Vertrauensniveau unter den Erwartungen blieb.",
-        "fr": "RB Leipzig apparaît en tant qu'équipe à domicile avec une probabilité de 48 %, mais l'écart reste limité ; Dortmund, en tête du championnat et invaincu sur les cinq derniers matchs à l'extérieur, rend sa probabilité de 29 % significative. Le classement de Leipzig et les fluctuations de sa forme récente empêchent de considérer ce match comme un avantage net. Dans ce tableau, la rencontre n'a pas été retenue dans la liste des pronostics forts, car la probabilité de victoire à domicile est proche de la moyenne de la Bundesliga et la précision des pronostics passés est restée en dessous de ce qui était attendu à ce niveau de confiance.",
-        "pt": "O RB Leipzig, como time da casa, aparece na frente com 48% de probabilidade, mas a vantagem é limitada; já o Dortmund é líder da liga e não perdeu nenhum dos últimos cinco jogos fora de casa, o que torna sua probabilidade de 29% significativa. A classificação do Leipzig e a oscilação de sua forma recente impedem que a partida seja vista como uma superioridade clara. Nesse quadro, o jogo não foi incluído na lista de palpites fortes, porque a probabilidade de vitória do time da casa está próxima da média da Bundesliga e o índice de acerto das previsões anteriores ficou abaixo do esperado para esse nível de confiança.",
-        "it": "RB Leipzig appare favorito con una probabilità del 48% in casa, ma il margine è limitato; Dortmund, invece, è capolista in campionato e imbattuto nelle ultime cinque trasferte, il che rende significativa la sua probabilità del 29%. La posizione in classifica di Leipzig e la sua recente altalena di forma rendono la partita non un dominio netto. In questa situazione, la partita non è stata inserita nella lista delle previsioni forti, poiché la probabilità della squadra di casa è vicina alla media della Bundesliga e la precisione delle previsioni passate a questo livello di confidenza è stata inferiore alle attese."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "1. FC Köln",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 4,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-08",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Manchester United",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "FSV Mainz 05",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "SC Freiburg",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "RC Lens",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 1,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 8,
-            "yenilen": 11,
-            "ust25": 4
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 15,
-            "yenilen": 9,
-            "ust25": 5
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 11,
-            "yenilen": 8,
-            "ust25": 3
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Augsburg",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-09",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Inter Milan",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "FC Schalke 04",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Bayer Leverkusen",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Arsenal",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 9,
-            "yenilen": 6,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 11,
-            "yenilen": 7,
-            "ust25": 5
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 2,
-            "maglubiyet": 0,
-            "atilan": 7,
-            "yenilen": 4,
-            "ust25": 2
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-12T00:46:49Z",
-        "son_utc": "2026-12-19T05:37:30Z",
-        "ilk": {
-          "1": 0.4492,
-          "X": 0.2411,
-          "2": 0.3097
-        },
-        "son": {
-          "1": 0.5465,
-          "X": 0.2151,
-          "2": 0.2384
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 5,
-          "puan": 22,
-          "kalan_mac": 21,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 1,
-          "puan": 30,
-          "kalan_mac": 21,
-          "durum": "sampiyonluk_yarisi"
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "f0f30a5f5ac0b01b1d2fdea1c2ab38b7",
       "lig": "soccer_netherlands_eredivisie",
@@ -4602,7 +3203,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 14,
+          "sira": 15,
           "puan": 15,
           "kalan_mac": 23,
           "durum": "kume_baskisi"
@@ -5270,7 +3871,7 @@
           "sira": 4,
           "puan": 27,
           "kalan_mac": 21,
-          "durum": "sampiyonluk_yarisi"
+          "durum": null
         },
         "deplasman": {
           "sira": 11,
@@ -6089,7 +4690,7 @@
           "sira": 1,
           "puan": 34,
           "kalan_mac": 23,
-          "durum": null
+          "durum": "sampiyonluk_yarisi"
         },
         "deplasman": {
           "sira": 19,
@@ -7004,7 +5605,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 9,
+          "sira": 10,
           "puan": 21,
           "kalan_mac": 22,
           "durum": null
@@ -8076,7 +6677,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 11,
+          "sira": 12,
           "puan": 19,
           "kalan_mac": 22,
           "durum": null
@@ -8272,6 +6873,304 @@
       "baglam": null,
       "secim": null,
       "ucretsiz": false
+    },
+    {
+      "mac_id": "a05e3e42e31ae8552773d5590ecb1064",
+      "lig": "soccer_turkey_super_league",
+      "ev_sahibi": "Trabzonspor",
+      "deplasman": "Kocaelispor",
+      "baslama_utc": "2026-12-21T17:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-17",
+              "lig": "soccer_uefa_europa_conference_league",
+              "rakip": "Red Star Belgrade",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-13",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Fenerbahce",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-10",
+              "lig": "soccer_uefa_europa_conference_league",
+              "rakip": "FK Jablonec",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Çorum FK",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-30",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Goztepe",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 8,
+            "yenilen": 5,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 5,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 10,
+            "yenilen": 0,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 9,
+            "yenilen": 8,
+            "ust25": 3
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-13",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Genclerbirligi SK",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Erzurum BB",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Çorum FK",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Fenerbahce",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-07",
+              "lig": "soccer_turkey_super_league",
+              "rakip": "Eyüpspor",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 2,
+            "maglubiyet": 0,
+            "atilan": 9,
+            "yenilen": 5,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 4,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 5,
+            "yenilen": 5,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 8,
+            "yenilen": 5,
+            "ust25": 3
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-17T05:37:22Z",
+        "son_utc": "2026-12-19T05:37:29Z",
+        "ilk": {
+          "1": 0.663,
+          "X": 0.2004,
+          "2": 0.1366
+        },
+        "son": {
+          "1": 0.6624,
+          "X": 0.2003,
+          "2": 0.1373
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "beb2148fb9621e1601b8aa7ed0da2378",
+      "lig": "soccer_saudi_arabia_pro_league",
+      "ev_sahibi": "Al-Ittihad",
+      "deplasman": "Al-Shabab",
+      "baslama_utc": "2026-12-21T17:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-17",
+              "lig": "soccer_saudi_arabia_pro_league",
+              "rakip": "Al-Riyadh",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 2,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 2,
+            "yenilen": 0,
+            "ust25": 0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-16",
+              "lig": "soccer_saudi_arabia_pro_league",
+              "rakip": "Neom",
+              "ic_saha": true,
+              "atilan": 4,
+              "yenilen": 2,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 4,
+            "yenilen": 2,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 4,
+            "yenilen": 2,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-15T04:00:11Z",
+        "son_utc": "2026-12-17T05:37:22Z",
+        "ilk": {
+          "1": 0.469,
+          "X": 0.248,
+          "2": 0.283
+        },
+        "son": {
+          "1": 0.469,
+          "X": 0.248,
+          "2": 0.283
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
@@ -8435,8 +7334,8 @@
               "it": "Il alto numero di gol attesi del Bayer Leverkusen e l'efficacia dell'Eintracht Francoforte nelle ultime partite nel trovare la via della rete indicano una sfida ricca di reti.",
               "pt": "O alto índice de gols esperados do Bayer Leverkusen e a eficiência do Eintracht Frankfurt nas suas últimas partidas indicam um confronto com muitos gols."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "4-1",
+            "tuttu": true
           },
           {
             "mac_id": "e94f5c71026ade0f402b327edd012325",
@@ -8529,8 +7428,8 @@
             }
           }
         ],
-        "tutan": 0,
-        "sonuclanan": 0
+        "tutan": 1,
+        "sonuclanan": 1
       },
       {
         "tarih": "2026-12-20",
@@ -8814,8 +7713,8 @@
                 "kod": "ust15",
                 "etiket": "Maçta toplam 2 veya daha fazla gol olur",
                 "olasilik": 0.8791,
-                "skor": null,
-                "tuttu": null
+                "skor": "2-1",
+                "tuttu": true
               },
               {
                 "mac_id": "e94f5c71026ade0f402b327edd012325",
@@ -8831,7 +7730,7 @@
               }
             ],
             "tuttu": null,
-            "tutan": 1
+            "tutan": 2
           },
           "dengeli": {
             "ad": "Dengeli",
@@ -8868,8 +7767,8 @@
                 "kod": "ust",
                 "etiket": "Maçta toplam 3 veya daha fazla gol olur",
                 "olasilik": 0.706,
-                "skor": null,
-                "tuttu": null
+                "skor": "2-1",
+                "tuttu": true
               },
               {
                 "mac_id": "e94f5c71026ade0f402b327edd012325",
@@ -8897,7 +7796,7 @@
               }
             ],
             "tuttu": null,
-            "tutan": 1
+            "tutan": 2
           },
           "cesur": {
             "ad": "Cesur",
@@ -8946,8 +7845,8 @@
                 "kod": "1_fark2",
                 "etiket": "Manchester City en az 2 gol farkla kazanır",
                 "olasilik": 0.5916,
-                "skor": null,
-                "tuttu": null
+                "skor": "2-1",
+                "tuttu": false
               },
               {
                 "mac_id": "031ed5df797e224f00ff459e454c7013",

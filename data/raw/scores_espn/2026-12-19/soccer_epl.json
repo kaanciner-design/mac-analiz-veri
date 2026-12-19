@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-19T16:28:17Z",
+  "fetched_at_utc": "2026-12-19T17:30:49Z",
   "league": "soccer_epl",
   "endpoint": "espn/eng.1/scoreboard",
   "params": {
@@ -28,6 +28,72 @@
       "kaynak": "espn",
       "espn_id": "401879203",
       "espn_mac": "Brentford - Newcastle United",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "f5e520d67f4c776f3b24ba967e835d4c",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "completed": true,
+      "home_team": "Bournemouth",
+      "away_team": "Coventry City",
+      "scores": [
+        {
+          "name": "Bournemouth",
+          "score": "1"
+        },
+        {
+          "name": "Coventry City",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878740",
+      "espn_mac": "AFC Bournemouth - Coventry City",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "66284619d2539becc21eabc92bcfdc67",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "completed": true,
+      "home_team": "Leeds United",
+      "away_team": "Fulham",
+      "scores": [
+        {
+          "name": "Leeds United",
+          "score": "3"
+        },
+        {
+          "name": "Fulham",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879201",
+      "espn_mac": "Leeds United - Fulham",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "071f9e0e91b0a046d4ea64ceb0634310",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "completed": true,
+      "home_team": "Manchester City",
+      "away_team": "Hull City",
+      "scores": [
+        {
+          "name": "Manchester City",
+          "score": "2"
+        },
+        {
+          "name": "Hull City",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879199",
+      "espn_mac": "Manchester City - Hull City",
       "espn_benzerlik": 1.0
     }
   ]
