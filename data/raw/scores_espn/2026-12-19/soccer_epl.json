@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-19T17:30:49Z",
+  "fetched_at_utc": "2026-12-19T20:30:46Z",
   "league": "soccer_epl",
   "endpoint": "espn/eng.1/scoreboard",
   "params": {
@@ -94,6 +94,28 @@
       "kaynak": "espn",
       "espn_id": "401879199",
       "espn_mac": "Manchester City - Hull City",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "6a21bda9a4928a268d1cf1c325cc4c2e",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-19T17:30:00Z",
+      "completed": true,
+      "home_team": "Liverpool",
+      "away_team": "Tottenham Hotspur",
+      "scores": [
+        {
+          "name": "Liverpool",
+          "score": "2"
+        },
+        {
+          "name": "Tottenham Hotspur",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879200",
+      "espn_mac": "Liverpool - Tottenham Hotspur",
       "espn_benzerlik": 1.0
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-19T17:30:49Z",
+  "fetched_at_utc": "2026-12-19T20:30:46Z",
   "league": "soccer_germany_bundesliga",
   "endpoint": "espn/ger.1/scoreboard",
   "params": {
@@ -95,6 +95,28 @@
       "espn_id": "401884692",
       "espn_mac": "SV Elversberg - Hamburg SV",
       "espn_benzerlik": 0.95
+    },
+    {
+      "id": "97932228df42d4a81f22f3863058756c",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-19T17:30:00Z",
+      "completed": true,
+      "home_team": "RB Leipzig",
+      "away_team": "Borussia Dortmund",
+      "scores": [
+        {
+          "name": "RB Leipzig",
+          "score": "2"
+        },
+        {
+          "name": "Borussia Dortmund",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884699",
+      "espn_mac": "RB Leipzig - Borussia Dortmund",
+      "espn_benzerlik": 1.0
     }
   ]
 }

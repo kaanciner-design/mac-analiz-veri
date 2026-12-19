@@ -1,0 +1,100 @@
+{
+  "fetched_at_utc": "2026-12-19T17:30:49Z",
+  "league": "soccer_germany_bundesliga",
+  "endpoint": "espn/ger.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-19"
+    ]
+  },
+  "response": [
+    {
+      "id": "592b678b0f51776333175cc4990ca4fd",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "completed": true,
+      "home_team": "FSV Mainz 05",
+      "away_team": "1. FC Köln",
+      "scores": [
+        {
+          "name": "FSV Mainz 05",
+          "score": "2"
+        },
+        {
+          "name": "1. FC Köln",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884695",
+      "espn_mac": "Mainz - FC Cologne",
+      "espn_benzerlik": 0.73
+    },
+    {
+      "id": "89ba6600a4435ce9f3105249d817181f",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "completed": true,
+      "home_team": "Augsburg",
+      "away_team": "SC Paderborn",
+      "scores": [
+        {
+          "name": "Augsburg",
+          "score": "3"
+        },
+        {
+          "name": "SC Paderborn",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884696",
+      "espn_mac": "FC Augsburg - SC Paderborn 07",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "93366399c3dcfe51628430ae56bb543d",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "completed": true,
+      "home_team": "Bayer Leverkusen",
+      "away_team": "Eintracht Frankfurt",
+      "scores": [
+        {
+          "name": "Bayer Leverkusen",
+          "score": "4"
+        },
+        {
+          "name": "Eintracht Frankfurt",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884698",
+      "espn_mac": "Bayer Leverkusen - Eintracht Frankfurt",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "49b6a52e56428849ae93399bf72cae75",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "completed": true,
+      "home_team": "Elversberg",
+      "away_team": "Hamburger SV",
+      "scores": [
+        {
+          "name": "Elversberg",
+          "score": "1"
+        },
+        {
+          "name": "Hamburger SV",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884692",
+      "espn_mac": "SV Elversberg - Hamburg SV",
+      "espn_benzerlik": 0.95
+    }
+  ]
+}
