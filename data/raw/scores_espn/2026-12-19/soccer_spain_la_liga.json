@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-19T16:28:17Z",
+  "league": "soccer_spain_la_liga",
+  "endpoint": "espn/esp.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-19"
+    ]
+  },
+  "response": [
+    {
+      "id": "4e063d889e9d5d8bc623315204500961",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-19T13:00:00Z",
+      "completed": true,
+      "home_team": "Sevilla",
+      "away_team": "Real Racing Club de Santander",
+      "scores": [
+        {
+          "name": "Sevilla",
+          "score": "4"
+        },
+        {
+          "name": "Real Racing Club de Santander",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882758",
+      "espn_mac": "Sevilla - Racing Santander",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
