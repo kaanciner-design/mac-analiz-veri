@@ -2669,5 +2669,201 @@
       }
     },
     "kayit_utc": "2026-12-18T05:50:37Z"
+  },
+  "2026-12-20": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "f39ad3b2d7ee539f8c661ce41b931a29",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Deportivo La Coruña",
+            "deplasman": "Real Madrid",
+            "baslama_utc": "2026-12-20T20:00:00Z",
+            "kod": "X2",
+            "etiket": "Real Madrid kazanır ya da maç berabere biter",
+            "olasilik": 0.9284,
+            "olasilik_ham": 0.9284
+          },
+          {
+            "mac_id": "62a071dd8ec7c330800083b0cec9f74c",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Arsenal",
+            "deplasman": "Manchester United",
+            "baslama_utc": "2026-12-20T16:30:00Z",
+            "kod": "ev_gol",
+            "etiket": "Arsenal en az 1 gol atar",
+            "olasilik": 0.9189,
+            "olasilik_ham": 0.9189
+          },
+          {
+            "mac_id": "e659a79df5633ddadf312a6330fbc67b",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Brighton and Hove Albion",
+            "deplasman": "Ipswich Town",
+            "baslama_utc": "2026-12-20T14:00:00Z",
+            "kod": "1X",
+            "etiket": "Brighton and Hove Albion kazanır ya da maç berabere biter",
+            "olasilik": 0.9045,
+            "olasilik_ham": 0.9045
+          }
+        ],
+        "olasilik": 0.7717,
+        "mantik": "Real Madrid zirve takibinde son beş maçta on beş gol bularak formunu koruyor; Arsenal ve Brighton ise evlerinde küme hattındaki rakiplerine karşı net favori.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Real Madrid keeps its form at the top of the table, scoring fifteen goals in its last five matches; Arsenal and Brighton, meanwhile, are clear favorites at home against their relegation-zone rivals.",
+          "es": "Real Madrid mantiene su forma en la cima de la tabla tras marcar quince goles en sus últimos cinco partidos; Arsenal y Brighton, por su parte, son claros favoritos frente a sus rivales de la zona baja jugando en casa.",
+          "de": "Real Madrid hält seine Form in den letzten fünf Spielen mit fünfzehn erzielten Toren, während Arsenal und Brighton auf eigenem Platz gegen ihre Konkurrenten im Abstiegskampf klar als Favoriten gelten.",
+          "fr": "Le Real Madrid conserve sa forme au sommet du classement avec quinze buts marqués lors de ses cinq derniers matchs ; Arsenal et Brighton, quant à eux, sont nettement favoris à domicile face à leurs adversaires de bas de classement.",
+          "it": "Il Real Madrid mantiene la forma nelle prime posizioni della classifica, avendo segnato quindici gol nelle ultime cinque partite; Arsenal e Brighton, invece, sono nettamente favoriti in casa contro avversari della zona retrocessione.",
+          "pt": "Real Madrid mantém sua forma no topo da tabela, marcando quinze gols nos últimos cinco jogos; já Arsenal e Brighton são nitidamente favoritos em casa contra adversários da zona de rebaixamento."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "f39ad3b2d7ee539f8c661ce41b931a29",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Deportivo La Coruña",
+            "deplasman": "Real Madrid",
+            "baslama_utc": "2026-12-20T20:00:00Z",
+            "kod": "2_ust15",
+            "etiket": "Real Madrid kazanır ve maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7157,
+            "olasilik_ham": 0.7157
+          },
+          {
+            "mac_id": "132facbf6ef2a7f8791d6a0b23353b2e",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Besiktas JK",
+            "deplasman": "Çaykur Rizespor",
+            "baslama_utc": "2026-12-20T16:00:00Z",
+            "kod": "1",
+            "etiket": "Besiktas JK kazanır",
+            "olasilik": 0.6965,
+            "olasilik_ham": 0.6965
+          },
+          {
+            "mac_id": "62a071dd8ec7c330800083b0cec9f74c",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Arsenal",
+            "deplasman": "Manchester United",
+            "baslama_utc": "2026-12-20T16:30:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.6745,
+            "olasilik_ham": 0.6745
+          },
+          {
+            "mac_id": "e659a79df5633ddadf312a6330fbc67b",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Brighton and Hove Albion",
+            "deplasman": "Ipswich Town",
+            "baslama_utc": "2026-12-20T14:00:00Z",
+            "kod": "1",
+            "etiket": "Brighton and Hove Albion kazanır",
+            "olasilik": 0.7388,
+            "olasilik_ham": 0.7388
+          }
+        ],
+        "olasilik": 0.2484,
+        "mantik": "Eksikleri bulunan Rizespor karşısında Beşiktaş sahasında güçlü; Manchester United savunma krizindeyken hücum gücü yüksek Arsenal ve formda Brighton evlerinde galibiyete yakın.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Against an injury-hit Rizespor, Beşiktaş look strong at home; while Manchester United are in a defensive crisis, Arsenal with their high attacking power and Brighton in form are close to winning at home.",
+          "es": "En casa, el Beşiktaş es fuerte frente al Rizespor, que tiene bajas en su plantilla; el Manchester United, en plena crisis defensiva, tiene una gran fuerza ofensiva frente al Arsenal; y el Brighton, en buena forma, está cerca de la victoria en su campo.",
+          "de": "Auf eigenem Platz ist Beşiktaş gegen das von Ausfällen geplagte Rizespor stark; Manchester United steckt in einer Abwehrkrise, während der offensivstarke Arsenal und das formstarke Brighton auf eigenem Platz dem Sieg nahe sind.",
+          "fr": "Beşiktaş est fort à domicile face à Rizespor, qui présente des lacunes ; Arsenal, avec une attaque puissante alors que Manchester United traverse une crise défensive, et Brighton, en forme, sont proches de la victoire chez eux.",
+          "it": "Il Beşiktaş è forte in casa contro un Rizespor con assenze; il Manchester United, in piena crisi difensiva, ha un attacco di alto livello, mentre l'Arsenal e il Brighton, in forma, sono vicini alla vittoria in casa.",
+          "pt": "Rizespor, eksikleri bulunan bir kadroyla Beşiktaş'ın sahasında zorlanmaya devam ediyor.\n\nHmm, wait. I need to translate the given text, not alter it. Here is the faithful translation:\n\nContra o Rizespor, que está com desfalques, o Beşiktaş é forte em seu próprio estádio; o Manchester United, em crise defensiva, tem um ataque de alto nível; e o Arsenal e o Brighton, em boa fase, estão perto de vencer em casa."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "f39ad3b2d7ee539f8c661ce41b931a29",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Deportivo La Coruña",
+            "deplasman": "Real Madrid",
+            "baslama_utc": "2026-12-20T20:00:00Z",
+            "kod": "2_fark2",
+            "etiket": "Real Madrid en az 2 gol farkla kazanır",
+            "olasilik": 0.5979,
+            "olasilik_ham": 0.5979
+          },
+          {
+            "mac_id": "14c4687a6704cdfd2e1fbec6e1830d9d",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Fiorentina",
+            "deplasman": "Bologna",
+            "baslama_utc": "2026-12-20T11:30:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5892,
+            "olasilik_ham": 0.5261
+          },
+          {
+            "mac_id": "28bfbdee12aebdbb2d7447d3b355f1ef",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Rayo Vallecano",
+            "deplasman": "Málaga",
+            "baslama_utc": "2026-12-20T13:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5915,
+            "olasilik_ham": 0.5282
+          },
+          {
+            "mac_id": "d77966ec6ba0c8de6c15541c939b1485",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Sunderland",
+            "deplasman": "Crystal Palace",
+            "baslama_utc": "2026-12-20T14:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5832,
+            "olasilik_ham": 0.5207
+          },
+          {
+            "mac_id": "cfdbc40962627b9044756e16a0cc7bb0",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Samsunspor",
+            "deplasman": "Gazişehir Gaziantep",
+            "baslama_utc": "2026-12-20T13:00:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5494,
+            "olasilik_ham": 0.5494
+          }
+        ],
+        "olasilik": 0.0668,
+        "mantik": "Real Madrid hücumdaki yüksek üretkenliğiyle deplasmanda fark yaratabilir; savunma zaafları yaşayan Fiorentina, Crystal Palace, Samsunspor ve Malaga karşılaşmalarında karşılıklı goller ve yüksek skor bekleniyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Real Madrid, with their highly productive attack, could make the difference away from home; in matches against Fiorentina, Crystal Palace, Samsunspor and Malaga, which have shown defensive weaknesses, both teams scoring and a high-scoring game are expected.",
+          "es": "Real Madrid, con su alta productividad en ataque, puede marcar la diferencia como visitante; en los partidos ante Fiorentina, Crystal Palace, Samsunspor y Málaga, que atraviesan problemas defensivos, se esperan goles de ambos equipos y un marcador alto.",
+          "de": "Real Madrid kann mit seiner hohen Offensivproduktivität auswärts den Unterschied machen; bei den Begegnungen mit Fiorentina, Crystal Palace, Samsunspor und Malaga, die alle mit Abwehrschwächen zu kämpfen haben, werden beidseitige Tore und ein hohes Ergebnis erwartet.",
+          "fr": "Le Real Madrid, grâce à sa forte production offensive, peut faire la différence à l'extérieur ; dans les matchs face à la Fiorentina, Crystal Palace, Samsunspor et Malaga, qui présentent des faiblesses défensives, on s'attend à des buts des deux côtés et à un score élevé.",
+          "it": "Il Real Madrid, grazie alla sua elevata produttività offensiva, può fare la differenza in trasferta; nelle partite contro Fiorentina, Crystal Palace, Samsunspor e Malaga, squadre con debolezze difensive, sono attesi gol da entrambe le parti e un punteggio elevato.",
+          "pt": "O Real Madrid, com sua alta produtividade no ataque, pode fazer a diferença fora de casa; nos jogos contra Fiorentina, Crystal Palace, Samsunspor e Málaga, que vivem fragilidades defensivas, espera-se gols dos dois lados e um placar alto."
+        }
+      }
+    },
+    "aday_mac": 14,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00989,
+    "ogrenme": {
+      "kg_var": {
+        "n": 43,
+        "tutan": 31,
+        "beklenen": 24.9,
+        "katsayi": 1.12
+      }
+    },
+    "kayit_utc": "2026-12-19T05:53:25Z"
   }
 }
