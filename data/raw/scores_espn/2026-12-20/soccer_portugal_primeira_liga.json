@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-20T19:30:56Z",
+  "fetched_at_utc": "2026-12-20T20:30:49Z",
   "league": "soccer_portugal_primeira_liga",
   "endpoint": "espn/por.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401885361",
       "espn_mac": "C.D. Nacional - Moreirense",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "commence_time": "2026-12-20T18:00:00Z",
+      "completed": true,
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "scores": [
+        {
+          "name": "CF Estrela",
+          "score": "1"
+        },
+        {
+          "name": "CS Maritimo",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401885365",
+      "espn_mac": "Estrela - Maritimo",
       "espn_benzerlik": 1.0
     }
   ]

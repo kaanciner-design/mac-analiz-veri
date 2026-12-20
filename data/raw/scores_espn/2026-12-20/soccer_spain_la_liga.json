@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-20T19:30:55Z",
+  "fetched_at_utc": "2026-12-20T20:30:49Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -50,6 +50,50 @@
       "kaynak": "espn",
       "espn_id": "401882764",
       "espn_mac": "Celta Vigo - Atlético Madrid",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "b6df888a4e89e3e431437e7d5bc8c56b",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-20T17:30:00Z",
+      "completed": true,
+      "home_team": "Alavés",
+      "away_team": "Elche CF",
+      "scores": [
+        {
+          "name": "Alavés",
+          "score": "2"
+        },
+        {
+          "name": "Elche CF",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882766",
+      "espn_mac": "Alavés - Elche",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "e37452b3e3fadd50727efd890672c99b",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-20T17:30:00Z",
+      "completed": true,
+      "home_team": "Getafe",
+      "away_team": "Levante",
+      "scores": [
+        {
+          "name": "Getafe",
+          "score": "1"
+        },
+        {
+          "name": "Levante",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882761",
+      "espn_mac": "Getafe - Levante",
       "espn_benzerlik": 1.0
     }
   ]

@@ -1,7 +1,106 @@
 {
-  "guncelleme_utc": "2026-12-20T19:30:55Z",
-  "mac_sayisi": 851,
+  "guncelleme_utc": "2026-12-20T20:30:48Z",
+  "mac_sayisi": 854,
   "maclar": [
+    {
+      "mac_id": "dd2aa42799b26ee608f10caf910b2c74",
+      "lig": "soccer_portugal_primeira_liga",
+      "ev_sahibi": "Santa Clara",
+      "deplasman": "Vitória SC",
+      "baslama_utc": "2026-12-20T20:30:00Z",
+      "olasiliklar": {
+        "1": 0.3897,
+        "X": 0.2973,
+        "2": 0.313
+      },
+      "tahmin": "1",
+      "guven": 0.0767,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.4405,
+          "alt": 0.5595
+        },
+        "tahmin": "alt",
+        "guven": 0.119,
+        "kaynak_sayisi": 11
+      },
+      "ai_metin": "Santa Clara ile Vitória SC arasındaki maç, sayılara göre dengeli bir karşılaşma görünüyor; ev sahibi Santa Clara %39 ile çok hafif önde, Vitória SC ise %31 ile yakından takip ediyor. Beraberlik olasılığı %30 seviyesinde olduğundan, maçın iki takım arasında açık bir farkla sonuçlanmasını beklemek için henüz güçlü bir neden yok. Bu tür dengeli maçlarda 3 veya daha fazla gol %44, en fazla 2 gol %56 olasılığıyla hafif bir üstünlük taşıyor; bu tahmin güven listesine girmediği için ihtiyatlı okunmalı.",
+      "ai_metinler": {
+        "en": "Santa Clara versus Vitória SC appears to be a balanced match on the numbers: the home side, Santa Clara, holds a very slight edge at 39%, while Vitória SC follows closely at 31%. With the probability of a draw at 30%, there is not yet a strong reason to expect the two teams to be separated by a clear margin. In evenly matched games like this, 3 or more goals has a 44% probability, and at most 2 goals has a 56% probability, giving a slight lean toward the lower total; since this prediction did not make it onto the confidence list, it should be read with caution.",
+        "es": "El partido entre Santa Clara y Vitória SC parece equilibrado según las cifras; el local Santa Clara, con un 39%, tiene una ventaja muy ligera, mientras que Vitória SC, con un 31%, le sigue de cerca. Como la probabilidad de empate es de un 30%, todavía no hay una razón sólida para esperar que el partido termine con una diferencia clara entre los dos equipos. En partidos así de equilibrados, 3 goles o más tienen una probabilidad de 44%, mientras que como máximo 2 goles tienen una probabilidad de 56%, una ligera ventaja; como esta predicción no ha entrado en la lista de confianza, debe interpretarse con cautela.",
+        "de": "Das Spiel zwischen Santa Clara und Vitória SC wirkt den Zahlen nach ausgeglichen: Der Gastgeber Santa Clara liegt mit 39% knapp vorn, während Vitória SC mit 31% dicht dahinter folgt. Da die Wahrscheinlichkeit für ein Unentschieden bei 30% liegt, gibt es bislang keinen starken Grund, einen klaren Ausgang zugunsten einer der beiden Mannschaften zu erwarten. In solchen ausgeglichenen Partien liegt die Wahrscheinlichkeit für 3 oder mehr Tore bei 44%, für höchstens 2 Tore bei 56%; da diese Einschätzung nicht auf der Vertrauensliste steht, sollte sie mit Vorsicht gelesen werden.",
+        "fr": "Le match entre Santa Clara et Vitória SC semble équilibré d'après les chiffres : l'équipe à domicile, Santa Clara, est très légèrement en tête avec 39 %, tandis que Vitória SC la suit de près avec 31 %. La probabilité de match nul étant d'environ 30 %, il n'existe pas encore de raison solide de s'attendre à une victoire nette de l'une ou l'autre équipe. Dans ce type de rencontres équilibrées, 3 buts ou plus ont une probabilité de 44 %, tandis qu'au plus 2 buts ont une probabilité de 56 %, ce qui donne un léger avantage à ce scénario ; cette estimation n'ayant pas été retenue dans la liste de confiance, elle doit être lue avec prudence.",
+        "it": "La partita tra Santa Clara e Vitória SC appare equilibrata secondo i numeri: la squadra di casa, Santa Clara, è leggermente in vantaggio con il 39%, mentre il Vitória SC la segue da vicino con il 31%. Poiché la probabilità di pareggio si attesta intorno al 30%, non ci sono ancora motivi solidi per aspettarsi che l'incontro si concluda con un margine netto tra le due squadre. In partite così equilibrate, la probabilità di 3 o più gol è del 44%, mentre quella di al massimo 2 gol è del 56%, con un leggero vantaggio; questa stima non rientra nell'elenco delle previsioni affidabili, quindi va interpretata con prudenza.",
+        "pt": "O jogo entre Santa Clara e Vitória SC parece ser um confronto equilibrado segundo os números; o mandante Santa Clara está com 39%, levemente à frente, enquanto o Vitória SC aparece logo atrás com 31%. Como a probabilidade de empate é de cerca de 30%, ainda não há um motivo forte para esperar que a partida termine com uma diferença clara entre as duas equipes. Em jogos equilibrados como este, 3 gols ou mais têm probabilidade de 44%, e no máximo 2 gols têm probabilidade de 56%, uma leve vantagem; como essa previsão não entrou na lista de confiança, deve ser interpretada com cautela."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "f39ad3b2d7ee539f8c661ce41b931a29",
+      "lig": "soccer_spain_la_liga",
+      "ev_sahibi": "Deportivo La Coruña",
+      "deplasman": "Real Madrid",
+      "baslama_utc": "2026-12-20T20:00:00Z",
+      "olasiliklar": {
+        "1": 0.0716,
+        "X": 0.1285,
+        "2": 0.7999
+      },
+      "tahmin": "2",
+      "guven": 0.6714,
+      "alt_ust": null,
+      "ai_metin": "Real Madrid, deplasmanda son beş maçını kazandığı ve lidere 8 puan yakın olduğu için maçın açık favorisi; Deportivo ise 11. sırada, lidere 29 puan geride ve iç sahada formsuz görünüyor. Madrid'in hücumdaki verimi (son 5 maçta 15 gol) bu eşleşmede belirleyici olabilir. Maç bu tabloyla güçlü tahmin listesine alındı; Madrid'in galibiyet olasılığı %80 ile bu eşiği net biçimde aşıyor.",
+      "ai_metinler": {
+        "en": "Real Madrid are the clear favourites for this match, having won their last five away games and sitting just 8 points off the league leaders, while Deportivo are 11th, 29 points behind the leaders, and look out of form at home. Madrid's attacking efficiency (15 goals in their last 5 matches) could be decisive in this fixture. The match has been included in the strong predictions list on this basis, with Madrid's probability of winning at 80%, clearly exceeding that threshold.",
+        "es": "Real Madrid, visitante, ha ganado sus últimos cinco partidos y está a 8 puntos del líder, por lo que es el claro favorito del encuentro; el Deportivo, en cambio, ocupa el puesto 11, está a 29 puntos del líder y parece fuera de forma en casa. La eficacia ofensiva del Madrid (15 goles en los últimos 5 partidos) podría ser decisiva en este enfrentamiento. El partido ha sido incluido en la lista de pronósticos destacados con esta situación; la probabilidad de victoria del Madrid, del 80%, supera claramente ese umbral.",
+        "de": "Real Madrid ist auf Auswärtsbetrieb der klare Favorit dieser Partie, da das Team seine letzten fünf Auswärtsspiele gewonnen hat und nur 8 Punkte hinter der Tabellenspitze liegt. Deportivo steht dagegen auf Platz 11, liegt 29 Punkte hinter dem Spitzenreiter und wirkt auf eigenem Platz formschwach. Madrids Offensivleistung (15 Tore in den letzten 5 Spielen) könnte in dieser Begegnung entscheidend sein. Die Partie wurde mit diesem Bild in die Liste der starken Prognosen aufgenommen; die Wahrscheinlichkeit für einen Sieg von Real Madrid liegt bei 80%und überschreitet diese Schwelle damit deutlich.",
+        "fr": "Real Madrid, à l'extérieur, a remporté ses cinq derniers matchs et se situe à 8 points du leader : c'est donc le grand favori de cette rencontre. Deportivo, quant à lui, pointe à la 11e place, à 29 points du leader, et semble en méforme à domicile. L'efficacité offensive de Madrid (15 buts sur les 5 derniers matchs) pourrait s'avérer déterminante dans ce face-à-face. Compte tenu de ce tableau, la rencontre a été retenue dans la liste des pronostics forts ; la probabilité de victoire de Madrid, à 80 %, dépasse nettement ce seuil.",
+        "it": "Real Madrid, in trasferta, ha vinto le ultime cinque partite e si trova a 8 punti dalla vetta, per cui è nettamente il favorito del match; il Deportivo, all'11° posto, è a 29 punti dalla vetta e appare senza forma davanti al proprio pubblico. L'efficacia offensiva del Madrid (15 gol nelle ultime 5 partite) potrebbe risultare decisiva in questo confronto. La partita è stata inserita nell'elenco dei pronostici forti con questo quadro; la probabilità di vittoria del Madrid, pari al 80%, supera chiaramente questa soglia.",
+        "pt": "Real Madrid, visitante, venceu seus últimos cinco jogos e está a 8 pontos do líder, por isso é o favorito claro para a partida; já o Deportivo ocupa a 11ª posição, está 29 pontos atrás do líder e aparenta estar sem forma jogando em casa. A eficiência ofensiva do Madrid (15 gols nos últimos 5 jogos) pode ser decisiva neste confronto. Com esse cenário, o jogo foi incluído na lista de palpites fortes; a probabilidade de vitória do Madrid, de 80%, ultrapassa claramente esse limite."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "552b63b2a82982737926242c050629ef",
+      "lig": "soccer_italy_serie_a",
+      "ev_sahibi": "Atalanta BC",
+      "deplasman": "Napoli",
+      "baslama_utc": "2026-12-20T19:45:00Z",
+      "olasiliklar": {
+        "1": 0.3778,
+        "X": 0.2503,
+        "2": 0.3719
+      },
+      "tahmin": "1",
+      "guven": 0.0059,
+      "alt_ust": null,
+      "ai_metin": "Maç dengeli görünüyor; Napoli ile Atalanta arasındaki olasılık farkı yalnızca %1, dolayısıyla ev sahibi çok hafif önde. Atalanta son beş maçta 4 galibiyet alıp 17 gol atarken, iç sahada 11 gol yemesi ve Napoli'nin deplasmanda son beşte yalnızca 7 gol bulması maçın açık uçlu olabileceğini gösteriyor. Güçlü tahmin listesine girmemesinin nedeni ise olasılıkların birbirine yakın olması ve geçmiş isabet oranının bu güven seviyesinde beklenenin üzerinde kalmamasıdır.",
+      "ai_metinler": {
+        "en": "The match looks balanced; the probability gap between Napoli and Atalanta is only 1%, so the home side is only very slightly ahead. Atalanta have won 4 of their last five matches while scoring 17 goals, but conceding 11 goals at home and Napoli managing just 7 goals in their last five away matches suggest the game could be open-ended. The reason it is not included in the strong-prediction list is that the probabilities are close to each other, and the historical hit rate at this confidence level has not been above what was expected.",
+        "es": "El partido parece equilibrado; la diferencia de probabilidad entre Napoli y Atalanta es solo del 1%, por lo que el local está muy ligeramente por delante. Atalanta ha ganado 4 de sus últimos cinco partidos y marcado 17 goles, pero ha recibido 11 goles en casa, y Napoli solo ha conseguido 7 goles en sus últimos cinco partidos fuera de casa, lo que indica que el encuentro podría estar abierto. No aparece en la lista de pronósticos destacados porque las probabilidades están muy próximas entre sí y la tasa de aciertos previa no se ha mantenido por encima de lo esperado para este nivel de confianza.",
+        "de": "Das Spiel wirkt ausgeglichen; der Unterschied der Wahrscheinlichkeiten zwischen Napoli und Atalanta beträgt nur 1%, daher liegt der Gastgeber nur sehr knapp vorne. Atalanta hat in den letzten fünf Spielen 4 Siege eingefahren und dabei 17 Tore erzielt, zugleich aber auf eigenem Platz 11 Gegentore kassiert, und Napoli hat auswärts in den letzten fünf Partien nur 7 Tore erzielt. Das deutet darauf hin, dass die Partie offen verlaufen könnte. Dass sie nicht auf der Liste der starken Einschätzungen steht, liegt daran, dass die Wahrscheinlichkeiten nah beieinanderliegen und die bisherige Trefferquote auf diesem Vertrauensniveau nicht über dem Erwarteten liegt.",
+        "fr": "Le match semble équilibré ; la différence de probabilité entre Napoli et Atalanta n'est que de 1 %, l'équipe à domicile n'ayant donc qu'un très léger avantage. Atalanta a remporté 4 victoires lors de ses cinq derniers matchs et inscrit 17 buts, mais a encaissé 11 buts à domicile, tandis que Napoli n'a marqué que 7 buts à l'extérieur lors de ses cinq dernières sorties, ce qui laisse penser que la rencontre pourrait être ouverte. Si elle ne figure pas dans la liste des pronostics forts, c'est parce que les probabilités sont proches les unes des autres et que le taux de réussite passé ne dépasse pas ce qui est attendu à ce niveau de confiance.",
+        "it": "La partita appare equilibrata; la probabilità tra Napoli e Atalanta differisce di solo l'1%, quindi la squadra di casa è solo molto leggermente avanti. L'Atalanta, nelle ultime cinque partite, ha ottenuto 4 vittorie e segnato 17 gol, ma ne ha subiti 11 in casa, mentre il Napoli, in trasferta nelle ultime cinque, ha trovato la rete solo 7 volte: ciò indica che la partita potrebbe rimanere aperta. Il motivo per cui non rientra nell'elenco dei pronostici forti è che le probabilità sono molto vicine tra loro e che la percentuale di risultati corretti nel passato non è stata superiore alle attese per questo livello di fiducia.",
+        "pt": "A partida parece equilibrada; a diferença de probabilidade entre Napoli e Atalanta é de apenas 1%, portanto, o time da casa está ligeiramente à frente. A Atalanta venceu 4 dos últimos cinco jogos e marcou 17 gols, enquanto sofreu 11 gols em casa e o Napoli marcou apenas 7 gols fora de casa nos últimos cinco jogos, indicando que a partida pode ter muitos gols. O motivo de não estar na lista de palpites fortes é a proximidade das probabilidades e o histórico de acertos não estar acima do esperado neste nível de confiança."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "64ebd69afb820c20cacf734c23e4325e",
       "lig": "soccer_netherlands_eredivisie",
@@ -103,11 +202,11 @@
         "it": "Sembra una partita in cui il CF Estrela è nettamente favorito in casa; tuttavia, considerando insieme la probabilità di vittoria del 48% e quella di pareggio del 28%, il risultato indica una struttura piuttosto equilibrata più che un vantaggio netto. Anche per quanto riguarda il numero totale di gol, le probabilità sono ravvicinate, quindi è possibile sia un andamento breve e controllato sia una partita ricca di reti. Questa partita non è stata inserita nell'elenco dei pronostici forti, perché la differenza tra le probabilità non è abbastanza marcata da soddisfare questa soglia di affidabilità.",
         "pt": "O CF Estrela aparece como claramente favorito por jogar em casa, porém, considerando em conjunto a probabilidade de vitória de 48% e a probabilidade de empate de 28%, o resultado indica uma estrutura bastante equilibrada, e não uma vantagem nítida. Quanto ao total de gols, as probabilidades estão próximas umas das outras, por isso tanto um jogo curto e controlado quanto um confronto com 3 ou mais gols são possíveis. Esta partida não foi incluída na lista de destaques de alta confiança, porque a diferença entre as probabilidades não é suficientemente acentuada para atingir esse limite de confiança."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
-      "alt_ust_tuttu": null,
+      "gercek_sonuc": "X",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tuttu": false,
+      "alt_ust_tuttu": true,
       "ucretsiz": false
     },
     {
@@ -142,11 +241,11 @@
         "it": "Alavés sembra più vicino alla vittoria con una probabilità del 54% grazie al vantaggio casalingo; questo dominio è supportato anche dalle 3 vittorie e nessuna sconfitta nelle ultime 5 partite. Elche, invece, si trova al 19° posto, molto vicino alla zona retrocessione, e non ha ottenuto vittorie nelle ultime 5 partite; pertanto, la partita è chiaramente a favore di Alavés, ma la probabilità di pareggio, pari al 26%, non va sottovalutata. Questa partita è stata inclusa nella lista delle previsioni forti; rientra nell'intervallo di selezione delle probabilità e non ci sono condizioni di esclusione.",
         "pt": "O Alavés parece mais perto da vitória com 54% de probabilidade, aproveitando a vantagem de jogar em casa; seus 3 vitórias nos últimos 5 jogos e nenhuma derrota reforçam essa superioridade. O Elche, por outro lado, está em 19º lugar, muito perto da zona de rebaixamento, e não conseguiu nenhuma vitória nos últimos 5 jogos; portanto, a partida é claramente a favor do Alavés, mas a probabilidade de empate, com 26%, não deve ser subestimada. Esta partida foi incluída na lista de previsões fortes; está dentro da faixa de seleção de probabilidade e nenhuma das condições de eliminação se aplica."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
-      "alt_ust_tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "2-0",
+      "toplam_gol": 2,
+      "tuttu": true,
+      "alt_ust_tuttu": false,
       "ucretsiz": false
     },
     {
@@ -181,11 +280,11 @@
         "it": "La partita tra Getafe e Levante attira l'attenzione perché entrambe le squadre si trovano vicine alla zona retrocessione; entrambe sono a 13 punti e a 35 punti dalla capolista. Il Getafe, in casa, ha un leggero vantaggio (probabilità di vittoria del 39%), ma la forma delle due squadre è simile, con due vittorie e due sconfitte nelle ultime cinque partite. La probabilità che la partita finisca con 3 o più gol è del 43%; per questo motivo, a causa della debole prestazione del Levante in trasferta, questo incontro non è stato inserito nell'elenco delle previsioni più solide.",
         "pt": "O jogo entre Getafe e Levante chama a atenção por ambas as equipes estarem próximas da zona de rebaixamento; as duas têm 13 pontos, a 35 pontos do líder. O Getafe tem uma leve vantagem por jogar em casa (probabilidade de vitória de 39%), mas a forma recente das duas equipes é parecida, com duas vitórias e duas derrotas nos últimos cinco jogos. Como a probabilidade de a partida terminar com 3 ou mais gols é de 43%, este confronto não foi incluído na lista de destaques, devido ao fraco desempenho do Levante como visitante."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
-      "alt_ust_tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "1-0",
+      "toplam_gol": 1,
+      "tuttu": true,
+      "alt_ust_tuttu": true,
       "ucretsiz": false
     },
     {
@@ -10435,123 +10534,6 @@
       },
       "gercek_sonuc": "1",
       "skor": "2-0",
-      "toplam_gol": 2,
-      "tuttu": true,
-      "alt_ust_tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "ae879dadcd548f1a496b6751b4d85bff",
-      "lig": "soccer_spain_la_liga",
-      "ev_sahibi": "Alavés",
-      "deplasman": "Espanyol",
-      "baslama_utc": "2026-12-04T20:00:00Z",
-      "olasiliklar": {
-        "1": 0.4931,
-        "X": 0.2808,
-        "2": 0.2261
-      },
-      "tahmin": "1",
-      "guven": 0.2123,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.4597,
-          "alt": 0.5403
-        },
-        "tahmin": "alt",
-        "guven": 0.0806,
-        "kaynak_sayisi": 14
-      },
-      "ai_metin": "Alavés, ev sahibi avantajıyla %49 olasılıkla maçın önde giden tarafı; ancak 9. sıra ile 11. sıra arasındaki puan farkı ve Espanyol'un Edu Expósito, Urko González ve Álex Calatrava'nın yokluğu, bu üstünlüğün çok belirgin olmadığını gösteriyor. Son 5 maçta iki takımın gol üretimi de sınırlı kaldığı için maçın 3 veya daha fazla golle bitme olasılığı %46 ile en fazla 2 gol senaryosunun (%54) gerisinde kalıyor. Bu maç, bağlamdaki eksikler ve form verisine rağmen güçlü tahmin listesi için yeterince net bir üstünlük taşımadığından listeye alınmadı.",
-      "ai_metinler": {
-        "en": "Alavés, home advantage gives them a 49% probability of being the side ahead in this match; however, the point gap between 9th and 11th place and the absence of Espanyol's Edu Expósito, Urko González and Álex Calatrava suggest this edge is not very pronounced. Since both teams' goal production has been limited over their last 5 matches, the probability of the match ending with 3 or more goals is 46%, falling short of the at most 2 goals scenario (54%). Given the missing players and the form data, this match does not show a clear enough advantage to be included in the strong prediction list, so it was not added.",
-        "es": "Alavés, con la ventaja de jugar en casa, tiene una probabilidad del 49% de ser el equipo que lleva la delantera en el partido; sin embargo, la diferencia de puntos entre el 9.º y el 11.º puesto y las ausencias de Edu Expósito, Urko González y Álex Calatrava en el Espanyol indican que esta ventaja no es muy marcada. Como en los últimos 5 partidos la producción de goles de ambos equipos ha sido limitada, la probabilidad de que el partido termine con 3 goles o más es del 46%, por debajo del escenario de como máximo 2 goles (54%). Este partido no se ha incluido en la lista de pronósticos destacados, ya que, pese a las bajas en el plantel y a los datos de forma, no presenta una superioridad lo suficientemente clara.",
-        "de": "Alavés liegt dank des Heimvorteils mit einer Wahrscheinlichkeit von 49% als Favorit in der Partie; der Punkteunterschied zwischen dem 9. und dem 11. Tabellenplatz sowie das Fehlen von Edu Expósito, Urko González und Álex Calatrava bei Espanyol zeigen jedoch, dass dieser Vorsprung nicht sehr deutlich ist. Da beide Teams in den letzten 5 Spielen auch nur begrenzt Tore erzielt haben, liegt die Wahrscheinlichkeit für 3 oder mehr Tore in dieser Partie bei 46% und damit unter dem Szenario von höchstens 2 Toren (54%). Diese Partie wurde trotz der Lücken im Kontext und der Formdaten nicht in die Liste der starken Vorhersagen aufgenommen, da der Vorsprung dafür nicht deutlich genug ist.",
-        "fr": "Alavés, grâce à l'avantage du terrain, est la équipe qui devrait l'emporter avec une probabilité de 49 %. Toutefois, l'écart de points entre la 9e et la 11e place, ainsi que l'absence d'Edu Expósito, Urko González et Álex Calatrava dans les rangs de l'Espanyol, montrent que cette supériorité n'est pas très nette. Comme la production offensive des deux équipes a été limitée au cours des 5 derniers matchs, la probabilité que la rencontre se termine par 3 buts ou plus est de 46 %, soit en dessous du scénario de au plus 2 buts (54 %). Malgré les lacunes du contexte et les données de forme, ce match n'a pas été retenu dans la liste des pronostics solides, car sa supériorité n'est pas suffisamment claire.",
-        "it": "Alavés, ev sahibi avvantaggio con una probabilità del 49% di essere la squadra in vantaggio nella partita; tuttavia, la differenza di punti tra il 9° e l'11° posto e l'assenza di Edu Expósito, Urko González e Álex Calatrava dallo Espanyol mostrano che questo vantaggio non è molto marcato. Poiché nelle ultime 5 partite la produzione di gol di entrambe le squadre è stata limitata, la probabilità che la partita finisca con 3 o più gol è del 46%, mentre lo scenario di al massimo 2 gol (54%) resta in testa. Questa partita non è stata inserita nell'elenco dei pronostici forti, perché, nonostante le lacune del contesto e i dati di forma, non presenta una superiorità abbastanza netta.",
-        "pt": "Alavés, mandante, tem uma probabilidade de 49% de ser o lado que está à frente na partida; porém, a diferença de pontos entre a 9ª e a 11ª posição e a ausência de Edu Expósito, Urko González e Álex Calatrava no Espanyol mostram que essa vantagem não é muito marcante. Como a produção de gols das duas equipes ficou limitada nos últimos 5 jogos, a probabilidade de a partida terminar com 3 ou mais gols é de 46%, ficando abaixo do cenário de no máximo 2 gols, com 54%. Este jogo não foi incluído na lista de previsões fortes, pois, apesar das lacunas no contexto e dos dados de forma, não apresenta uma vantagem clara o suficiente para isso."
-      },
-      "gercek_sonuc": "X",
-      "skor": "2-2",
-      "toplam_gol": 4,
-      "tuttu": false,
-      "alt_ust_tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "7a3763ed676aa657abff78f841bb851c",
-      "lig": "soccer_italy_serie_a",
-      "ev_sahibi": "Bologna",
-      "deplasman": "AS Roma",
-      "baslama_utc": "2026-12-04T19:45:00Z",
-      "olasiliklar": {
-        "1": 0.1902,
-        "X": 0.2345,
-        "2": 0.5752
-      },
-      "tahmin": "2",
-      "guven": 0.3407,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5699,
-          "alt": 0.4301
-        },
-        "tahmin": "ust",
-        "guven": 0.1398,
-        "kaynak_sayisi": 14
-      },
-      "ai_metin": "Bologna'nın evinde AS Roma'ya karşı belirgin bir deplasman favorisi var: Roma'nın kazanma olasılığı %58, Bologna'nın %19. Roma ligde lidere yalnızca 2 puan geride ve son 5 maçında 16 gol atarak ciddi bir hücum formunda; Bologna ise ev sahibi olarak son 3 maçta yalnızca 4 gol atabildi. Bu tablo, maçın bir hayli açık ve gollü geçebileceğini de düşündürüyor; 3 veya daha fazla gol %57 olasılıkla. Bu maç güçlü tahmin listesinde yer alıyor çünkü olasılık seçim aralığında ve eleme koşullarının hiçbiri geçerli değil.",
-      "ai_metinler": {
-        "en": "Bologna has a clear away favourite status at home against AS Roma: Roma's probability of winning is 58%, Bologna's is 19%. Roma are just 2 points behind the league leaders and are in serious attacking form, scoring 16 goals in their last 5 matches, while Bologna managed only 4 goals in their last 3 home matches. This picture also suggests the match could be quite open and high-scoring; 3 or more goals has a 57% probability. This match appears on the strong-prediction list because the probability falls within the selection range and none of the exclusion conditions apply.",
-        "es": "El Bologna jugará en casa contra la AS Roma, pero el equipo visitante es claramente favorito: la probabilidad de victoria de la Roma es del 58%, frente al 19% del Bologna. La Roma está a solo 2 puntos del líder de la liga y atraviesa un gran momento ofensivo, con 16 goles en sus últimos 5 partidos; el Bologna, por su parte, solo ha marcado 4 goles en sus últimos 3 partidos como local. Este panorama también sugiere que el encuentro podría ser abierto y con muchos goles: la probabilidad de 3 goles o más es del 57%. Este partido figura en la lista de pronósticos destacados porque la probabilidad está dentro del rango de selección y no se cumple ninguna de las condiciones de exclusión.",
-        "de": "Bologna hat im eigenen Stadion einen klaren Auswärtsfavoriten gegen AS Rom: Die Wahrscheinlichkeit eines Sieges für Rom liegt bei 58%, die für Bologna bei 19%. Rom liegt in der Liga nur 2 Punkte hinter dem Tabellenführer und befindet sich mit 16 erzielten Toren in den letzten 5 Spielen in starker Offensivform; Bologna konnte als Gastgeber in den letzten 3 Spielen nur 4 Tore erzielen. Dieses Bild deutet zudem darauf hin, dass die Partie offen verlaufen und torreich werden könnte; 3 oder mehr Tore haben eine Wahrscheinlichkeit von 57%. Diese Begegnung steht auf der Liste der starken Einschätzungen, weil die Wahrscheinlichkeit im Auswahlbereich liegt und keine der Ausschlussbedingungen zutrifft.",
-        "fr": "Bologne jouant à domicile face à l'AS Rome, Rome est nettement favorite à l'extérieur : la probabilité de victoire de Rome est de 58 %, celle de Bologne de 19 %. Rome n'est qu'à 2 points du leader du championnat et affiche une forme offensive solide, avec 16 buts marqués lors de ses 5 derniers matchs ; Bologne, de son côté, n'a inscrit que 4 buts en 3 matchs à domicile. Ce tableau laisse aussi penser que la rencontre pourrait être ouverte et riche en buts : la probabilité de 3 buts ou plus est de 57 %. Ce match figure dans la liste des pronostics forts, car la probabilité se situe dans la plage de sélection et aucune des conditions d'exclusion n'est remplie.",
-        "it": "Bologna ospita la AS Roma e, in trasferta, la Roma è nettamente favorita: probabilità di vittoria della Roma del 58%, quella del Bologna del 19%. La Roma è a soli 2 punti dalla vetta della classifica e nelle ultime 5 partite ha segnato 16 gol, mostrando una forma offensiva davvero solida; il Bologna, invece, in casa nelle ultime 3 partite ha segnato appena 4 gol. Il quadro lascia anche intravedere una partita piuttosto aperta e ricca di reti: probabilità del 57% di 3 o più gol. Questa partita compare nell'elenco dei pronostici forti perché la probabilità rientra nell'intervallo selezionato e nessuna delle condizioni di esclusione si applica.",
-        "pt": "O Bologna, jogando em casa, tem um claro favoritismo de visitante contra a AS Roma: a probabilidade de vitória da Roma é de 58%, e a do Bologna, de 19%. A Roma está apenas 2 pontos atrás do líder da liga e, nos últimos 5 jogos, marcou 16 gols, mostrando uma forma ofensiva consistente; já o Bologna, como mandante, conseguiu marcar apenas 4 gols nos últimos 3 jogos. Esse cenário também sugere que a partida pode ser bastante aberta e com muitos gols: a probabilidade de 3 gols ou mais é de 57%. Este jogo está na lista de palpites fortes porque a probabilidade está dentro da faixa de seleção e nenhuma das condições de eliminação se aplica."
-      },
-      "gercek_sonuc": "1",
-      "skor": "1-0",
-      "toplam_gol": 1,
-      "tuttu": false,
-      "alt_ust_tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
-      "lig": "soccer_france_ligue_one",
-      "ev_sahibi": "Toulouse",
-      "deplasman": "Paris Saint Germain",
-      "baslama_utc": "2026-12-04T19:45:00Z",
-      "olasiliklar": {
-        "1": 0.1488,
-        "X": 0.1923,
-        "2": 0.6589
-      },
-      "tahmin": "2",
-      "guven": 0.4666,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.6619,
-          "alt": 0.3381
-        },
-        "tahmin": "ust",
-        "guven": 0.3238,
-        "kaynak_sayisi": 3
-      },
-      "ai_metin": "Paris Saint Germain deplasmanda belirgin favori: %66 kazanma olasılığı ve son 5 deplasman maçını kazanmış olması, PSG'nin üstünlüğünü net gösteriyor. Ligin lideri olarak 29 puanla önde olan PSG'ye karşı Toulouse, 10. sırada ve lideri 12 puan geriden izliyor, bu da ev sahibinin sınırlı bir dengesi olduğunu düşündürüyor. Her iki takımın son maçlarındaki gol sayısı yüksek olduğundan 3 veya daha fazla gol olasılığı %66 olarak öne çıkıyor. Bu maç, bağlamdaki veriler ve geçmiş isabet oranı göz önüne alındığında güçlü tahmin listesine dahil edilmiştir.",
-      "ai_metinler": {
-        "en": "Paris Saint Germain is the clear favourite on the road: a 66% probability of winning, along with having won their last 5 away matches, points to PSG's superiority. Leading the league with 29 points, PSG face Toulouse, who sit 10th and 12 points behind the leaders, which suggests the home side has limited balance. Since both teams have scored heavily in their recent matches, a probability of 66% for 3 or more goals stands out. Given the data in context and the historical hit rate, this match has been included in the strong selections list.",
-        "es": "PSG es el claro favorito como visitante: una probabilidad de victoria del 66% y el hecho de haber ganado sus últimos 5 partidos como visitante muestran claramente su superioridad. Como líder de la liga con 29 puntos, PSG se sitúa por delante del Toulouse, que ocupa el 10.º puesto y está 12 puntos por detrás del líder, lo que sugiere que el equipo local tiene un equilibrio limitado. Dado que ambos equipos han registrado un número alto de goles en sus últimos partidos, la probabilidad de 3 goles o más destaca con un 66%. Este partido se ha incluido en la lista de pronósticos sólidos, teniendo en cuenta los datos del contexto y la tasa de acierto anterior.",
-        "de": "PSG ist auswärts klarer Favorit: Die Siegwahrscheinlichkeit liegt bei 66%, und dass PSG die letzten 5 Auswärtsspiele gewonnen hat, unterstreicht die Überlegenheit deutlich. Als Tabellenführer mit 29 Punkten steht PSG vorne, während Toulouse auf Platz 10 liegt und 12 Punkte hinter dem Spitzenreiter zurückliegt, was auf ein begrenztes Gleichgewicht des Gastgebers hindeutet. Da beide Mannschaften in ihren letzten Spielen viele Tore erzielt haben, sticht die Wahrscheinlichkeit für 3 oder mehr Tore mit 66% hervor. Dieses Spiel wurde unter Berücksichtigung der Daten im Kontext und der bisherigen Trefferquote in die Liste der starken Vorhersagen aufgenommen.",
-        "fr": "Paris Saint-Germain est nettement favori à l'extérieur : une probabilité de victoire de 66 % et une série de 5 victoires consécutives en déplacement soulignent clairement la supériorité du PSG. Leader du championnat avec 29 points, le PSG affronte Toulouse, classé 10e, qui accuse un retard de 12 points sur le leader, ce qui laisse penser que l'équipe locale dispose d'un équilibre limité. Les deux équipes ayant marqué beaucoup de buts lors de leurs derniers matchs, la probabilité de 3 buts ou plus ressort à 66 %. Compte tenu des données du contexte et du taux de réussite passé, cette rencontre a été retenue dans la liste des pronostics solides.",
-        "it": "Paris Saint Germain è nettamente favorito in trasferta: una probabilità di vittoria del 66% e il fatto di aver vinto le ultime 5 partite in trasferta evidenziano chiaramente la superiorità del PSG. Il PSG, primo in classifica con 29 punti, è davanti al Toulouse, che occupa il 10° posto e si trova 12 punti dal leader, il che suggerisce un equilibrio limitato per la squadra di casa. Poiché entrambe le squadre hanno segnato molti gol nelle ultime partite, la probabilità di 3 o più gol emerge con un 66%. Questa partita è stata inclusa nell'elenco delle previsioni più solide, tenendo conto dei dati del contesto e del tasso di successo passato.",
-        "pt": "Paris Saint Germain é claramente o favorito como visitante: 66% de probabilidade de vitória e a vitória nos últimos 5 jogos fora de casa mostram com clareza a superioridade do PSG. Líder do campeonato com 29 pontos, o PSG está 12 pontos à frente do Toulouse, que ocupa a 10ª posição, o que sugere que o mandante tem um equilíbrio limitado. Como ambas as equipes marcaram muitos gols nas últimas partidas, a probabilidade de 3 ou mais gols aparece em destaque com 66%. Considerando os dados do contexto e a taxa de acerto anterior, este jogo foi incluído na lista de previsões fortes."
-      },
-      "gercek_sonuc": "2",
-      "skor": "0-2",
       "toplam_gol": 2,
       "tuttu": true,
       "alt_ust_tuttu": false,
