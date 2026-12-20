@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-20T14:30:50Z",
+  "fetched_at_utc": "2026-12-20T17:30:49Z",
   "league": "soccer_netherlands_eredivisie",
   "endpoint": "espn/ned.1/scoreboard",
   "params": {
@@ -28,6 +28,50 @@
       "kaynak": "espn",
       "espn_id": "401875506",
       "espn_mac": "NEC Nijmegen - ADO Den Haag",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "9900b61fc793825ddc8148f9efeb34ea",
+      "sport_key": "soccer_netherlands_eredivisie",
+      "commence_time": "2026-12-20T13:30:00Z",
+      "completed": true,
+      "home_team": "Feyenoord",
+      "away_team": "FC Twente Enschede",
+      "scores": [
+        {
+          "name": "Feyenoord",
+          "score": "1"
+        },
+        {
+          "name": "FC Twente Enschede",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875509",
+      "espn_mac": "Feyenoord Rotterdam - FC Twente",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "f899fb2ee707e3a74b06585d50c49aab",
+      "sport_key": "soccer_netherlands_eredivisie",
+      "commence_time": "2026-12-20T13:30:00Z",
+      "completed": true,
+      "home_team": "SC Cambuur",
+      "away_team": "Groningen",
+      "scores": [
+        {
+          "name": "SC Cambuur",
+          "score": "1"
+        },
+        {
+          "name": "Groningen",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875504",
+      "espn_mac": "SC Cambuur - FC Groningen",
       "espn_benzerlik": 1.0
     }
   ]

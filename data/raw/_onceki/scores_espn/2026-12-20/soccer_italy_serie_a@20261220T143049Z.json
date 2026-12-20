@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-20T14:30:49Z",
+  "league": "soccer_italy_serie_a",
+  "endpoint": "espn/ita.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-20"
+    ]
+  },
+  "response": [
+    {
+      "id": "14c4687a6704cdfd2e1fbec6e1830d9d",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-20T11:30:00Z",
+      "completed": true,
+      "home_team": "Fiorentina",
+      "away_team": "Bologna",
+      "scores": [
+        {
+          "name": "Fiorentina",
+          "score": "1"
+        },
+        {
+          "name": "Bologna",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874836",
+      "espn_mac": "Fiorentina - Bologna",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

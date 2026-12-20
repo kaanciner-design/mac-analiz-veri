@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-20T14:30:50Z",
+  "league": "soccer_netherlands_eredivisie",
+  "endpoint": "espn/ned.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-20"
+    ]
+  },
+  "response": [
+    {
+      "id": "cfd920b2d2ab74a4aca0d260556fd330",
+      "sport_key": "soccer_netherlands_eredivisie",
+      "commence_time": "2026-12-20T11:15:00Z",
+      "completed": true,
+      "home_team": "NEC Nijmegen",
+      "away_team": "ADO Den Haag",
+      "scores": [
+        {
+          "name": "NEC Nijmegen",
+          "score": "3"
+        },
+        {
+          "name": "ADO Den Haag",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875506",
+      "espn_mac": "NEC Nijmegen - ADO Den Haag",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

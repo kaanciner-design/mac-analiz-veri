@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-20T14:30:49Z",
+  "fetched_at_utc": "2026-12-20T17:30:48Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -28,6 +28,50 @@
       "kaynak": "espn",
       "espn_id": "401874836",
       "espn_mac": "Fiorentina - Bologna",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "e00b62b544ba4129ded230c9b0070d16",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-20T14:00:00Z",
+      "completed": true,
+      "home_team": "Torino",
+      "away_team": "Cagliari",
+      "scores": [
+        {
+          "name": "Torino",
+          "score": "1"
+        },
+        {
+          "name": "Cagliari",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874785",
+      "espn_mac": "Torino - Cagliari",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "3696f180e157affafd42bcf81e2e1f5f",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-20T14:00:00Z",
+      "completed": true,
+      "home_team": "Venezia",
+      "away_team": "Monza",
+      "scores": [
+        {
+          "name": "Venezia",
+          "score": "1"
+        },
+        {
+          "name": "Monza",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875118",
+      "espn_mac": "Venezia - Monza",
       "espn_benzerlik": 1.0
     }
   ]

@@ -1,0 +1,78 @@
+{
+  "fetched_at_utc": "2026-12-20T17:30:48Z",
+  "league": "soccer_epl",
+  "endpoint": "espn/eng.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-20"
+    ]
+  },
+  "response": [
+    {
+      "id": "e659a79df5633ddadf312a6330fbc67b",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-20T14:00:00Z",
+      "completed": true,
+      "home_team": "Brighton and Hove Albion",
+      "away_team": "Ipswich Town",
+      "scores": [
+        {
+          "name": "Brighton and Hove Albion",
+          "score": "4"
+        },
+        {
+          "name": "Ipswich Town",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878739",
+      "espn_mac": "Brighton & Hove Albion - Ipswich Town",
+      "espn_benzerlik": 0.95
+    },
+    {
+      "id": "d77966ec6ba0c8de6c15541c939b1485",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-20T14:00:00Z",
+      "completed": true,
+      "home_team": "Sunderland",
+      "away_team": "Crystal Palace",
+      "scores": [
+        {
+          "name": "Sunderland",
+          "score": "2"
+        },
+        {
+          "name": "Crystal Palace",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878738",
+      "espn_mac": "Sunderland - Crystal Palace",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "4f187b95a94aa710c1110225c05a7313",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-20T14:00:00Z",
+      "completed": true,
+      "home_team": "Nottingham Forest",
+      "away_team": "Everton",
+      "scores": [
+        {
+          "name": "Nottingham Forest",
+          "score": "2"
+        },
+        {
+          "name": "Everton",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879198",
+      "espn_mac": "Nottingham Forest - Everton",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

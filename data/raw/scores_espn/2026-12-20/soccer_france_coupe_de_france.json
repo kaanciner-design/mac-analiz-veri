@@ -1,0 +1,101 @@
+{
+  "fetched_at_utc": "2026-12-20T17:30:49Z",
+  "league": "soccer_france_coupe_de_france",
+  "endpoint": "espn/fra.coupe_de_france/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-19",
+      "2026-12-20"
+    ]
+  },
+  "response": [
+    {
+      "id": "5185e595e213394b9166e2b8d51dd287",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-20T13:45:00Z",
+      "completed": true,
+      "home_team": "Valenciennes",
+      "away_team": "Lille",
+      "scores": [
+        {
+          "name": "Valenciennes",
+          "score": "1"
+        },
+        {
+          "name": "Lille",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937596",
+      "espn_mac": "Valenciennes - Lille",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "eb74f4925b098c7942bba0bcfea08168",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-20T13:45:00Z",
+      "completed": true,
+      "home_team": "Lyon",
+      "away_team": "Nancy",
+      "scores": [
+        {
+          "name": "Lyon",
+          "score": "2"
+        },
+        {
+          "name": "Nancy",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937584",
+      "espn_mac": "Lyon - AS Nancy Lorraine",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "403d730a9de8f9a62d749c1d4e85edfa",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-20T13:45:00Z",
+      "completed": true,
+      "home_team": "US Castanet",
+      "away_team": "Marseille",
+      "scores": [
+        {
+          "name": "US Castanet",
+          "score": "0"
+        },
+        {
+          "name": "Marseille",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937566",
+      "espn_mac": "Castanet - Marseille",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "a85ed111c9bb30d510c1ad79ca69b038",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-20T13:45:00Z",
+      "completed": true,
+      "home_team": "Paris FC",
+      "away_team": "Sochaux",
+      "scores": [
+        {
+          "name": "Paris FC",
+          "score": "2"
+        },
+        {
+          "name": "Sochaux",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937599",
+      "espn_mac": "Paris FC - Sochaux",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
