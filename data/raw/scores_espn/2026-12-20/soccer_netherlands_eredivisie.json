@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-20T19:30:56Z",
+  "fetched_at_utc": "2026-12-20T21:30:49Z",
   "league": "soccer_netherlands_eredivisie",
   "endpoint": "espn/ned.1/scoreboard",
   "params": {
@@ -94,6 +94,28 @@
       "kaynak": "espn",
       "espn_id": "401875507",
       "espn_mac": "Go Ahead Eagles - Ajax Amsterdam",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "64ebd69afb820c20cacf734c23e4325e",
+      "sport_key": "soccer_netherlands_eredivisie",
+      "commence_time": "2026-12-20T19:00:00Z",
+      "completed": true,
+      "home_team": "PSV Eindhoven",
+      "away_team": "FC Zwolle",
+      "scores": [
+        {
+          "name": "PSV Eindhoven",
+          "score": "1"
+        },
+        {
+          "name": "FC Zwolle",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875505",
+      "espn_mac": "PSV Eindhoven - PEC Zwolle",
       "espn_benzerlik": 1.0
     }
   ]

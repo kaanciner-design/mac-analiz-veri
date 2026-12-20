@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-20T19:30:56Z",
+  "league": "soccer_germany_bundesliga",
+  "endpoint": "espn/ger.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-20"
+    ]
+  },
+  "response": [
+    {
+      "id": "ee0009f28c6f14f1b2a19ced97417757",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-20T14:30:00Z",
+      "completed": true,
+      "home_team": "SC Freiburg",
+      "away_team": "VfB Stuttgart",
+      "scores": [
+        {
+          "name": "SC Freiburg",
+          "score": "2"
+        },
+        {
+          "name": "VfB Stuttgart",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884697",
+      "espn_mac": "SC Freiburg - VfB Stuttgart",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "2e239394231e332cde58e71075761dab",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-20T16:30:00Z",
+      "completed": true,
+      "home_team": "Union Berlin",
+      "away_team": "TSG Hoffenheim",
+      "scores": [
+        {
+          "name": "Union Berlin",
+          "score": "1"
+        },
+        {
+          "name": "TSG Hoffenheim",
+          "score": "5"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884694",
+      "espn_mac": "1. FC Union Berlin - TSG Hoffenheim",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

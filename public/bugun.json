@@ -1,6 +1,6 @@
 {
-  "guncelleme_utc": "2026-12-20T20:30:48Z",
-  "mac_sayisi": 8,
+  "guncelleme_utc": "2026-12-20T21:30:49Z",
+  "mac_sayisi": 9,
   "maclar": [
     {
       "mac_id": "9fbf405130be6425fe8c14643dcee1bd",
@@ -1166,53 +1166,120 @@
       "baglam": null,
       "secim": null,
       "ucretsiz": false
+    },
+    {
+      "mac_id": "4f1841a9aef77583f8479fb1c91b014b",
+      "lig": "soccer_portugal_primeira_liga",
+      "ev_sahibi": "Sporting Lisbon",
+      "deplasman": "Estoril",
+      "baslama_utc": "2026-12-22T20:45:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-08",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "AS Roma",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Manchester United",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-03",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Shakhtar Donetsk",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-10-21",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "LASK",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-10-13",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "RC Lens",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 7,
+            "yenilen": 5,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 4,
+            "yenilen": 5,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 3,
+            "galibiyet": 2,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 3,
+            "yenilen": 0,
+            "ust25": 0
+          }
+        },
+        "deplasman": null
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-18T05:37:26Z",
+        "son_utc": "2026-12-20T05:37:26Z",
+        "ilk": {
+          "1": 0.8136,
+          "X": 0.1212,
+          "2": 0.0652
+        },
+        "son": {
+          "1": 0.8161,
+          "X": 0.1168,
+          "2": 0.0672
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
     "gunler": [
-      {
-        "tarih": "2026-12-20",
-        "maclar": [
-          {
-            "mac_id": "5dd4f6ee8660a9ec7b9d8589e05269b7",
-            "lig": "soccer_france_coupe_de_france",
-            "ev_sahibi": "VSJB FC",
-            "deplasman": "AS Monaco",
-            "baslama_utc": "2026-12-20T16:30:00Z",
-            "tahmin": "2",
-            "olasilik": 0.9236,
-            "guven": 0.868,
-            "skor": "0-6",
-            "tuttu": true
-          },
-          {
-            "mac_id": "403d730a9de8f9a62d749c1d4e85edfa",
-            "lig": "soccer_france_coupe_de_france",
-            "ev_sahibi": "US Castanet",
-            "deplasman": "Marseille",
-            "baslama_utc": "2026-12-20T13:45:00Z",
-            "tahmin": "2",
-            "olasilik": 0.8759,
-            "guven": 0.7941,
-            "skor": "0-5",
-            "tuttu": true
-          },
-          {
-            "mac_id": "64ebd69afb820c20cacf734c23e4325e",
-            "lig": "soccer_netherlands_eredivisie",
-            "ev_sahibi": "PSV Eindhoven",
-            "deplasman": "FC Zwolle",
-            "baslama_utc": "2026-12-20T19:00:00Z",
-            "tahmin": "1",
-            "olasilik": 0.8598,
-            "guven": 0.7705,
-            "skor": null,
-            "tuttu": null
-          }
-        ],
-        "tutan": 2,
-        "sonuclanan": 2
-      },
       {
         "tarih": "2026-12-21",
         "maclar": [
@@ -1258,174 +1325,57 @@
       }
     ],
     "dun": {
-      "tarih": "2026-12-19",
+      "tarih": "2026-12-20",
       "maclar": [
         {
-          "mac_id": "a90601b768f09fe6c95f4fbf5ff895cb",
+          "mac_id": "5dd4f6ee8660a9ec7b9d8589e05269b7",
           "lig": "soccer_france_coupe_de_france",
-          "ev_sahibi": "La Saint-Pierre Milizac",
-          "deplasman": "Paris Saint Germain",
-          "baslama_utc": "2026-12-19T20:00:00Z",
+          "ev_sahibi": "VSJB FC",
+          "deplasman": "AS Monaco",
+          "baslama_utc": "2026-12-20T16:30:00Z",
           "tahmin": "2",
-          "olasilik": 0.9356,
-          "guven": 0.8931,
+          "olasilik": 0.9236,
+          "guven": 0.868,
           "skor": "0-6",
           "tuttu": true
         },
         {
-          "mac_id": "0fe3f3a0db484ba132d4aa84557f0064",
+          "mac_id": "403d730a9de8f9a62d749c1d4e85edfa",
           "lig": "soccer_france_coupe_de_france",
-          "ev_sahibi": "Cosne UCS",
-          "deplasman": "Auxerre",
-          "baslama_utc": "2026-12-19T17:00:00Z",
+          "ev_sahibi": "US Castanet",
+          "deplasman": "Marseille",
+          "baslama_utc": "2026-12-20T13:45:00Z",
           "tahmin": "2",
-          "olasilik": 0.9052,
-          "guven": 0.844,
-          "skor": "0-0",
-          "tuttu": false
+          "olasilik": 0.8759,
+          "guven": 0.7941,
+          "skor": "0-5",
+          "tuttu": true
         },
         {
-          "mac_id": "c12d606772a0fb6a8391f1fb99b89f91",
-          "lig": "soccer_spain_la_liga",
-          "ev_sahibi": "Barcelona",
-          "deplasman": "Real Sociedad",
-          "baslama_utc": "2026-12-19T20:00:00Z",
+          "mac_id": "64ebd69afb820c20cacf734c23e4325e",
+          "lig": "soccer_netherlands_eredivisie",
+          "ev_sahibi": "PSV Eindhoven",
+          "deplasman": "FC Zwolle",
+          "baslama_utc": "2026-12-20T19:00:00Z",
           "tahmin": "1",
-          "olasilik": 0.867,
-          "guven": 0.7834,
-          "skor": "3-0",
+          "olasilik": 0.8598,
+          "guven": 0.7705,
+          "skor": "1-0",
           "tuttu": true
         }
       ],
-      "tutan": 2,
+      "tutan": 3,
       "sonuclanan": 3
     },
     "genel": {
-      "gun": 33,
-      "tam_isabet_gun": 18,
-      "tahmin": 99,
-      "tutan": 77
+      "gun": 34,
+      "tam_isabet_gun": 19,
+      "tahmin": 102,
+      "tutan": 80
     }
   },
   "analiz_uclu": {
     "gunler": [
-      {
-        "tarih": "2026-12-20",
-        "secimler": [
-          {
-            "mac_id": "62a071dd8ec7c330800083b0cec9f74c",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Arsenal",
-            "deplasman": "Manchester United",
-            "baslama_utc": "2026-12-20T16:30:00Z",
-            "kod": "ust",
-            "olasilik": 0.6745,
-            "gerekce": "Arsenal'in ligdeki liderliği ve Manchester United'ın küme hattındaki mücadelesi, yüksek tempolu bir maç ve bol gol beklentisini destekliyor. İki takımın da gol atma olasılığı yüksek.",
-            "gerekce_ceviri": {
-              "en": "Arsenal's lead in the league and Manchester United's fight in the relegation zone support the expectation of a high-tempo match with plenty of goals. The probability that both teams score is high.",
-              "es": "El liderato del Arsenal en la liga y la lucha del Manchester United en la zona de clasificación respaldan la expectativa de un partido de ritmo alto y muchos goles. La probabilidad de que ambos equipos marquen es elevada.",
-              "de": "Arsenals Tabellenführung in der Liga und der Kampf von Manchester United im Abstiegsbereich sprechen für ein temporeiches Spiel mit reichlich Toren. Die Wahrscheinlichkeit, dass beide Mannschaften treffen, ist hoch.",
-              "fr": "Le leadership d'Arsenal en championnat et la lutte de Manchester United pour éviter la zone de relégation laissent présager un match à rythme soutenu et riche en buts. La probabilité que les deux équipes marquent est élevée.",
-              "it": "L'attuale leadership dell'Arsenal in campionato e la lotta del Manchester United per la salvezza suggeriscono una partita ad alto ritmo e con molte reti attese. La probabilità che entrambe le squadre segnino è elevata.",
-              "pt": "A liderança do Arsenal na liga e a luta do Manchester United para sair da zona de rebaixamento sugerem uma partida de ritmo intenso e com muitos gols. As duas equipes têm alta probabilidade de marcar."
-            },
-            "skor": "3-2",
-            "tuttu": true
-          },
-          {
-            "mac_id": "132facbf6ef2a7f8791d6a0b23353b2e",
-            "lig": "soccer_turkey_super_league",
-            "ev_sahibi": "Besiktas JK",
-            "deplasman": "Çaykur Rizespor",
-            "baslama_utc": "2026-12-20T16:00:00Z",
-            "kod": "ust",
-            "olasilik": 0.6096,
-            "gerekce": "Beşiktaş'ın evindeki etkili performansı ve Rizespor'un son maçlardaki gol yollarındaki başarısı, gollü bir mücadeleye işaret ediyor. Beşiktaş'ın namağlup serisini sürdürme motivasyonu da etkili.",
-            "gerekce_ceviri": {
-              "en": "Beşiktaş's strong home performance and Rizespor's success in finding the net in recent matches point to a high-scoring contest. Beşiktaş's motivation to extend their unbeaten run is also a significant factor.",
-              "es": "El rendimiento eficaz de Beşiktaş en su estadio y el buen momento goleador de Rizespor en los últimos partidos apuntan a un encuentro con goles. La motivación de Beşiktaş por mantener su racha sin derrotas también es un factor importante.",
-              "de": "Beşiktaş' ın evindeki etkili Leistung und Rizespors Torerfolg in den letzten Spielen deuten auf ein torreiches Duell hin. Auch Beşiktaş' Motivation, seine ungeschlagene Serie fortzusetzen, spielt eine wichtige Rolle.",
-              "fr": "La performance solide de Beşiktaş à domicile et la réussite de Rizespor dans ses récentes rencontres laissent présager une rencontre riche en buts. La motivation de Beşiktaş à prolonger sa série sans défaite joue également un rôle important.",
-              "it": "La solida prestazione del Beşiktaş in casa e il rendimento offensivo del Rizespor nelle ultime partite lasciano presagire una sfida ricca di reti. Anche la motivazione del Beşiktaş a prolungare la sua serie di risultati utili gioca un ruolo importante.",
-              "pt": "O desempenho eficiente do Beşiktaş em casa e o sucesso do Rizespor nas últimas partidas em termos de gols apontam para um confronto com muitos gols. A motivação do Beşiktaş para manter sua sequência invicta também é um fator relevante."
-            },
-            "skor": "3-0",
-            "tuttu": true
-          },
-          {
-            "mac_id": "f39ad3b2d7ee539f8c661ce41b931a29",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Deportivo La Coruña",
-            "deplasman": "Real Madrid",
-            "baslama_utc": "2026-12-20T20:00:00Z",
-            "kod": "ust",
-            "olasilik": 0.6791,
-            "gerekce": "Real Madrid'in gol yollarındaki etkinliği ve Deportivo'nun son maçlardaki skorları, gollü bir maç beklentisini güçlendiriyor. Real Madrid'in lider takibi motivasyonu da skora yansıyabilir.",
-            "gerekce_ceviri": {
-              "en": "Real Madrid's effectiveness in front of goal and Deportivo's scores in recent matches strengthen the expectation of a high-scoring game. Real Madrid's motivation in pursuing the league lead may also be reflected in the scoreline.",
-              "es": "El dinamismo de Real Madrid en las vías de gol y los marcadores recientes del Deportivo fortalecen la expectativa de un partido con goles. El interés del Real Madrid por mantenerse en la pelea por el liderato también podría reflejarse en el marcador.",
-              "de": "Die Offensivstärke von Real Madrid und die Torbilanz von Deportivo in den letzten Spielen stärken die Erwartung eines torreichen Spiels. Der Kampf von Real Madrid um die Tabellenspitze könnte sich ebenfalls auf das Ergebnis auswirken.",
-              "fr": "L'efficacité de Real Madrid dans les trajectoires de tir et les scores récents de Deportivo renforcent l'attente d'un match riche en buts. La course au titre que mène Real Madrid pourrait également se refléter dans le score.",
-              "it": "Lo spiccata efficacia di Real Madrid in fase offensiva e i risultati recenti del Deportivo rafforzano l'aspettativa di una partita ricca di gol. La corsa del Real Madrid alla vetta della classifica potrebbe anche riflettersi sul punteggio.",
-              "pt": "O ataque do Real Madrid nas jogadas de gol e os placares recentes do Deportivo reforçam a expectativa de uma partida com muitos gols. A busca do Real Madrid pela liderança também pode se refletir no placar."
-            },
-            "skor": null,
-            "tuttu": null
-          }
-        ],
-        "elenenler": [
-          {
-            "mac_id": "e659a79df5633ddadf312a6330fbc67b",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Brighton and Hove Albion",
-            "deplasman": "Ipswich Town",
-            "baslama_utc": "2026-12-20T14:00:00Z",
-            "neden": "Brighton'daki çok sayıda sakatlık ve şüpheli oyuncu, maçın gidişatını ve skorunu belirsizleştiriyor. Ipswich'in küme hattında olması da sürprizlere açık bir zemin hazırlıyor.",
-            "neden_ceviri": {
-              "en": "Brighton's numerous injuries and doubtful players make the course and score of the match uncertain. Ipswich having a strong presence in the attacking line also sets the stage for surprises.",
-              "es": "Las numerosas lesiones y los jugadores en duda en el Brighton hacen que el desarrollo del partido y el marcador sean inciertos. Además, la presencia de Ipswich en su línea de ataque prepara un escenario abierto a sorpresas.",
-              "de": "Die zahlreichen Verletzungen und fraglichen Einsätze bei Brighton machen den Verlauf und das Ergebnis der Partie ungewiss. Dass Ipswich in der Abwehrreihe ebenfalls Ausfälle hat, bereitet zudem einen Boden für Überraschungen.",
-              "fr": "Les nombreuses blessures et les joueurs incertains de Brighton rendent incertains le déroulement du match et le score. La présence de Ipswich dans le secteur de la relégation prépare également un terrain propice aux surprises.",
-              "it": "Le numerose assenze per infortunio e i giocatori in dubbio nel Brighton rendono incerto l'andamento della partita e del punteggio. Anche la presenza dell'Ipswich nella zona retrocessione prepara un terreno aperto a sorprese.",
-              "pt": "Os muitos desfalques e jogadores em dúvida do Brighton tornam incerto o rumo da partida e o placar. A presença do Ipswich na zona de rebaixamento também cria um cenário aberto a surpresas."
-            }
-          },
-          {
-            "mac_id": "28bfbdee12aebdbb2d7447d3b355f1ef",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Rayo Vallecano",
-            "deplasman": "Málaga",
-            "baslama_utc": "2026-12-20T13:00:00Z",
-            "neden": "Rayo Vallecano'nun son haftalardaki form düşüklüğü ve Malaga'nın galibiyet hasreti, maçın sonucunu tahmin etmeyi zorlaştırıyor. İki takımın da kupa maçı yorgunluğu da etkili olabilir.",
-            "neden_ceviri": {
-              "en": "Rayo Vallecano's poor form in recent weeks and Malaga's winless streak make it difficult to predict the outcome of this match. Both teams' fatigue from cup match schedules could also play a significant role.",
-              "es": "La mala forma de Rayo Vallecano en las últimas semanas y la racha sin victorias de Málaga hacen que sea difícil predecir el resultado del partido. El cansancio por el partido de copa también podría influir en ambos equipos.",
-              "de": "Die schwache Form von Rayo Vallecano in den letzten Wochen und die Siegesflaute von Malaga erschweren es, den Ausgang des Spiels vorherzusagen. Auch die Belastung durch Pokalspiele könnte bei beiden Mannschaften eine Rolle spielen.",
-              "fr": "La méforme récente de Rayo Vallecano et la série sans victoire de Malaga rendent le pronostic du résultat difficile à établir. La fatigue liée aux matchs de coupe pourrait également peser sur les deux équipes.",
-              "it": "La recente flessione di forma del Rayo Vallecano e la lunga attesa di una vittoria del Málaga rendono difficile prevedere l'esito della partita. Anche la stanchezza accumulata per la partita di coppa potrebbe far sentire il suo peso su entrambe le squadre.",
-              "pt": "A forma em queda do Rayo Vallecano nas últimas semanas e a longa seca de vitórias do Málaga tornam o resultado da partida difícil de prever. O desgaste de jogos de copa também pode ter influência sobre as duas equipes."
-            }
-          },
-          {
-            "mac_id": "2e239394231e332cde58e71075761dab",
-            "lig": "soccer_germany_bundesliga",
-            "ev_sahibi": "Union Berlin",
-            "deplasman": "TSG Hoffenheim",
-            "baslama_utc": "2026-12-20T16:30:00Z",
-            "neden": "Union Berlin'in uzun süreli galibiyet hasreti ve Hoffenheim'ın orta sıralardaki konumu, maçın motivasyonunu ve skorunu öngörmeyi zorlaştırıyor. Sakat ve cezalı oyuncu listeleri de belirsizlik yaratıyor.",
-            "neden_ceviri": {
-              "en": "Union Berlin's long winless streak and Hoffenheim's mid-table position make it difficult to predict the motivation and the score of this match. Injury and suspension lists also add to the uncertainty.",
-              "es": "La prolongada racha sin victorias del Union Berlín y la posición intermedia del Hoffenheim dificultan predecir la motivación y el marcador del partido. Las listas de lesionados y sancionados también generan incertidumbre.",
-              "de": "Union Berlins lange Durststrecke ohne Sieg und die Platzierung der TSG Hoffenheim im Mittelfeld machen es schwer, die Motivation und das Ergebnis dieses Spiels vorherzusagen. Auch die Verletzten- und Sperrlisten sorgen für Unsicherheit.",
-              "fr": "Le long manque de victoires d'Union Berlin et la position de Hoffenheim au milieu de classement rendent difficile la prévision de la motivation et du score de ce match. Les listes de blessés et de suspendus ajoutent également de l'incertitude.",
-              "it": "La lunga serie senza vittorie dell'Union Berlino e la posizione di metà classifica dell'Hoffenheim rendono difficile prevedere la motivazione e il risultato della partita. Anche le liste degli infortunati e degli squalificati aggiungono incertezza.",
-              "pt": "O longo jejum de vitórias do Union Berlin e a posição intermediária do Hoffenheim na tabela tornam difícil prever a motivação e o placar da partida. As listas de lesionados e suspensos também geram incerteza."
-            }
-          }
-        ],
-        "tutan": 2,
-        "sonuclanan": 2
-      },
       {
         "tarih": "2026-12-21",
         "secimler": [
@@ -1513,121 +1463,121 @@
       }
     ],
     "dun": {
-      "tarih": "2026-12-19",
+      "tarih": "2026-12-20",
       "secimler": [
         {
-          "mac_id": "93366399c3dcfe51628430ae56bb543d",
-          "lig": "soccer_germany_bundesliga",
-          "ev_sahibi": "Bayer Leverkusen",
-          "deplasman": "Eintracht Frankfurt",
-          "baslama_utc": "2026-12-19T14:30:00Z",
+          "mac_id": "62a071dd8ec7c330800083b0cec9f74c",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Arsenal",
+          "deplasman": "Manchester United",
+          "baslama_utc": "2026-12-20T16:30:00Z",
           "kod": "ust",
-          "olasilik": 0.743,
-          "gerekce": "Bayer Leverkusen'in yüksek gol beklentisi ve Eintracht Frankfurt'un son maçlarındaki gol yollarındaki etkinliği, bu maçta bol gollü bir mücadeleye işaret ediyor.",
+          "olasilik": 0.6745,
+          "gerekce": "Arsenal'in ligdeki liderliği ve Manchester United'ın küme hattındaki mücadelesi, yüksek tempolu bir maç ve bol gol beklentisini destekliyor. İki takımın da gol atma olasılığı yüksek.",
           "gerekce_ceviri": {
-            "en": "Bayer Leverkusen's high expected-goals figures and Eintracht Frankfurt's effectiveness in scoring in their recent matches point to a high-scoring contest in this game.",
-            "es": "El alto promedio de goles esperados del Bayer Leverkusen y la eficacia del Eintracht Frankfurt en sus recientes vías de gol apuntan a un partido con muchos goles.",
-            "de": "Die hohe Torerwartung von Bayer Leverkusen und die Treffsicherheit von Eintracht Frankfurt in ihren jüngsten Spielen deuten auf ein torreiches Duell in dieser Partie hin.",
-            "fr": "Le haut potentiel offensif du Bayer Leverkusen et l'efficacité de l'Eintracht Francfort dans ses derniers matchs laissent présager une rencontre riche en buts.",
-            "it": "Il alto numero di gol attesi del Bayer Leverkusen e l'efficacia dell'Eintracht Francoforte nelle ultime partite nel trovare la via della rete indicano una sfida ricca di reti.",
-            "pt": "O alto índice de gols esperados do Bayer Leverkusen e a eficiência do Eintracht Frankfurt nas suas últimas partidas indicam um confronto com muitos gols."
+            "en": "Arsenal's lead in the league and Manchester United's fight in the relegation zone support the expectation of a high-tempo match with plenty of goals. The probability that both teams score is high.",
+            "es": "El liderato del Arsenal en la liga y la lucha del Manchester United en la zona de clasificación respaldan la expectativa de un partido de ritmo alto y muchos goles. La probabilidad de que ambos equipos marquen es elevada.",
+            "de": "Arsenals Tabellenführung in der Liga und der Kampf von Manchester United im Abstiegsbereich sprechen für ein temporeiches Spiel mit reichlich Toren. Die Wahrscheinlichkeit, dass beide Mannschaften treffen, ist hoch.",
+            "fr": "Le leadership d'Arsenal en championnat et la lutte de Manchester United pour éviter la zone de relégation laissent présager un match à rythme soutenu et riche en buts. La probabilité que les deux équipes marquent est élevée.",
+            "it": "L'attuale leadership dell'Arsenal in campionato e la lotta del Manchester United per la salvezza suggeriscono una partita ad alto ritmo e con molte reti attese. La probabilità che entrambe le squadre segnino è elevata.",
+            "pt": "A liderança do Arsenal na liga e a luta do Manchester United para sair da zona de rebaixamento sugerem uma partida de ritmo intenso e com muitos gols. As duas equipes têm alta probabilidade de marcar."
           },
-          "skor": "4-1",
+          "skor": "3-2",
           "tuttu": true
         },
         {
-          "mac_id": "e94f5c71026ade0f402b327edd012325",
+          "mac_id": "132facbf6ef2a7f8791d6a0b23353b2e",
           "lig": "soccer_turkey_super_league",
-          "ev_sahibi": "Galatasaray",
-          "deplasman": "Alanyaspor",
-          "baslama_utc": "2026-12-19T16:00:00Z",
+          "ev_sahibi": "Besiktas JK",
+          "deplasman": "Çaykur Rizespor",
+          "baslama_utc": "2026-12-20T16:00:00Z",
           "kod": "ust",
-          "olasilik": 0.7208,
-          "gerekce": "Galatasaray'ın ligdeki liderliği ve gol yollarındaki gücü ile Alanyaspor'un savunma zaafları, yüksek skorlu bir maç olasılığını artırıyor.",
+          "olasilik": 0.6096,
+          "gerekce": "Beşiktaş'ın evindeki etkili performansı ve Rizespor'un son maçlardaki gol yollarındaki başarısı, gollü bir mücadeleye işaret ediyor. Beşiktaş'ın namağlup serisini sürdürme motivasyonu da etkili.",
           "gerekce_ceviri": {
-            "en": "Galatasaray's league leadership and its strength in scoring, combined with Alanyaspor's defensive weaknesses, increase the probability of a high-scoring match.",
-            "es": "El liderato de Galatasaray en la liga y su potencia en la producción de goles, junto con las debilidades defensivas de Alanyaspor, aumentan la probabilidad de un partido con muchos goles.",
-            "de": "Die Tabellenführung von Galatasaray und seine Offensivstärke sowie die Abwehrschwächen von Alanyaspor erhöhen die Wahrscheinlichkeit eines torreichen Spiels.",
-            "fr": "La position de leader de Galatasaray en championnat et sa force offensive, combinées aux faiblesses défensives d'Alanyaspor, augmentent la probabilité d'un match à nombreux buts, soit 3 buts ou plus.",
-            "it": "La leadership di Galatasaray in campionato e la sua forza offensiva, unite alle debolezze difensive dell'Alanyaspor, aumentano la probabilità di una partita con molti gol.",
-            "pt": "A liderança do Galatasaray no campeonato e seu poder ofensivo, somados às fragilidades defensivas do Alanyaspor, aumentam a probabilidade de uma partida com muitos gols."
+            "en": "Beşiktaş's strong home performance and Rizespor's success in finding the net in recent matches point to a high-scoring contest. Beşiktaş's motivation to extend their unbeaten run is also a significant factor.",
+            "es": "El rendimiento eficaz de Beşiktaş en su estadio y el buen momento goleador de Rizespor en los últimos partidos apuntan a un encuentro con goles. La motivación de Beşiktaş por mantener su racha sin derrotas también es un factor importante.",
+            "de": "Beşiktaş' ın evindeki etkili Leistung und Rizespors Torerfolg in den letzten Spielen deuten auf ein torreiches Duell hin. Auch Beşiktaş' Motivation, seine ungeschlagene Serie fortzusetzen, spielt eine wichtige Rolle.",
+            "fr": "La performance solide de Beşiktaş à domicile et la réussite de Rizespor dans ses récentes rencontres laissent présager une rencontre riche en buts. La motivation de Beşiktaş à prolonger sa série sans défaite joue également un rôle important.",
+            "it": "La solida prestazione del Beşiktaş in casa e il rendimento offensivo del Rizespor nelle ultime partite lasciano presagire una sfida ricca di reti. Anche la motivazione del Beşiktaş a prolungare la sua serie di risultati utili gioca un ruolo importante.",
+            "pt": "O desempenho eficiente do Beşiktaş em casa e o sucesso do Rizespor nas últimas partidas em termos de gols apontam para um confronto com muitos gols. A motivação do Beşiktaş para manter sua sequência invicta também é um fator relevante."
           },
-          "skor": "1-1",
-          "tuttu": false
+          "skor": "3-0",
+          "tuttu": true
         },
         {
-          "mac_id": "97932228df42d4a81f22f3863058756c",
-          "lig": "soccer_germany_bundesliga",
-          "ev_sahibi": "RB Leipzig",
-          "deplasman": "Borussia Dortmund",
-          "baslama_utc": "2026-12-19T17:30:00Z",
-          "kod": "kg_var",
-          "olasilik": 0.6225,
-          "gerekce": "RB Leipzig ve Borussia Dortmund'un hem gol atma hem de gol yeme eğilimleri, iki takımın da skor üreteceği bir karşılaşma öngörüsünü destekliyor.",
+          "mac_id": "f39ad3b2d7ee539f8c661ce41b931a29",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Deportivo La Coruña",
+          "deplasman": "Real Madrid",
+          "baslama_utc": "2026-12-20T20:00:00Z",
+          "kod": "ust",
+          "olasilik": 0.6791,
+          "gerekce": "Real Madrid'in gol yollarındaki etkinliği ve Deportivo'nun son maçlardaki skorları, gollü bir maç beklentisini güçlendiriyor. Real Madrid'in lider takibi motivasyonu da skora yansıyabilir.",
           "gerekce_ceviri": {
-            "en": "RB Leipzig and Borussia Dortmund's tendencies to both score and concede goals support a prediction that both teams will find the net in this match.",
-            "es": "RB Leipzig y Borussia Dortmund tienen tanto una tendencia a marcar goles como a recibirlos, lo que respalda la previsión de un partido en el que ambos equipos producirán goles.",
-            "de": "RB Leipzig und Borussia Dortmund neigen beide dazu, selbst Tore zu erzielen und auch Gegentore zu kassieren, was auf eine Begegnung hindeutet, in der beide Teams treffen werden.",
-            "fr": "RB Leipzig et Borussia Dortmund présentent tous deux une tendance à marquer comme à encaisser des buts, ce qui laisse présager une rencontre où les deux équipes devraient trouver le chemin des filets.",
-            "it": "La tendenza di RB Leipzig e Borussia Dortmund sia a segnare sia a subire gol sostiene la previsione di un incontro in cui entrambe le squadre sono destinate a realizzare reti.",
-            "pt": "O RB Leipzig e o Borussia Dortmund têm tendência tanto a marcar gols quanto a sofrer gols, o que sustenta a previsão de um confronto em que as duas equipes devem balançar as redes."
+            "en": "Real Madrid's effectiveness in front of goal and Deportivo's scores in recent matches strengthen the expectation of a high-scoring game. Real Madrid's motivation in pursuing the league lead may also be reflected in the scoreline.",
+            "es": "El dinamismo de Real Madrid en las vías de gol y los marcadores recientes del Deportivo fortalecen la expectativa de un partido con goles. El interés del Real Madrid por mantenerse en la pelea por el liderato también podría reflejarse en el marcador.",
+            "de": "Die Offensivstärke von Real Madrid und die Torbilanz von Deportivo in den letzten Spielen stärken die Erwartung eines torreichen Spiels. Der Kampf von Real Madrid um die Tabellenspitze könnte sich ebenfalls auf das Ergebnis auswirken.",
+            "fr": "L'efficacité de Real Madrid dans les trajectoires de tir et les scores récents de Deportivo renforcent l'attente d'un match riche en buts. La course au titre que mène Real Madrid pourrait également se refléter dans le score.",
+            "it": "Lo spiccata efficacia di Real Madrid in fase offensiva e i risultati recenti del Deportivo rafforzano l'aspettativa di una partita ricca di gol. La corsa del Real Madrid alla vetta della classifica potrebbe anche riflettersi sul punteggio.",
+            "pt": "O ataque do Real Madrid nas jogadas de gol e os placares recentes do Deportivo reforçam a expectativa de uma partida com muitos gols. A busca do Real Madrid pela liderança também pode se refletir no placar."
           },
-          "skor": "2-0",
-          "tuttu": false
+          "skor": null,
+          "tuttu": null
         }
       ],
       "elenenler": [
         {
-          "mac_id": "409fc477840fe4437aac6b3bc58de234",
-          "lig": "soccer_turkey_super_league",
-          "ev_sahibi": "Torku Konyaspor",
-          "deplasman": "Eyüpspor",
-          "baslama_utc": "2026-12-19T10:30:00Z",
-          "neden": "Her iki takımın da küme hattında olması ve Eyüpspor'un son maçlardaki kötü formu, Torku Konyaspor'un galibiyet olasılığını düşürüyor.",
+          "mac_id": "e659a79df5633ddadf312a6330fbc67b",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Brighton and Hove Albion",
+          "deplasman": "Ipswich Town",
+          "baslama_utc": "2026-12-20T14:00:00Z",
+          "neden": "Brighton'daki çok sayıda sakatlık ve şüpheli oyuncu, maçın gidişatını ve skorunu belirsizleştiriyor. Ipswich'in küme hattında olması da sürprizlere açık bir zemin hazırlıyor.",
           "neden_ceviri": {
-            "en": "Both teams being in the relegation zone and Eyüpspor's poor form in recent matches lower Torku Konyaspor's probability of winning.",
-            "es": "Que ambos equipos estén en la zona de descenso y la mala forma reciente del Eyüpspor reducen la probabilidad de victoria del Torku Konyaspor.",
-            "de": "Da beide Mannschaften im Abstiegskampf stecken und Eyüpspor in den letzten Spielen schwach in Form war, sinkt die Wahrscheinlichkeit eines Siegs für Torku Konyaspor.",
-            "fr": "Le fait que les deux équipes soient dans la zone de relégation, et la mauvaise forme récente d'Eyüpspor, réduisent la probabilité de victoire de Torku Konyaspor.",
-            "it": "Il fatto che entrambe le squadre siano in zona retrocessione e che l'Eyüpspor stia attraversando un momento di forma negativo nelle ultime partite riduce la probabilità di vittoria del Torku Konyaspor.",
-            "pt": "O fato de as duas equipes estarem na zona de rebaixamento e o mau momento recente do Eyüpspor reduzem a probabilidade de vitória do Torku Konyaspor."
+            "en": "Brighton's numerous injuries and doubtful players make the course and score of the match uncertain. Ipswich having a strong presence in the attacking line also sets the stage for surprises.",
+            "es": "Las numerosas lesiones y los jugadores en duda en el Brighton hacen que el desarrollo del partido y el marcador sean inciertos. Además, la presencia de Ipswich en su línea de ataque prepara un escenario abierto a sorpresas.",
+            "de": "Die zahlreichen Verletzungen und fraglichen Einsätze bei Brighton machen den Verlauf und das Ergebnis der Partie ungewiss. Dass Ipswich in der Abwehrreihe ebenfalls Ausfälle hat, bereitet zudem einen Boden für Überraschungen.",
+            "fr": "Les nombreuses blessures et les joueurs incertains de Brighton rendent incertains le déroulement du match et le score. La présence de Ipswich dans le secteur de la relégation prépare également un terrain propice aux surprises.",
+            "it": "Le numerose assenze per infortunio e i giocatori in dubbio nel Brighton rendono incerto l'andamento della partita e del punteggio. Anche la presenza dell'Ipswich nella zona retrocessione prepara un terreno aperto a sorprese.",
+            "pt": "Os muitos desfalques e jogadores em dúvida do Brighton tornam incerto o rumo da partida e o placar. A presença do Ipswich na zona de rebaixamento também cria um cenário aberto a surpresas."
           }
         },
         {
-          "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
-          "lig": "soccer_epl",
-          "ev_sahibi": "Manchester City",
-          "deplasman": "Hull City",
-          "baslama_utc": "2026-12-19T15:00:00Z",
-          "neden": "Manchester City'nin son lig maçlarındaki beraberlik serisi ve Hull City'nin formda olması, Manchester City'nin galibiyetini riskli hale getiriyor.",
+          "mac_id": "28bfbdee12aebdbb2d7447d3b355f1ef",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Rayo Vallecano",
+          "deplasman": "Málaga",
+          "baslama_utc": "2026-12-20T13:00:00Z",
+          "neden": "Rayo Vallecano'nun son haftalardaki form düşüklüğü ve Malaga'nın galibiyet hasreti, maçın sonucunu tahmin etmeyi zorlaştırıyor. İki takımın da kupa maçı yorgunluğu da etkili olabilir.",
           "neden_ceviri": {
-            "en": "Manchester City's recent streak of draws in league matches and Hull City's current good form make a Manchester City win a risky proposition.",
-            "es": "El reciente ciclo de empates del Manchester City en sus últimos partidos de liga, junto con la buena forma del Hull City, hace que la victoria del Manchester City sea arriesgada.",
-            "de": "Die Serie der Unentschieden von Manchester City in den letzten Ligaspielen und die gute Form von Hull City machen einen Sieg von Manchester City riskant.",
-            "fr": "La série récente de matchs nuls de Manchester City en championnat et la bonne forme de Hull City rendent une victoire de Manchester City plus incertaine.",
-            "it": "La serie di pareggi recenti del Manchester City nelle ultime partite di campionato e la buona forma dell'Hull City rendono la vittoria del Manchester City un risultato più incerto.",
-            "pt": "A sequência recente de empates do Manchester City nos jogos da liga e a boa fase do Hull City tornam a vitória do Manchester City uma situação arriscada."
+            "en": "Rayo Vallecano's poor form in recent weeks and Malaga's winless streak make it difficult to predict the outcome of this match. Both teams' fatigue from cup match schedules could also play a significant role.",
+            "es": "La mala forma de Rayo Vallecano en las últimas semanas y la racha sin victorias de Málaga hacen que sea difícil predecir el resultado del partido. El cansancio por el partido de copa también podría influir en ambos equipos.",
+            "de": "Die schwache Form von Rayo Vallecano in den letzten Wochen und die Siegesflaute von Malaga erschweren es, den Ausgang des Spiels vorherzusagen. Auch die Belastung durch Pokalspiele könnte bei beiden Mannschaften eine Rolle spielen.",
+            "fr": "La méforme récente de Rayo Vallecano et la série sans victoire de Malaga rendent le pronostic du résultat difficile à établir. La fatigue liée aux matchs de coupe pourrait également peser sur les deux équipes.",
+            "it": "La recente flessione di forma del Rayo Vallecano e la lunga attesa di una vittoria del Málaga rendono difficile prevedere l'esito della partita. Anche la stanchezza accumulata per la partita di coppa potrebbe far sentire il suo peso su entrambe le squadre.",
+            "pt": "A forma em queda do Rayo Vallecano nas últimas semanas e a longa seca de vitórias do Málaga tornam o resultado da partida difícil de prever. O desgaste de jogos de copa também pode ter influência sobre as duas equipes."
           }
         },
         {
-          "mac_id": "f5e520d67f4c776f3b24ba967e835d4c",
-          "lig": "soccer_epl",
-          "ev_sahibi": "Bournemouth",
-          "deplasman": "Coventry City",
-          "baslama_utc": "2026-12-19T15:00:00Z",
-          "neden": "Bournemouth'un son maçlardaki galibiyet alamaması ve Coventry City'nin deplasmanlardaki zayıf performansı, Bournemouth'un galibiyetini belirsiz kılıyor.",
+          "mac_id": "2e239394231e332cde58e71075761dab",
+          "lig": "soccer_germany_bundesliga",
+          "ev_sahibi": "Union Berlin",
+          "deplasman": "TSG Hoffenheim",
+          "baslama_utc": "2026-12-20T16:30:00Z",
+          "neden": "Union Berlin'in uzun süreli galibiyet hasreti ve Hoffenheim'ın orta sıralardaki konumu, maçın motivasyonunu ve skorunu öngörmeyi zorlaştırıyor. Sakat ve cezalı oyuncu listeleri de belirsizlik yaratıyor.",
           "neden_ceviri": {
-            "en": "Bournemouth's failure to win in recent matches and Coventry City's weak away performances make a Bournemouth victory uncertain.",
-            "es": "Que el Bournemouth no haya logrado victorias en sus últimos partidos y el mal rendimiento del Coventry City como visitante hacen que la victoria del Bournemouth sea incierta.",
-            "de": "Bournemouths ausbleibende Siege in den letzten Spielen und die schwache Auswärtsbilanz von Coventry City machen einen Sieg für Bournemouth ungewiss.",
-            "fr": "Bournemouth ayant échoué à remporter ses derniers matchs et Coventry City affichant de faibles performances à l'extérieur, la victoire de Bournemouth reste incertaine.",
-            "it": "Il mancato successo del Bournemouth nelle ultime partite e il debole rendimento del Coventry City in trasferta rendono incerta la vittoria del Bournemouth.",
-            "pt": "Bournemouth fora de casa em jogos recentes sem conseguir vencer e o fraco desempenho do Coventry City como visitante tornam incerta a vitória do Bournemouth."
+            "en": "Union Berlin's long winless streak and Hoffenheim's mid-table position make it difficult to predict the motivation and the score of this match. Injury and suspension lists also add to the uncertainty.",
+            "es": "La prolongada racha sin victorias del Union Berlín y la posición intermedia del Hoffenheim dificultan predecir la motivación y el marcador del partido. Las listas de lesionados y sancionados también generan incertidumbre.",
+            "de": "Union Berlins lange Durststrecke ohne Sieg und die Platzierung der TSG Hoffenheim im Mittelfeld machen es schwer, die Motivation und das Ergebnis dieses Spiels vorherzusagen. Auch die Verletzten- und Sperrlisten sorgen für Unsicherheit.",
+            "fr": "Le long manque de victoires d'Union Berlin et la position de Hoffenheim au milieu de classement rendent difficile la prévision de la motivation et du score de ce match. Les listes de blessés et de suspendus ajoutent également de l'incertitude.",
+            "it": "La lunga serie senza vittorie dell'Union Berlino e la posizione di metà classifica dell'Hoffenheim rendono difficile prevedere la motivazione e il risultato della partita. Anche le liste degli infortunati e degli squalificati aggiungono incertezza.",
+            "pt": "O longo jejum de vitórias do Union Berlin e a posição intermediária do Hoffenheim na tabela tornam difícil prever a motivação e o placar da partida. As listas de lesionados e suspensos também geram incerteza."
           }
         }
       ],
-      "tutan": 1,
-      "sonuclanan": 3
+      "tutan": 2,
+      "sonuclanan": 2
     },
     "genel": {
       "gun": 18,
@@ -1638,209 +1588,6 @@
   },
   "kombinasyonlar": {
     "gunler": [
-      {
-        "tarih": "2026-12-20",
-        "paketler": {
-          "saglam": {
-            "ad": "Sağlam",
-            "olasilik": 0.7717,
-            "mantik": "Real Madrid zirve takibinde son beş maçta on beş gol bularak formunu koruyor; Arsenal ve Brighton ise evlerinde küme hattındaki rakiplerine karşı net favori.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Real Madrid keeps its form at the top of the table, scoring fifteen goals in its last five matches; Arsenal and Brighton, meanwhile, are clear favorites at home against their relegation-zone rivals.",
-              "es": "Real Madrid mantiene su forma en la cima de la tabla tras marcar quince goles en sus últimos cinco partidos; Arsenal y Brighton, por su parte, son claros favoritos frente a sus rivales de la zona baja jugando en casa.",
-              "de": "Real Madrid hält seine Form in den letzten fünf Spielen mit fünfzehn erzielten Toren, während Arsenal und Brighton auf eigenem Platz gegen ihre Konkurrenten im Abstiegskampf klar als Favoriten gelten.",
-              "fr": "Le Real Madrid conserve sa forme au sommet du classement avec quinze buts marqués lors de ses cinq derniers matchs ; Arsenal et Brighton, quant à eux, sont nettement favoris à domicile face à leurs adversaires de bas de classement.",
-              "it": "Il Real Madrid mantiene la forma nelle prime posizioni della classifica, avendo segnato quindici gol nelle ultime cinque partite; Arsenal e Brighton, invece, sono nettamente favoriti in casa contro avversari della zona retrocessione.",
-              "pt": "Real Madrid mantém sua forma no topo da tabela, marcando quinze gols nos últimos cinco jogos; já Arsenal e Brighton são nitidamente favoritos em casa contra adversários da zona de rebaixamento."
-            },
-            "secimler": [
-              {
-                "mac_id": "f39ad3b2d7ee539f8c661ce41b931a29",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Deportivo La Coruña",
-                "deplasman": "Real Madrid",
-                "baslama_utc": "2026-12-20T20:00:00Z",
-                "kod": "X2",
-                "etiket": "Real Madrid kazanır ya da maç berabere biter",
-                "olasilik": 0.9284,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "62a071dd8ec7c330800083b0cec9f74c",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Arsenal",
-                "deplasman": "Manchester United",
-                "baslama_utc": "2026-12-20T16:30:00Z",
-                "kod": "ev_gol",
-                "etiket": "Arsenal en az 1 gol atar",
-                "olasilik": 0.9189,
-                "skor": "3-2",
-                "tuttu": true
-              },
-              {
-                "mac_id": "e659a79df5633ddadf312a6330fbc67b",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Brighton and Hove Albion",
-                "deplasman": "Ipswich Town",
-                "baslama_utc": "2026-12-20T14:00:00Z",
-                "kod": "1X",
-                "etiket": "Brighton and Hove Albion kazanır ya da maç berabere biter",
-                "olasilik": 0.9045,
-                "skor": "4-0",
-                "tuttu": true
-              }
-            ],
-            "tuttu": null,
-            "tutan": 2
-          },
-          "dengeli": {
-            "ad": "Dengeli",
-            "olasilik": 0.2484,
-            "mantik": "Eksikleri bulunan Rizespor karşısında Beşiktaş sahasında güçlü; Manchester United savunma krizindeyken hücum gücü yüksek Arsenal ve formda Brighton evlerinde galibiyete yakın.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Against an injury-hit Rizespor, Beşiktaş look strong at home; while Manchester United are in a defensive crisis, Arsenal with their high attacking power and Brighton in form are close to winning at home.",
-              "es": "En casa, el Beşiktaş es fuerte frente al Rizespor, que tiene bajas en su plantilla; el Manchester United, en plena crisis defensiva, tiene una gran fuerza ofensiva frente al Arsenal; y el Brighton, en buena forma, está cerca de la victoria en su campo.",
-              "de": "Auf eigenem Platz ist Beşiktaş gegen das von Ausfällen geplagte Rizespor stark; Manchester United steckt in einer Abwehrkrise, während der offensivstarke Arsenal und das formstarke Brighton auf eigenem Platz dem Sieg nahe sind.",
-              "fr": "Beşiktaş est fort à domicile face à Rizespor, qui présente des lacunes ; Arsenal, avec une attaque puissante alors que Manchester United traverse une crise défensive, et Brighton, en forme, sont proches de la victoire chez eux.",
-              "it": "Il Beşiktaş è forte in casa contro un Rizespor con assenze; il Manchester United, in piena crisi difensiva, ha un attacco di alto livello, mentre l'Arsenal e il Brighton, in forma, sono vicini alla vittoria in casa.",
-              "pt": "Rizespor, eksikleri bulunan bir kadroyla Beşiktaş'ın sahasında zorlanmaya devam ediyor.\n\nHmm, wait. I need to translate the given text, not alter it. Here is the faithful translation:\n\nContra o Rizespor, que está com desfalques, o Beşiktaş é forte em seu próprio estádio; o Manchester United, em crise defensiva, tem um ataque de alto nível; e o Arsenal e o Brighton, em boa fase, estão perto de vencer em casa."
-            },
-            "secimler": [
-              {
-                "mac_id": "f39ad3b2d7ee539f8c661ce41b931a29",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Deportivo La Coruña",
-                "deplasman": "Real Madrid",
-                "baslama_utc": "2026-12-20T20:00:00Z",
-                "kod": "2_ust15",
-                "etiket": "Real Madrid kazanır ve maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.7157,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "132facbf6ef2a7f8791d6a0b23353b2e",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Besiktas JK",
-                "deplasman": "Çaykur Rizespor",
-                "baslama_utc": "2026-12-20T16:00:00Z",
-                "kod": "1",
-                "etiket": "Besiktas JK kazanır",
-                "olasilik": 0.6965,
-                "skor": "3-0",
-                "tuttu": true
-              },
-              {
-                "mac_id": "62a071dd8ec7c330800083b0cec9f74c",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Arsenal",
-                "deplasman": "Manchester United",
-                "baslama_utc": "2026-12-20T16:30:00Z",
-                "kod": "ust",
-                "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-                "olasilik": 0.6745,
-                "skor": "3-2",
-                "tuttu": true
-              },
-              {
-                "mac_id": "e659a79df5633ddadf312a6330fbc67b",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Brighton and Hove Albion",
-                "deplasman": "Ipswich Town",
-                "baslama_utc": "2026-12-20T14:00:00Z",
-                "kod": "1",
-                "etiket": "Brighton and Hove Albion kazanır",
-                "olasilik": 0.7388,
-                "skor": "4-0",
-                "tuttu": true
-              }
-            ],
-            "tuttu": null,
-            "tutan": 3
-          },
-          "cesur": {
-            "ad": "Cesur",
-            "olasilik": 0.0668,
-            "mantik": "Real Madrid hücumdaki yüksek üretkenliğiyle deplasmanda fark yaratabilir; savunma zaafları yaşayan Fiorentina, Crystal Palace, Samsunspor ve Malaga karşılaşmalarında karşılıklı goller ve yüksek skor bekleniyor.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Real Madrid, with their highly productive attack, could make the difference away from home; in matches against Fiorentina, Crystal Palace, Samsunspor and Malaga, which have shown defensive weaknesses, both teams scoring and a high-scoring game are expected.",
-              "es": "Real Madrid, con su alta productividad en ataque, puede marcar la diferencia como visitante; en los partidos ante Fiorentina, Crystal Palace, Samsunspor y Málaga, que atraviesan problemas defensivos, se esperan goles de ambos equipos y un marcador alto.",
-              "de": "Real Madrid kann mit seiner hohen Offensivproduktivität auswärts den Unterschied machen; bei den Begegnungen mit Fiorentina, Crystal Palace, Samsunspor und Malaga, die alle mit Abwehrschwächen zu kämpfen haben, werden beidseitige Tore und ein hohes Ergebnis erwartet.",
-              "fr": "Le Real Madrid, grâce à sa forte production offensive, peut faire la différence à l'extérieur ; dans les matchs face à la Fiorentina, Crystal Palace, Samsunspor et Malaga, qui présentent des faiblesses défensives, on s'attend à des buts des deux côtés et à un score élevé.",
-              "it": "Il Real Madrid, grazie alla sua elevata produttività offensiva, può fare la differenza in trasferta; nelle partite contro Fiorentina, Crystal Palace, Samsunspor e Malaga, squadre con debolezze difensive, sono attesi gol da entrambe le parti e un punteggio elevato.",
-              "pt": "O Real Madrid, com sua alta produtividade no ataque, pode fazer a diferença fora de casa; nos jogos contra Fiorentina, Crystal Palace, Samsunspor e Málaga, que vivem fragilidades defensivas, espera-se gols dos dois lados e um placar alto."
-            },
-            "secimler": [
-              {
-                "mac_id": "f39ad3b2d7ee539f8c661ce41b931a29",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Deportivo La Coruña",
-                "deplasman": "Real Madrid",
-                "baslama_utc": "2026-12-20T20:00:00Z",
-                "kod": "2_fark2",
-                "etiket": "Real Madrid en az 2 gol farkla kazanır",
-                "olasilik": 0.5979,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "14c4687a6704cdfd2e1fbec6e1830d9d",
-                "lig": "soccer_italy_serie_a",
-                "ev_sahibi": "Fiorentina",
-                "deplasman": "Bologna",
-                "baslama_utc": "2026-12-20T11:30:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5892,
-                "skor": "1-3",
-                "tuttu": true
-              },
-              {
-                "mac_id": "28bfbdee12aebdbb2d7447d3b355f1ef",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Rayo Vallecano",
-                "deplasman": "Málaga",
-                "baslama_utc": "2026-12-20T13:00:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5915,
-                "skor": "3-2",
-                "tuttu": true
-              },
-              {
-                "mac_id": "d77966ec6ba0c8de6c15541c939b1485",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Sunderland",
-                "deplasman": "Crystal Palace",
-                "baslama_utc": "2026-12-20T14:00:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5832,
-                "skor": "2-2",
-                "tuttu": true
-              },
-              {
-                "mac_id": "cfdbc40962627b9044756e16a0cc7bb0",
-                "lig": "soccer_turkey_super_league",
-                "ev_sahibi": "Samsunspor",
-                "deplasman": "Gazişehir Gaziantep",
-                "baslama_utc": "2026-12-20T13:00:00Z",
-                "kod": "ust",
-                "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-                "olasilik": 0.5494,
-                "skor": "1-1",
-                "tuttu": false
-              }
-            ],
-            "tuttu": null,
-            "tutan": 3
-          }
-        }
-      },
       {
         "tarih": "2026-12-21",
         "paketler": {
@@ -2045,204 +1792,204 @@
       }
     ],
     "dun": {
-      "tarih": "2026-12-19",
+      "tarih": "2026-12-20",
       "paketler": {
         "saglam": {
           "ad": "Sağlam",
-          "olasilik": 0.7079,
-          "mantik": "Lider Galatasaray ve Manchester City hücumda son derece üretken bir dönem geçirirken, Eyüpspor ligin dibinde birçok eksikle Konyaspor deplasmanına çıkıyor.",
+          "olasilik": 0.7717,
+          "mantik": "Real Madrid zirve takibinde son beş maçta on beş gol bularak formunu koruyor; Arsenal ve Brighton ise evlerinde küme hattındaki rakiplerine karşı net favori.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "The league leaders Galatasaray and Manchester City are going through an extremely productive period in attack, while Eyüpspor, at the bottom of the table and missing several players, travel to face Konyaspor.",
-            "es": "El líder Galatasaray y el Manchester City atraviesan un periodo de gran productividad en ataque, mientras que el Eyüpspor, en el fondo de la liga y con numerosas bajas, viaja a enfrentarse al Konyaspor.",
-            "de": "Tabellenführer Galatasaray und Manchester City befinden sich in einer äußerst torgefährlichen Phase, während Eyüpspor mit zahlreichen Ausfällen und auf einem Abstiegsplatz die Auswärtsreise zu Konyaspor antritt.",
-            "fr": "Le leader Galatasaray et Manchester City traversent une période extrêmement productive en attaque, tandis qu'Eyüpspor, en bas du classement et avec de nombreuses absences, se déplace chez Konyaspor.",
-            "it": "Il leader Galatasaray e il Manchester City stanno attraversando un periodo estremamente produttivo in attacco, mentre l'Eyüpspor, ultimo in classifica e con numerose assenze, si reca in trasferta contro il Konyaspor.",
-            "pt": "O líder Galatasaray e o Manchester City vivem um período extremamente produtivo no ataque, enquanto o Eyüpspor, na lanterna da liga e com muitas ausências, viaja para enfrentar o Konyaspor."
+            "en": "Real Madrid keeps its form at the top of the table, scoring fifteen goals in its last five matches; Arsenal and Brighton, meanwhile, are clear favorites at home against their relegation-zone rivals.",
+            "es": "Real Madrid mantiene su forma en la cima de la tabla tras marcar quince goles en sus últimos cinco partidos; Arsenal y Brighton, por su parte, son claros favoritos frente a sus rivales de la zona baja jugando en casa.",
+            "de": "Real Madrid hält seine Form in den letzten fünf Spielen mit fünfzehn erzielten Toren, während Arsenal und Brighton auf eigenem Platz gegen ihre Konkurrenten im Abstiegskampf klar als Favoriten gelten.",
+            "fr": "Le Real Madrid conserve sa forme au sommet du classement avec quinze buts marqués lors de ses cinq derniers matchs ; Arsenal et Brighton, quant à eux, sont nettement favoris à domicile face à leurs adversaires de bas de classement.",
+            "it": "Il Real Madrid mantiene la forma nelle prime posizioni della classifica, avendo segnato quindici gol nelle ultime cinque partite; Arsenal e Brighton, invece, sono nettamente favoriti in casa contro avversari della zona retrocessione.",
+            "pt": "Real Madrid mantém sua forma no topo da tabela, marcando quinze gols nos últimos cinco jogos; já Arsenal e Brighton são nitidamente favoritos em casa contra adversários da zona de rebaixamento."
           },
           "secimler": [
             {
-              "mac_id": "409fc477840fe4437aac6b3bc58de234",
-              "lig": "soccer_turkey_super_league",
-              "ev_sahibi": "Torku Konyaspor",
-              "deplasman": "Eyüpspor",
-              "baslama_utc": "2026-12-19T10:30:00Z",
-              "kod": "1X",
-              "etiket": "Torku Konyaspor kazanır ya da maç berabere biter",
-              "olasilik": 0.9077,
-              "skor": "1-0",
-              "tuttu": true
+              "mac_id": "f39ad3b2d7ee539f8c661ce41b931a29",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Deportivo La Coruña",
+              "deplasman": "Real Madrid",
+              "baslama_utc": "2026-12-20T20:00:00Z",
+              "kod": "X2",
+              "etiket": "Real Madrid kazanır ya da maç berabere biter",
+              "olasilik": 0.9284,
+              "skor": null,
+              "tuttu": null
             },
             {
-              "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
+              "mac_id": "62a071dd8ec7c330800083b0cec9f74c",
               "lig": "soccer_epl",
-              "ev_sahibi": "Manchester City",
-              "deplasman": "Hull City",
-              "baslama_utc": "2026-12-19T15:00:00Z",
-              "kod": "ust15",
-              "etiket": "Maçta toplam 2 veya daha fazla gol olur",
-              "olasilik": 0.8791,
-              "skor": "2-1",
+              "ev_sahibi": "Arsenal",
+              "deplasman": "Manchester United",
+              "baslama_utc": "2026-12-20T16:30:00Z",
+              "kod": "ev_gol",
+              "etiket": "Arsenal en az 1 gol atar",
+              "olasilik": 0.9189,
+              "skor": "3-2",
               "tuttu": true
             },
             {
-              "mac_id": "e94f5c71026ade0f402b327edd012325",
-              "lig": "soccer_turkey_super_league",
-              "ev_sahibi": "Galatasaray",
-              "deplasman": "Alanyaspor",
-              "baslama_utc": "2026-12-19T16:00:00Z",
-              "kod": "ust15",
-              "etiket": "Maçta toplam 2 veya daha fazla gol olur",
-              "olasilik": 0.8872,
-              "skor": "1-1",
+              "mac_id": "e659a79df5633ddadf312a6330fbc67b",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Brighton and Hove Albion",
+              "deplasman": "Ipswich Town",
+              "baslama_utc": "2026-12-20T14:00:00Z",
+              "kod": "1X",
+              "etiket": "Brighton and Hove Albion kazanır ya da maç berabere biter",
+              "olasilik": 0.9045,
+              "skor": "4-0",
               "tuttu": true
             }
           ],
-          "tuttu": true,
-          "tutan": 3
+          "tuttu": null,
+          "tutan": 2
         },
         "dengeli": {
           "ad": "Dengeli",
-          "olasilik": 0.2748,
-          "mantik": "Zirvedeki Barcelona ile Galatasaray iç sahada yüksek skor üretiyor; eksiklerle boğuşan son sıradaki rakibi karşısında Konyaspor galibiyete yakın duruyor.",
+          "olasilik": 0.2484,
+          "mantik": "Eksikleri bulunan Rizespor karşısında Beşiktaş sahasında güçlü; Manchester United savunma krizindeyken hücum gücü yüksek Arsenal ve formda Brighton evlerinde galibiyete yakın.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "Barcelona and Galatasaray, both high-scoring at home, are leading the table; against a struggling last-place opponent dealing with injuries, Konyaspor appear close to a win.",
-            "es": "El Barcelona, líder de la clasificación, y el Galatasaray generan goles en casa con facilidad; el Konyaspor, último de la tabla y lastrado por las bajas, se acerca a la victoria frente a su rival.",
-            "de": "Der Spitzenreiter Barcelona und Galatasaray treffen auf heimischem Platz auf eine hohe Torerwartung; gegen den Tabellenletzten, der mit Ausfällen zu kämpfen hat, liegt ein Sieg für Konyaspor nahe.",
-            "fr": "Barcelone, leader du classement, et Galatasaray produisent beaucoup de buts à domicile ; face à son adversaire de fin de tableau, aux prises avec des absences, Konyaspor semble proche de la victoire.",
-            "it": "La capolista Barcellona e il Galatasaray in casa producono un gran numero di gol; contro un avversario in fondo alla classifica che lotta con le assenze, il Konyaspor è vicino alla vittoria.",
-            "pt": "O Barcelona, no topo da tabela, e o Galatasaray jogam em casa com alta produção de gols; diante do último colocado, que enfrenta muitos desfalques, o Konyaspor está perto da vitória."
+            "en": "Against an injury-hit Rizespor, Beşiktaş look strong at home; while Manchester United are in a defensive crisis, Arsenal with their high attacking power and Brighton in form are close to winning at home.",
+            "es": "En casa, el Beşiktaş es fuerte frente al Rizespor, que tiene bajas en su plantilla; el Manchester United, en plena crisis defensiva, tiene una gran fuerza ofensiva frente al Arsenal; y el Brighton, en buena forma, está cerca de la victoria en su campo.",
+            "de": "Auf eigenem Platz ist Beşiktaş gegen das von Ausfällen geplagte Rizespor stark; Manchester United steckt in einer Abwehrkrise, während der offensivstarke Arsenal und das formstarke Brighton auf eigenem Platz dem Sieg nahe sind.",
+            "fr": "Beşiktaş est fort à domicile face à Rizespor, qui présente des lacunes ; Arsenal, avec une attaque puissante alors que Manchester United traverse une crise défensive, et Brighton, en forme, sont proches de la victoire chez eux.",
+            "it": "Il Beşiktaş è forte in casa contro un Rizespor con assenze; il Manchester United, in piena crisi difensiva, ha un attacco di alto livello, mentre l'Arsenal e il Brighton, in forma, sono vicini alla vittoria in casa.",
+            "pt": "Rizespor, eksikleri bulunan bir kadroyla Beşiktaş'ın sahasında zorlanmaya devam ediyor.\n\nHmm, wait. I need to translate the given text, not alter it. Here is the faithful translation:\n\nContra o Rizespor, que está com desfalques, o Beşiktaş é forte em seu próprio estádio; o Manchester United, em crise defensiva, tem um ataque de alto nível; e o Arsenal e o Brighton, em boa fase, estão perto de vencer em casa."
           },
           "secimler": [
             {
-              "mac_id": "409fc477840fe4437aac6b3bc58de234",
+              "mac_id": "f39ad3b2d7ee539f8c661ce41b931a29",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Deportivo La Coruña",
+              "deplasman": "Real Madrid",
+              "baslama_utc": "2026-12-20T20:00:00Z",
+              "kod": "2_ust15",
+              "etiket": "Real Madrid kazanır ve maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.7157,
+              "skor": null,
+              "tuttu": null
+            },
+            {
+              "mac_id": "132facbf6ef2a7f8791d6a0b23353b2e",
               "lig": "soccer_turkey_super_league",
-              "ev_sahibi": "Torku Konyaspor",
-              "deplasman": "Eyüpspor",
-              "baslama_utc": "2026-12-19T10:30:00Z",
+              "ev_sahibi": "Besiktas JK",
+              "deplasman": "Çaykur Rizespor",
+              "baslama_utc": "2026-12-20T16:00:00Z",
               "kod": "1",
-              "etiket": "Torku Konyaspor kazanır",
-              "olasilik": 0.7253,
-              "skor": "1-0",
+              "etiket": "Besiktas JK kazanır",
+              "olasilik": 0.6965,
+              "skor": "3-0",
               "tuttu": true
             },
             {
-              "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
+              "mac_id": "62a071dd8ec7c330800083b0cec9f74c",
               "lig": "soccer_epl",
-              "ev_sahibi": "Manchester City",
-              "deplasman": "Hull City",
-              "baslama_utc": "2026-12-19T15:00:00Z",
+              "ev_sahibi": "Arsenal",
+              "deplasman": "Manchester United",
+              "baslama_utc": "2026-12-20T16:30:00Z",
               "kod": "ust",
               "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.706,
-              "skor": "2-1",
+              "olasilik": 0.6745,
+              "skor": "3-2",
               "tuttu": true
             },
             {
-              "mac_id": "e94f5c71026ade0f402b327edd012325",
-              "lig": "soccer_turkey_super_league",
-              "ev_sahibi": "Galatasaray",
-              "deplasman": "Alanyaspor",
-              "baslama_utc": "2026-12-19T16:00:00Z",
-              "kod": "1_ust15",
-              "etiket": "Galatasaray kazanır ve maçta toplam 2 veya daha fazla gol olur",
-              "olasilik": 0.7425,
-              "skor": "1-1",
-              "tuttu": false
-            },
-            {
-              "mac_id": "c12d606772a0fb6a8391f1fb99b89f91",
-              "lig": "soccer_spain_la_liga",
-              "ev_sahibi": "Barcelona",
-              "deplasman": "Real Sociedad",
-              "baslama_utc": "2026-12-19T20:00:00Z",
-              "kod": "1_fark2",
-              "etiket": "Barcelona en az 2 gol farkla kazanır",
-              "olasilik": 0.723,
-              "skor": "3-0",
+              "mac_id": "e659a79df5633ddadf312a6330fbc67b",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Brighton and Hove Albion",
+              "deplasman": "Ipswich Town",
+              "baslama_utc": "2026-12-20T14:00:00Z",
+              "kod": "1",
+              "etiket": "Brighton and Hove Albion kazanır",
+              "olasilik": 0.7388,
+              "skor": "4-0",
               "tuttu": true
             }
           ],
-          "tuttu": false,
+          "tuttu": null,
           "tutan": 3
         },
         "cesur": {
           "ad": "Cesur",
-          "olasilik": 0.0519,
-          "mantik": "Manchester City as oyuncularının dönüşüyle fark ararken, savunma zaafları bulunan takımların mücadelelerinde karşılıklı goller ve bol skorlu karşılaşmalar bekleniyor.",
+          "olasilik": 0.0668,
+          "mantik": "Real Madrid hücumdaki yüksek üretkenliğiyle deplasmanda fark yaratabilir; savunma zaafları yaşayan Fiorentina, Crystal Palace, Samsunspor ve Malaga karşılaşmalarında karşılıklı goller ve yüksek skor bekleniyor.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "Manchester City, oyuncularının dönüşüyle fark yaratmaya çalışırken, savunmada zaaflar bulunan takımlar arasındaki mücadelelerde karşılıklı gollerin ve bol gollü maçların beklendiği görülüyor.",
-            "es": "Mientras Manchester City busca marcar diferencias con el regreso de sus jugadores, se espera que en los enfrentamientos de equipos con debilidades defensivas haya goles de ambos lados y partidos con muchos tantos.",
-            "de": "Während Manchester City mit der Rückkehr seiner Stammspieler nach Unterschieden sucht, wird in den Duellen von Mannschaften mit Abwehrschwächen mit gegenseitigen Treffern und torreichen Begegnungen gerechnet.",
-            "fr": "Manchester City cherchera à faire la différence grâce au retour de ses joueurs, tandis que dans ces affrontements entre équipes présentant des faiblesses défensives, on s'attend à des buts des deux côtés et à un match riche en réalisations.",
-            "it": "Manchester City, con il ritorno dei suoi giocatori chiave, cerca di fare la differenza, mentre nelle sfide tra squadre con evidenti debolezze difensive ci si aspettano reti da entrambe le parti e partite ricche di gol.",
-            "pt": "Enquanto o Manchester City busca diferença com o retorno de seus jogadores, em confrontos envolvendo equipes com fragilidades defensivas, espera-se gols para os dois lados e partidas com muitos gols."
+            "en": "Real Madrid, with their highly productive attack, could make the difference away from home; in matches against Fiorentina, Crystal Palace, Samsunspor and Malaga, which have shown defensive weaknesses, both teams scoring and a high-scoring game are expected.",
+            "es": "Real Madrid, con su alta productividad en ataque, puede marcar la diferencia como visitante; en los partidos ante Fiorentina, Crystal Palace, Samsunspor y Málaga, que atraviesan problemas defensivos, se esperan goles de ambos equipos y un marcador alto.",
+            "de": "Real Madrid kann mit seiner hohen Offensivproduktivität auswärts den Unterschied machen; bei den Begegnungen mit Fiorentina, Crystal Palace, Samsunspor und Malaga, die alle mit Abwehrschwächen zu kämpfen haben, werden beidseitige Tore und ein hohes Ergebnis erwartet.",
+            "fr": "Le Real Madrid, grâce à sa forte production offensive, peut faire la différence à l'extérieur ; dans les matchs face à la Fiorentina, Crystal Palace, Samsunspor et Malaga, qui présentent des faiblesses défensives, on s'attend à des buts des deux côtés et à un score élevé.",
+            "it": "Il Real Madrid, grazie alla sua elevata produttività offensiva, può fare la differenza in trasferta; nelle partite contro Fiorentina, Crystal Palace, Samsunspor e Malaga, squadre con debolezze difensive, sono attesi gol da entrambe le parti e un punteggio elevato.",
+            "pt": "O Real Madrid, com sua alta produtividade no ataque, pode fazer a diferença fora de casa; nos jogos contra Fiorentina, Crystal Palace, Samsunspor e Málaga, que vivem fragilidades defensivas, espera-se gols dos dois lados e um placar alto."
           },
           "secimler": [
             {
-              "mac_id": "fc73f0c76cc7c7d2a4c371486578dddd",
-              "lig": "soccer_epl",
-              "ev_sahibi": "Brentford",
-              "deplasman": "Newcastle United",
-              "baslama_utc": "2026-12-19T12:30:00Z",
-              "kod": "ust",
-              "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.5886,
-              "skor": "1-4",
-              "tuttu": true
+              "mac_id": "f39ad3b2d7ee539f8c661ce41b931a29",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Deportivo La Coruña",
+              "deplasman": "Real Madrid",
+              "baslama_utc": "2026-12-20T20:00:00Z",
+              "kod": "2_fark2",
+              "etiket": "Real Madrid en az 2 gol farkla kazanır",
+              "olasilik": 0.5979,
+              "skor": null,
+              "tuttu": null
             },
             {
-              "mac_id": "8ac5b003b54f97671b2b630b57721a36",
-              "lig": "soccer_turkey_super_league",
-              "ev_sahibi": "Basaksehir",
-              "deplasman": "Erzurum BB",
-              "baslama_utc": "2026-12-19T13:00:00Z",
+              "mac_id": "14c4687a6704cdfd2e1fbec6e1830d9d",
+              "lig": "soccer_italy_serie_a",
+              "ev_sahibi": "Fiorentina",
+              "deplasman": "Bologna",
+              "baslama_utc": "2026-12-20T11:30:00Z",
               "kod": "kg_var",
               "etiket": "İki takım da en az 1 gol atar",
-              "olasilik": 0.5927,
-              "skor": "1-1",
-              "tuttu": true
-            },
-            {
-              "mac_id": "071f9e0e91b0a046d4ea64ceb0634310",
-              "lig": "soccer_epl",
-              "ev_sahibi": "Manchester City",
-              "deplasman": "Hull City",
-              "baslama_utc": "2026-12-19T15:00:00Z",
-              "kod": "1_fark2",
-              "etiket": "Manchester City en az 2 gol farkla kazanır",
-              "olasilik": 0.5916,
-              "skor": "2-1",
-              "tuttu": false
-            },
-            {
-              "mac_id": "031ed5df797e224f00ff459e454c7013",
-              "lig": "soccer_spain_la_liga",
-              "ev_sahibi": "CA Osasuna",
-              "deplasman": "Villarreal",
-              "baslama_utc": "2026-12-19T17:30:00Z",
-              "kod": "kg_ust",
-              "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.4607,
+              "olasilik": 0.5892,
               "skor": "1-3",
               "tuttu": true
             },
             {
-              "mac_id": "c12d606772a0fb6a8391f1fb99b89f91",
+              "mac_id": "28bfbdee12aebdbb2d7447d3b355f1ef",
               "lig": "soccer_spain_la_liga",
-              "ev_sahibi": "Barcelona",
-              "deplasman": "Real Sociedad",
-              "baslama_utc": "2026-12-19T20:00:00Z",
-              "kod": "kg_ust",
-              "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.5457,
-              "skor": "3-0",
+              "ev_sahibi": "Rayo Vallecano",
+              "deplasman": "Málaga",
+              "baslama_utc": "2026-12-20T13:00:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.5915,
+              "skor": "3-2",
+              "tuttu": true
+            },
+            {
+              "mac_id": "d77966ec6ba0c8de6c15541c939b1485",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Sunderland",
+              "deplasman": "Crystal Palace",
+              "baslama_utc": "2026-12-20T14:00:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.5832,
+              "skor": "2-2",
+              "tuttu": true
+            },
+            {
+              "mac_id": "cfdbc40962627b9044756e16a0cc7bb0",
+              "lig": "soccer_turkey_super_league",
+              "ev_sahibi": "Samsunspor",
+              "deplasman": "Gazişehir Gaziantep",
+              "baslama_utc": "2026-12-20T13:00:00Z",
+              "kod": "ust",
+              "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+              "olasilik": 0.5494,
+              "skor": "1-1",
               "tuttu": false
             }
           ],
-          "tuttu": false,
+          "tuttu": null,
           "tutan": 3
         }
       }

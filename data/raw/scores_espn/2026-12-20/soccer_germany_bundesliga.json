@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-20T19:30:56Z",
+  "fetched_at_utc": "2026-12-20T21:30:49Z",
   "league": "soccer_germany_bundesliga",
   "endpoint": "espn/ger.1/scoreboard",
   "params": {
@@ -50,6 +50,28 @@
       "kaynak": "espn",
       "espn_id": "401884694",
       "espn_mac": "1. FC Union Berlin - TSG Hoffenheim",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer_germany_bundesliga",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "completed": true,
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "scores": [
+        {
+          "name": "FC Schalke 04",
+          "score": "2"
+        },
+        {
+          "name": "Borussia Monchengladbach",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401884693",
+      "espn_mac": "Schalke 04 - Borussia Mönchengladbach",
       "espn_benzerlik": 1.0
     }
   ]
