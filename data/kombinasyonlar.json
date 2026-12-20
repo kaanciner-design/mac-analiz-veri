@@ -2865,5 +2865,212 @@
       }
     },
     "kayit_utc": "2026-12-19T05:53:25Z"
+  },
+  "2026-12-21": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "70331a1e2004af674f62c3517c3839c5",
+            "lig": "soccer_portugal_primeira_liga",
+            "ev_sahibi": "Rio Ave FC",
+            "deplasman": "Benfica",
+            "baslama_utc": "2026-12-21T18:45:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.912,
+            "olasilik_ham": 0.912
+          },
+          {
+            "mac_id": "9fbf405130be6425fe8c14643dcee1bd",
+            "lig": "soccer_saudi_arabia_pro_league",
+            "ev_sahibi": "Al-Riyadh",
+            "deplasman": "Al-Hilal",
+            "baslama_utc": "2026-12-21T14:45:00Z",
+            "kod": "ust15",
+            "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.8803,
+            "olasilik_ham": 0.8803
+          },
+          {
+            "mac_id": "a05e3e42e31ae8552773d5590ecb1064",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Trabzonspor",
+            "deplasman": "Kocaelispor",
+            "baslama_utc": "2026-12-21T17:00:00Z",
+            "kod": "ev_gol",
+            "etiket": "Trabzonspor en az 1 gol atar",
+            "olasilik": 0.885,
+            "olasilik_ham": 0.885
+          }
+        ],
+        "olasilik": 0.7104,
+        "mantik": "Lider Al-Hilal formsuz rakibine karşı hücumda üretken, Benfica deplasmanda yüksek gol beklentisine sahip ve Trabzonspor iç sahada namağlup serisini sürdürmek istiyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Al-Hilal is productive in attack against an out-of-form opponent, Benfica has a high goal expectation away from home, and Trabzonspor wants to continue their unbeaten streak at home.",
+          "es": "Al-Hilal es productivo en ataque contra un rival en mala forma, Benfica tiene una alta expectativa de gol fuera de casa y Trabzonspor quiere mantener su racha invicta en casa.",
+          "de": "Al-Hilal ist offensiv produktiv gegen einen formschwachen Gegner, Benfica hat eine hohe Torerwartung auswärts und Trabzonspor möchte seine ungeschlagene Serie zu Hause fortsetzen.",
+          "fr": "Al-Hilal, en attaque, est productif face à un adversaire en méforme. Benfica a une forte attente de buts à l'extérieur, et Trabzonspor souhaite prolonger sa série d'invincibilité à domicile.",
+          "it": "Al-Hilal è produttivo in attacco contro un avversario in forma, il Benfica ha un'alta aspettativa di gol in trasferta e il Trabzonspor vuole continuare la sua imbattibilità casalinga.",
+          "pt": "Al-Hilal, em má fase contra seu adversário, é produtivo no ataque. Benfica tem uma alta expectativa de gols fora de casa, e o Trabzonspor quer manter sua invencibilidade em casa."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "9fbf405130be6425fe8c14643dcee1bd",
+            "lig": "soccer_saudi_arabia_pro_league",
+            "ev_sahibi": "Al-Riyadh",
+            "deplasman": "Al-Hilal",
+            "baslama_utc": "2026-12-21T14:45:00Z",
+            "kod": "2_ust15",
+            "etiket": "Al-Hilal kazanır ve maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.771,
+            "olasilik_ham": 0.771
+          },
+          {
+            "mac_id": "70331a1e2004af674f62c3517c3839c5",
+            "lig": "soccer_portugal_primeira_liga",
+            "ev_sahibi": "Rio Ave FC",
+            "deplasman": "Benfica",
+            "baslama_utc": "2026-12-21T18:45:00Z",
+            "kod": "2_fark2",
+            "etiket": "Benfica en az 2 gol farkla kazanır",
+            "olasilik": 0.6932,
+            "olasilik_ham": 0.6932
+          },
+          {
+            "mac_id": "31348cffd76312794d62f735906f8617",
+            "lig": "soccer_portugal_primeira_liga",
+            "ev_sahibi": "Famalicão",
+            "deplasman": "FC Porto",
+            "baslama_utc": "2026-12-21T20:45:00Z",
+            "kod": "X2_ust15",
+            "etiket": "FC Porto kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.6805,
+            "olasilik_ham": 0.6805
+          },
+          {
+            "mac_id": "a05e3e42e31ae8552773d5590ecb1064",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Trabzonspor",
+            "deplasman": "Kocaelispor",
+            "baslama_utc": "2026-12-21T17:00:00Z",
+            "kod": "1X_ust15",
+            "etiket": "Trabzonspor kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.7074,
+            "olasilik_ham": 0.7074
+          }
+        ],
+        "olasilik": 0.2573,
+        "mantik": "Şampiyonluk hedefleyen Al-Hilal cezalıları bulunan rakibini zorlanmadan geçebilir; Benfica ve Porto kalite farkıyla öne çıkarken Trabzonspor evinde reaksiyon vermeye odaklı.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Al-Hilal, aiming for the championship, can overcome their opponent who has suspended players without much difficulty; Benfica and Porto stand out with their quality difference, while Trabzonspor is focused on reacting at home.",
+          "es": "Al-Hilal, que aspira al campeonato, podría superar a su rival, que tiene jugadores sancionados, sin mucha dificultad; Benfica y Porto destacan por la diferencia de calidad, mientras que Trabzonspor está centrado en reaccionar en casa.",
+          "de": "Al-Hilal, das auf den Meistertitel abzielt, kann seinen Gegner, der gesperrte Spieler hat, ohne große Schwierigkeiten besiegen; Benfica und Porto zeichnen sich durch Qualitätsunterschiede aus, während Trabzonspor darauf fokussiert ist, zu Hause eine Reaktion zu zeigen.",
+          "fr": "Al-Hilal, qui vise le titre, peut battre son adversaire, qui a des joueurs suspendus, sans difficulté ; Benfica et Porto se distinguent par leur différence de qualité, tandis que Trabzonspor est concentré sur une réaction à domicile.",
+          "it": "Al-Hilal, che punta al campionato, può superare facilmente il suo avversario che ha giocatori squalificati; Benfica e Porto si distinguono per la differenza di qualità, mentre Trabzonspor è concentrato nel reagire in casa.",
+          "pt": "O Al-Hilal, que almeja o título, pode superar seu adversário, que tem jogadores suspensos, sem dificuldades; Benfica e Porto se destacam pela diferença de qualidade, enquanto o Trabzonspor foca em uma reação em casa."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "a05e3e42e31ae8552773d5590ecb1064",
+            "lig": "soccer_turkey_super_league",
+            "ev_sahibi": "Trabzonspor",
+            "deplasman": "Kocaelispor",
+            "baslama_utc": "2026-12-21T17:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5882,
+            "olasilik_ham": 0.5252
+          },
+          {
+            "mac_id": "99bda48fd8bed04e7157ac15a1b50a9a",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Chelsea",
+            "deplasman": "Aston Villa",
+            "baslama_utc": "2026-12-21T20:00:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5671,
+            "olasilik_ham": 0.5064
+          },
+          {
+            "mac_id": "31348cffd76312794d62f735906f8617",
+            "lig": "soccer_portugal_primeira_liga",
+            "ev_sahibi": "Famalicão",
+            "deplasman": "FC Porto",
+            "baslama_utc": "2026-12-21T20:45:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.58,
+            "olasilik_ham": 0.5179
+          },
+          {
+            "mac_id": "beb2148fb9621e1601b8aa7ed0da2378",
+            "lig": "soccer_saudi_arabia_pro_league",
+            "ev_sahibi": "Al-Ittihad",
+            "deplasman": "Al-Shabab",
+            "baslama_utc": "2026-12-21T17:00:00Z",
+            "kod": "ust",
+            "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.5774,
+            "olasilik_ham": 0.5155
+          },
+          {
+            "mac_id": "757d17128db67ba3b3eb351149229ff8",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Athletic Bilbao",
+            "deplasman": "Real Betis",
+            "baslama_utc": "2026-12-21T20:00:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.4607,
+            "olasilik_ham": 0.4607
+          }
+        ],
+        "olasilik": 0.0515,
+        "mantik": "Kocaelispor yedi haftalık yenilmezlik serisiyle Trabzon deplasmanında skor bulabilir; Chelsea-Aston Villa, Athletic Bilbao-Real Betis ve Suudi Ligi mücadelelerinde karşılıklı hücumlar toplam gol sayısını artırabilir.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Kocaelispor, with their seven-match unbeaten streak, could score in their away game against Trabzon. In the Chelsea vs. Aston Villa, Athletic Bilbao vs. Real Betis, and Saudi League matches, attacking plays could lead to 3 or more goals in total.",
+          "es": "Kocaelispor, siete partidos invicto, podría marcar en su visita a Trabzon; en los partidos Chelsea-Aston Villa, Athletic Bilbao-Real Betis y de la Liga Saudí, los ataques mutuos podrían aumentar el número total de goles a 3 o más.",
+          "de": "Kocaelispor könnte mit seiner sieben Spiele andauernden ungeschlagenen Serie auch auswärts gegen Trabzon ein Tor erzielen; bei Chelsea gegen Aston Villa, Athletic Bilbao gegen Real Betis und in den Spielen der Saudi League könnten die gegenseitigen Angriffe zu 3 oder mehr Toren führen.",
+          "fr": "Kocaelispor, sept rencontres sans défaite, pourrait marquer à l'extérieur contre Trabzon ; les offensives mutuelles lors des matchs Chelsea-Aston Villa, Athletic Bilbao-Real Betis et de la Saudi League pourraient mener à 3 ou plus buts.",
+          "pt": "O Kocaelispor, com uma sequência invicta de sete jogos, pode marcar na partida fora de casa contra o Trabzon; em Chelsea x Aston Villa, Athletic Bilbao x Real Betis e nos jogos da Liga Saudita, os ataques mútuos podem aumentar o número total de gols para 3 ou mais."
+        }
+      }
+    },
+    "aday_mac": 7,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00522,
+    "ogrenme": {
+      "1": {
+        "n": 25,
+        "tutan": 18,
+        "beklenen": 16.8,
+        "katsayi": 1.028
+      },
+      "kg_var": {
+        "n": 45,
+        "tutan": 32,
+        "beklenen": 26.0,
+        "katsayi": 1.12
+      },
+      "ust": {
+        "n": 27,
+        "tutan": 23,
+        "beklenen": 17.6,
+        "katsayi": 1.12
+      }
+    },
+    "kayit_utc": "2026-12-20T05:42:30Z"
   }
 }
