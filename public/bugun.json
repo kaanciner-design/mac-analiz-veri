@@ -1,422 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-20T17:30:48Z",
-  "mac_sayisi": 13,
+  "guncelleme_utc": "2026-12-20T19:30:55Z",
+  "mac_sayisi": 11,
   "maclar": [
-    {
-      "mac_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
-      "lig": "soccer_portugal_primeira_liga",
-      "ev_sahibi": "CF Estrela",
-      "deplasman": "CS Maritimo",
-      "baslama_utc": "2026-12-20T18:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.4754,
-        "X": 0.2799,
-        "2": 0.2446
-      },
-      "tahmin": "1",
-      "guven": 0.1955,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.4782,
-          "alt": 0.5218
-        },
-        "tahmin": "alt",
-        "guven": 0.0436,
-        "kaynak_sayisi": 12
-      },
-      "ai_metin": "CF Estrela'nın ev sahibi olarak belirgin biçimde önde olduğu bir maç görünüyor; yine de %48'lik kazanma olasılığı ile %28 beraberlik ihtimali birlikte düşünüldüğünde sonuç açık bir üstünlükten çok dengeli bir yapıya işaret ediyor. Toplam gol tarafında da ihtimaller birbirine yakın, bu yüzden maçın kısa ve kontrollü geçmesi kadar gollü bir seyir de mümkün. Bu maç güçlü tahmin listesine alınmadı, çünkü olasılıklar arasındaki fark bu güven eşiğini karşılayacak kadar keskin değil.",
-      "ai_metinler": {
-        "en": "CF Estrela appears to be clearly ahead as the home side in this match; however, when the 48% probability of a win is considered together with the 28% probability of a draw, the outcome points to a balanced contest rather than a clear advantage. On total goals, the probabilities are close to each other, so a short, controlled game is just as possible as one with plenty of goals. This match was not included in the strong selection list, because the gap between the probabilities is not sharp enough to meet that confidence threshold.",
-        "es": "El CF Estrela aparece claramente por delante como equipo local, pero al considerar conjuntamente la probabilidad de victoria del 48% y la probabilidad de empate del 28%, el resultado apunta a una estructura bastante equilibrada más que a una ventaja neta. En cuanto a los goles totales, las probabilidades están cerca entre sí, por lo que es posible tanto un partido corto y controlado como uno con muchos goles. Este encuentro no se ha incluido en la lista de pronósticos destacados, ya que la diferencia entre las probabilidades no es lo bastante marcada como para alcanzar ese umbral de confianza.",
-        "de": "Es sieht nach einem Spiel aus, in dem CF Estrela als Heimmannschaft deutlich vorne liegt; dennoch deutet die Kombination aus einer Siegwahrscheinlichkeit von 48% und einer Unentschiedenwahrscheinlichkeit von 28% eher auf eine ausgeglichene Konstellation als auf eine klare Überlegenheit hin. Auch bei der Toranzahl liegen die Wahrscheinlichkeiten eng beieinander, sodass sowohl ein kurzes, kontrolliertes Spiel als auch ein torreicher Verlauf möglich ist. Diese Partie wurde nicht in die Liste der starken Vorhersagen aufgenommen, da der Unterschied zwischen den Wahrscheinlichkeiten nicht deutlich genug ist, um diese Vertrauensschwelle zu erreichen.",
-        "fr": "Un match où le CF Estrela apparaît nettement favori en tant qu'équipe à domicile ; néanmoins, lorsque la probabilité de victoire de 48 % est considérée avec la probabilité de match nul de 28 %, le résultat indique une structure équilibrée plutôt qu'une supériorité claire. Concernant le nombre total de buts, les probabilités sont proches les unes des autres, si bien qu'un déroulement court et maîtrisé est tout aussi envisageable qu'une rencontre riche en buts. Ce match n'a pas été retenu dans la liste des pronostics forts, car l'écart entre les probabilités n'est pas suffisamment marqué pour atteindre ce seuil de confiance.",
-        "it": "Sembra una partita in cui il CF Estrela è nettamente favorito in casa; tuttavia, considerando insieme la probabilità di vittoria del 48% e quella di pareggio del 28%, il risultato indica una struttura piuttosto equilibrata più che un vantaggio netto. Anche per quanto riguarda il numero totale di gol, le probabilità sono ravvicinate, quindi è possibile sia un andamento breve e controllato sia una partita ricca di reti. Questa partita non è stata inserita nell'elenco dei pronostici forti, perché la differenza tra le probabilità non è abbastanza marcata da soddisfare questa soglia di affidabilità.",
-        "pt": "O CF Estrela aparece como claramente favorito por jogar em casa, porém, considerando em conjunto a probabilidade de vitória de 48% e a probabilidade de empate de 28%, o resultado indica uma estrutura bastante equilibrada, e não uma vantagem nítida. Quanto ao total de gols, as probabilidades estão próximas umas das outras, por isso tanto um jogo curto e controlado quanto um confronto com 3 ou mais gols são possíveis. Esta partida não foi incluída na lista de destaques de alta confiança, porque a diferença entre as probabilidades não é suficientemente acentuada para atingir esse limite de confiança."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": null
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-14T05:37:27Z",
-        "son_utc": "2026-12-20T05:37:26Z",
-        "ilk": {
-          "1": 0.4576,
-          "X": 0.2877,
-          "2": 0.2547
-        },
-        "son": {
-          "1": 0.4667,
-          "X": 0.28,
-          "2": 0.2533
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "005d267794d4bac59dfb8b4e7231c828",
-      "lig": "soccer_germany_bundesliga",
-      "ev_sahibi": "FC Schalke 04",
-      "deplasman": "Borussia Monchengladbach",
-      "baslama_utc": "2026-12-20T18:30:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.4417,
-        "X": 0.2554,
-        "2": 0.3029
-      },
-      "tahmin": "1",
-      "guven": 0.1388,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5893,
-          "alt": 0.4107
-        },
-        "tahmin": "ust",
-        "guven": 0.1786,
-        "kaynak_sayisi": 10
-      },
-      "ai_metin": "Schalke ev sahibi olarak hafif önde, ancak tablo dengeli: %44 ev sahibi galibiyeti, %30 deplasman galibiyeti. İki takım da 16. ve 18. sırada küme düşme hattına yakın olduğu için bu maç büyük puan farkı kadar motivasyon ve form belirleyici olabilir. Schalke'nin iç sahada son 4 maçta gol bulamaması, Gladbach'ın ise deplasmanda son maçlarda gol üretmesi tahminlerin dengeli kalmasında etkili. Maçın güçlü tahmin listesine alınmamasının nedeni, sonuç olasılıklarının birbirine yakın olması ve geçmiş isabet oranlarının bu güven seviyesinde beklenenin altında kalmasıdır.",
-      "ai_metinler": {
-        "en": "Schalke, as the home side, is slightly ahead, but the picture is balanced: a 44% probability of a home win and a 30% probability of an away win. Since both teams sit close to the relegation zone, in 16th and 18th place, motivation and current form may matter as much as the gap in points. Schalke's failure to score in its last 4 home matches, while Gladbach has been producing goals on the road recently, is one reason the forecasts remain balanced. The match was not placed on the strong-prediction list because the outcome probabilities are close to each other, and past accuracy at this confidence level has come in below expectations.",
-        "es": "El Schalke tiene una ligera ventaja como equipo local, pero el panorama está equilibrado: 44% de probabilidad de victoria local y 30% de victoria visitante. Como ambos equipos se encuentran en los puestos 16.º y 18.º, cerca de la zona de descenso, este partido puede estar determinado tanto por la motivación como por la forma, incluso más que por la diferencia de puntos. El hecho de que el Schalke no haya marcado goles en casa en sus últimos 4 partidos, mientras que el Gladbach ha producido goles a domicilio en sus últimos encuentros, contribuye a que las previsiones se mantengan equilibradas. El partido no ha sido incluido en la lista de previsiones destacadas porque las probabilidades de los resultados están muy próximas entre sí, y el índice de aciertos anteriores con este nivel de confianza ha quedado por debajo de lo esperado.",
-        "de": "Schalke ist als Gastgeber leicht im Vorteil, doch die Gesamtlage bleibt ausgeglichen: 44% Wahrscheinlichkeit für einen Heimsieg, 30% für einen Auswärtssieg. Da beide Mannschaften auf den Plätzen 16 und 18 nahe der Abstiegszone stehen, können Motivation und Form in dieser Partie fast ebenso entscheidend sein wie der Unterschied in der Tabelle. Dass Schalke in den letzten 4 Heimspielen kein Tor erzielen konnte, Gladbach auswärts zuletzt aber getroffen hat, hält die Einschätzung ausgeglichen. Dass die Partie nicht auf die Liste der starken Einschätzungen gesetzt wurde, liegt daran, dass die Ergebniswahrscheinlichkeiten eng beieinanderliegen und die bisherige Trefferquote bei diesem Sicherheitsniveau unter den Erwartungen blieb.",
-        "fr": "Schalke joue légèrement en tête à domicile, mais le tableau reste équilibré : 44 % de probabilité de victoire à domicile, 30 % de probabilité de victoire à l'extérieur. Les deux équipes se situent respectivement à la 16e et à la 18e place, proches de la zone de relégation ; ainsi, la motivation et la forme pourraient peser autant que l'écart au classement. L'absence de but de Schalke à domicile lors des 4 derniers matchs, tandis que Gladbach a marqué lors de ses dernières sorties à l'extérieur, contribue à maintenir les pronostics équilibrés. Si ce match n'a pas été retenu dans la liste des pronostics forts, c'est parce que les probabilités des différents résultats sont proches les unes des autres et que le taux de réussite passé à ce niveau de confiance est resté inférieur aux attentes.",
-        "it": "Lo Schalke è leggermente favorito in casa, ma il quadro resta equilibrato: 44% di probabilità di vittoria interna, 30% di probabilità di vittoria in trasferta. Entrambe le squadre si trovano vicine alla zona retrocessione, rispettivamente al 16° e al 18° posto, quindi motivazione e forma possono pesare quanto la differenza in classifica. Hanno inciso sulla cautela della previsione il fatto che lo Schalke non segni in casa da 4 partite e che il Gladbach abbia invece prodotto gol nelle ultime trasferte. La partita non è stata inserita nell'elenco delle previsioni forti perché le probabilità dei diversi esiti sono ravvicinate e, con questo livello di fiducia, il tasso di successo storico è risultato inferiore alle attese.",
-        "pt": "O Schalke, como time da casa, tem uma leve vantagem, mas a análise está equilibrada: 44% de probabilidade de vitória do mandante e 30% de probabilidade de vitória do visitante. Como as duas equipes estão nas posições 16 e 18, próximas da zona de rebaixamento, a motivação e a fase de forma podem ser decisivas para este jogo, mais do que a diferença de pontos. O fato de o Schalke não ter marcado gols em seus últimos 4 jogos em casa, enquanto o Gladbach tem produzido gols nas partidas fora de casa recentemente, contribui para que as previsões permaneçam equilibradas. Esta partida não foi incluída na lista de previsões fortes porque as probabilidades dos resultados estão muito próximas umas das outras, e a taxa de acerto histórica em este nível de confiança ficou abaixo do esperado."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-11",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Hamburger SV",
-              "ic_saha": false,
-              "atilan": 3,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Borussia Dortmund",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "SC Paderborn",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 8,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "VfB Stuttgart",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-08",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "TSG Hoffenheim",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 5,
-            "yenilen": 12,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 0,
-            "yenilen": 4,
-            "ust25": 0
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 5,
-            "yenilen": 11,
-            "ust25": 3
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Eintracht Frankfurt",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Bayer Leverkusen",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-27",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Werder Bremen",
-              "ic_saha": false,
-              "atilan": 3,
-              "yenilen": 3,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Borussia Dortmund",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-06",
-              "lig": "soccer_germany_bundesliga",
-              "rakip": "Hamburger SV",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 3,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 2,
-            "maglubiyet": 3,
-            "atilan": 7,
-            "yenilen": 12,
-            "ust25": 4
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 0,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 3,
-            "yenilen": 5,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 8,
-            "yenilen": 11,
-            "ust25": 4
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-13T05:37:19Z",
-        "son_utc": "2026-12-19T05:37:30Z",
-        "ilk": {
-          "1": 0.4277,
-          "X": 0.2581,
-          "2": 0.3142
-        },
-        "son": {
-          "1": 0.4417,
-          "X": 0.2554,
-          "2": 0.3029
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 16,
-          "puan": 10,
-          "kalan_mac": 21,
-          "durum": "kume_baskisi"
-        },
-        "deplasman": {
-          "sira": 18,
-          "puan": 6,
-          "kalan_mac": 21,
-          "durum": "kume_baskisi"
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "64ebd69afb820c20cacf734c23e4325e",
-      "lig": "soccer_netherlands_eredivisie",
-      "ev_sahibi": "PSV Eindhoven",
-      "deplasman": "FC Zwolle",
-      "baslama_utc": "2026-12-20T19:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.8598,
-        "X": 0.0893,
-        "2": 0.0508
-      },
-      "tahmin": "1",
-      "guven": 0.7705,
-      "alt_ust": null,
-      "ai_metin": "PSV Eindhoven, FC Zwolle karşısında belirgin favori; olasılıklar ev sahibinin galibiyetini %86 olarak gösteriyor. Ancak PSV'nin son 5 maçta 3 mağlubiyet alması ve 9 gol yemesi, bu üstünlüğün savunma tarafında sorgulandığını gösteriyor. Güçlü tahmin listesine bu maç, sonucun herkesçe beklenmesi nedeniyle alınmadı.",
-      "ai_metinler": {
-        "en": "PSV Eindhoven is the clear favorite against FC Zwolle; the probabilities put the home side's victory at 86%. However, PSV's 3 defeats and 9 goals conceded in their last 5 matches suggest that this superiority is being questioned on the defensive side. This match was not included in the strong selections list, because the result is widely expected.",
-        "es": "PSV Eindhoven es el claro favorito frente a FC Zwolle; las probabilidades sitúan la victoria del equipo local en un 86%. Sin embargo, que PSV haya sufrido 3 derrotas y recibido 9 goles en sus últimos 5 partidos indica que esa superioridad está en duda en el aspecto defensivo. Este partido no se incluyó en la lista de pronósticos destacados, ya que el resultado es esperado por todos.",
-        "de": "PSV Eindhoven ist gegen FC Zwolle der klare Favorit; die Wahrscheinlichkeiten weisen einen Heimsieg mit 86% aus. Allerdings deuten die letzten 5 Spiele von PSV mit 3 Niederlagen und 9 Gegentoren darauf hin, dass diese Überlegenheit in der Defensive infrage gestellt ist. Diese Partie wurde nicht in die Liste der starken Prognosen aufgenommen, da das Ergebnis von allen erwartet wird.",
-        "fr": "PSV Eindhoven est le favori net face à FC Zwolle ; les probabilités placent la victoire à domicile à 86 %. Pourtant, les 3 défaites et les 9 buts encaissés par PSV lors de ses 5 derniers matchs montrent que cette supériorité est remise en question sur le plan défensif. Cette rencontre n'a pas été retenue dans la liste des pronostics forts, le résultat étant jugé trop attendu de tous.",
-        "it": "PSV Eindhoven è nettamente favorito contro FC Zwolle; le probabilità indicano una vittoria dei padroni di casa all'86%. Tuttavia, le 3 sconfitte e i 9 gol subiti da PSV nelle ultime 5 partite mostrano che questo vantaggio viene messo in discussione sul piano difensivo. Questa partita non è stata inserita nell'elenco delle previsioni più solide, poiché l'esito è considerato da tutti come molto probabile.",
-        "pt": "PSV Eindhoven é claramente o favorito diante do FC Zwolle; as probabilidades indicam uma vitória da equipe da casa em 86%. No entanto, o fato de o PSV ter sofrido 3 derrotas e levado 9 gols nos últimos 5 jogos mostra que essa superioridade está sendo questionada no setor defensivo. Esta partida não foi incluída na lista de destaques de alta confiança, pois o resultado é esperado por todos."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-09",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Atlético Madrid",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Real Madrid",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 5,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-04",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Club Brugge",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-10-20",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Porto",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-10-13",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "RB Leipzig",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 4,
-            "yenilen": 9,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 2,
-            "yenilen": 3,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 3,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 2,
-            "yenilen": 6,
-            "ust25": 1
-          }
-        },
-        "deplasman": null
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-17T05:37:22Z",
-        "son_utc": "2026-12-20T05:37:26Z",
-        "ilk": {
-          "1": 0.8592,
-          "X": 0.0896,
-          "2": 0.0512
-        },
-        "son": {
-          "1": 0.8667,
-          "X": 0.0849,
-          "2": 0.0484
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": true,
-        "secildi": true,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "552b63b2a82982737926242c050629ef",
       "lig": "soccer_italy_serie_a",
@@ -1245,7 +830,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 2,
+          "sira": 3,
           "puan": 34,
           "kalan_mac": 19,
           "durum": null
@@ -2001,6 +1586,80 @@
         "surpriz_ihtimali": null
       },
       "ucretsiz": false
+    },
+    {
+      "mac_id": "a93e4f2c350026246c0a25c01fc0ee76",
+      "lig": "soccer_portugal_primeira_liga",
+      "ev_sahibi": "Braga",
+      "deplasman": "Académico de Viseu",
+      "baslama_utc": "2026-12-22T18:45:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-14",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "Benfica",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 3,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 2,
+            "yenilen": 3,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 2,
+            "yenilen": 3,
+            "ust25": 1
+          }
+        },
+        "deplasman": null
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-18T05:37:26Z",
+        "son_utc": "2026-12-20T05:37:26Z",
+        "ilk": {
+          "1": 0.6857,
+          "X": 0.1987,
+          "2": 0.1156
+        },
+        "son": {
+          "1": 0.6827,
+          "X": 0.1995,
+          "2": 0.1178
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
@@ -2017,8 +1676,8 @@
             "tahmin": "2",
             "olasilik": 0.9236,
             "guven": 0.868,
-            "skor": null,
-            "tuttu": null
+            "skor": "0-6",
+            "tuttu": true
           },
           {
             "mac_id": "403d730a9de8f9a62d749c1d4e85edfa",
@@ -2045,8 +1704,8 @@
             "tuttu": null
           }
         ],
-        "tutan": 1,
-        "sonuclanan": 1
+        "tutan": 2,
+        "sonuclanan": 2
       },
       {
         "tarih": "2026-12-21",
@@ -2164,8 +1823,8 @@
               "it": "L'attuale leadership dell'Arsenal in campionato e la lotta del Manchester United per la salvezza suggeriscono una partita ad alto ritmo e con molte reti attese. La probabilità che entrambe le squadre segnino è elevata.",
               "pt": "A liderança do Arsenal na liga e a luta do Manchester United para sair da zona de rebaixamento sugerem uma partida de ritmo intenso e com muitos gols. As duas equipes têm alta probabilidade de marcar."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "3-2",
+            "tuttu": true
           },
           {
             "mac_id": "132facbf6ef2a7f8791d6a0b23353b2e",
@@ -2184,8 +1843,8 @@
               "it": "La solida prestazione del Beşiktaş in casa e il rendimento offensivo del Rizespor nelle ultime partite lasciano presagire una sfida ricca di reti. Anche la motivazione del Beşiktaş a prolungare la sua serie di risultati utili gioca un ruolo importante.",
               "pt": "O desempenho eficiente do Beşiktaş em casa e o sucesso do Rizespor nas últimas partidas em termos de gols apontam para um confronto com muitos gols. A motivação do Beşiktaş para manter sua sequência invicta também é um fator relevante."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "3-0",
+            "tuttu": true
           },
           {
             "mac_id": "f39ad3b2d7ee539f8c661ce41b931a29",
@@ -2258,8 +1917,8 @@
             }
           }
         ],
-        "tutan": 0,
-        "sonuclanan": 0
+        "tutan": 2,
+        "sonuclanan": 2
       },
       {
         "tarih": "2026-12-21",
@@ -2511,8 +2170,8 @@
                 "kod": "ev_gol",
                 "etiket": "Arsenal en az 1 gol atar",
                 "olasilik": 0.9189,
-                "skor": null,
-                "tuttu": null
+                "skor": "3-2",
+                "tuttu": true
               },
               {
                 "mac_id": "e659a79df5633ddadf312a6330fbc67b",
@@ -2528,7 +2187,7 @@
               }
             ],
             "tuttu": null,
-            "tutan": 1
+            "tutan": 2
           },
           "dengeli": {
             "ad": "Dengeli",
@@ -2565,8 +2224,8 @@
                 "kod": "1",
                 "etiket": "Besiktas JK kazanır",
                 "olasilik": 0.6965,
-                "skor": null,
-                "tuttu": null
+                "skor": "3-0",
+                "tuttu": true
               },
               {
                 "mac_id": "62a071dd8ec7c330800083b0cec9f74c",
@@ -2577,8 +2236,8 @@
                 "kod": "ust",
                 "etiket": "Maçta toplam 3 veya daha fazla gol olur",
                 "olasilik": 0.6745,
-                "skor": null,
-                "tuttu": null
+                "skor": "3-2",
+                "tuttu": true
               },
               {
                 "mac_id": "e659a79df5633ddadf312a6330fbc67b",
@@ -2594,7 +2253,7 @@
               }
             ],
             "tuttu": null,
-            "tutan": 1
+            "tutan": 3
           },
           "cesur": {
             "ad": "Cesur",

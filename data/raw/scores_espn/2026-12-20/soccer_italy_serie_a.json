@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-20T17:30:48Z",
+  "fetched_at_utc": "2026-12-20T19:30:56Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401875118",
       "espn_mac": "Venezia - Monza",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "2876473402d898662157c4c2fbf7a033",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-20T17:00:00Z",
+      "completed": true,
+      "home_team": "Genoa",
+      "away_team": "Udinese",
+      "scores": [
+        {
+          "name": "Genoa",
+          "score": "0"
+        },
+        {
+          "name": "Udinese",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401875045",
+      "espn_mac": "Genoa - Udinese",
       "espn_benzerlik": 1.0
     }
   ]

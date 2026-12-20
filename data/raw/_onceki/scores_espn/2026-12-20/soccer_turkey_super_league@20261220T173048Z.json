@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-20T17:30:48Z",
+  "league": "soccer_turkey_super_league",
+  "endpoint": "espn/tur.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-20"
+    ]
+  },
+  "response": [
+    {
+      "id": "6fdd4538821eefca9fd66cd4626e5a69",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-20T10:30:00Z",
+      "completed": true,
+      "home_team": "Genclerbirligi SK",
+      "away_team": "Çorum FK",
+      "scores": [
+        {
+          "name": "Genclerbirligi SK",
+          "score": "2"
+        },
+        {
+          "name": "Çorum FK",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888362",
+      "espn_mac": "Genclerbirligi - Çorum FK",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "cfdbc40962627b9044756e16a0cc7bb0",
+      "sport_key": "soccer_turkey_super_league",
+      "commence_time": "2026-12-20T13:00:00Z",
+      "completed": true,
+      "home_team": "Samsunspor",
+      "away_team": "Gazişehir Gaziantep",
+      "scores": [
+        {
+          "name": "Samsunspor",
+          "score": "1"
+        },
+        {
+          "name": "Gazişehir Gaziantep",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401888214",
+      "espn_mac": "Samsunspor - Gaziantep FK",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}

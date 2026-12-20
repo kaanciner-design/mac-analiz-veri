@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-20T17:30:49Z",
+  "fetched_at_utc": "2026-12-20T19:30:56Z",
   "league": "soccer_france_coupe_de_france",
   "endpoint": "espn/fra.coupe_de_france/scoreboard",
   "params": {
@@ -96,6 +96,116 @@
       "espn_id": "401937599",
       "espn_mac": "Paris FC - Sochaux",
       "espn_benzerlik": 1.0
+    },
+    {
+      "id": "81ebeb7037c164b17fbe1cc99e0de71b",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-20T16:30:00Z",
+      "completed": true,
+      "home_team": "FC Fleury 91",
+      "away_team": "Concarneau",
+      "scores": [
+        {
+          "name": "FC Fleury 91",
+          "score": "1"
+        },
+        {
+          "name": "Concarneau",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937578",
+      "espn_mac": "FC Fleury 91 - Concarneau",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "7856123f02e7647d32815cd008d3967c",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-20T16:30:00Z",
+      "completed": true,
+      "home_team": "US Saint-Omer",
+      "away_team": "Racing Besançon",
+      "scores": [
+        {
+          "name": "US Saint-Omer",
+          "score": "1"
+        },
+        {
+          "name": "Racing Besançon",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937583",
+      "espn_mac": "Pays de Saint-Omer - Racing Besancon",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "5dd4f6ee8660a9ec7b9d8589e05269b7",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-20T16:30:00Z",
+      "completed": true,
+      "home_team": "VSJB FC",
+      "away_team": "AS Monaco",
+      "scores": [
+        {
+          "name": "VSJB FC",
+          "score": "0"
+        },
+        {
+          "name": "AS Monaco",
+          "score": "6"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937573",
+      "espn_mac": "Riviera - AS Monaco",
+      "espn_benzerlik": 0.59
+    },
+    {
+      "id": "dd5941c0bbec95d29f714aea454a79c1",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-20T16:30:00Z",
+      "completed": true,
+      "home_team": "Endoume",
+      "away_team": "FBBP 01",
+      "scores": [
+        {
+          "name": "Endoume",
+          "score": "1"
+        },
+        {
+          "name": "FBBP 01",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937574",
+      "espn_mac": "US Marseille Endoume - Bourg-Peronnas",
+      "espn_benzerlik": 0.6
+    },
+    {
+      "id": "b91f1fc3050625f9544fcd7659306615",
+      "sport_key": "soccer_france_coupe_de_france",
+      "commence_time": "2026-12-20T16:30:00Z",
+      "completed": true,
+      "home_team": "FC Bressuire",
+      "away_team": "Les Genêts d'Anglet",
+      "scores": [
+        {
+          "name": "FC Bressuire",
+          "score": "2"
+        },
+        {
+          "name": "Les Genêts d'Anglet",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401937570",
+      "espn_mac": "Bressuire - Anglet Genets",
+      "espn_benzerlik": 0.78
     }
   ]
 }

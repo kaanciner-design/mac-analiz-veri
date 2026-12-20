@@ -1,10 +1,10 @@
 {
-  "fetched_at_utc": "2026-12-20T05:37:26Z",
+  "fetched_at_utc": "2026-12-20T19:30:56Z",
   "league": "soccer_portugal_primeira_liga",
   "endpoint": "espn/por.1/scoreboard",
   "params": {
     "dates": [
-      "2026-12-19"
+      "2026-12-20"
     ]
   },
   "response": [
@@ -28,6 +28,28 @@
       "kaynak": "espn",
       "espn_id": "401885364",
       "espn_mac": "Arouca - Casa Pia",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "ce674cd40905622e485f4f077a734c84",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "commence_time": "2026-12-20T15:30:00Z",
+      "completed": true,
+      "home_team": "Nacional",
+      "away_team": "Moreirense FC",
+      "scores": [
+        {
+          "name": "Nacional",
+          "score": "1"
+        },
+        {
+          "name": "Moreirense FC",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401885361",
+      "espn_mac": "C.D. Nacional - Moreirense",
       "espn_benzerlik": 1.0
     }
   ]

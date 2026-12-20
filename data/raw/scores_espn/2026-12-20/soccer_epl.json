@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-20T17:30:48Z",
+  "fetched_at_utc": "2026-12-20T19:30:55Z",
   "league": "soccer_epl",
   "endpoint": "espn/eng.1/scoreboard",
   "params": {
@@ -72,6 +72,28 @@
       "kaynak": "espn",
       "espn_id": "401879198",
       "espn_mac": "Nottingham Forest - Everton",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "62a071dd8ec7c330800083b0cec9f74c",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-20T16:30:00Z",
+      "completed": true,
+      "home_team": "Arsenal",
+      "away_team": "Manchester United",
+      "scores": [
+        {
+          "name": "Arsenal",
+          "score": "3"
+        },
+        {
+          "name": "Manchester United",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879204",
+      "espn_mac": "Arsenal - Manchester United",
       "espn_benzerlik": 1.0
     }
   ]
