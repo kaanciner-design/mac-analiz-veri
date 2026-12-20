@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-20T20:30:49Z",
+  "fetched_at_utc": "2026-12-20T22:30:46Z",
   "league": "soccer_spain_la_liga",
   "endpoint": "espn/esp.1/scoreboard",
   "params": {
@@ -94,6 +94,28 @@
       "kaynak": "espn",
       "espn_id": "401882761",
       "espn_mac": "Getafe - Levante",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "f39ad3b2d7ee539f8c661ce41b931a29",
+      "sport_key": "soccer_spain_la_liga",
+      "commence_time": "2026-12-20T20:00:00Z",
+      "completed": true,
+      "home_team": "Deportivo La Coruña",
+      "away_team": "Real Madrid",
+      "scores": [
+        {
+          "name": "Deportivo La Coruña",
+          "score": "0"
+        },
+        {
+          "name": "Real Madrid",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401882763",
+      "espn_mac": "Deportivo - Real Madrid",
       "espn_benzerlik": 1.0
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-20T19:30:56Z",
+  "fetched_at_utc": "2026-12-20T22:30:46Z",
   "league": "soccer_italy_serie_a",
   "endpoint": "espn/ita.1/scoreboard",
   "params": {
@@ -94,6 +94,28 @@
       "kaynak": "espn",
       "espn_id": "401875045",
       "espn_mac": "Genoa - Udinese",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "552b63b2a82982737926242c050629ef",
+      "sport_key": "soccer_italy_serie_a",
+      "commence_time": "2026-12-20T19:45:00Z",
+      "completed": true,
+      "home_team": "Atalanta BC",
+      "away_team": "Napoli",
+      "scores": [
+        {
+          "name": "Atalanta BC",
+          "score": "2"
+        },
+        {
+          "name": "Napoli",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401874777",
+      "espn_mac": "Atalanta - Napoli",
       "espn_benzerlik": 1.0
     }
   ]
