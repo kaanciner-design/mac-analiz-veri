@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-21T05:37:29Z",
+  "league": "soccer_portugal_primeira_liga",
+  "endpoint": "espn/por.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-20"
+    ]
+  },
+  "response": [
+    {
+      "id": "dd2aa42799b26ee608f10caf910b2c74",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "commence_time": "2026-12-20T20:30:00Z",
+      "completed": true,
+      "home_team": "Santa Clara",
+      "away_team": "Vitória SC",
+      "scores": [
+        {
+          "name": "Santa Clara",
+          "score": "1"
+        },
+        {
+          "name": "Vitória SC",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401885359",
+      "espn_mac": "Santa Clara - Vitória de Guimaraes",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
