@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-21T21:08:57Z",
+  "guncelleme_utc": "2026-12-21T21:30:51Z",
   "mac_sayisi": 10,
   "maclar": [
     {
@@ -1727,8 +1727,8 @@
           "tahmin": "2",
           "olasilik": 0.8568,
           "guven": 0.761,
-          "skor": null,
-          "tuttu": null
+          "skor": "2-5",
+          "tuttu": true
         },
         {
           "mac_id": "9fbf405130be6425fe8c14643dcee1bd",
@@ -1755,8 +1755,8 @@
           "tuttu": null
         }
       ],
-      "tutan": 1,
-      "sonuclanan": 1
+      "tutan": 2,
+      "sonuclanan": 2
     },
     "genel": {
       "gun": 34,
@@ -1887,8 +1887,8 @@
               "kod": "ust15",
               "etiket": "Maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.912,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-5",
+              "tuttu": true
             },
             {
               "mac_id": "9fbf405130be6425fe8c14643dcee1bd",
@@ -1915,8 +1915,8 @@
               "tuttu": false
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": false,
+          "tutan": 2
         },
         "dengeli": {
           "ad": "Dengeli",
@@ -1953,8 +1953,8 @@
               "kod": "2_fark2",
               "etiket": "Benfica en az 2 gol farkla kazanır",
               "olasilik": 0.6932,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-5",
+              "tuttu": true
             },
             {
               "mac_id": "31348cffd76312794d62f735906f8617",
@@ -1982,7 +1982,7 @@
             }
           ],
           "tuttu": null,
-          "tutan": 1
+          "tutan": 2
         },
         "cesur": {
           "ad": "Cesur",
@@ -2065,7 +2065,7 @@
     },
     "genel": {
       "saglam": {
-        "gun": 15,
+        "gun": 16,
         "tuttu": 11
       },
       "dengeli": {
