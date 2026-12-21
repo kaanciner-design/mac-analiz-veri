@@ -1,7 +1,46 @@
 {
-  "guncelleme_utc": "2026-12-21T20:30:53Z",
-  "mac_sayisi": 860,
+  "guncelleme_utc": "2026-12-21T21:08:57Z",
+  "mac_sayisi": 861,
   "maclar": [
+    {
+      "mac_id": "31348cffd76312794d62f735906f8617",
+      "lig": "soccer_portugal_primeira_liga",
+      "ev_sahibi": "Famalicão",
+      "deplasman": "FC Porto",
+      "baslama_utc": "2026-12-21T20:45:00Z",
+      "olasiliklar": {
+        "1": 0.1199,
+        "X": 0.2084,
+        "2": 0.6717
+      },
+      "tahmin": "2",
+      "guven": 0.4633,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5179,
+          "alt": 0.4821
+        },
+        "tahmin": "ust",
+        "guven": 0.0358,
+        "kaynak_sayisi": 13
+      },
+      "ai_metin": "Porto, Famalicão deplasmanında %67 olasılıkla belirgin favori; ev sahibinin kazanma ihtimali %12. Bağlamda başka bir bilgi bulunmadığından değerlendirme yalnızca bu olasılıklara dayanıyor. Maç, olasılık aralığının uygun olması ve eleme koşullarının bulunmaması nedeniyle güçlü tahmin listesine alındı; bu güven seviyesinde geçmişte %71 isabet kaydedildi.",
+      "ai_metinler": {
+        "en": "Porto is the clear favorite with a 67% probability in their away match against Famalicão; the home team has a 12% chance of winning. As there is no other information in context, the assessment is based solely on these probabilities. The match has been included in the strong prediction list due to the suitable probability range and the absence of knockout conditions; a 71% accuracy has been recorded in the past at this confidence level.",
+        "es": "Porto es el claro favorito con una probabilidad del 67% fuera de casa contra Famalicão; la probabilidad de que el equipo local gane es del 12%. Dado que no hay otra información contextual, la evaluación se basa únicamente en estas probabilidades. El partido se ha incluido en la lista de predicciones sólidas debido a que el rango de probabilidades es favorable y no hay condiciones de desempate; este nivel de confianza ha tenido una precisión histórica del 71%.",
+        "de": "Porto ist mit einer Wahrscheinlichkeit von 67% der klare Favorit bei Famalicão, während die Heimmannschaft eine Gewinnwahrscheinlichkeit von 12% hat. Da keine weiteren Informationen vorliegen, basiert die Einschätzung ausschließlich auf diesen Wahrscheinlichkeiten. Das Spiel wurde aufgrund der günstigen Wahrscheinlichkeitsspanne und des Fehlens von Ausschlusskriterien in die Liste der starken Prognosen aufgenommen; auf diesem Vertrauensniveau wurden in der Vergangenheit 71% Treffer erzielt.",
+        "fr": "Porto est le favori net à l'extérieur contre Famalicão avec une probabilité de 67 % ; la probabilité de victoire de l'équipe à domicile est de 12 %. Comme il n'y a pas d'autres informations contextuelles, l'évaluation est basée uniquement sur ces probabilités. Le match a été inclus dans la liste des prévisions solides car la fourchette de probabilité est appropriée et qu'il n'y a pas de conditions d'élimination ; ce niveau de confiance a enregistré 71 % de précision dans le passé.",
+        "it": "Porto è il netto favorito in trasferta contro il Famalicão con una probabilità del 67%; la probabilità di vittoria della squadra di casa è del 12%. Poiché non sono disponibili altre informazioni nel contesto, la valutazione si basa esclusivamente su queste probabilità. La partita è stata inclusa nella lista delle previsioni forti grazie all'intervallo di probabilità appropriato e all'assenza di condizioni di eliminazione; questo livello di confidenza ha registrato un tasso di accuratezza del 71% in passato.",
+        "pt": "O Porto é o claro favorito para vencer fora de casa contra o Famalicão, com uma probabilidade de 67%; a probabilidade de vitória do time da casa é de 12%. Como não há outras informações disponíveis, a avaliação se baseia apenas nessas probabilidades. A partida foi incluída na lista de prognósticos fortes devido à adequação da faixa de probabilidade e à ausência de condições de eliminação; esse nível de confiança teve um histórico de 71% de acertos."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "99bda48fd8bed04e7157ac15a1b50a9a",
       "lig": "soccer_epl",
@@ -10489,45 +10528,6 @@
       "toplam_gol": 4,
       "tuttu": false,
       "alt_ust_tuttu": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "08bc048e18105e5b3e41fae5d67a0500",
-      "lig": "soccer_germany_bundesliga",
-      "ev_sahibi": "Union Berlin",
-      "deplasman": "Hamburger SV",
-      "baslama_utc": "2026-12-05T14:30:00Z",
-      "olasiliklar": {
-        "1": 0.3913,
-        "X": 0.2818,
-        "2": 0.3269
-      },
-      "tahmin": "1",
-      "guven": 0.0644,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5296,
-          "alt": 0.4704
-        },
-        "tahmin": "ust",
-        "guven": 0.0592,
-        "kaynak_sayisi": 14
-      },
-      "ai_metin": "Union Berlin ev sahibi olarak hafif önde görünse de olasılıklar çok dengeli: ev sahibi kazanma %39, beraberlik %28, Hamburger SV'nin galibiyeti %33. Asıl dikkat çeken nokta, iki takımın da düşük formda olması; Union Berlin iç sahada son üç maçta galibiyet alamazken, HSV deplasmanda son üç maçını kaybetti. Bu tablo maçı dengeli tutuyor ve 3 veya daha fazla gol olasılığı %53 ile en fazla 2 gol olasılığı %47 arasında kısıtlı bir fark bırakıyor. Maç, geçmiş tahmin başarımızın ve Bundesliga ortalamalarının güçlü tahmin listesi için gerekli eşiğe ulaşmadığından bu listeye alınmadı.",
-      "ai_metinler": {
-        "en": "Although Union Berlin appear slightly ahead as the home side, the probabilities are very balanced: a home win 39%, a draw 28%, and a Hamburger SV win 33%. The most notable point is that both teams are in poor form; Union Berlin have not won a home match in their last three games, while HSV have lost their last three away matches. This picture keeps the match evenly poised, leaving a limited gap between the probability of 3 or more goals at 53% and the probability of at most 2 goals at 47%. The match was not included in the strong predictions list, since neither our past prediction performance nor the Bundesliga averages reached the threshold required for that list.",
-        "es": "Aunque Union Berlín parece ligeramente favorecido como local, las probabilidades están muy equilibradas: victoria local 39%, empate 28% y victoria del Hamburger SV 33%. Lo que más llama la atención es que ambos equipos atraviesan una mala forma; Union Berlín no ha logrado ganar en casa en sus últimos tres partidos, mientras que el HSV ha perdido sus últimos tres encuentros como visitante. Este panorama mantiene el partido equilibrado y deja una diferencia limitada entre la probabilidad de 3 goles o más, con 53%, y la de como máximo 2 goles, con 47%. El partido no fue incluido en esta lista, ya que nuestro historial de acierto en pronósticos y los promedios de la Bundesliga no alcanzan el umbral necesario para la lista de pronósticos destacados.",
-        "de": "Union Berlin erscheint als Heimmannschaft leicht im Vorteil, doch die Wahrscheinlichkeiten sind sehr ausgeglichen: Sieg Heimmannschaft 39%, Unentschieden 28%, Sieg Hamburger SV 33%. Besonders auffällig ist, dass sich beide Teams in schwacher Form befinden: Union Berlin konnte in den letzten drei Heimspielen keinen Sieg einfahren, und der HSV hat in der Auswärtsfremde seine letzten drei Spiele verloren. Dieses Bild hält die Partie ausgeglichen, und bei der Wahrscheinlichkeit für 3 oder mehr Tore (53%) gegenüber höchstens 2 Toren (47%) bleibt nur ein knapper Unterschied. Die Begegnung wurde nicht in diese Liste aufgenommen, da sie die Schwelle für unsere starke Vorhersageliste, basierend auf der bisherigen Trefferquote unserer Prognosen und den Bundesliga-Durchschnittswerten, nicht erreicht.",
-        "fr": "Union Berlin apparaît légèrement favori en tant que équipe à domicile, mais les probabilités sont très équilibrées : victoire à domicile 39 %, match nul 28 %, victoire du Hamburger SV 33 %. Le point le plus frappant est que les deux équipes traversent une mauvaise passe : Union Berlin n'a remporté aucun de ses trois derniers matchs à domicile, tandis que le HSV a perdu ses trois derniers matchs à l'extérieur. Ce tableau maintient la rencontre équilibrée et laisse un écart restreint entre une probabilité de 53 % pour 3 buts ou plus et une probabilité de 47 % pour au plus 2 buts. Ce match n'a pas été retenu dans cette liste, car il n'atteint pas le seuil requis pour notre liste de pronostics solides, qui tient compte de nos performances passées et des moyennes de la Bundesliga.",
-        "it": "Sebbene l'Union Berlino appaia leggermente in vantaggio come squadra di casa, le probabilità sono molto equilibrate: vittoria interna 39%, pareggio 28%, vittoria dell'Amburgo 33%. Il dato più rilevante è che entrambe le squadre attraversano un momento di forma debole: l'Union Berlino non ottiene una vittoria in casa da tre partite, mentre l'HSV ha perso tutte le ultime tre gare in trasferta. Questo quadro mantiene la partita in equilibrio e lascia una differenza limitata tra la probabilità di 3 o più gol, pari al 53%, e quella di al massimo 2 gol, pari al 47%. La partita non è stata inserita in questo elenco, poiché non raggiunge la soglia richiesta dal nostro elenco di previsioni solide, basata sui risultati passati delle nostre previsioni e sulle medie della Bundesliga.",
-        "pt": "Embora o Union Berlin pareça ligeiramente à frente por jogar em casa, as probabilidades estão muito equilibradas: vitória do mandante 39%, empate 28% e vitória do Hamburger SV 33%. O ponto mais chamativo é que as duas equipes estão em baixa de forma: o Union Berlin não venceu nenhum dos últimos três jogos em casa, e o HSV perdeu todos os últimos três jogos fora. Esse cenário mantém a partida equilibrada e deixa uma diferença limitada entre a probabilidade de 3 gols ou mais, de 53%, e a probabilidade de no máximo 2 gols, de 47%. A partida não foi incluída nesta lista, pois nosso histórico de acerto de previsões e as médias da Bundesliga não atingiram o limite necessário para a lista de previsões fortes."
-      },
-      "gercek_sonuc": "2",
-      "skor": "1-2",
-      "toplam_gol": 3,
-      "tuttu": false,
-      "alt_ust_tuttu": true,
       "ucretsiz": false
     }
   ]
