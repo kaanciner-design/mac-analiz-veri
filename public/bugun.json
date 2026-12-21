@@ -1,448 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-21T19:30:52Z",
-  "mac_sayisi": 5,
+  "guncelleme_utc": "2026-12-21T20:30:53Z",
+  "mac_sayisi": 11,
   "maclar": [
-    {
-      "mac_id": "99bda48fd8bed04e7157ac15a1b50a9a",
-      "lig": "soccer_epl",
-      "ev_sahibi": "Chelsea",
-      "deplasman": "Aston Villa",
-      "baslama_utc": "2026-12-21T20:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.4726,
-        "X": 0.2514,
-        "2": 0.2761
-      },
-      "tahmin": "1",
-      "guven": 0.1965,
-      "alt_ust": null,
-      "ai_metin": "Chelsea ev sahibi olarak hafif önde: %47 ev sahibi, %28 deplasman, %25 beraberlik olasılığı. İki takım da puan tablosunda zirveden uzakta (Chelsea 9., Aston Villa 11. sırada), bu yüzden maçın sıralama üzerindeki baskısı sınırlı görünüyor. Aston Villa son 5 maçında yenilmedi ve deplasmanda gol üretiyor; Chelsea ise iç sahada son 5 maçta 3 galibiyet alırken gol yedi. Maç güçlü tahmin listesine alınmadı, çünkü olasılıklar yüksek güven eşiğinin altında kalıyor.",
-      "ai_metinler": {
-        "en": "Chelsea has a slight advantage at home: 47% probability for a home win, 28% for an away win, and 25% for a draw. Both teams are far from the top of the league table (Chelsea is 9th, Aston Villa is 11th), so the match pressure on the standings appears limited. Aston Villa is unbeaten in their last 5 matches and scores away from home; Chelsea has won 3 of their last 5 home matches but has conceded goals. The match has not been included in the strong prediction list, as the probabilities remain below the high confidence threshold.",
-        "es": "Chelsea tiene una ligera ventaja como local: 47% de probabilidad de victoria local, 28% de victoria visitante, 25% de empate. Ambos equipos están lejos de la cima de la tabla (Chelsea 9º, Aston Villa 11º), por lo que la presión del partido en la clasificación parece limitada. Aston Villa no ha perdido en sus últimos 5 partidos y marca goles fuera de casa; Chelsea, por su parte, ha ganado 3 de sus últimos 5 partidos en casa pero ha encajado goles. El partido no se ha incluido en la lista de predicciones fuertes, ya que las probabilidades están por debajo del umbral de alta confianza.",
-        "de": "Chelsea ist zu Hause leicht favorisiert: 47% Wahrscheinlichkeit für Heimsieg, 28% für Auswärtssieg, 25% für Unentschieden. Beide Teams sind weit von der Tabellenspitze entfernt (Chelsea 9., Aston Villa 11.), daher scheint der Druck des Spiels auf die Platzierung begrenzt zu sein. Aston Villa ist seit 5 Spielen ungeschlagen und erzielt auswärts Tore; Chelsea hat zu Hause in den letzten 5 Spielen 3 Siege errungen und dabei Gegentore kassiert. Das Spiel wurde nicht auf die Liste der starken Prognosen gesetzt, da die Wahrscheinlichkeiten unter der hohen Vertrauensschwelle liegen.",
-        "fr": "Chelsea légèrement favori à domicile : 47 % de probabilité pour une victoire à domicile, 28 % pour une victoire à l'extérieur, et 25 % pour un match nul. Les deux équipes sont éloignées du sommet du classement (Chelsea est 9ème, Aston Villa 11ème), donc la pression du match sur le classement semble limitée. Aston Villa est invaincu lors de ses 5 derniers matchs et marque à l'extérieur ; Chelsea, quant à lui, a remporté 3 de ses 5 derniers matchs à domicile tout en encaissant des buts. Le match n'a pas été inclus dans la liste des prévisions fortes, car les probabilités sont inférieures au seuil de confiance élevé.",
-        "it": "Chelsea leggermente favorito in casa: 47% di probabilità per la vittoria casalinga, 28% per la vittoria esterna, 25% per il pareggio. Entrambe le squadre sono lontane dalla vetta della classifica (Chelsea al 9° posto, Aston Villa all'11°), quindi la pressione della partita sulla classifica sembra limitata. L'Aston Villa non perde da 5 partite e segna in trasferta; il Chelsea, invece, ha ottenuto 3 vittorie nelle ultime 5 partite casalinghe subendo gol. La partita non è stata inserita nella lista delle previsioni più affidabili, poiché le probabilità sono al di sotto della soglia di alta confidenza.",
-        "pt": "Chelsea tem uma ligeira vantagem como mandante: 47% de probabilidade de vitória para o mandante, 28% para o visitante e 25% de probabilidade de empate. Ambas as equipes estão distantes do topo da tabela (Chelsea em 9º, Aston Villa em 11º), então a pressão do jogo na classificação parece limitada. O Aston Villa está invicto nos últimos 5 jogos e marca gols fora de casa; o Chelsea, por sua vez, venceu 3 dos últimos 5 jogos em casa, mas sofreu gols. O jogo não foi incluído na lista de previsões fortes, pois as probabilidades estão abaixo do limite de alta confiança."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_epl",
-              "rakip": "Manchester City",
-              "ic_saha": false,
-              "atilan": 3,
-              "yenilen": 3,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_epl",
-              "rakip": "Liverpool",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-02",
-              "lig": "soccer_epl",
-              "rakip": "Crystal Palace",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-27",
-              "lig": "soccer_epl",
-              "rakip": "Nottingham Forest",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_epl",
-              "rakip": "Leeds United",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 4,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 11,
-            "yenilen": 11,
-            "ust25": 5
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 8,
-            "yenilen": 7,
-            "ust25": 3
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 7,
-            "yenilen": 7,
-            "ust25": 2
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-13",
-              "lig": "soccer_epl",
-              "rakip": "Coventry City",
-              "ic_saha": false,
-              "atilan": 6,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-08",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Paris Saint Germain",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_epl",
-              "rakip": "Crystal Palace",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 3,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-02",
-              "lig": "soccer_epl",
-              "rakip": "Everton",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_epl",
-              "rakip": "Ipswich Town",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 3,
-            "maglubiyet": 0,
-            "atilan": 14,
-            "yenilen": 7,
-            "ust25": 4
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 4,
-            "maglubiyet": 0,
-            "atilan": 7,
-            "yenilen": 6,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 12,
-            "yenilen": 10,
-            "ust25": 4
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-18T05:37:25Z",
-        "son_utc": "2026-12-21T05:37:28Z",
-        "ilk": {
-          "1": 0.4825,
-          "X": 0.2511,
-          "2": 0.2663
-        },
-        "son": {
-          "1": 0.4631,
-          "X": 0.2543,
-          "2": 0.2826
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 9,
-          "puan": 23,
-          "kalan_mac": 23,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 11,
-          "puan": 22,
-          "kalan_mac": 23,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "757d17128db67ba3b3eb351149229ff8",
-      "lig": "soccer_spain_la_liga",
-      "ev_sahibi": "Athletic Bilbao",
-      "deplasman": "Real Betis",
-      "baslama_utc": "2026-12-21T20:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.5003,
-        "X": 0.2542,
-        "2": 0.2455
-      },
-      "tahmin": "1",
-      "guven": 0.2461,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5625,
-          "alt": 0.4375
-        },
-        "tahmin": "ust",
-        "guven": 0.125,
-        "kaynak_sayisi": 10
-      },
-      "ai_metin": "Athletic Bilbao ev sahibi olarak %50 olasılıkla favori görünüyor, ancak Real Betis'in deplasmandaki son beş maçta 4 galibiyet alması ve puan tablosunda 4. sırada olması maçı dengeli kılıyor. İki takımın da son dönem gol üretimi ve 3 veya daha fazla gol olasılığının %56 olması, maçın açık geçebileceğine işaret ediyor. Bu maç güçlü tahmin listesine, olasılıkların seçim aralığında olması ve eleme koşullarının sağlanmamasıyla alındı; ancak geçmiş La Liga tahminlerimizin bu güven düzeyinde %36 isabet oranı, sonucu kesin saymamayı gerektiriyor.",
-      "ai_metinler": {
-        "en": "Athletic Bilbao is favored to win at home with a 50% probability, but Real Betis's 4 wins in their last five away matches and their 4th place in the league table make the match balanced. Both teams' recent goal-scoring form and the 56% probability of 3 or more goals suggest the match could be open. This match was added to the strong prediction list due to probabilities falling within the selection range and elimination conditions not being met; however, our past La Liga predictions at this confidence level have had a 36% accuracy rate, meaning the outcome should not be considered certain.",
-        "es": "Athletic Bilbao parece el favorito con una probabilidad del 50% jugando en casa, pero las 4 victorias de Real Betis en sus últimos cinco partidos fuera de casa y su 4º puesto en la tabla clasificatoria equilibran el partido. La reciente producción goleadora de ambos equipos y la probabilidad del 56% de que haya 3 o más goles sugieren que el partido podría ser abierto. Este partido se incluyó en la lista de predicciones fuertes debido a que las probabilidades están dentro del rango de selección y las condiciones de eliminación no se cumplen; sin embargo, la tasa de acierto del 36% de nuestras predicciones pasadas de La Liga con este nivel de confianza requiere no dar el resultado por sentado.",
-        "de": "Athletic Bilbao scheint mit einer Wahrscheinlichkeit von 50% als Favorit zu gelten, aber die Tatsache, dass Real Betis vier der letzten fünf Auswärtsspiele gewonnen hat und auf dem 4. Tabellenplatz steht, macht das Spiel ausgeglichen. Die jüngste Torproduktion beider Teams und die Wahrscheinlichkeit von 3 oder mehr Toren von 56% deuten darauf hin, dass das Spiel offen sein könnte. Dieses Spiel wurde in die Liste der starken Vorhersagen aufgenommen, da die Wahrscheinlichkeiten im Auswahlbereich liegen und die Ausschlusskriterien nicht erfüllt sind; jedoch erfordert eine Trefferquote von 36% bei unseren bisherigen La Liga-Vorhersagen auf diesem Vertrauensniveau, dass das Ergebnis nicht als sicher angesehen wird.",
-        "fr": "Athletic Bilbao est favori à domicile avec une probabilité de 50 %, mais les 4 victoires de Real Betis lors de leurs cinq derniers matchs à l'extérieur et leur 4ème place au classement rendent le match équilibré. La production de buts récente des deux équipes et la probabilité de 56 % de 3 buts ou plus suggèrent un match ouvert. Ce match a été inclus dans la liste des pronostics solides, car les probabilités sont dans la fourchette de sélection et les conditions d'élimination ne sont pas remplies ; cependant, le taux de réussite de 36 % de nos précédents pronostics de La Liga à ce niveau de confiance nous oblige à ne pas considérer le résultat comme définitif.",
-        "it": "Athletic Bilbao appare favorito in casa con una probabilità del 50%, ma le 4 vittorie del Real Betis nelle ultime cinque partite in trasferta e il loro quarto posto in classifica rendono la partita equilibrata. La recente produzione di gol di entrambe le squadre e la probabilità del 56% di 3 o più gol suggeriscono che la partita potrebbe essere aperta. Questa partita è stata inclusa nella lista delle previsioni forti perché le probabilità rientrano nell'intervallo di scelta e le condizioni di qualificazione non sono soddisfatte; tuttavia, il nostro tasso di accuratezza del 36% nelle precedenti previsioni de La Liga a questo livello di confidenza richiede di non considerare il risultato come certo.",
-        "pt": "Athletic Bilbao parece o favorito como mandante com 50% de probabilidade, mas as 4 vitórias do Real Betis em seus últimos cinco jogos fora de casa e a 4ª posição na tabela deixam a partida equilibrada. A recente produção de gols de ambas as equipes e a probabilidade de 56% de 3 ou mais gols indicam que a partida pode ser aberta. Esta partida foi incluída na lista de prognósticos fortes, pois as probabilidades estão dentro da faixa de escolha e as condições de eliminação não foram atendidas; no entanto, a taxa de acerto de 36% de nossos prognósticos anteriores da La Liga neste nível de confiança exige que o resultado não seja considerado definitivo."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-13",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Deportivo La Coruña",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Madrid",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Málaga",
-              "ic_saha": false,
-              "atilan": 4,
-              "yenilen": 3,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-20",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Espanyol",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-07",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "CA Osasuna",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 3,
-            "maglubiyet": 1,
-            "atilan": 7,
-            "yenilen": 7,
-            "ust25": 1
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 7,
-            "yenilen": 3,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 3,
-            "maglubiyet": 1,
-            "atilan": 7,
-            "yenilen": 8,
-            "ust25": 2
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-15",
-              "lig": "soccer_spain_copa_del_rey",
-              "rakip": "Zamora CF",
-              "ic_saha": false,
-              "atilan": 3,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Racing Club de Santander",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-09",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Como",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Atlético Madrid",
-              "ic_saha": false,
-              "atilan": 6,
-              "yenilen": 5,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Rayo Vallecano",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 10,
-            "yenilen": 7,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 4,
-            "yenilen": 3,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 14,
-            "yenilen": 6,
-            "ust25": 2
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-18T05:37:25Z",
-        "son_utc": "2026-12-21T05:37:28Z",
-        "ilk": {
-          "1": 0.4928,
-          "X": 0.2549,
-          "2": 0.2523
-        },
-        "son": {
-          "1": 0.5033,
-          "X": 0.2508,
-          "2": 0.2459
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 8,
-          "puan": 24,
-          "kalan_mac": 22,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 4,
-          "puan": 31,
-          "kalan_mac": 22,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "31348cffd76312794d62f735906f8617",
       "lig": "soccer_portugal_primeira_liga",
@@ -733,6 +292,1486 @@
         "surpriz_ihtimali": null
       },
       "ucretsiz": true
+    },
+    {
+      "mac_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Aston Villa",
+      "deplasman": "Leeds United",
+      "baslama_utc": "2026-12-26T12:30:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-13",
+              "lig": "soccer_epl",
+              "rakip": "Coventry City",
+              "ic_saha": false,
+              "atilan": 6,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-08",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Paris Saint Germain",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Crystal Palace",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 3,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-02",
+              "lig": "soccer_epl",
+              "rakip": "Everton",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-28",
+              "lig": "soccer_epl",
+              "rakip": "Ipswich Town",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 3,
+            "maglubiyet": 0,
+            "atilan": 14,
+            "yenilen": 7,
+            "ust25": 4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 4,
+            "maglubiyet": 0,
+            "atilan": 7,
+            "yenilen": 6,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 2,
+            "atilan": 12,
+            "yenilen": 10,
+            "ust25": 4
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_epl",
+              "rakip": "Fulham",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_epl",
+              "rakip": "Liverpool",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Ipswich Town",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-02",
+              "lig": "soccer_epl",
+              "rakip": "Manchester City",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-28",
+              "lig": "soccer_epl",
+              "rakip": "Coventry City",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 8,
+            "yenilen": 3,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 10,
+            "yenilen": 2,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 2,
+            "atilan": 4,
+            "yenilen": 5,
+            "ust25": 1
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-18T05:37:25Z",
+        "son_utc": "2026-12-21T05:37:28Z",
+        "ilk": {
+          "1": 0.4144,
+          "X": 0.2797,
+          "2": 0.3059
+        },
+        "son": {
+          "1": 0.4148,
+          "X": 0.2797,
+          "2": 0.3054
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Tottenham Hotspur",
+      "deplasman": "Bournemouth",
+      "baslama_utc": "2026-12-26T15:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_epl",
+              "rakip": "Liverpool",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-14",
+              "lig": "soccer_epl",
+              "rakip": "Hull City",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_epl",
+              "rakip": "Arsenal",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "soccer_epl",
+              "rakip": "Fulham",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_epl",
+              "rakip": "Sunderland",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 2,
+            "atilan": 5,
+            "yenilen": 6,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 2,
+            "maglubiyet": 0,
+            "atilan": 9,
+            "yenilen": 3,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 0,
+            "maglubiyet": 3,
+            "atilan": 5,
+            "yenilen": 5,
+            "ust25": 1
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_epl",
+              "rakip": "Coventry City",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-16",
+              "lig": "soccer_england_efl_cup",
+              "rakip": "Liverpool",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 4,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-13",
+              "lig": "soccer_epl",
+              "rakip": "Arsenal",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 4,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-10",
+              "lig": "soccer_uefa_europa_league",
+              "rakip": "Viktoria Plzeň",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Hull City",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 4,
+            "atilan": 6,
+            "yenilen": 14,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 2,
+            "atilan": 5,
+            "yenilen": 6,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 10,
+            "yenilen": 10,
+            "ust25": 5
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-18T05:37:25Z",
+        "son_utc": "2026-12-21T05:37:28Z",
+        "ilk": {
+          "1": 0.4487,
+          "X": 0.2703,
+          "2": 0.281
+        },
+        "son": {
+          "1": 0.4366,
+          "X": 0.2703,
+          "2": 0.293
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "a9308d139486c3c9767c76add61aada4",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Ipswich Town",
+      "deplasman": "Brentford",
+      "baslama_utc": "2026-12-26T15:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-20",
+              "lig": "soccer_epl",
+              "rakip": "Brighton and Hove Albion",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 4,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_epl",
+              "rakip": "Newcastle United",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Leeds United",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-01",
+              "lig": "soccer_epl",
+              "rakip": "Coventry City",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-28",
+              "lig": "soccer_epl",
+              "rakip": "Aston Villa",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 4,
+            "atilan": 3,
+            "yenilen": 13,
+            "ust25": 4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 2,
+            "atilan": 6,
+            "yenilen": 9,
+            "ust25": 4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 4,
+            "atilan": 3,
+            "yenilen": 12,
+            "ust25": 3
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_epl",
+              "rakip": "Newcastle United",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 4,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_epl",
+              "rakip": "Fulham",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Manchester City",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-02",
+              "lig": "soccer_epl",
+              "rakip": "Arsenal",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-28",
+              "lig": "soccer_epl",
+              "rakip": "Manchester United",
+              "ic_saha": false,
+              "atilan": 4,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 9,
+            "yenilen": 6,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 9,
+            "yenilen": 6,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 9,
+            "yenilen": 5,
+            "ust25": 2
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-18T05:37:25Z",
+        "son_utc": "2026-12-21T05:37:28Z",
+        "ilk": {
+          "1": 0.228,
+          "X": 0.2424,
+          "2": 0.5296
+        },
+        "son": {
+          "1": 0.2099,
+          "X": 0.234,
+          "2": 0.5562
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "e2a2fa09d2bd02cdc67c863c701b4d39",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Fulham",
+      "deplasman": "Brighton and Hove Albion",
+      "baslama_utc": "2026-12-26T15:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_epl",
+              "rakip": "Leeds United",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_epl",
+              "rakip": "Brentford",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_epl",
+              "rakip": "Everton",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "soccer_epl",
+              "rakip": "Tottenham Hotspur",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_epl",
+              "rakip": "Bournemouth",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 0,
+            "beraberlik": 2,
+            "maglubiyet": 3,
+            "atilan": 4,
+            "yenilen": 10,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 4,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 2,
+            "atilan": 3,
+            "yenilen": 5,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 0,
+            "beraberlik": 4,
+            "maglubiyet": 1,
+            "atilan": 5,
+            "yenilen": 8,
+            "ust25": 2
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-20",
+              "lig": "soccer_epl",
+              "rakip": "Ipswich Town",
+              "ic_saha": true,
+              "atilan": 4,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-17",
+              "lig": "soccer_uefa_europa_conference_league",
+              "rakip": "Panathinaikos FC",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-13",
+              "lig": "soccer_epl",
+              "rakip": "Everton",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-10",
+              "lig": "soccer_uefa_europa_conference_league",
+              "rakip": "AS Monaco",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Nottingham Forest",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 3,
+            "maglubiyet": 0,
+            "atilan": 9,
+            "yenilen": 4,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 10,
+            "yenilen": 4,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 3,
+            "maglubiyet": 1,
+            "atilan": 2,
+            "yenilen": 3,
+            "ust25": 0
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-18T05:37:25Z",
+        "son_utc": "2026-12-21T05:37:28Z",
+        "ilk": {
+          "1": 0.2585,
+          "X": 0.2702,
+          "2": 0.4713
+        },
+        "son": {
+          "1": 0.2361,
+          "X": 0.2631,
+          "2": 0.5008
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "7064340b123ba9c9621fc6e531258efa",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Everton",
+      "deplasman": "Sunderland",
+      "baslama_utc": "2026-12-26T15:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-20",
+              "lig": "soccer_epl",
+              "rakip": "Nottingham Forest",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-17",
+              "lig": "soccer_england_efl_cup",
+              "rakip": "Fleetwood Town",
+              "ic_saha": false,
+              "atilan": 4,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-13",
+              "lig": "soccer_epl",
+              "rakip": "Brighton and Hove Albion",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_epl",
+              "rakip": "Fulham",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-02",
+              "lig": "soccer_epl",
+              "rakip": "Aston Villa",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 3,
+            "atilan": 9,
+            "yenilen": 8,
+            "ust25": 5
+          },
+          "ic_saha": {
+            "mac": 4,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 6,
+            "yenilen": 6,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 4,
+            "atilan": 7,
+            "yenilen": 10,
+            "ust25": 5
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-20",
+              "lig": "soccer_epl",
+              "rakip": "Crystal Palace",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-16",
+              "lig": "soccer_england_efl_cup",
+              "rakip": "Crystal Palace",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 1,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-13",
+              "lig": "soccer_epl",
+              "rakip": "Nottingham Forest",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-10",
+              "lig": "soccer_uefa_europa_league",
+              "rakip": "AC Milan",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_epl",
+              "rakip": "Newcastle United",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 2,
+            "atilan": 5,
+            "yenilen": 8,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 3,
+            "maglubiyet": 1,
+            "atilan": 5,
+            "yenilen": 6,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 3,
+            "atilan": 2,
+            "yenilen": 6,
+            "ust25": 2
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-18T05:37:25Z",
+        "son_utc": "2026-12-21T05:37:28Z",
+        "ilk": {
+          "1": 0.5085,
+          "X": 0.2784,
+          "2": 0.2132
+        },
+        "son": {
+          "1": 0.5202,
+          "X": 0.275,
+          "2": 0.2048
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "680ffa7384c1137e4ff2049506e55af2",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Hull City",
+      "deplasman": "Liverpool",
+      "baslama_utc": "2026-12-26T17:30:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_epl",
+              "rakip": "Manchester City",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-14",
+              "lig": "soccer_epl",
+              "rakip": "Tottenham Hotspur",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Bournemouth",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-02",
+              "lig": "soccer_epl",
+              "rakip": "Nottingham Forest",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_epl",
+              "rakip": "Crystal Palace",
+              "ic_saha": false,
+              "atilan": 3,
+              "yenilen": 2,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 9,
+            "yenilen": 5,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 3,
+            "maglubiyet": 0,
+            "atilan": 8,
+            "yenilen": 4,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 0,
+            "maglubiyet": 3,
+            "atilan": 6,
+            "yenilen": 6,
+            "ust25": 2
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_epl",
+              "rakip": "Tottenham Hotspur",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-16",
+              "lig": "soccer_england_efl_cup",
+              "rakip": "Bournemouth",
+              "ic_saha": true,
+              "atilan": 4,
+              "yenilen": 2,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_epl",
+              "rakip": "Leeds United",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-09",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Porto",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Chelsea",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 3,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 1,
+            "maglubiyet": 2,
+            "atilan": 7,
+            "yenilen": 8,
+            "ust25": 4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 9,
+            "yenilen": 6,
+            "ust25": 4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 1,
+            "maglubiyet": 2,
+            "atilan": 9,
+            "yenilen": 8,
+            "ust25": 4
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-18T05:37:25Z",
+        "son_utc": "2026-12-21T05:37:28Z",
+        "ilk": {
+          "1": 0.1737,
+          "X": 0.219,
+          "2": 0.6073
+        },
+        "son": {
+          "1": 0.1614,
+          "X": 0.2151,
+          "2": 0.6235
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "ea74062cacb8d0c5b9267b578f2c63db",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Newcastle United",
+      "deplasman": "Manchester City",
+      "baslama_utc": "2026-12-26T20:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_epl",
+              "rakip": "Brentford",
+              "ic_saha": false,
+              "atilan": 4,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_epl",
+              "rakip": "Ipswich Town",
+              "ic_saha": false,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_epl",
+              "rakip": "Sunderland",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 1,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-02",
+              "lig": "soccer_epl",
+              "rakip": "Manchester United",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-29",
+              "lig": "soccer_epl",
+              "rakip": "Brighton and Hove Albion",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 10,
+            "yenilen": 3,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 3,
+            "atilan": 4,
+            "yenilen": 6,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 11,
+            "yenilen": 2,
+            "ust25": 2
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_epl",
+              "rakip": "Hull City",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-15",
+              "lig": "soccer_england_efl_cup",
+              "rakip": "Bradford City",
+              "ic_saha": true,
+              "atilan": 5,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_epl",
+              "rakip": "Chelsea",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 3,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-08",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Barcelona",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Brentford",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 12,
+            "yenilen": 7,
+            "ust25": 4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 2,
+            "maglubiyet": 0,
+            "atilan": 14,
+            "yenilen": 6,
+            "ust25": 4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 2,
+            "atilan": 8,
+            "yenilen": 10,
+            "ust25": 4
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-18T05:37:25Z",
+        "son_utc": "2026-12-21T05:37:28Z",
+        "ilk": {
+          "1": 0.2375,
+          "X": 0.2365,
+          "2": 0.5261
+        },
+        "son": {
+          "1": 0.239,
+          "X": 0.2362,
+          "2": 0.5248
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "35e5fdddd98872b3c4efe4a58ce46563",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Coventry City",
+      "deplasman": "Chelsea",
+      "baslama_utc": "2026-12-27T14:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_epl",
+              "rakip": "Bournemouth",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-13",
+              "lig": "soccer_epl",
+              "rakip": "Aston Villa",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 6,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Manchester United",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-01",
+              "lig": "soccer_epl",
+              "rakip": "Ipswich Town",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-28",
+              "lig": "soccer_epl",
+              "rakip": "Leeds United",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 3,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 3,
+            "atilan": 4,
+            "yenilen": 13,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 8,
+            "yenilen": 10,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 4,
+            "atilan": 4,
+            "yenilen": 13,
+            "ust25": 4
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_epl",
+              "rakip": "Manchester City",
+              "ic_saha": false,
+              "atilan": 3,
+              "yenilen": 3,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Liverpool",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-02",
+              "lig": "soccer_epl",
+              "rakip": "Crystal Palace",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-27",
+              "lig": "soccer_epl",
+              "rakip": "Nottingham Forest",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-21",
+              "lig": "soccer_epl",
+              "rakip": "Leeds United",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 4,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 1,
+            "maglubiyet": 2,
+            "atilan": 11,
+            "yenilen": 11,
+            "ust25": 5
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 8,
+            "yenilen": 7,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 4,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 2,
+            "atilan": 7,
+            "yenilen": 7,
+            "ust25": 2
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-18T05:37:25Z",
+        "son_utc": "2026-12-21T05:37:28Z",
+        "ilk": {
+          "1": 0.2119,
+          "X": 0.2273,
+          "2": 0.5607
+        },
+        "son": {
+          "1": 0.2046,
+          "X": 0.2257,
+          "2": 0.5698
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
