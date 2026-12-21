@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-21T21:30:51Z",
+  "guncelleme_utc": "2026-12-21T22:30:54Z",
   "mac_sayisi": 10,
   "maclar": [
     {
@@ -249,6 +249,15 @@
         "ev_sahibi": {
           "son_maclar": [
             {
+              "tarih": "2026-12-21",
+              "lig": "soccer_epl",
+              "rakip": "Chelsea",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
               "tarih": "2026-12-13",
               "lig": "soccer_epl",
               "rakip": "Coventry City",
@@ -283,25 +292,16 @@
               "atilan": 2,
               "yenilen": 1,
               "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_epl",
-              "rakip": "Ipswich Town",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
             }
           ],
           "son": {
             "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 3,
+            "galibiyet": 3,
+            "beraberlik": 2,
             "maglubiyet": 0,
             "atilan": 14,
-            "yenilen": 7,
-            "ust25": 4
+            "yenilen": 5,
+            "ust25": 3
           },
           "ic_saha": {
             "mac": 5,
@@ -314,12 +314,12 @@
           },
           "deplasman": {
             "mac": 5,
-            "galibiyet": 1,
+            "galibiyet": 2,
             "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 12,
-            "yenilen": 10,
-            "ust25": 4
+            "maglubiyet": 1,
+            "atilan": 14,
+            "yenilen": 7,
+            "ust25": 3
           }
         },
         "deplasman": {
@@ -1620,6 +1620,15 @@
         "deplasman": {
           "son_maclar": [
             {
+              "tarih": "2026-12-21",
+              "lig": "soccer_epl",
+              "rakip": "Aston Villa",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
               "tarih": "2026-12-12",
               "lig": "soccer_epl",
               "rakip": "Manchester City",
@@ -1654,15 +1663,6 @@
               "atilan": 2,
               "yenilen": 3,
               "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_epl",
-              "rakip": "Leeds United",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 4,
-              "sonuc": "M"
             }
           ],
           "son": {
@@ -1670,9 +1670,9 @@
             "galibiyet": 2,
             "beraberlik": 1,
             "maglubiyet": 2,
-            "atilan": 11,
-            "yenilen": 11,
-            "ust25": 5
+            "atilan": 10,
+            "yenilen": 9,
+            "ust25": 4
           },
           "ic_saha": {
             "mac": 5,
@@ -2018,8 +2018,8 @@
               "kod": "ust",
               "etiket": "Maçta toplam 3 veya daha fazla gol olur",
               "olasilik": 0.5671,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-2",
+              "tuttu": false
             },
             {
               "mac_id": "31348cffd76312794d62f735906f8617",
@@ -2054,12 +2054,12 @@
               "kod": "kg_ust",
               "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
               "olasilik": 0.4607,
-              "skor": null,
-              "tuttu": null
+              "skor": "2-1",
+              "tuttu": true
             }
           ],
           "tuttu": null,
-          "tutan": 1
+          "tutan": 2
         }
       }
     },
