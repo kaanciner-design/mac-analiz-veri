@@ -1075,11 +1075,12 @@ def save_new_predictions(computed: list[dict], cfg: dict) -> None:
 # Yorum Türkçe üretilir; config openrouter.ceviri_dilleri listesindeki diller için çevrilip "ai_metinler"de saklanır.
 # Liste boşken (varsayılan) hiçbir istek atılmaz. Uygulama yorumu kullanıcının dilinde gösterir, yoksa göstermez.
 TRANSLATION_LANGS = {"en": "English", "es": "Spanish", "de": "German", "fr": "French", "it": "Italian",
-                     "pt": "Brazilian Portuguese"}
+                     "pt": "Brazilian Portuguese", "ar": "Modern Standard Arabic"}
 # Her dilde bahis dili yasak (Türkçedeki BANNED_WORDS'ün karşılıkları).
 BANNED_FOREIGN = re.compile(
     r"\b(bet|bets|betting|odds|tips|tipster|bookmakers?|apuestas?|cuotas?|momios|wetten|wette|\w*wetten|wettanbieter\w*|quoten|tipps?|"
-    r"paris sportifs?|cotes?|parieurs?|scommess\w*|quote|apostas?|bolão|quiniela)\b",
+    r"paris sportifs?|cotes?|parieurs?|scommess\w*|quote|apostas?|bolão|quiniela|"
+    r"رهان\w*|الرهان\w*|مراهن\w*|المراهن\w*|قمار|القمار|كازينو|المقامر\w*|مقامر\w*)\b",
     re.IGNORECASE,
 )
 
@@ -1115,7 +1116,8 @@ def translate_ai(text: str, lang: str, cfg: dict, mac_id: str = "") -> str | Non
         "- Describe total goals as '3 or more goals' / 'at most 2 goals' in the target language; never use "
         "'over/under' or '2.5'.\n"
         "- Never use betting words (bet, odds, tips, bookmaker or their equivalents); say 'probability' instead.\n"
-        "- Output only the translated text, no title, quotes or notes.\n\n"
+        + ("- Write all numbers with Western digits (0-9), never Arabic-Indic digits.\n" if lang == "ar" else "")
+        + "- Output only the translated text, no title, quotes or notes.\n\n"
         f"{text}"
     )
     for attempt in range(2):
@@ -1146,7 +1148,7 @@ def translate_ai(text: str, lang: str, cfg: dict, mac_id: str = "") -> str | Non
             log(f"HATA çeviri: {type(e).__name__}: {redact(str(e))}")
             continue
         banned = BANNED_FOREIGN.search(out)
-        complete = body["choices"][0].get("finish_reason") in (None, "stop") and out.endswith((".", "!", "?", "…"))
+        complete = body["choices"][0].get("finish_reason") in (None, "stop") and out.endswith((".", "!", "?", "…", "؟"))
         turkish = is_turkish(out)
         if out and not banned and not turkish and complete and _numbers(out) == _numbers(text):
             log(f"{mac_id}: AI çevirisi {lang}, maliyet ${cost:.5f}")
