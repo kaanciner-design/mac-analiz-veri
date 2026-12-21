@@ -1,108 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-21T17:30:50Z",
-  "mac_sayisi": 6,
+  "guncelleme_utc": "2026-12-21T19:30:52Z",
+  "mac_sayisi": 5,
   "maclar": [
-    {
-      "mac_id": "70331a1e2004af674f62c3517c3839c5",
-      "lig": "soccer_portugal_primeira_liga",
-      "ev_sahibi": "Rio Ave FC",
-      "deplasman": "Benfica",
-      "baslama_utc": "2026-12-21T18:45:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.0474,
-        "X": 0.0958,
-        "2": 0.8568
-      },
-      "tahmin": "2",
-      "guven": 0.761,
-      "alt_ust": null,
-      "ai_metin": "Benfica'nın deplasmanda belirgin favori olduğu bu maçta olasılıklar Benfica'nın %86 ile kazanacağını gösteriyor; beraberlik %10, Rio Ave'nin galibiyeti ise %5. Maçın güçlü tahmin listesine alınmamasının nedeni, sonucun geniş çevrece zaten beklenen bir favori galibiyeti olması. Veri kaynakları arasındaki görüş farkı ise belirsizliğin normalden yüksek olduğuna işaret ediyor, bu yüzden sonucu kesin saymamakta fayda var.",
-      "ai_metinler": {
-        "en": "In this match where Benfica is the clear favorite away from home, the probabilities indicate an 86% chance of Benfica winning, a 10% probability of a draw, and a 5% probability of Rio Ave winning. The reason this match is not on the strong prediction list is that the outcome is a favored win that is already widely expected. The difference of opinion among data sources suggests that uncertainty is higher than normal, so it's wise not to consider the result a certainty.",
-        "es": "En este partido, donde el Benfica es el claro favorito fuera de casa, las probabilidades indican que el Benfica ganará con un 86%; el empate tiene un 10% de probabilidad y la victoria del Rio Ave un 5%. La razón por la que el partido no se incluye en la lista de predicciones fuertes es que el resultado es una victoria esperada del favorito por una amplia mayoría. La diferencia de opinión entre las fuentes de datos sugiere que la incertidumbre es mayor de lo normal, por lo que es aconsejable no dar el resultado por sentado.",
-        "de": "In diesem Spiel, in dem Benfica der klare Favorit auf fremdem Platz ist, zeigen die Wahrscheinlichkeiten, dass Benfica mit 86% gewinnt; ein Unentschieden liegt bei 10% und ein Sieg für Rio Ave bei 5%. Der Grund, warum das Spiel nicht auf der Liste der starken Vorhersagen steht, ist, dass ein Sieg des erwarteten Favoriten bereits allgemein erwartet wird. Die Meinungsverschiedenheit zwischen den Datenquellen deutet auf eine höhere Unsicherheit als üblich hin, daher ist es ratsam, das Ergebnis nicht als sicher anzusehen.",
-        "fr": "Dans ce match où Benfica est le favori évident à l'extérieur, les probabilités indiquent une victoire de Benfica avec 86 % ; un match nul est estimé à 10 % et une victoire de Rio Ave à 5 %. La raison pour laquelle ce match n'est pas inclus dans la liste des prévisions fortes est que le résultat est une victoire attendue du favori par un large public. La différence d'opinion entre les sources de données suggère que l'incertitude est plus élevée que la normale, il est donc conseillé de ne pas considérer le résultat comme acquis.",
-        "it": "In questa partita, dove il Benfica è il netto favorito in trasferta, le probabilità indicano una vittoria del Benfica con una probabilità dell'86%; il pareggio ha una probabilità del 10% e la vittoria del Rio Ave del 5%. Il motivo per cui la partita non è inclusa nella lista delle previsioni più forti è che il risultato è una vittoria del favorito ampiamente attesa. La discrepanza tra le fonti di dati indica che l'incertezza è più alta del normale, quindi è consigliabile non considerare il risultato come certo.",
-        "pt": "Nesta partida, onde o Benfica é o claro favorito fora de casa, as probabilidades indicam que o Benfica tem 86% de probabilidade de vencer; o empate tem 10% de probabilidade e a vitória do Rio Ave tem 5% de probabilidade. O motivo pelo qual a partida não está na lista de previsões fortes é que o resultado é uma vitória esperada do favorito por uma ampla margem. A diferença de opinião entre as fontes de dados aponta para uma incerteza maior do que o normal, portanto, é aconselhável não considerar o resultado como certo."
-      },
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-14",
-              "lig": "soccer_portugal_primeira_liga",
-              "rakip": "Braga",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-10",
-              "lig": "soccer_uefa_europa_league",
-              "rakip": "OFI Crete",
-              "ic_saha": true,
-              "atilan": 6,
-              "yenilen": 1,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 2,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 9,
-            "yenilen": 3,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 9,
-            "yenilen": 3,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 0,
-            "galibiyet": 0,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 0,
-            "yenilen": 0,
-            "ust25": 0
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-18T05:37:26Z",
-        "son_utc": "2026-12-21T05:37:27Z",
-        "ilk": {
-          "1": 0.0482,
-          "X": 0.0976,
-          "2": 0.8541
-        },
-        "son": {
-          "1": 0.0448,
-          "X": 0.0938,
-          "2": 0.8614
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": true,
-        "secildi": true,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": true
-    },
     {
       "mac_id": "99bda48fd8bed04e7157ac15a1b50a9a",
       "lig": "soccer_epl",
@@ -994,8 +893,8 @@
               "it": "La serie di imbattibilità casalinga del Trabzonspor e la sua posizione nelle zone alte della classifica aumentano la probabilità di vittoria, nonostante il buon momento del Kocaelispor nelle ultime settimane.",
               "pt": "A invencibilidade do Trabzonspor em casa e sua posição na parte superior da tabela aumentam a probabilidade de vitória, apesar da boa forma recente do Kocaelispor."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "0-1",
+            "tuttu": false
           }
         ],
         "elenenler": [
@@ -1017,7 +916,7 @@
           }
         ],
         "tutan": 1,
-        "sonuclanan": 1
+        "sonuclanan": 2
       }
     ],
     "dun": {
@@ -1196,8 +1095,8 @@
                 "kod": "ev_gol",
                 "etiket": "Trabzonspor en az 1 gol atar",
                 "olasilik": 0.885,
-                "skor": null,
-                "tuttu": null
+                "skor": "0-1",
+                "tuttu": false
               }
             ],
             "tuttu": null,
@@ -1262,8 +1161,8 @@
                 "kod": "1X_ust15",
                 "etiket": "Trabzonspor kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
                 "olasilik": 0.7074,
-                "skor": null,
-                "tuttu": null
+                "skor": "0-1",
+                "tuttu": false
               }
             ],
             "tuttu": null,
@@ -1291,8 +1190,8 @@
                 "kod": "kg_var",
                 "etiket": "İki takım da en az 1 gol atar",
                 "olasilik": 0.5882,
-                "skor": null,
-                "tuttu": null
+                "skor": "0-1",
+                "tuttu": false
               },
               {
                 "mac_id": "99bda48fd8bed04e7157ac15a1b50a9a",
@@ -1327,8 +1226,8 @@
                 "kod": "ust",
                 "etiket": "Maçta toplam 3 veya daha fazla gol olur",
                 "olasilik": 0.5774,
-                "skor": null,
-                "tuttu": null
+                "skor": "4-4",
+                "tuttu": true
               },
               {
                 "mac_id": "757d17128db67ba3b3eb351149229ff8",
@@ -1344,7 +1243,7 @@
               }
             ],
             "tuttu": null,
-            "tutan": 0
+            "tutan": 1
           }
         }
       }

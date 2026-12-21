@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-21T17:30:50Z",
+  "fetched_at_utc": "2026-12-21T19:30:52Z",
   "league": "soccer_saudi_arabia_pro_league",
   "endpoint": "espn/ksa.1/scoreboard",
   "params": {
@@ -28,6 +28,28 @@
       "kaynak": "espn",
       "espn_id": "401900900",
       "espn_mac": "Al Riyadh - Al Hilal",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "beb2148fb9621e1601b8aa7ed0da2378",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-21T17:00:00Z",
+      "completed": true,
+      "home_team": "Al-Ittihad",
+      "away_team": "Al-Shabab",
+      "scores": [
+        {
+          "name": "Al-Ittihad",
+          "score": "4"
+        },
+        {
+          "name": "Al-Shabab",
+          "score": "4"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900903",
+      "espn_mac": "Al Ittihad - Al Shabab",
       "espn_benzerlik": 1.0
     }
   ]
