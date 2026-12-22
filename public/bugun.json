@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-21T22:30:54Z",
+  "guncelleme_utc": "2026-12-22T05:37:42Z",
   "mac_sayisi": 10,
   "maclar": [
     {
@@ -81,16 +81,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-18T05:37:26Z",
-        "son_utc": "2026-12-21T05:37:27Z",
+        "son_utc": "2026-12-22T05:37:44Z",
         "ilk": {
           "1": 0.6857,
           "X": 0.1987,
           "2": 0.1156
         },
         "son": {
-          "1": 0.6825,
-          "X": 0.1995,
-          "2": 0.118
+          "1": 0.6846,
+          "X": 0.1984,
+          "2": 0.117
         }
       },
       "baglam": null,
@@ -209,16 +209,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-18T05:37:26Z",
-        "son_utc": "2026-12-21T05:37:27Z",
+        "son_utc": "2026-12-22T05:37:44Z",
         "ilk": {
           "1": 0.8136,
           "X": 0.1212,
           "2": 0.0652
         },
         "son": {
-          "1": 0.8202,
-          "X": 0.1145,
-          "2": 0.0654
+          "1": 0.818,
+          "X": 0.1178,
+          "2": 0.0642
         }
       },
       "baglam": null,
@@ -238,13 +238,34 @@
       "ev_sahibi": "Aston Villa",
       "deplasman": "Leeds United",
       "baslama_utc": "2026-12-26T12:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4148,
+        "X": 0.2797,
+        "2": 0.3054
+      },
+      "tahmin": "1",
+      "guven": 0.1094,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5079,
+          "alt": 0.4921
+        },
+        "tahmin": "ust",
+        "guven": 0.0158,
+        "kaynak_sayisi": 15
+      },
+      "ai_metin": "Aston Villa ev sahibi olarak hafif önde (%41'e %31), ancak tablo büyük ölçüde dengeli. İki takım da puan tablosunda üst sıralara yakın ve lidere 10-12 puan uzakta olduğu için maç her iki taraf için de önemli. Villa son beş maçta yenilmedi, Leeds ise deplasmanda son beş maçta yalnızca bir galibiyet aldı. Maç 3 veya daha fazla gol olasılığı %51 ile çok yakın olduğundan güçlü tahmin listesine alınmadı.",
+      "ai_metinler": {
+        "en": "Aston Villa are slight favorites at home (41% vs 31%), but the picture is largely balanced. The match is important for both sides as both teams are close to the top of the table and are 10-12 points off the leader. Villa are unbeaten in their last five matches, while Leeds have only won one of their last five away games. The probability of 3 or more goals is very close at 51%, so it has not been included in the strong predictions list.",
+        "es": "Aston Villa tiene una ligera ventaja como local (41% frente al 31%), pero el panorama es bastante equilibrado. El partido es importante para ambos equipos, ya que ambos están cerca de la parte alta de la tabla y a 10-12 puntos del líder. El Villa no ha perdido en sus últimos cinco partidos, mientras que el Leeds solo ha ganado uno de sus últimos cinco partidos fuera de casa. La probabilidad de 3 o más goles en el partido no se considera una predicción fuerte, ya que está muy reñida con un 51%.",
+        "de": "Aston Villa ist als Heimmannschaft leicht favorisiert (41% zu 31%), aber die Ausgeglichenheit ist groß. Da beide Teams nahe an den oberen Tabellenplätzen liegen und 10-12 Punkte vom Tabellenführer entfernt sind, ist das Spiel für beide Seiten wichtig. Villa ist seit fünf Spielen ungeschlagen, während Leeds auswärts nur eines der letzten fünf Spiele gewonnen hat. Das Spiel wurde nicht in die Top-Vorhersagen aufgenommen, da die Wahrscheinlichkeit für 3 oder mehr Tore mit 51% sehr ausgeglichen ist.",
+        "fr": "Aston Villa est légèrement favori à domicile (41 % contre 31 %), mais le tableau est largement équilibré. Le match est important pour les deux équipes, car elles sont toutes deux proches du haut du classement et à 10-12 points du leader. Villa est invaincu lors de ses cinq derniers matchs, tandis que Leeds n'a remporté qu'une seule victoire lors de ses cinq derniers matchs à l'extérieur. Le match n'est pas considéré comme une prédiction forte, car la probabilité de 3 buts ou plus est très proche à 51 %.",
+        "it": "Aston Villa è leggermente favorito in casa (41% contro 31%), ma il quadro è ampiamente equilibrato. La partita è importante per entrambe le squadre, poiché entrambe sono vicine alle prime posizioni della classifica e a 10-12 punti dalla capolista. Il Villa non perde da cinque partite, mentre il Leeds ha ottenuto solo una vittoria nelle ultime cinque partite in trasferta. La probabilità di 3 o più gol è molto vicina, al 51%, quindi non è stata inclusa nella lista delle previsioni più forti.",
+        "pt": "Aston Villa tem uma ligeira vantagem como mandante (41% contra 31%), mas o quadro geral é bastante equilibrado. A partida é importante para ambos os lados, pois as duas equipes estão próximas das primeiras posições na tabela e a 10-12 pontos do líder. O Villa está invicto nos últimos cinco jogos, enquanto o Leeds conquistou apenas uma vitória fora de casa nas últimas cinco partidas. A probabilidade de 3 ou mais gols na partida não foi incluída na lista de previsões fortes, pois está muito próxima, com 51%.",
+        "ar": "أستون فيلا لديه أفضلية طفيفة كفريق مستضيف (41% مقابل 31%)، لكن التوقعات متوازنة إلى حد كبير. المباراة مهمة لكلا الفريقين حيث أن كلاهما قريب من المراكز العليا في جدول الترتيب ويبعد 10-12 نقطة عن المتصدر. لم يخسر أستون فيلا في آخر خمس مباريات، بينما حقق ليدز فوزًا واحدًا فقط في آخر خمس مباريات خارج أرضه. لم يتم إدراج المباراة في قائمة التوقعات القوية نظرًا لأن احتمالية تسجيل 3 أهداف أو أكثر قريبة جدًا بنسبة 51%."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -413,8 +434,28 @@
           "2": 0.3054
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 7,
+          "puan": 25,
+          "kalan_mac": 22,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 5,
+          "puan": 27,
+          "kalan_mac": 22,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -423,13 +464,33 @@
       "ev_sahibi": "Tottenham Hotspur",
       "deplasman": "Bournemouth",
       "baslama_utc": "2026-12-26T15:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4366,
+        "X": 0.2703,
+        "2": 0.293
+      },
+      "tahmin": "1",
+      "guven": 0.1436,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5412,
+          "alt": 0.4588
+        },
+        "tahmin": "ust",
+        "guven": 0.0824,
+        "kaynak_sayisi": 15
+      },
+      "ai_metin": "Tottenham ev sahibi olarak hafif önde (%44'e %29), ancak maç dengeli görünüyor. İki takımın da son dönem formu zayıf: Tottenham ligde 12., Bournemouth 11. sırada ve ikisi de lidere uzak; Bournemouth son 5 maçta 4 mağlubiyet aldı ve 14 gol yedi, Tottenham ise iç sahada son 5 maçta yenilmedi. Toplam gol tarafında 3 veya daha fazla gol olasılığı %54 ile en fazla 2 gole göre biraz önde; bu fark güçlü bir tahmin için yeterli değil, bu nedenle maç güçlü tahmin listesine alınmadı.",
+      "ai_metinler": {
+        "en": "Tottenham has a slight home advantage (44% vs 29%), but the match appears balanced. Both teams are in weak recent form: Tottenham is 12th in the league, Bournemouth is 11th, and both are far from the leader. Bournemouth has lost 4 of their last 5 matches, conceding 14 goals, while Tottenham is undefeated in their last 5 home games. Regarding total goals, the probability of 3 or more goals is 54%, slightly ahead of at most 2 goals. This difference is not enough for a strong prediction, so the match was not included in the strong prediction list.",
+        "es": "Tottenham tiene una ligera ventaja como local (44% frente a 29%), pero el partido parece equilibrado. La forma reciente de ambos equipos es débil: Tottenham está en el puesto 12 de la liga y Bournemouth en el 11, ambos lejos del líder; Bournemouth ha perdido 4 de sus últimos 5 partidos y ha encajado 14 goles, mientras que Tottenham no ha perdido en casa en sus últimos 5 partidos. En cuanto a los goles totales, la probabilidad de 3 o más goles (54%) está ligeramente por delante de la de como máximo 2 goles; esta diferencia no es suficiente para una predicción sólida, por lo que el partido no se incluyó en la lista de predicciones sólidas.",
+        "fr": "Tottenham est légèrement favori à domicile (44 % contre 29 %), mais le match semble équilibré. La forme récente des deux équipes est faible : Tottenham est 12ème en championnat, Bournemouth est 11ème, et tous deux sont loin du leader. Bournemouth a subi 4 défaites lors de ses 5 derniers matchs et a encaissé 14 buts, tandis que Tottenham est invaincu lors de ses 5 derniers matchs à domicile. Concernant le nombre total de buts, la probabilité de 3 buts ou plus est légèrement supérieure (54 %) par rapport à au plus 2 buts. Cette différence n'est pas suffisante pour une prédiction solide, c'est pourquoi le match n'a pas été inclus dans la liste des prédictions solides.",
+        "it": "Tottenham è leggermente favorito in casa (44% contro 29%), ma la partita sembra equilibrata. La forma recente di entrambe le squadre è debole: il Tottenham è 12° in campionato, il Bournemouth 11°, ed entrambe sono lontane dalla vetta; il Bournemouth ha subito 4 sconfitte nelle ultime 5 partite e ha incassato 14 gol, mentre il Tottenham non perde in casa da 5 partite. Per quanto riguarda il totale dei gol, la probabilità di 3 o più gol è leggermente avanti con il 54% rispetto ad almeno 2 gol, ma questa differenza non è sufficiente per una previsione forte, quindi la partita non è stata inclusa nella lista delle previsioni forti.",
+        "pt": "Tottenham tem uma ligeira vantagem como mandante (44% contra 29%), mas a partida parece equilibrada. A forma recente de ambas as equipes é fraca: Tottenham está em 12º na liga, Bournemouth em 11º, e ambos estão distantes do líder. Bournemouth sofreu 4 derrotas nas últimas 5 partidas e sofreu 14 gols, enquanto Tottenham não perdeu em casa nas últimas 5 partidas. Em relação ao total de gols, a probabilidade de 3 ou mais gols (54%) está ligeiramente à frente de no máximo 2 gols. Essa diferença não é suficiente para uma previsão forte, portanto, a partida não foi incluída na lista de previsões fortes.",
+        "ar": "توتنهام لديه أفضلية طفيفة كفريق مستضيف بنسبة 44% مقابل 29%، لكن المباراة تبدو متوازنة. كلا الفريقين في حالة سيئة مؤخرًا: توتنهام في المركز 12 في الدوري، وبورنموث في المركز 11، وكلاهما بعيد عن الصدارة؛ بورنموث خسر 4 مباريات في آخر 5 مباريات واستقبل 14 هدفًا، بينما توتنهام لم يخسر في آخر 5 مباريات على أرضه. فيما يتعلق بإجمالي الأهداف، فإن احتمالية تسجيل 3 أهداف أو أكثر هي 54%، وهي أعلى بقليل من احتمالية تسجيل هدفين أو أقل. هذا الفارق ليس كافيًا لتوقع قوي، لذلك لم يتم إدراج المباراة في قائمة التوقعات القوية."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -598,8 +659,28 @@
           "2": 0.293
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 12,
+          "puan": 20,
+          "kalan_mac": 22,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 11,
+          "puan": 23,
+          "kalan_mac": 22,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -608,13 +689,33 @@
       "ev_sahibi": "Ipswich Town",
       "deplasman": "Brentford",
       "baslama_utc": "2026-12-26T15:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2099,
+        "X": 0.234,
+        "2": 0.5562
+      },
+      "tahmin": "2",
+      "guven": 0.3222,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5839,
+          "alt": 0.4161
+        },
+        "tahmin": "ust",
+        "guven": 0.1678,
+        "kaynak_sayisi": 13
+      },
+      "ai_metin": "Brentford'un deplasman olarak belirgin favori olduğu bu maçta, Brentford'un liderliğe 12 puan uzaklıkta, 6. sırada olması ile Ipswich'in 19. sırada, son 5 maçta 4 mağlubiyet alıp 13 gol yemesi tabloyu netleştiriyor. Ipswich'in son maçlarındaki kırılganlığı, Brentford'un deplasmandaki dengeli formuyla birleşince üç ve üzeri gollü bir maç ihtimali öne çıkıyor. Bu maç, eleme koşullarına takılmadığı için güçlü tahmin listesine alındı.",
+      "ai_metinler": {
+        "en": "In this match where Brentford is the clear favorite away, Brentford's position in 6th place, 12 points behind the lead, and Ipswich's 19th place with 4 losses and 13 goals conceded in their last 5 matches, clarify the picture. Ipswich's fragility in recent matches, combined with Brentford's balanced away form, suggests a probability of 3 or more goals. This match has been included in the strong prediction list as it is not subject to qualification conditions.",
+        "es": "En este partido, donde Brentford es el claro favorito como visitante, la posición de Brentford en el 6º lugar, a 12 puntos del liderato, y la de Ipswich en el 19º lugar, con 4 derrotas en sus últimos 5 partidos y 13 goles encajados, aclaran el panorama. La fragilidad de Ipswich en sus últimos partidos, combinada con la forma equilibrada de Brentford como visitante, sugiere la probabilidad de un partido con 3 o más goles. Este partido se ha incluido en la lista de predicciones sólidas al no haber obstáculos en las condiciones de clasificación.",
+        "de": "In diesem Spiel, in dem Brentford der klare Favorit ist, verdeutlicht die Tabelle die Situation: Brentford liegt mit 6 Punkten auf dem 6. Tabellenplatz, 12 Punkte hinter der Tabellenspitze, während Ipswich auf dem 19. Platz liegt, 4 Niederlagen in den letzten 5 Spielen kassierte und 13 Gegentore hinnehmen musste. Die Anfälligkeit von Ipswich in den letzten Spielen, gepaart mit der ausgeglichenen Auswärtsform von Brentford, lässt eine Wahrscheinlichkeit für 3 oder mehr Tore in diesem Spiel erkennen. Dieses Spiel wurde in die Liste der starken Prognosen aufgenommen, da es keine Ausschlusskriterien gibt.",
+        "fr": "Dans ce match où Brentford est le favori évident à l'extérieur, le classement de Brentford à la 6ème place, à 12 points du leader, et celui d'Ipswich à la 19ème place, avec 4 défaites lors des 5 derniers matchs et 13 buts encaissés, clarifient la situation. La fragilité d'Ipswich lors de ses derniers matchs, combinée à la forme équilibrée de Brentford à l'extérieur, rend probable un match avec 3 buts ou plus. Ce match a été ajouté à la liste des prévisions solides car il ne présente pas de conditions d'élimination.",
+        "it": "In questa partita, dove il Brentford è il chiaro favorito in trasferta, la sua posizione al 6° posto, a 12 punti dalla vetta, contrapposta al 19° posto dell'Ipswich, che ha subito 4 sconfitte nelle ultime 5 partite e ha incassato 13 gol, chiarisce il quadro. La fragilità dell'Ipswich nelle ultime partite, unita alla forma equilibrata del Brentford in trasferta, suggerisce la probabilità di una partita con 3 o più gol. Questa partita è stata inserita nella lista delle previsioni forti, poiché non presenta condizioni che ne limitino l'esito.",
+        "pt": "Nesta partida em que o Brentford é o claro favorito fora de casa, a posição do Brentford em 6º lugar, a 12 pontos da liderança, e o Ipswich em 19º lugar, com 4 derrotas nas últimas 5 partidas e 13 gols sofridos, deixam o cenário claro. A fragilidade do Ipswich em seus jogos recentes, combinada com a forma equilibrada do Brentford fora de casa, sugere a probabilidade de uma partida com 3 ou mais gols. Esta partida foi incluída na lista de prognósticos fortes, pois não há condições de eliminação que a impeçam."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -783,8 +884,28 @@
           "2": 0.5562
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 19,
+          "puan": 12,
+          "kalan_mac": 22,
+          "durum": "kume_baskisi"
+        },
+        "deplasman": {
+          "sira": 6,
+          "puan": 25,
+          "kalan_mac": 22,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -793,13 +914,34 @@
       "ev_sahibi": "Fulham",
       "deplasman": "Brighton and Hove Albion",
       "baslama_utc": "2026-12-26T15:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2361,
+        "X": 0.2631,
+        "2": 0.5008
+      },
+      "tahmin": "2",
+      "guven": 0.2377,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5356,
+          "alt": 0.4644
+        },
+        "tahmin": "ust",
+        "guven": 0.0712,
+        "kaynak_sayisi": 14
+      },
+      "ai_metin": "Brighton, 3. sıradaki konumu ve lidere 7 puan mesafesiyle deplasmanda belirgin biçimde öne çıkıyor; küme düşme hattındaki Fulham'ın son 5 maçta 10 gol yemesi ve yalnızca 4 gol atması bu üstünlüğü destekliyor. Brighton'ın son 5 maçta yenilmemesi ve 9 gol atması formunun iyi olduğunu gösteriyor. Maç, güçlü tahmin listesine girmiyor çünkü Premier Lig'in geçmiş tahminlerinde bu güven düzeyindeki isabet beklenenin altında kaldı; bu nedenle sonuç dikkatle yorumlanmalı.",
+      "ai_metinler": {
+        "en": "Brighton stands out significantly away from home, holding the 3rd position and being 7 points behind the leader. This advantage is supported by Fulham, who are in the relegation zone, having conceded 10 goals and scored only 4 in their last 5 matches. Brighton's unbeaten streak in their last 5 games and their 9 goals scored indicate good form. The match is not entering the strong prediction list because, in past Premier League predictions, the accuracy at this confidence level has been below expectations. Therefore, the result should be interpreted with caution.",
+        "es": "Brighton destaca claramente como visitante, con su tercera posición y a 7 puntos del líder; el Fulham, en zona de descenso, ha encajado 10 goles y marcado solo 4 en sus últimos 5 partidos, lo que respalda esta superioridad. La racha de 5 partidos invicto de Brighton y sus 9 goles anotados demuestran su buen estado de forma. El partido no entra en la lista de predicciones sólidas porque, históricamente, la precisión de predicciones con este nivel de confianza en la Premier League ha estado por debajo de lo esperado; por lo tanto, el resultado debe interpretarse con cautela.",
+        "de": "Brighton ist auswärts mit dem 3. Tabellenplatz und 7 Punkten Rückstand auf den Tabellenführer klar favorisiert. Die Tatsache, dass Fulham auf einem Abstiegsplatz steht, in den letzten 5 Spielen 10 Gegentore kassierte und nur 4 erzielte, untermauert diese Überlegenheit. Brightons ungeschlagene Serie von 5 Spielen und 9 erzielte Tore zeigen ihre gute Form. Das Spiel ist nicht in den Top-Vorhersagen enthalten, da die Trefferquote bei diesem Vertrauensniveau in der Vergangenheit der Premier League unter den Erwartungen lag. Daher sollte das Ergebnis mit Vorsicht interpretiert werden.",
+        "fr": "Brighton se démarque nettement à l'extérieur, occupant la 3ème place et se trouvant à 7 points du leader ; le fait que Fulham, en zone de relégation, ait encaissé 10 buts et n'en ait marqué que 4 lors de ses 5 derniers matchs soutient cette supériorité. La série de 5 matchs sans défaite de Brighton et ses 9 buts marqués témoignent de sa bonne forme. Le match n'entre pas dans la liste des prédictions fortes car, historiquement, les prédictions en Premier League à ce niveau de confiance ont eu un taux de réussite inférieur aux attentes ; par conséquent, le résultat doit être interprété avec prudence.",
+        "it": "Brighton, con la sua terza posizione e 7 punti di distacco dalla vetta, è nettamente favorito in trasferta; il Fulham, in zona retrocessione, ha subito 10 gol e segnato solo 4 nelle ultime 5 partite, a sostegno di questo vantaggio. L'imbattibilità di Brighton nelle ultime 5 partite e i 9 gol segnati dimostrano il suo buon momento di forma. La partita non rientra nelle previsioni più probabili perché, storicamente, le previsioni in Premier League con questo livello di confidenza hanno avuto un rendimento inferiore alle attese; pertanto, il risultato va interpretato con cautela.",
+        "pt": "Brighton se destaca claramente como visitante, com sua 3ª posição e a 7 pontos do líder; o Fulham, na zona de rebaixamento, sofreu 10 gols e marcou apenas 4 nos últimos 5 jogos, reforçando essa superioridade. A invencibilidade do Brighton nos últimos 5 jogos e seus 9 gols marcados indicam boa forma. A partida não entra na lista de prognósticos fortes, pois o histórico de acertos em prognósticos da Premier League com este nível de confiança ficou abaixo do esperado; portanto, o resultado deve ser interpretado com cautela.",
+        "ar": "برايتون يبرز بشكل واضح خارج أرضه بفضل مركزه الثالث وفارق 7 نقاط عن المتصدر؛ هذا التفوق تدعمه حقيقة أن فولهام، الذي يقع في منطقة الهبوط، استقبل 10 أهداف في آخر 5 مباريات وسجل 4 أهداف فقط. عدم خسارة برايتون في آخر 5 مباريات وتسجيله 9 أهداف يشير إلى أن مستواه جيد. المباراة لا تدخل ضمن قوائم التوقعات القوية لأن دقة التوقعات بهذا المستوى من الثقة في تاريخ الدوري الإنجليزي كانت أقل من المتوقع؛ لذلك، يجب تفسير النتيجة بحذر."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -968,8 +1110,28 @@
           "2": 0.5008
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 17,
+          "puan": 13,
+          "kalan_mac": 22,
+          "durum": "kume_baskisi"
+        },
+        "deplasman": {
+          "sira": 3,
+          "puan": 30,
+          "kalan_mac": 22,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -978,13 +1140,34 @@
       "ev_sahibi": "Everton",
       "deplasman": "Sunderland",
       "baslama_utc": "2026-12-26T15:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5202,
+        "X": 0.275,
+        "2": 0.2048
+      },
+      "tahmin": "1",
+      "guven": 0.2452,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.4551,
+          "alt": 0.5449
+        },
+        "tahmin": "alt",
+        "guven": 0.0898,
+        "kaynak_sayisi": 14
+      },
+      "ai_metin": "Everton, ev sahibi avantajıyla ve olasılıklara göre belirgin biçimde önde; yine de 14. sıra ile 16. sıra arasındaki bu maçta puan kaybı ihtimali yüksek, beraberlik %28 ile ciddi bir senaryo. Her iki takımın da son maçlarda savunmada zorlanması ve sık gol çıkması, 3 veya daha fazla gol ihtimalini (%46) yakından izlemeye değer kılıyor. Bu maç güçlü tahmin listesine alınmış; olasılık aralığı ve eleme koşulları bunu destekliyor, ancak geçmiş tahminlerde bu güven düzeyinde isabet oranı %43 olduğundan sonucu kesin saymamak gerekir.",
+      "ai_metinler": {
+        "en": "Everton is the clear favorite with home advantage, but there's a high probability of dropped points in this match between 14th and 16th place, with a draw at 28% being a significant scenario. With both teams struggling defensively in recent matches and scoring frequently, the probability of 3 or more goals (46%) is worth keeping a close eye on. This match has been added to the strong predictions list; the probability range and elimination conditions support this, but given the hit rate at this confidence level in past predictions is 43%, the outcome should not be considered certain.",
+        "es": "Everton, jugando en casa y con una clara ventaja según las probabilidades; sin embargo, la probabilidad de una pérdida de puntos en este partido entre el puesto 14 y el 16 es alta, con un empate como un escenario serio con un 28%. La dificultad de ambos equipos en defensa en los últimos partidos y la alta frecuencia de goles hacen que la probabilidad de 3 o más goles (46%) sea digna de mención. Este partido se ha incluido en la lista de predicciones sólidas; el rango de probabilidades y las condiciones de eliminación lo respaldan, pero no se debe considerar el resultado como definitivo, ya que la tasa de acierto con este nivel de confianza en predicciones pasadas ha sido del 43%.",
+        "de": "Everton ist mit Heimvorteil und gemäß den Wahrscheinlichkeiten klarer Favorit; dennoch ist die Wahrscheinlichkeit eines Punktverlusts in diesem Spiel zwischen dem 14. und 16. Tabellenplatz hoch, wobei ein Unentschieden mit 28% ein ernstzunehmendes Szenario darstellt. Da beide Teams in den letzten Spielen Schwierigkeiten in der Abwehr hatten und häufig Tore fielen, ist die Wahrscheinlichkeit von 3 oder mehr Toren (46%) eine genaue Beobachtung wert. Dieses Spiel wurde in die Liste der starken Prognosen aufgenommen; der Wahrscheinlichkeitsbereich und die Ausschlusskriterien unterstützen dies, jedoch sollte das Ergebnis nicht als sicher betrachtet werden, da die Trefferquote bei diesem Vertrauensniveau in vergangenen Prognosen 43% betrug.",
+        "fr": "Everton est clairement favori, profitant de l'avantage du terrain et des probabilités. Cependant, dans ce match entre la 14ème et la 16ème place, une perte de points est probable, avec un match nul à 28 % constituant un scénario sérieux. Les difficultés défensives récentes des deux équipes et le nombre élevé de buts marqués rendent l'éventualité de 3 buts ou plus (46 %) digne d'intérêt. Ce match est inclus dans la liste des prévisions solides, soutenue par la fourchette de probabilités et les conditions d'élimination. Cependant, il ne faut pas considérer le résultat comme certain, car le taux de précision à ce niveau de confiance dans les prévisions passées est de 43 %.",
+        "it": "Everton è nettamente favorito, anche grazie al vantaggio di giocare in casa, ma la probabilità di una perdita di punti in questa partita tra la 14ª e la 16ª posizione è alta, con il pareggio che rappresenta uno scenario concreto al 28%. La difficoltà di entrambe le squadre in difesa nelle ultime partite e il frequente segnare rendono la probabilità di 3 o più gol (46%) degna di particolare attenzione. Questa partita è stata inserita nella lista delle previsioni forti; l'intervallo di probabilità e le condizioni di qualificazione lo supportano, tuttavia, non si dovrebbe considerare il risultato definitivo dato che il tasso di accuratezza a questo livello di confidenza nelle previsioni passate è stato del 43%.",
+        "pt": "Everton, com a vantagem de jogar em casa e sendo o claro favorito pelas probabilidades, tem uma alta probabilidade de perder pontos nesta partida entre a 14ª e a 16ª posição, com o empate sendo um cenário considerável com 28%. A dificuldade de ambas as equipes na defesa em partidas recentes e a frequência de gols marcam, tornam a probabilidade de 3 ou mais gols (46%) algo que vale a pena observar de perto. Esta partida foi incluída na lista de previsões fortes; o intervalo de probabilidades e as condições de eliminação apoiam isso, mas não se deve considerar o resultado como certo, pois a taxa de acerto nesse nível de confiança nas previsões passadas foi de 43%.",
+        "ar": "إيفرتون، بفضل أفضلية اللعب على أرضه ووفقًا للاحتمالات، هو المرشح الأقوى بشكل واضح؛ ومع ذلك، فإن احتمالية فقدان النقاط في هذه المباراة بين المركز 14 والمركز 16 مرتفعة، حيث يمثل التعادل سيناريو جادًا بنسبة 28%. نظرًا لصعوبة دفاع كلا الفريقين في المباريات الأخيرة وكثرة تسجيل الأهداف، فإن احتمالية تسجيل 3 أهداف أو أكثر (46%) تستحق المتابعة عن كثب. تم إدراج هذه المباراة في قائمة التوقعات القوية؛ نطاق الاحتمالات وشروط التأهل يدعمان ذلك، ولكن لا ينبغي اعتبار النتيجة مؤكدة نظرًا لأن نسبة الدقة في التوقعات السابقة بهذا المستوى من الثقة كانت 43%."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1153,8 +1336,28 @@
           "2": 0.2048
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 14,
+          "puan": 18,
+          "kalan_mac": 22,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 16,
+          "puan": 14,
+          "kalan_mac": 22,
+          "durum": "kume_baskisi"
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1163,13 +1366,32 @@
       "ev_sahibi": "Hull City",
       "deplasman": "Liverpool",
       "baslama_utc": "2026-12-26T17:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.1614,
+        "X": 0.2151,
+        "2": 0.6235
+      },
+      "tahmin": "2",
+      "guven": 0.4084,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5841,
+          "alt": 0.4159
+        },
+        "tahmin": "ust",
+        "guven": 0.1682,
+        "kaynak_sayisi": 12
+      },
+      "ai_metin": "Liverpool, Hull City deplasmanında belirgin favori: deplasman galibiyeti %62, ev sahibi galibiyeti %16. Liverpool ligde 4. sırada ve lidere 8 puan fark var; Hull City ise 9. sırada, lidere 13 puan uzakta. Hull City iç sahada son 5 maçında yenilmedi, bu yüzden ev sahibinin direnci ciddiye alınmalı, ancak 3 veya daha fazla gol olasılığı %58 ile maçta gol beklentisinin yüksek olduğunu gösteriyor. Bu maç güçlü tahmin listesine, olasılığın seçim aralığında olması ve eleme koşullarının bulunmaması nedeniyle alındı.",
+      "ai_metinler": {
+        "en": "Liverpool are the clear favorites away at Hull City, with a 62% probability of an away win compared to a 16% probability of a home win. Liverpool are 4th in the league, 8 points behind the leader, while Hull City are 9th, 13 points behind the leader. Hull City are unbeaten in their last 5 home games, so the home side's resilience should be taken seriously. However, the 58% probability of 3 or more goals indicates high goal expectations for the match. This match has been included in the strong predictions list due to the probability falling within the selection range and the absence of elimination conditions.",
+        "de": "Liverpool ist der klare Favorit bei Hull City: Auswärtssieg 62%, Heimsieg 16%. Liverpool liegt auf dem 4. Tabellenplatz und hat 8 Punkte Rückstand auf den Tabellenführer; Hull City liegt auf dem 9. Tabellenplatz, 13 Punkte hinter dem Tabellenführer. Hull City ist seit 5 Heimspielen ungeschlagen, daher sollte der Widerstand der Heimmannschaft ernst genommen werden, aber die Wahrscheinlichkeit von 3 oder mehr Toren mit 58% deutet auf eine hohe Torerwartung im Spiel hin. Dieses Spiel wurde in die starke Vorhersageliste aufgenommen, da die Wahrscheinlichkeit im Auswahlbereich liegt und keine Ausschlusskriterien vorliegen.",
+        "fr": "Liverpool est le favori net sur le terrain de Hull City : victoire à l'extérieur 62 %, victoire à domicile 16 %. Liverpool est 4ème du championnat, à 8 points du leader ; Hull City est 9ème, à 13 points du leader. Hull City est invaincu lors de ses 5 derniers matchs à domicile, la résistance de l'équipe locale doit donc être prise au sérieux, mais la probabilité de 3 buts ou plus, à 58 %, indique une attente de buts élevée dans ce match. Ce match a été inclus dans la liste des prédictions solides car la probabilité se situe dans la fourchette de sélection et qu'il n'y a pas de conditions d'élimination.",
+        "it": "Liverpool è il netto favorito in trasferta contro Hull City: la vittoria esterna ha una probabilità del 62%, mentre la vittoria casalinga è al 16%. Il Liverpool è al 4° posto in campionato, a 8 punti dalla vetta; l'Hull City è al 9° posto, a 13 punti dalla vetta. L'Hull City non perde da 5 partite in casa, quindi la resistenza della squadra di casa va presa in considerazione, tuttavia la probabilità di 3 o più gol, pari al 58%, indica un'alta aspettativa di reti nella partita. Questa partita è stata inclusa nella lista delle previsioni forti, poiché la probabilità rientra nell'intervallo di scelta e non ci sono condizioni di esclusione.",
+        "pt": "Liverpool é o claro favorito fora de casa contra o Hull City: a probabilidade de vitória do visitante é de 62%, e a de vitória do mandante é de 16%. O Liverpool está em 4º lugar na liga, 8 pontos atrás do líder; o Hull City está em 9º lugar, 13 pontos atrás do líder. O Hull City não perdeu seus últimos 5 jogos em casa, então a resistência do mandante deve ser levada a sério, mas a probabilidade de 3 ou mais gols, em 58%, indica uma alta expectativa de gols na partida. Esta partida foi incluída na lista de previsões fortes devido à probabilidade estar dentro da faixa de seleção e não haver condições de eliminação."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1338,9 +1560,29 @@
           "2": 0.6235
         }
       },
-      "baglam": null,
-      "secim": null,
-      "ucretsiz": false
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 9,
+          "puan": 24,
+          "kalan_mac": 22,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 4,
+          "puan": 29,
+          "kalan_mac": 22,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": true
     },
     {
       "mac_id": "ea74062cacb8d0c5b9267b578f2c63db",
@@ -1348,13 +1590,24 @@
       "ev_sahibi": "Newcastle United",
       "deplasman": "Manchester City",
       "baslama_utc": "2026-12-26T20:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.239,
+        "X": 0.2362,
+        "2": 0.5248
+      },
+      "tahmin": "2",
+      "guven": 0.2858,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Manchester City, Newcastle'a karşı %52 olasılıkla galip gelme yolunda net bir üstünlüğe sahip; ligde 6 puanlık fark ve Newcastle'ın ev sahibi olarak son beş maçta 1 galibiyet alıp 3 mağlubiyet yaşaması bu tabloyu destekliyor. Newcastle'ın son maçlardaki iyi formu ve City'nin deplasmandaki zayıf performansı maçı daha dengeli bir hale getirebilir, bu yüzden maçın güçlü tahmin listesine alınmamasının nedeni bu belirsizlik ve geçmiş tahminlerdeki düşük isabet oranı.",
+      "ai_metinler": {
+        "en": "Manchester City has a clear advantage, with a 52% probability of winning against Newcastle. This is supported by a 6-point difference in the league and Newcastle's home record of 1 win and 3 losses in their last five matches. Newcastle's recent good form and City's weaker away performance could make the match more balanced, which is why it's not on the strong prediction list due to this uncertainty and a low hit rate in past predictions.",
+        "es": "Manchester City tiene una clara ventaja con una probabilidad del 52% de ganar contra Newcastle; la diferencia de 6 puntos en la liga y el hecho de que Newcastle solo ha ganado 1 de sus últimos cinco partidos en casa, con 3 derrotas, respaldan esta situación. La buena forma reciente de Newcastle y el rendimiento más débil de City fuera de casa podrían hacer el partido más equilibrado, por lo que la incertidumbre y la baja tasa de acierto en predicciones pasadas explican por qué el partido no se incluye en la lista de predicciones fuertes.",
+        "de": "Manchester City hat mit einer Wahrscheinlichkeit von 52% einen klaren Vorteil auf dem Weg zum Sieg gegen Newcastle. Dies wird durch den 6-Punkte-Vorsprung in der Liga und die Tatsache gestützt, dass Newcastle zu Hause in den letzten fünf Spielen nur 1 Sieg und 3 Niederlagen verbuchen konnte. Die gute Form von Newcastle in den letzten Spielen und die schwache Auswärtsleistung von City könnten das Spiel ausgeglichener gestalten. Daher ist diese Unsicherheit und die geringe Trefferquote bei früheren Vorhersagen der Grund, warum das Spiel nicht auf der Liste der Top-Vorhersagen steht.",
+        "fr": "Manchester City a une nette supériorité avec une probabilité de victoire de 52 % contre Newcastle ; la différence de 6 points en championnat et le bilan de Newcastle à domicile avec 1 victoire et 3 défaites lors de leurs cinq derniers matchs soutiennent ce scénario. La bonne forme récente de Newcastle et la performance médiocre de City à l'extérieur pourraient équilibrer le match, c'est pourquoi il n'est pas inclus dans la liste des prédictions fortes en raison de cette incertitude et du faible taux de réussite des prédictions passées.",
+        "it": "Manchester City ha un netto vantaggio con una probabilità del 52% di vincere contro il Newcastle; questo è supportato da un distacco di 6 punti in campionato e dal fatto che il Newcastle ha ottenuto 1 vittoria e subito 3 sconfitte nelle ultime cinque partite casalinghe. La buona forma recente del Newcastle e le prestazioni esterne meno brillanti del City potrebbero rendere la partita più equilibrata, motivo per cui non è inclusa nella lista delle previsioni più forti, a causa di questa incertezza e del basso tasso di accuratezza nelle previsioni passate.",
+        "pt": "O Manchester City tem uma clara vantagem, com 52% de probabilidade de vencer o Newcastle; essa probabilidade é reforçada pela diferença de 6 pontos na liga e pelo fato de o Newcastle ter conquistado apenas 1 vitória em seus últimos cinco jogos em casa, com 3 derrotas. A boa forma recente do Newcastle e o desempenho fraco do City fora de casa podem tornar a partida mais equilibrada, o que explica por que o jogo não está na lista de previsões fortes, devido a essa incerteza e à baixa taxa de acerto em previsões anteriores."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1523,8 +1776,28 @@
           "2": 0.5248
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 8,
+          "puan": 25,
+          "kalan_mac": 22,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 2,
+          "puan": 31,
+          "kalan_mac": 22,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -1533,13 +1806,25 @@
       "ev_sahibi": "Coventry City",
       "deplasman": "Chelsea",
       "baslama_utc": "2026-12-27T14:00:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2046,
+        "X": 0.2257,
+        "2": 0.5698
+      },
+      "tahmin": "2",
+      "guven": 0.3441,
       "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "ai_metin": "Chelsea, deplasmanda oynamasına rağmen belirgin favori: olasılığı %57 ve puan durumunda lidere 14 puan uzakta, Coventry'nin ise 21 puan geride olduğu bir ligde. Coventry'nin son 5 maçtaki 13 yediği gol ve Chelsea'nin son 5 maçta 3 veya daha fazla gol gören 4 maçı, bu karşılaşmada gollü bir senaryonun ihtimalini yüksek tutuyor. Maç, güçlü tahmin listesinde yer alıyor çünkü olasılık seçim aralığında ve bu aralıktaki geçmiş tahminlerimiz %62 isabet oranıyla çalıştı.",
+      "ai_metinler": {
+        "en": "Chelsea are the clear favorites despite playing away: their probability is 57% and in a league where they are 14 points behind the leader, while Coventry are 21 points behind. Coventry's 13 goals conceded in their last 5 matches and Chelsea's 4 matches with 3 or more goals in their last 5, make a high-scoring scenario likely in this match. The match is on our strong prediction list because it falls within our probability selection range, and our past predictions in this range have performed with 62% accuracy.",
+        "es": "Chelsea es el claro favorito a pesar de jugar fuera de casa: su probabilidad es del 57% y se encuentra en una liga donde está 14 puntos por detrás del líder en la tabla, mientras que Coventry está 21 puntos por detrás. Los 13 goles encajados por Coventry en sus últimos 5 partidos y los 4 partidos de Chelsea en sus últimos 5 partidos que vieron 3 o más goles, mantienen alta la probabilidad de un escenario con muchos goles en este encuentro. El partido se encuentra en la lista de predicciones fuertes porque está dentro del rango de selección de probabilidad, y nuestras predicciones pasadas en este rango han funcionado con una tasa de acierto del 62%.",
+        "de": "Chelsea ist trotz Auswärtsspiel klarer Favorit: die Wahrscheinlichkeit liegt bei 57%, in einer Liga, in der sie 14 Punkte hinter dem Tabellenführer liegen, während Coventry 21 Punkte zurück ist. Coventrys 13 Gegentore in den letzten 5 Spielen und Chelseas 4 Spiele mit 3 oder mehr Toren in den letzten 5 Spielen erhöhen die Wahrscheinlichkeit eines torreichen Szenarios in diesem Spiel. Das Spiel steht auf der Liste der starken Vorhersagen, da es im Wahrscheinlichkeitsauswahlbereich liegt und unsere bisherigen Vorhersagen in diesem Bereich mit einer Trefferquote von 62% funktioniert haben.",
+        "fr": "Chelsea est le favori net malgré le fait de jouer à l'extérieur : sa probabilité est de 57 % et il est dans une ligue où il accuse 14 points de retard sur le leader du classement, tandis que Coventry accuse 21 points de retard. Les 13 buts encaissés par Coventry lors de ses 5 derniers matchs et les 4 matchs de Chelsea où l'on a vu 3 buts ou plus lors de ses 5 derniers matchs rendent probable un scénario riche en buts pour cette rencontre. Le match figure sur la liste des prévisions solides car il se situe dans la fourchette de sélection de probabilité, et nos prévisions passées dans cette fourchette ont fonctionné avec un taux de réussite de 62 %.",
+        "it": "Chelsea è il chiaro favorito, nonostante giochi in trasferta: la sua probabilità è del 57% e si trova in un campionato dove è a 14 punti dal leader, mentre il Coventry è a 21 punti di distanza. I 13 gol subiti dal Coventry nelle ultime 5 partite e le 4 partite del Chelsea con 3 o più gol nelle ultime 5 partite, rendono probabile uno scenario con molti gol in questo incontro. La partita rientra nella lista delle previsioni più probabili perché si trova nell'intervallo di scelta della probabilità e le nostre precedenti previsioni in questo intervallo hanno funzionato con un tasso di accuratezza del 62%.",
+        "pt": "Chelsea é o claro favorito, mesmo jogando fora de casa: a probabilidade é de 57% e em uma liga onde está 14 pontos atrás do líder na classificação, enquanto o Coventry está 21 pontos atrás. Os 13 gols sofridos pelo Coventry nos últimos 5 jogos e os 4 jogos do Chelsea com 3 ou mais gols nos últimos 5 jogos aumentam a probabilidade de um cenário com muitos gols nesta partida. A partida está em nossa lista de previsões fortes porque está dentro da faixa de probabilidade de seleção, e nossas previsões anteriores nessa faixa tiveram uma taxa de acerto de 62%.",
+        "ar": "تشيلسي هو المرشح الواضح على الرغم من لعبه خارج أرضه: احتماليته 57%، في دوري يتصدره بفارق 14 نقطة عن المتصدر، بينما يتأخر كوفنتري بـ 21 نقطة. 13 هدفًا تلقتها كوفنتري في آخر 5 مباريات، و4 مباريات لتشيلسي شهدت 3 أهداف أو أكثر في آخر 5 مباريات، مما يجعل سيناريو مليء بالأهداف محتملًا في هذه المباراة. المباراة مدرجة في قائمة التوقعات القوية لأنها تقع ضمن نطاق اختيار الاحتمالات، وتوقعاتنا السابقة في هذا النطاق حققت نسبة نجاح 62%."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1708,8 +1993,28 @@
           "2": 0.5698
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 15,
+          "puan": 16,
+          "kalan_mac": 22,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 10,
+          "puan": 23,
+          "kalan_mac": 22,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     }
   ],
@@ -1751,18 +2056,18 @@
           "tahmin": "2",
           "olasilik": 0.6717,
           "guven": 0.4633,
-          "skor": null,
-          "tuttu": null
+          "skor": "3-4",
+          "tuttu": true
         }
       ],
-      "tutan": 2,
-      "sonuclanan": 2
+      "tutan": 3,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 34,
-      "tam_isabet_gun": 19,
-      "tahmin": 102,
-      "tutan": 80
+      "gun": 35,
+      "tam_isabet_gun": 20,
+      "tahmin": 105,
+      "tutan": 83
     }
   },
   "analiz_uclu": {
@@ -1807,8 +2112,8 @@
             "it": "Considerando la posizione di testa del FC Porto in campionato, il suo stato di forma e la posizione a metà classifica del Famalicão, una vittoria del FC Porto appare più probabile.",
             "pt": "Considerando a posição do FC Porto na liderança da liga, seu momento atual e a posição do Famalicão no meio da tabela, a vitória do FC Porto parece mais provável."
           },
-          "skor": null,
-          "tuttu": null
+          "skor": "3-4",
+          "tuttu": true
         },
         {
           "mac_id": "a05e3e42e31ae8552773d5590ecb1064",
@@ -1849,18 +2154,225 @@
           }
         }
       ],
-      "tutan": 1,
-      "sonuclanan": 2
+      "tutan": 2,
+      "sonuclanan": 3
     },
     "genel": {
-      "gun": 19,
+      "gun": 20,
       "tam_isabet_gun": 9,
-      "tahmin": 57,
-      "tutan": 46
+      "tahmin": 60,
+      "tutan": 48
     }
   },
   "kombinasyonlar": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-26",
+        "paketler": {
+          "saglam": {
+            "ad": "Sağlam",
+            "olasilik": 0.5916,
+            "mantik": "Liverpool ve Brentford hücumda yüksek gol beklentisi yakalarken, Everton kendi sahasında alt sıralardaki rakibine karşı üstün form grafiğiyle öne çıkıyor.",
+            "kaynak": "yapay_zeka",
+            "mantik_ceviri": {
+              "en": "Liverpool and Brentford are showing a high goal expectation in attack, while Everton stands out with their superior form at home against a lower-ranked opponent.",
+              "es": "Liverpool y Brentford tienen una alta expectativa de gol en ataque, mientras que el Everton destaca con una forma superior en casa contra un rival de la parte baja de la tabla.",
+              "de": "Liverpool und Brentford haben eine hohe Torerwartung im Angriff, während Everton mit seiner überlegenen Form zu Hause gegen einen Gegner aus dem unteren Tabellenbereich hervorsticht.",
+              "fr": "Liverpool et Brentford affichent une forte attente de buts en attaque, tandis qu'Everton se distingue par sa forme supérieure à domicile face à un adversaire mal classé.",
+              "it": "Liverpool e Brentford hanno un'elevata aspettativa di gol in attacco, mentre l'Everton si distingue per la sua forma superiore in casa contro un avversario nelle posizioni inferiori della classifica.",
+              "pt": "Liverpool e Brentford têm alta expectativa de gols no ataque, enquanto o Everton se destaca com sua forma superior em casa contra um adversário da parte inferior da tabela.",
+              "ar": "ليفربول وبرينتفورد لديهما توقعات أهداف مرتفعة في الهجوم، بينما يبرز إيفرتون بأدائه المتفوق على أرضه ضد خصم في أسفل الترتيب."
+            },
+            "secimler": [
+              {
+                "mac_id": "680ffa7384c1137e4ff2049506e55af2",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Hull City",
+                "deplasman": "Liverpool",
+                "baslama_utc": "2026-12-26T17:30:00Z",
+                "kod": "dep_gol",
+                "etiket": "Liverpool en az 1 gol atar",
+                "olasilik": 0.8729,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "a9308d139486c3c9767c76add61aada4",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Ipswich Town",
+                "deplasman": "Brentford",
+                "baslama_utc": "2026-12-26T15:00:00Z",
+                "kod": "dep_gol",
+                "etiket": "Brentford en az 1 gol atar",
+                "olasilik": 0.8523,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "7064340b123ba9c9621fc6e531258efa",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Everton",
+                "deplasman": "Sunderland",
+                "baslama_utc": "2026-12-26T15:00:00Z",
+                "kod": "1X",
+                "etiket": "Everton kazanır ya da maç berabere biter",
+                "olasilik": 0.7952,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          },
+          "dengeli": {
+            "ad": "Dengeli",
+            "olasilik": 0.2634,
+            "mantik": "Hücum üretkenliği yüksek Tottenham ve Brentford maçlarında tempolu gollü yapılar beklenirken, Brighton ile Liverpool güçlü deplasman performanslarıyla kaybetmeyecek tablolar çiziyor.",
+            "kaynak": "yapay_zeka",
+            "mantik_ceviri": {
+              "en": "In high-scoring Tottenham and Brentford matches, fast-paced, goal-filled games are expected, while Brighton and Liverpool are drawing scenarios where they won't lose with strong away performances.",
+              "es": "En los partidos de Tottenham y Brentford, con alta producción ofensiva, se esperan estructuras de ritmo rápido y con muchos goles, mientras que Brighton y Liverpool presentan escenarios en los que no perderán, gracias a sus sólidas actuaciones como visitantes.",
+              "de": "Bei den temporeichen und torreichen Spielen von Tottenham und Brentford mit hoher Offensivproduktion werden torreiche Spiele erwartet, während Brighton und Liverpool mit starken Auswärtsleistungen Tabellen zeichnen, in denen sie nicht verlieren werden.",
+              "fr": "Pour les matchs de Tottenham et Brentford, qui affichent une haute productivité offensive, des structures de jeu rythmées et riches en buts sont attendues, tandis que Brighton et Liverpool dessinent des scénarios où ils ne perdront pas grâce à leurs solides performances à l'extérieur.",
+              "it": "Nelle partite di Tottenham e Brentford, con un'elevata produttività offensiva, ci si aspettano strutture di gioco frenetiche e ricche di gol, mentre Brighton e Liverpool disegnano scenari in cui non perderanno grazie alle loro solide prestazioni in trasferta.",
+              "pt": "Em jogos de Tottenham e Brentford com alta produtividade ofensiva, espera-se um ritmo intenso com muitos gols, enquanto Brighton e Liverpool apresentam cenários onde não perderão com fortes desempenhos fora de casa.",
+              "ar": "في مباريات توتنهام وبرينتفورد التي تتميز بإنتاجية هجومية عالية، يُتوقع أن تكون المباريات سريعة ومليئة بالأهداف، بينما ترسم برايتون وليفربول صورة عدم الخسارة بأداء قوي خارج أرضهم."
+            },
+            "secimler": [
+              {
+                "mac_id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Tottenham Hotspur",
+                "deplasman": "Bournemouth",
+                "baslama_utc": "2026-12-26T15:00:00Z",
+                "kod": "ust15",
+                "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+                "olasilik": 0.771,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "a9308d139486c3c9767c76add61aada4",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Ipswich Town",
+                "deplasman": "Brentford",
+                "baslama_utc": "2026-12-26T15:00:00Z",
+                "kod": "ust",
+                "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+                "olasilik": 0.654,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "e2a2fa09d2bd02cdc67c863c701b4d39",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Fulham",
+                "deplasman": "Brighton and Hove Albion",
+                "baslama_utc": "2026-12-26T15:00:00Z",
+                "kod": "X2",
+                "etiket": "Brighton and Hove Albion kazanır ya da maç berabere biter",
+                "olasilik": 0.7639,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "680ffa7384c1137e4ff2049506e55af2",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Hull City",
+                "deplasman": "Liverpool",
+                "baslama_utc": "2026-12-26T17:30:00Z",
+                "kod": "X2_ust15",
+                "etiket": "Liverpool kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+                "olasilik": 0.6837,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          },
+          "cesur": {
+            "ad": "Cesur",
+            "olasilik": 0.0533,
+            "mantik": "Zirve takibindeki Manchester City, Brentford ve Leeds United formsuz rakipleri karşısında üstünlük ararken, Everton saha avantajıyla galibiyete, Brighton ise gollü deplasman puanına yakın duruyor.",
+            "kaynak": "yapay_zeka",
+            "mantik_ceviri": {
+              "en": "Manchester City, chasing the top spot, seeks dominance against out-of-form rivals Brentford and Leeds United, while Everton is close to a win with home advantage, and Brighton is likely to score away points.",
+              "es": "El Manchester City, que sigue en la lucha por la cima, busca la superioridad ante rivales en baja forma como Brentford y Leeds United, mientras que el Everton está cerca de la victoria con la ventaja de jugar en casa y el Brighton se acerca a sumar puntos con goles fuera de casa.",
+              "de": "Manchester City, das an der Tabellenspitze mitmischt, strebt gegen seine formschwachen Gegner Brentford und Leeds United einen Sieg an. Everton liegt mit Heimvorteil in der Nähe eines Sieges, während Brighton nahe an einem torreichen Auswärtspunkt ist.",
+              "fr": "Manchester City, qui suit le sommet, cherche à dominer contre des adversaires en méforme comme Brentford et Leeds United, tandis qu'Everton est proche de la victoire grâce à son avantage à domicile, et Brighton est proche d'un point à l'extérieur avec des buts.",
+              "it": "Il Manchester City, in lotta per la vetta, cerca il predominio contro Brentford e Leeds United, avversari in un momento di forma non ottimale, mentre l'Everton si avvicina alla vittoria con il vantaggio casalingo e il Brighton è vicino a un punto esterno ricco di gol.",
+              "pt": "O Manchester City, em busca de manter a ponta, busca superioridade contra adversários em má fase como Brentford e Leeds United, enquanto o Everton se aproxima da vitória com a vantagem de jogar em casa, e o Brighton está perto de um ponto fora de casa com muitos gols.",
+              "ar": "مانشستر سيتي، الساعي لملاحقة الصدارة، يسعى للتفوق على منافسيه غير المستقرين برينتفورد وليدز يونايتد، بينما يقترب إيفرتون من الفوز بفضل أفضلية اللعب على أرضه، وبرايتون من الحصول على نقاط خارج أرضه في مباراة مليئة بالأهداف."
+            },
+            "secimler": [
+              {
+                "mac_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Aston Villa",
+                "deplasman": "Leeds United",
+                "baslama_utc": "2026-12-26T12:30:00Z",
+                "kod": "X2",
+                "etiket": "Leeds United kazanır ya da maç berabere biter",
+                "olasilik": 0.5851,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "a9308d139486c3c9767c76add61aada4",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Ipswich Town",
+                "deplasman": "Brentford",
+                "baslama_utc": "2026-12-26T15:00:00Z",
+                "kod": "2",
+                "etiket": "Brentford kazanır",
+                "olasilik": 0.5562,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "e2a2fa09d2bd02cdc67c863c701b4d39",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Fulham",
+                "deplasman": "Brighton and Hove Albion",
+                "baslama_utc": "2026-12-26T15:00:00Z",
+                "kod": "X2_ust15",
+                "etiket": "Brighton and Hove Albion kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+                "olasilik": 0.5858,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "7064340b123ba9c9621fc6e531258efa",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Everton",
+                "deplasman": "Sunderland",
+                "baslama_utc": "2026-12-26T15:00:00Z",
+                "kod": "1",
+                "etiket": "Everton kazanır",
+                "olasilik": 0.5327,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "ea74062cacb8d0c5b9267b578f2c63db",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Newcastle United",
+                "deplasman": "Manchester City",
+                "baslama_utc": "2026-12-26T20:00:00Z",
+                "kod": "2",
+                "etiket": "Manchester City kazanır",
+                "olasilik": 0.5248,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          }
+        }
+      }
+    ],
     "dun": {
       "tarih": "2026-12-21",
       "paketler": {
@@ -1965,8 +2477,8 @@
               "kod": "X2_ust15",
               "etiket": "FC Porto kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.6805,
-              "skor": null,
-              "tuttu": null
+              "skor": "3-4",
+              "tuttu": true
             },
             {
               "mac_id": "a05e3e42e31ae8552773d5590ecb1064",
@@ -1981,8 +2493,8 @@
               "tuttu": false
             }
           ],
-          "tuttu": null,
-          "tutan": 2
+          "tuttu": false,
+          "tutan": 3
         },
         "cesur": {
           "ad": "Cesur",
@@ -2030,8 +2542,8 @@
               "kod": "ust",
               "etiket": "Maçta toplam 3 veya daha fazla gol olur",
               "olasilik": 0.58,
-              "skor": null,
-              "tuttu": null
+              "skor": "3-4",
+              "tuttu": true
             },
             {
               "mac_id": "beb2148fb9621e1601b8aa7ed0da2378",
@@ -2058,8 +2570,8 @@
               "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 2
+          "tuttu": false,
+          "tutan": 3
         }
       }
     },
@@ -2069,11 +2581,11 @@
         "tuttu": 11
       },
       "dengeli": {
-        "gun": 15,
+        "gun": 16,
         "tuttu": 6
       },
       "cesur": {
-        "gun": 15,
+        "gun": 16,
         "tuttu": 2
       }
     }
