@@ -1,11 +1,13 @@
 {
   "tarih": "2026-12-24",
-  "zaman_utc": "2026-12-24T05:37:28Z",
+  "zaman_utc": "2026-12-24T12:44:28Z",
   "hatalar": [],
   "uyarilar": [],
   "sayilar": {
     "kredi_plani": {
-      "zorunlu": [],
+      "zorunlu": [
+        "soccer_epl"
+      ],
       "tazeleme": [],
       "atlanan_tazeleme": [],
       "kalan_kredi": 262,
@@ -13,7 +15,9 @@
       "bugun_harcanan_onceden": 0,
       "gunluk_pay": 21.5
     },
-    "oran_ligleri": [],
+    "oran_ligleri": [
+      "soccer_epl"
+    ],
     "espn_sonuc": 0,
     "skor_ligleri": [],
     "yeni_tahmin": 0,
@@ -138,7 +142,7 @@
       }
     },
     "bugun_mac": 8,
-    "kalan_kredi": 262,
-    "harcanan_kredi": 0
+    "kalan_kredi": 260,
+    "harcanan_kredi": 2
   }
 }
