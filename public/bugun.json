@@ -1,6 +1,6 @@
 {
-  "guncelleme_utc": "2026-12-26T17:30:44Z",
-  "mac_sayisi": 6,
+  "guncelleme_utc": "2026-12-26T19:30:50Z",
+  "mac_sayisi": 8,
   "maclar": [
     {
       "mac_id": "680ffa7384c1137e4ff2049506e55af2",
@@ -206,15 +206,15 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 9,
-          "puan": 24,
-          "kalan_mac": 22,
+          "sira": 8,
+          "puan": 25,
+          "kalan_mac": 21,
           "durum": null
         },
         "deplasman": {
           "sira": 4,
-          "puan": 29,
-          "kalan_mac": 22,
+          "puan": 30,
+          "kalan_mac": 21,
           "durum": null
         }
       },
@@ -423,7 +423,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 8,
+          "sira": 9,
           "puan": 25,
           "kalan_mac": 22,
           "durum": null
@@ -1254,6 +1254,241 @@
         "surpriz_ihtimali": null
       },
       "ucretsiz": true
+    },
+    {
+      "mac_id": "85f79b3f855635cf843b25a46139b0d8",
+      "lig": "soccer_portugal_primeira_liga",
+      "ev_sahibi": "CS Maritimo",
+      "deplasman": "Braga",
+      "baslama_utc": "2026-12-28T18:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-20",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "CF Estrela",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 1,
+            "ust25": 0
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 1,
+            "ust25": 0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-22",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "Académico de Viseu",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 2,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-14",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "Benfica",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 3,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 5,
+            "yenilen": 5,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 3,
+            "yenilen": 2,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 2,
+            "yenilen": 3,
+            "ust25": 1
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-22T05:37:44Z",
+        "son_utc": "2026-12-26T05:37:25Z",
+        "ilk": {
+          "1": 0.1504,
+          "X": 0.238,
+          "2": 0.6116
+        },
+        "son": {
+          "1": 0.1692,
+          "X": 0.2472,
+          "2": 0.5836
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "c8d41176481689263151f32863984f04",
+      "lig": "soccer_portugal_primeira_liga",
+      "ev_sahibi": "Gil Vicente",
+      "deplasman": "Arouca",
+      "baslama_utc": "2026-12-28T18:45:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "Alverca",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 0,
+            "ust25": 0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "Casa Pia",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 1,
+            "ust25": 0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 1,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-22T05:37:44Z",
+        "son_utc": "2026-12-26T05:37:25Z",
+        "ilk": {
+          "1": 0.4581,
+          "X": 0.2859,
+          "2": 0.256
+        },
+        "son": {
+          "1": 0.4603,
+          "X": 0.2875,
+          "2": 0.2522
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
