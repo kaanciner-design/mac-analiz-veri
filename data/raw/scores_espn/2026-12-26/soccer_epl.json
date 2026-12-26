@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-26T17:30:44Z",
+  "fetched_at_utc": "2026-12-26T20:30:46Z",
   "league": "soccer_epl",
   "endpoint": "espn/eng.1/scoreboard",
   "params": {
@@ -116,6 +116,28 @@
       "kaynak": "espn",
       "espn_id": "401879197",
       "espn_mac": "Everton - Sunderland",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "680ffa7384c1137e4ff2049506e55af2",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-26T17:30:00Z",
+      "completed": true,
+      "home_team": "Hull City",
+      "away_team": "Liverpool",
+      "scores": [
+        {
+          "name": "Hull City",
+          "score": "1"
+        },
+        {
+          "name": "Liverpool",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878733",
+      "espn_mac": "Hull City - Liverpool",
       "espn_benzerlik": 1.0
     }
   ]
