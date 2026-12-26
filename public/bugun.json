@@ -1,7 +1,233 @@
 {
-  "guncelleme_utc": "2026-12-26T13:39:21Z",
-  "mac_sayisi": 10,
+  "guncelleme_utc": "2026-12-26T13:44:05Z",
+  "mac_sayisi": 11,
   "maclar": [
+    {
+      "mac_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Aston Villa",
+      "deplasman": "Leeds United",
+      "baslama_utc": "2026-12-26T12:30:00Z",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4148,
+        "X": 0.2797,
+        "2": 0.3054
+      },
+      "tahmin": "1",
+      "guven": 0.1094,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5079,
+          "alt": 0.4921
+        },
+        "tahmin": "ust",
+        "guven": 0.0158,
+        "kaynak_sayisi": 15
+      },
+      "ai_metin": "Aston Villa ev sahibi olarak hafif önde (%41'e %31), ancak tablo büyük ölçüde dengeli. İki takım da puan tablosunda üst sıralara yakın ve lidere 10-12 puan uzakta olduğu için maç her iki taraf için de önemli. Villa son beş maçta yenilmedi, Leeds ise deplasmanda son beş maçta yalnızca bir galibiyet aldı. Maç 3 veya daha fazla gol olasılığı %51 ile çok yakın olduğundan güçlü tahmin listesine alınmadı.",
+      "ai_metinler": {
+        "en": "Aston Villa are slight favorites at home (41% vs 31%), but the picture is largely balanced. The match is important for both sides as both teams are close to the top of the table and are 10-12 points off the leader. Villa are unbeaten in their last five matches, while Leeds have only won one of their last five away games. The probability of 3 or more goals is very close at 51%, so it has not been included in the strong predictions list.",
+        "es": "Aston Villa tiene una ligera ventaja como local (41% frente al 31%), pero el panorama es bastante equilibrado. El partido es importante para ambos equipos, ya que ambos están cerca de la parte alta de la tabla y a 10-12 puntos del líder. El Villa no ha perdido en sus últimos cinco partidos, mientras que el Leeds solo ha ganado uno de sus últimos cinco partidos fuera de casa. La probabilidad de 3 o más goles en el partido no se considera una predicción fuerte, ya que está muy reñida con un 51%.",
+        "de": "Aston Villa ist als Heimmannschaft leicht favorisiert (41% zu 31%), aber die Ausgeglichenheit ist groß. Da beide Teams nahe an den oberen Tabellenplätzen liegen und 10-12 Punkte vom Tabellenführer entfernt sind, ist das Spiel für beide Seiten wichtig. Villa ist seit fünf Spielen ungeschlagen, während Leeds auswärts nur eines der letzten fünf Spiele gewonnen hat. Das Spiel wurde nicht in die Top-Vorhersagen aufgenommen, da die Wahrscheinlichkeit für 3 oder mehr Tore mit 51% sehr ausgeglichen ist.",
+        "fr": "Aston Villa est légèrement favori à domicile (41 % contre 31 %), mais le tableau est largement équilibré. Le match est important pour les deux équipes, car elles sont toutes deux proches du haut du classement et à 10-12 points du leader. Villa est invaincu lors de ses cinq derniers matchs, tandis que Leeds n'a remporté qu'une seule victoire lors de ses cinq derniers matchs à l'extérieur. Le match n'est pas considéré comme une prédiction forte, car la probabilité de 3 buts ou plus est très proche à 51 %.",
+        "it": "Aston Villa è leggermente favorito in casa (41% contro 31%), ma il quadro è ampiamente equilibrato. La partita è importante per entrambe le squadre, poiché entrambe sono vicine alle prime posizioni della classifica e a 10-12 punti dalla capolista. Il Villa non perde da cinque partite, mentre il Leeds ha ottenuto solo una vittoria nelle ultime cinque partite in trasferta. La probabilità di 3 o più gol è molto vicina, al 51%, quindi non è stata inclusa nella lista delle previsioni più forti.",
+        "pt": "Aston Villa tem uma ligeira vantagem como mandante (41% contra 31%), mas o quadro geral é bastante equilibrado. A partida é importante para ambos os lados, pois as duas equipes estão próximas das primeiras posições na tabela e a 10-12 pontos do líder. O Villa está invicto nos últimos cinco jogos, enquanto o Leeds conquistou apenas uma vitória fora de casa nas últimas cinco partidas. A probabilidade de 3 ou mais gols na partida não foi incluída na lista de previsões fortes, pois está muito próxima, com 51%.",
+        "ar": "أستون فيلا لديه أفضلية طفيفة كفريق مستضيف (41% مقابل 31%)، لكن التوقعات متوازنة إلى حد كبير. المباراة مهمة لكلا الفريقين حيث أن كلاهما قريب من المراكز العليا في جدول الترتيب ويبعد 10-12 نقطة عن المتصدر. لم يخسر أستون فيلا في آخر خمس مباريات، بينما حقق ليدز فوزًا واحدًا فقط في آخر خمس مباريات خارج أرضه. لم يتم إدراج المباراة في قائمة التوقعات القوية نظرًا لأن احتمالية تسجيل 3 أهداف أو أكثر قريبة جدًا بنسبة 51%."
+      },
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-21",
+              "lig": "soccer_epl",
+              "rakip": "Chelsea",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-13",
+              "lig": "soccer_epl",
+              "rakip": "Coventry City",
+              "ic_saha": false,
+              "atilan": 6,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-08",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Paris Saint Germain",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Crystal Palace",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 3,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-02",
+              "lig": "soccer_epl",
+              "rakip": "Everton",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 2,
+            "maglubiyet": 0,
+            "atilan": 14,
+            "yenilen": 5,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 4,
+            "maglubiyet": 0,
+            "atilan": 7,
+            "yenilen": 6,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 14,
+            "yenilen": 7,
+            "ust25": 3
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_epl",
+              "rakip": "Fulham",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_epl",
+              "rakip": "Liverpool",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Ipswich Town",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-02",
+              "lig": "soccer_epl",
+              "rakip": "Manchester City",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-28",
+              "lig": "soccer_epl",
+              "rakip": "Coventry City",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 8,
+            "yenilen": 3,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 4,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 10,
+            "yenilen": 2,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "beraberlik": 2,
+            "maglubiyet": 2,
+            "atilan": 4,
+            "yenilen": 5,
+            "ust25": 1
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-19T05:37:30Z",
+        "son_utc": "2026-12-26T05:37:25Z",
+        "ilk": {
+          "1": 0.4143,
+          "X": 0.2797,
+          "2": 0.306
+        },
+        "son": {
+          "1": 0.4486,
+          "X": 0.2763,
+          "2": 0.2751
+        }
+      },
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 7,
+          "puan": 25,
+          "kalan_mac": 22,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 5,
+          "puan": 27,
+          "kalan_mac": 22,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": false
+    },
     {
       "mac_id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
       "lig": "soccer_epl",
