@@ -1,6 +1,6 @@
 {
-  "guncelleme_utc": "2026-12-26T20:30:46Z",
-  "mac_sayisi": 7,
+  "guncelleme_utc": "2026-12-26T21:30:46Z",
+  "mac_sayisi": 8,
   "maclar": [
     {
       "mac_id": "ea74062cacb8d0c5b9267b578f2c63db",
@@ -1263,6 +1263,119 @@
       "baglam": null,
       "secim": null,
       "ucretsiz": false
+    },
+    {
+      "mac_id": "fdb2a62776da25e9c6cfea171b08cec0",
+      "lig": "soccer_portugal_primeira_liga",
+      "ev_sahibi": "FC Porto",
+      "deplasman": "Nacional",
+      "baslama_utc": "2026-12-28T20:45:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-21",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "Famalicão",
+              "ic_saha": false,
+              "atilan": 4,
+              "yenilen": 3,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 4,
+            "yenilen": 3,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 4,
+            "yenilen": 3,
+            "ust25": 1
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-20",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "Moreirense FC",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 1,
+            "ust25": 0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 1,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-22T05:37:44Z",
+        "son_utc": "2026-12-26T05:37:25Z",
+        "ilk": {
+          "1": 0.8643,
+          "X": 0.0968,
+          "2": 0.0389
+        },
+        "son": {
+          "1": 0.8745,
+          "X": 0.089,
+          "2": 0.0365
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
@@ -1286,222 +1399,220 @@
     }
   },
   "kombinasyonlar": {
-    "gunler": [
-      {
-        "tarih": "2026-12-26",
-        "paketler": {
-          "saglam": {
-            "ad": "Sağlam",
-            "olasilik": 0.5916,
-            "mantik": "Liverpool ve Brentford hücumda yüksek gol beklentisi yakalarken, Everton kendi sahasında alt sıralardaki rakibine karşı üstün form grafiğiyle öne çıkıyor.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Liverpool and Brentford are showing a high goal expectation in attack, while Everton stands out with their superior form at home against a lower-ranked opponent.",
-              "es": "Liverpool y Brentford tienen una alta expectativa de gol en ataque, mientras que el Everton destaca con una forma superior en casa contra un rival de la parte baja de la tabla.",
-              "de": "Liverpool und Brentford haben eine hohe Torerwartung im Angriff, während Everton mit seiner überlegenen Form zu Hause gegen einen Gegner aus dem unteren Tabellenbereich hervorsticht.",
-              "fr": "Liverpool et Brentford affichent une forte attente de buts en attaque, tandis qu'Everton se distingue par sa forme supérieure à domicile face à un adversaire mal classé.",
-              "it": "Liverpool e Brentford hanno un'elevata aspettativa di gol in attacco, mentre l'Everton si distingue per la sua forma superiore in casa contro un avversario nelle posizioni inferiori della classifica.",
-              "pt": "Liverpool e Brentford têm alta expectativa de gols no ataque, enquanto o Everton se destaca com sua forma superior em casa contra um adversário da parte inferior da tabela.",
-              "ar": "ليفربول وبرينتفورد لديهما توقعات أهداف مرتفعة في الهجوم، بينما يبرز إيفرتون بأدائه المتفوق على أرضه ضد خصم في أسفل الترتيب."
-            },
-            "secimler": [
-              {
-                "mac_id": "680ffa7384c1137e4ff2049506e55af2",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Hull City",
-                "deplasman": "Liverpool",
-                "baslama_utc": "2026-12-26T17:30:00Z",
-                "kod": "dep_gol",
-                "etiket": "Liverpool en az 1 gol atar",
-                "olasilik": 0.8729,
-                "skor": "1-1",
-                "tuttu": true
-              },
-              {
-                "mac_id": "a9308d139486c3c9767c76add61aada4",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Ipswich Town",
-                "deplasman": "Brentford",
-                "baslama_utc": "2026-12-26T15:00:00Z",
-                "kod": "dep_gol",
-                "etiket": "Brentford en az 1 gol atar",
-                "olasilik": 0.8523,
-                "skor": "0-0",
-                "tuttu": false
-              },
-              {
-                "mac_id": "7064340b123ba9c9621fc6e531258efa",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Everton",
-                "deplasman": "Sunderland",
-                "baslama_utc": "2026-12-26T15:00:00Z",
-                "kod": "1X",
-                "etiket": "Everton kazanır ya da maç berabere biter",
-                "olasilik": 0.7952,
-                "skor": "0-2",
-                "tuttu": false
-              }
-            ],
-            "tuttu": false,
-            "tutan": 1
+    "gunler": [],
+    "dun": {
+      "tarih": "2026-12-26",
+      "paketler": {
+        "saglam": {
+          "ad": "Sağlam",
+          "olasilik": 0.5916,
+          "mantik": "Liverpool ve Brentford hücumda yüksek gol beklentisi yakalarken, Everton kendi sahasında alt sıralardaki rakibine karşı üstün form grafiğiyle öne çıkıyor.",
+          "kaynak": "yapay_zeka",
+          "mantik_ceviri": {
+            "en": "Liverpool and Brentford are showing a high goal expectation in attack, while Everton stands out with their superior form at home against a lower-ranked opponent.",
+            "es": "Liverpool y Brentford tienen una alta expectativa de gol en ataque, mientras que el Everton destaca con una forma superior en casa contra un rival de la parte baja de la tabla.",
+            "de": "Liverpool und Brentford haben eine hohe Torerwartung im Angriff, während Everton mit seiner überlegenen Form zu Hause gegen einen Gegner aus dem unteren Tabellenbereich hervorsticht.",
+            "fr": "Liverpool et Brentford affichent une forte attente de buts en attaque, tandis qu'Everton se distingue par sa forme supérieure à domicile face à un adversaire mal classé.",
+            "it": "Liverpool e Brentford hanno un'elevata aspettativa di gol in attacco, mentre l'Everton si distingue per la sua forma superiore in casa contro un avversario nelle posizioni inferiori della classifica.",
+            "pt": "Liverpool e Brentford têm alta expectativa de gols no ataque, enquanto o Everton se destaca com sua forma superior em casa contra um adversário da parte inferior da tabela.",
+            "ar": "ليفربول وبرينتفورد لديهما توقعات أهداف مرتفعة في الهجوم، بينما يبرز إيفرتون بأدائه المتفوق على أرضه ضد خصم في أسفل الترتيب."
           },
-          "dengeli": {
-            "ad": "Dengeli",
-            "olasilik": 0.2634,
-            "mantik": "Hücum üretkenliği yüksek Tottenham ve Brentford maçlarında tempolu gollü yapılar beklenirken, Brighton ile Liverpool güçlü deplasman performanslarıyla kaybetmeyecek tablolar çiziyor.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "In high-scoring Tottenham and Brentford matches, fast-paced, goal-filled games are expected, while Brighton and Liverpool are drawing scenarios where they won't lose with strong away performances.",
-              "es": "En los partidos de Tottenham y Brentford, con alta producción ofensiva, se esperan estructuras de ritmo rápido y con muchos goles, mientras que Brighton y Liverpool presentan escenarios en los que no perderán, gracias a sus sólidas actuaciones como visitantes.",
-              "de": "Bei den temporeichen und torreichen Spielen von Tottenham und Brentford mit hoher Offensivproduktion werden torreiche Spiele erwartet, während Brighton und Liverpool mit starken Auswärtsleistungen Tabellen zeichnen, in denen sie nicht verlieren werden.",
-              "fr": "Pour les matchs de Tottenham et Brentford, qui affichent une haute productivité offensive, des structures de jeu rythmées et riches en buts sont attendues, tandis que Brighton et Liverpool dessinent des scénarios où ils ne perdront pas grâce à leurs solides performances à l'extérieur.",
-              "it": "Nelle partite di Tottenham e Brentford, con un'elevata produttività offensiva, ci si aspettano strutture di gioco frenetiche e ricche di gol, mentre Brighton e Liverpool disegnano scenari in cui non perderanno grazie alle loro solide prestazioni in trasferta.",
-              "pt": "Em jogos de Tottenham e Brentford com alta produtividade ofensiva, espera-se um ritmo intenso com muitos gols, enquanto Brighton e Liverpool apresentam cenários onde não perderão com fortes desempenhos fora de casa.",
-              "ar": "في مباريات توتنهام وبرينتفورد التي تتميز بإنتاجية هجومية عالية، يُتوقع أن تكون المباريات سريعة ومليئة بالأهداف، بينما ترسم برايتون وليفربول صورة عدم الخسارة بأداء قوي خارج أرضهم."
+          "secimler": [
+            {
+              "mac_id": "680ffa7384c1137e4ff2049506e55af2",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Hull City",
+              "deplasman": "Liverpool",
+              "baslama_utc": "2026-12-26T17:30:00Z",
+              "kod": "dep_gol",
+              "etiket": "Liverpool en az 1 gol atar",
+              "olasilik": 0.8729,
+              "skor": "1-1",
+              "tuttu": true
             },
-            "secimler": [
-              {
-                "mac_id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Tottenham Hotspur",
-                "deplasman": "Bournemouth",
-                "baslama_utc": "2026-12-26T15:00:00Z",
-                "kod": "ust15",
-                "etiket": "Maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.771,
-                "skor": "1-0",
-                "tuttu": false
-              },
-              {
-                "mac_id": "a9308d139486c3c9767c76add61aada4",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Ipswich Town",
-                "deplasman": "Brentford",
-                "baslama_utc": "2026-12-26T15:00:00Z",
-                "kod": "ust",
-                "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-                "olasilik": 0.654,
-                "skor": "0-0",
-                "tuttu": false
-              },
-              {
-                "mac_id": "e2a2fa09d2bd02cdc67c863c701b4d39",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Fulham",
-                "deplasman": "Brighton and Hove Albion",
-                "baslama_utc": "2026-12-26T15:00:00Z",
-                "kod": "X2",
-                "etiket": "Brighton and Hove Albion kazanır ya da maç berabere biter",
-                "olasilik": 0.7639,
-                "skor": "0-4",
-                "tuttu": true
-              },
-              {
-                "mac_id": "680ffa7384c1137e4ff2049506e55af2",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Hull City",
-                "deplasman": "Liverpool",
-                "baslama_utc": "2026-12-26T17:30:00Z",
-                "kod": "X2_ust15",
-                "etiket": "Liverpool kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.6837,
-                "skor": "1-1",
-                "tuttu": true
-              }
-            ],
-            "tuttu": false,
-            "tutan": 2
+            {
+              "mac_id": "a9308d139486c3c9767c76add61aada4",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Ipswich Town",
+              "deplasman": "Brentford",
+              "baslama_utc": "2026-12-26T15:00:00Z",
+              "kod": "dep_gol",
+              "etiket": "Brentford en az 1 gol atar",
+              "olasilik": 0.8523,
+              "skor": "0-0",
+              "tuttu": false
+            },
+            {
+              "mac_id": "7064340b123ba9c9621fc6e531258efa",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Everton",
+              "deplasman": "Sunderland",
+              "baslama_utc": "2026-12-26T15:00:00Z",
+              "kod": "1X",
+              "etiket": "Everton kazanır ya da maç berabere biter",
+              "olasilik": 0.7952,
+              "skor": "0-2",
+              "tuttu": false
+            }
+          ],
+          "tuttu": false,
+          "tutan": 1
+        },
+        "dengeli": {
+          "ad": "Dengeli",
+          "olasilik": 0.2634,
+          "mantik": "Hücum üretkenliği yüksek Tottenham ve Brentford maçlarında tempolu gollü yapılar beklenirken, Brighton ile Liverpool güçlü deplasman performanslarıyla kaybetmeyecek tablolar çiziyor.",
+          "kaynak": "yapay_zeka",
+          "mantik_ceviri": {
+            "en": "In high-scoring Tottenham and Brentford matches, fast-paced, goal-filled games are expected, while Brighton and Liverpool are drawing scenarios where they won't lose with strong away performances.",
+            "es": "En los partidos de Tottenham y Brentford, con alta producción ofensiva, se esperan estructuras de ritmo rápido y con muchos goles, mientras que Brighton y Liverpool presentan escenarios en los que no perderán, gracias a sus sólidas actuaciones como visitantes.",
+            "de": "Bei den temporeichen und torreichen Spielen von Tottenham und Brentford mit hoher Offensivproduktion werden torreiche Spiele erwartet, während Brighton und Liverpool mit starken Auswärtsleistungen Tabellen zeichnen, in denen sie nicht verlieren werden.",
+            "fr": "Pour les matchs de Tottenham et Brentford, qui affichent une haute productivité offensive, des structures de jeu rythmées et riches en buts sont attendues, tandis que Brighton et Liverpool dessinent des scénarios où ils ne perdront pas grâce à leurs solides performances à l'extérieur.",
+            "it": "Nelle partite di Tottenham e Brentford, con un'elevata produttività offensiva, ci si aspettano strutture di gioco frenetiche e ricche di gol, mentre Brighton e Liverpool disegnano scenari in cui non perderanno grazie alle loro solide prestazioni in trasferta.",
+            "pt": "Em jogos de Tottenham e Brentford com alta produtividade ofensiva, espera-se um ritmo intenso com muitos gols, enquanto Brighton e Liverpool apresentam cenários onde não perderão com fortes desempenhos fora de casa.",
+            "ar": "في مباريات توتنهام وبرينتفورد التي تتميز بإنتاجية هجومية عالية، يُتوقع أن تكون المباريات سريعة ومليئة بالأهداف، بينما ترسم برايتون وليفربول صورة عدم الخسارة بأداء قوي خارج أرضهم."
           },
-          "cesur": {
-            "ad": "Cesur",
-            "olasilik": 0.0533,
-            "mantik": "Zirve takibindeki Manchester City, Brentford ve Leeds United formsuz rakipleri karşısında üstünlük ararken, Everton saha avantajıyla galibiyete, Brighton ise gollü deplasman puanına yakın duruyor.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Manchester City, chasing the top spot, seeks dominance against out-of-form rivals Brentford and Leeds United, while Everton is close to a win with home advantage, and Brighton is likely to score away points.",
-              "es": "El Manchester City, que sigue en la lucha por la cima, busca la superioridad ante rivales en baja forma como Brentford y Leeds United, mientras que el Everton está cerca de la victoria con la ventaja de jugar en casa y el Brighton se acerca a sumar puntos con goles fuera de casa.",
-              "de": "Manchester City, das an der Tabellenspitze mitmischt, strebt gegen seine formschwachen Gegner Brentford und Leeds United einen Sieg an. Everton liegt mit Heimvorteil in der Nähe eines Sieges, während Brighton nahe an einem torreichen Auswärtspunkt ist.",
-              "fr": "Manchester City, qui suit le sommet, cherche à dominer contre des adversaires en méforme comme Brentford et Leeds United, tandis qu'Everton est proche de la victoire grâce à son avantage à domicile, et Brighton est proche d'un point à l'extérieur avec des buts.",
-              "it": "Il Manchester City, in lotta per la vetta, cerca il predominio contro Brentford e Leeds United, avversari in un momento di forma non ottimale, mentre l'Everton si avvicina alla vittoria con il vantaggio casalingo e il Brighton è vicino a un punto esterno ricco di gol.",
-              "pt": "O Manchester City, em busca de manter a ponta, busca superioridade contra adversários em má fase como Brentford e Leeds United, enquanto o Everton se aproxima da vitória com a vantagem de jogar em casa, e o Brighton está perto de um ponto fora de casa com muitos gols.",
-              "ar": "مانشستر سيتي، الساعي لملاحقة الصدارة، يسعى للتفوق على منافسيه غير المستقرين برينتفورد وليدز يونايتد، بينما يقترب إيفرتون من الفوز بفضل أفضلية اللعب على أرضه، وبرايتون من الحصول على نقاط خارج أرضه في مباراة مليئة بالأهداف."
+          "secimler": [
+            {
+              "mac_id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Tottenham Hotspur",
+              "deplasman": "Bournemouth",
+              "baslama_utc": "2026-12-26T15:00:00Z",
+              "kod": "ust15",
+              "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.771,
+              "skor": "1-0",
+              "tuttu": false
             },
-            "secimler": [
-              {
-                "mac_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Aston Villa",
-                "deplasman": "Leeds United",
-                "baslama_utc": "2026-12-26T12:30:00Z",
-                "kod": "X2",
-                "etiket": "Leeds United kazanır ya da maç berabere biter",
-                "olasilik": 0.5851,
-                "skor": "2-0",
-                "tuttu": false
-              },
-              {
-                "mac_id": "a9308d139486c3c9767c76add61aada4",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Ipswich Town",
-                "deplasman": "Brentford",
-                "baslama_utc": "2026-12-26T15:00:00Z",
-                "kod": "2",
-                "etiket": "Brentford kazanır",
-                "olasilik": 0.5562,
-                "skor": "0-0",
-                "tuttu": false
-              },
-              {
-                "mac_id": "e2a2fa09d2bd02cdc67c863c701b4d39",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Fulham",
-                "deplasman": "Brighton and Hove Albion",
-                "baslama_utc": "2026-12-26T15:00:00Z",
-                "kod": "X2_ust15",
-                "etiket": "Brighton and Hove Albion kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.5858,
-                "skor": "0-4",
-                "tuttu": true
-              },
-              {
-                "mac_id": "7064340b123ba9c9621fc6e531258efa",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Everton",
-                "deplasman": "Sunderland",
-                "baslama_utc": "2026-12-26T15:00:00Z",
-                "kod": "1",
-                "etiket": "Everton kazanır",
-                "olasilik": 0.5327,
-                "skor": "0-2",
-                "tuttu": false
-              },
-              {
-                "mac_id": "ea74062cacb8d0c5b9267b578f2c63db",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Newcastle United",
-                "deplasman": "Manchester City",
-                "baslama_utc": "2026-12-26T20:00:00Z",
-                "kod": "2",
-                "etiket": "Manchester City kazanır",
-                "olasilik": 0.5248,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 1
-          }
+            {
+              "mac_id": "a9308d139486c3c9767c76add61aada4",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Ipswich Town",
+              "deplasman": "Brentford",
+              "baslama_utc": "2026-12-26T15:00:00Z",
+              "kod": "ust",
+              "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+              "olasilik": 0.654,
+              "skor": "0-0",
+              "tuttu": false
+            },
+            {
+              "mac_id": "e2a2fa09d2bd02cdc67c863c701b4d39",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Fulham",
+              "deplasman": "Brighton and Hove Albion",
+              "baslama_utc": "2026-12-26T15:00:00Z",
+              "kod": "X2",
+              "etiket": "Brighton and Hove Albion kazanır ya da maç berabere biter",
+              "olasilik": 0.7639,
+              "skor": "0-4",
+              "tuttu": true
+            },
+            {
+              "mac_id": "680ffa7384c1137e4ff2049506e55af2",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Hull City",
+              "deplasman": "Liverpool",
+              "baslama_utc": "2026-12-26T17:30:00Z",
+              "kod": "X2_ust15",
+              "etiket": "Liverpool kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.6837,
+              "skor": "1-1",
+              "tuttu": true
+            }
+          ],
+          "tuttu": false,
+          "tutan": 2
+        },
+        "cesur": {
+          "ad": "Cesur",
+          "olasilik": 0.0533,
+          "mantik": "Zirve takibindeki Manchester City, Brentford ve Leeds United formsuz rakipleri karşısında üstünlük ararken, Everton saha avantajıyla galibiyete, Brighton ise gollü deplasman puanına yakın duruyor.",
+          "kaynak": "yapay_zeka",
+          "mantik_ceviri": {
+            "en": "Manchester City, chasing the top spot, seeks dominance against out-of-form rivals Brentford and Leeds United, while Everton is close to a win with home advantage, and Brighton is likely to score away points.",
+            "es": "El Manchester City, que sigue en la lucha por la cima, busca la superioridad ante rivales en baja forma como Brentford y Leeds United, mientras que el Everton está cerca de la victoria con la ventaja de jugar en casa y el Brighton se acerca a sumar puntos con goles fuera de casa.",
+            "de": "Manchester City, das an der Tabellenspitze mitmischt, strebt gegen seine formschwachen Gegner Brentford und Leeds United einen Sieg an. Everton liegt mit Heimvorteil in der Nähe eines Sieges, während Brighton nahe an einem torreichen Auswärtspunkt ist.",
+            "fr": "Manchester City, qui suit le sommet, cherche à dominer contre des adversaires en méforme comme Brentford et Leeds United, tandis qu'Everton est proche de la victoire grâce à son avantage à domicile, et Brighton est proche d'un point à l'extérieur avec des buts.",
+            "it": "Il Manchester City, in lotta per la vetta, cerca il predominio contro Brentford e Leeds United, avversari in un momento di forma non ottimale, mentre l'Everton si avvicina alla vittoria con il vantaggio casalingo e il Brighton è vicino a un punto esterno ricco di gol.",
+            "pt": "O Manchester City, em busca de manter a ponta, busca superioridade contra adversários em má fase como Brentford e Leeds United, enquanto o Everton se aproxima da vitória com a vantagem de jogar em casa, e o Brighton está perto de um ponto fora de casa com muitos gols.",
+            "ar": "مانشستر سيتي، الساعي لملاحقة الصدارة، يسعى للتفوق على منافسيه غير المستقرين برينتفورد وليدز يونايتد، بينما يقترب إيفرتون من الفوز بفضل أفضلية اللعب على أرضه، وبرايتون من الحصول على نقاط خارج أرضه في مباراة مليئة بالأهداف."
+          },
+          "secimler": [
+            {
+              "mac_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Aston Villa",
+              "deplasman": "Leeds United",
+              "baslama_utc": "2026-12-26T12:30:00Z",
+              "kod": "X2",
+              "etiket": "Leeds United kazanır ya da maç berabere biter",
+              "olasilik": 0.5851,
+              "skor": "2-0",
+              "tuttu": false
+            },
+            {
+              "mac_id": "a9308d139486c3c9767c76add61aada4",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Ipswich Town",
+              "deplasman": "Brentford",
+              "baslama_utc": "2026-12-26T15:00:00Z",
+              "kod": "2",
+              "etiket": "Brentford kazanır",
+              "olasilik": 0.5562,
+              "skor": "0-0",
+              "tuttu": false
+            },
+            {
+              "mac_id": "e2a2fa09d2bd02cdc67c863c701b4d39",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Fulham",
+              "deplasman": "Brighton and Hove Albion",
+              "baslama_utc": "2026-12-26T15:00:00Z",
+              "kod": "X2_ust15",
+              "etiket": "Brighton and Hove Albion kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.5858,
+              "skor": "0-4",
+              "tuttu": true
+            },
+            {
+              "mac_id": "7064340b123ba9c9621fc6e531258efa",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Everton",
+              "deplasman": "Sunderland",
+              "baslama_utc": "2026-12-26T15:00:00Z",
+              "kod": "1",
+              "etiket": "Everton kazanır",
+              "olasilik": 0.5327,
+              "skor": "0-2",
+              "tuttu": false
+            },
+            {
+              "mac_id": "ea74062cacb8d0c5b9267b578f2c63db",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Newcastle United",
+              "deplasman": "Manchester City",
+              "baslama_utc": "2026-12-26T20:00:00Z",
+              "kod": "2",
+              "etiket": "Manchester City kazanır",
+              "olasilik": 0.5248,
+              "skor": null,
+              "tuttu": null
+            }
+          ],
+          "tuttu": null,
+          "tutan": 1
         }
       }
-    ],
-    "dun": null,
+    },
     "genel": {
       "saglam": {
-        "gun": 16,
+        "gun": 17,
         "tuttu": 11
       },
       "dengeli": {
-        "gun": 16,
+        "gun": 17,
         "tuttu": 6
       },
       "cesur": {
