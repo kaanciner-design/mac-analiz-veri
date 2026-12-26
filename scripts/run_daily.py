@@ -1560,15 +1560,21 @@ def odds_movement(ids: set[str], pc: dict) -> dict[str, dict]:
     return out
 
 
+LIVE_KEEP = timedelta(hours=4)
+
+
 def write_public(computed: list[dict], cfg: dict) -> None:
     end = window_end(computed, cfg)
     saved = {p["mac_id"]: p for p in load_all_predictions()}
+    finished = load_final_scores()
     matches = []
     for m in computed:
         start = parse_time(m["baslama_utc"])
-        if not (NOW < start <= end):
-            continue
         p = saved.get(m["mac_id"])
+        # Başlayan maç, sonucu işlenip Geçmiş'e geçene kadar listede kalır (canlı skor bu satırda gösteriliyor).
+        playing = bool(p) and NOW - LIVE_KEEP < start <= NOW and m["mac_id"] not in finished
+        if not (playing or NOW < start <= end):
+            continue
         item = {
             "mac_id": m["mac_id"],
             "lig": m["lig"],
@@ -1623,10 +1629,12 @@ def write_public(computed: list[dict], cfg: dict) -> None:
     except Exception as e:
         warn(f"bağlam önbelleği yazılamadı: {e}")
 
-    free = choose_free_picks(matches, cfg["premium"]["gunluk_ucretsiz_guclu"], end)
+    # Seçimler yalnız başlamamış maçlardan yapılır.
+    upcoming = [x for x in matches if parse_time(x["baslama_utc"]) > NOW]
+    free = choose_free_picks(upcoming, cfg["premium"]["gunluk_ucretsiz_guclu"], end)
     for item in matches:
         item["ucretsiz"] = item["mac_id"] in free
-    picks = choose_top_picks(matches, end)
+    picks = choose_top_picks(upcoming, end)
     chosen = {mid for ids in picks.values() for mid in ids}
     for item in matches:
         if item.get("secim"):
