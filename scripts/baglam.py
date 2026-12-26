@@ -422,12 +422,12 @@ def facts_for_ai(m: dict, ctx: dict, dec: dict) -> list[str]:
         rot = t.get("rotasyon_riski")
         if rot:
             lines.append(f"{name} bu maçtan {rot['gun']} gün sonra {rot['turnuva']} maçına çıkacak.")
-    if dec.get("net_favori"):
-        lines.append("Bu maçta favori çok net; güçlü tahmin listesine alınmadı çünkü sonucu zaten herkes bekliyor.")
-    elif dec.get("elenme_nedeni"):
-        lines.append(f"Bu maç güçlü tahmin listesine alınmadı. Neden: {dec['elenme_nedeni']}.")
-    elif dec.get("aday"):
-        lines.append("Bu maç güçlü tahmin adayı: olasılık seçim aralığında ve eleme koşullarından hiçbiri yok.")
+    # Liste durumu uygulamadaki rozetle aynı kaynaktan gelir (dec["guclu"], run_daily.context_and_decision).
+    # Rotasyon/eleme ve olasılık bandı 6 Aralık'tan beri seçimi etkilemiyor; yorumda gerekçe olarak verilmez.
+    if dec.get("guclu"):
+        lines.append("Bu maç güçlü tahmin listesinde. Neden: favorinin olasılığı rakibinden belirgin biçimde yüksek.")
+    else:
+        lines.append("Bu maç güçlü tahmin listesinde değil. Neden: favorinin rakibiyle olasılık farkı yeterince büyük değil.")
     return lines
 
 

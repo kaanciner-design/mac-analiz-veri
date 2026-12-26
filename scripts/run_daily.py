@@ -881,6 +881,36 @@ def unsupported_claim(text: str, facts_text: str) -> str | None:
     return None
 
 
+LIST_NEG = re.compile(r"alınma(?:dı|mış|ma|yan|z)|alınamı|almıyor|almadı|almama|almaz|girmi|girmedi|girmeme|giremi|giremedi|"
+                      r"listesinde değil|yeterli değil|yetmiyor|yetersiz|yetmedi|dışında", re.I)
+LIST_POS = re.compile(r"alın(?:dı|mış|ıyor|ması)|yer al|gir(?:di|iyor|miş|mesi)|listesinde|aday", re.I)
+
+
+def _sentences(text: str) -> list[str]:
+    return re.split(r"(?<=[.!?])\s+", text.strip())
+
+
+def bad_list_sentence(sentence: str, strong: bool) -> bool:
+    """Cümle, maçın güçlü tahmin listesindeki gerçek durumuyla çelişiyor ya da istemdeki 'bağlam'dan söz ediyor mu?"""
+    if re.search(r"\bbağlam", sentence, re.I):
+        return True
+    if not re.search(r"güçlü (?:bir )?tahmin", sentence, re.I):
+        return False
+    if LIST_NEG.search(sentence):
+        return strong
+    return bool(LIST_POS.search(sentence)) and not strong
+
+
+def list_conflict(text: str, strong: bool) -> bool:
+    return any(bad_list_sentence(x, strong) for x in _sentences(text))
+
+
+def drop_bad_list_sentences(text: str, strong: bool) -> str | None:
+    """Son çare: çelişen cümleyi atar; geriye en az iki cümle kalmazsa None."""
+    keep = [x for x in _sentences(text) if not bad_list_sentence(x, strong)]
+    return " ".join(keep) if len(keep) >= 2 else None
+
+
 AI_MAX_ATTEMPTS = 3  # bir maçın yorumu / bir dildeki çevirisi en fazla bu kadar çalışmada denenir, sonra bırakılır
 _AI_CAP_WARNED = False
 
@@ -908,6 +938,7 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
     facts = (extra_facts or []) + ai_context(m, history or [], record)
     messages = [{"role": "user", "content": ai_prompt(m, facts)}]
     facts_text = " ".join(facts + [LEAGUE_NAMES.get(m["lig"], m["lig"]), m["ev_sahibi"], m["deplasman"]]).lower()
+    fallback = None
     for attempt in range(3):
         try:
             resp = requests.post(
@@ -969,8 +1000,19 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
                     )},
                 ]
             continue
+        if list_conflict(text, is_strong(m)):
+            log(f"{m['mac_id']}: AI metni liste durumuyla çelişiyor (deneme {attempt + 1})")
+            fallback = drop_bad_list_sentences(text, is_strong(m)) or fallback
+            state = "listesinde" if is_strong(m) else "listesinde değil"
+            messages = messages[:1] + [
+                {"role": "assistant", "content": text},
+                {"role": "user", "content": (
+                    f"Bu maç güçlü tahmin {state}; yanıtın bununla çelişiyor ya da 'bağlam' sözcüğünü kullanıyor. "
+                    "Aynı değerlendirmeyi bunu düzelterek yeniden yaz. Sadece yeni metni yaz.")},
+            ]
+            continue
         return text
-    return None
+    return fallback
 
 
 @functools.lru_cache(maxsize=1)
@@ -979,6 +1021,11 @@ def match_context() -> "baglam.Context":
 
 
 _CTX_CACHE: dict[str, tuple[dict, dict]] = {}
+
+
+def is_strong(m: dict) -> bool:
+    """Güçlü (Premium) tahmin kuralı: rozet, liste ve yapay zeka yorumu hep buradan beslenir."""
+    return (m.get("guven") or 0) >= HIGH_CONFIDENCE
 
 
 def context_and_decision(m: dict) -> tuple[dict, dict]:
@@ -990,7 +1037,9 @@ def context_and_decision(m: dict) -> tuple[dict, dict]:
         except Exception as e:
             warn(f"bağlam hesaplanamadı {mid}: {type(e).__name__}: {e}")
             ctx = {}
-        _CTX_CACHE[mid] = (ctx, baglam.decide(m, ctx, PICK_BAND, NET_FAVORITE))
+        dec = baglam.decide(m, ctx, PICK_BAND, NET_FAVORITE)
+        dec["guclu"] = is_strong(m)
+        _CTX_CACHE[mid] = (ctx, dec)
     return _CTX_CACHE[mid]
 
 
@@ -1104,6 +1153,15 @@ def _numbers(text: str) -> set[str]:
     return set(re.findall(r"\d+", text)) - {"2", "3"}
 
 
+def numbers_ok(source: str, out: str) -> bool:
+    """Yüzdeler ve 20'den büyük sayılar aynen kalmalı, yeni sayı eklenmemeli. Küçük sayılar (5 maç, 6. sıra)
+    çeviride yazıyla geçebilir; Arapça çeviriler bu yüzden gereksiz reddediliyordu."""
+    src, got = _numbers(source), _numbers(out)
+    pct = set(re.findall(r"%\s?(\d+)", source)) - {"2", "3"}
+    must = pct | {n for n in src if int(n) > 20}
+    return got <= src and must <= got
+
+
 def translate_ai(text: str, lang: str, cfg: dict, mac_id: str = "") -> str | None:
     """Türkçe AI yorumunu çevirir. Sayılar birebir korunmalı, yasak kelime olmamalı, yanıt tam cümleyle bitmeli."""
     oc = cfg["openrouter"]
@@ -1150,7 +1208,7 @@ def translate_ai(text: str, lang: str, cfg: dict, mac_id: str = "") -> str | Non
         banned = BANNED_FOREIGN.search(out)
         complete = body["choices"][0].get("finish_reason") in (None, "stop") and out.endswith((".", "!", "?", "…", "؟"))
         turkish = is_turkish(out)
-        if out and not banned and not turkish and complete and _numbers(out) == _numbers(text):
+        if out and not banned and not turkish and complete and numbers_ok(text, out):
             log(f"{mac_id}: AI çevirisi {lang}, maliyet ${cost:.5f}")
             return out
         why = (f"yasak kelime '{banned.group(0)}'" if banned else "çevrilmemiş" if turkish
@@ -1209,7 +1267,13 @@ def fill_missing_ai(cfg: dict) -> None:
         preds = read_json(path, [])
         changed = False
         for p in preds:
-            if p.get("ai_metin") or parse_time(p["baslama_utc"]) <= NOW or p.get("ai_deneme", 0) >= AI_MAX_ATTEMPTS:
+            if parse_time(p["baslama_utc"]) <= NOW:
+                continue
+            if p.get("ai_metin") and list_conflict(p["ai_metin"], is_strong(p)):
+                log(f"{p['mac_id']}: eski yorum liste durumuyla çelişiyor, yeniden yazılacak")
+                p.update(ai_metin=None, ai_metinler={}, ceviri_deneme={}, ai_deneme=0)
+                changed = True
+            if p.get("ai_metin") or p.get("ai_deneme", 0) >= AI_MAX_ATTEMPTS:
                 continue
             if not ai_budget_ok(cfg):
                 break
@@ -1543,7 +1607,7 @@ def write_public(computed: list[dict], cfg: dict) -> None:
         item["baglam"] = baglam.public_context(ctx)
         # Güçlü (Premium) tahmin: güven puanı eşiği. 26 Kas-6 Ara'daki %50-75 bant kuralı isabeti düşürdü
         # (ücretsiz 10/10 -> 3/5, güçlü %74 -> %56); bağlam yalnız gösterilir ve kaydedilir, seçimi daraltmaz.
-        strong = (item.get("guven") or 0) >= HIGH_CONFIDENCE
+        strong = is_strong(item)
         item["secim"] = {"guclu": strong, "net_favori": dec["net_favori"], "secildi": False,
                          "elenme": dec["elenme"] or None, "elenme_nedeni": dec["elenme_nedeni"],
                          "surpriz_ihtimali": dec["surpriz_ihtimali"]}
