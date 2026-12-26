@@ -1,7 +1,47 @@
 {
-  "guncelleme_utc": "2026-12-26T10:56:59Z",
-  "mac_sayisi": 863,
+  "guncelleme_utc": "2026-12-26T13:39:21Z",
+  "mac_sayisi": 864,
   "maclar": [
+    {
+      "mac_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Aston Villa",
+      "deplasman": "Leeds United",
+      "baslama_utc": "2026-12-26T12:30:00Z",
+      "olasiliklar": {
+        "1": 0.4148,
+        "X": 0.2797,
+        "2": 0.3054
+      },
+      "tahmin": "1",
+      "guven": 0.1094,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5079,
+          "alt": 0.4921
+        },
+        "tahmin": "ust",
+        "guven": 0.0158,
+        "kaynak_sayisi": 15
+      },
+      "ai_metin": "Aston Villa ev sahibi olarak hafif önde (%41'e %31), ancak tablo büyük ölçüde dengeli. İki takım da puan tablosunda üst sıralara yakın ve lidere 10-12 puan uzakta olduğu için maç her iki taraf için de önemli. Villa son beş maçta yenilmedi, Leeds ise deplasmanda son beş maçta yalnızca bir galibiyet aldı. Maç 3 veya daha fazla gol olasılığı %51 ile çok yakın olduğundan güçlü tahmin listesine alınmadı.",
+      "ai_metinler": {
+        "en": "Aston Villa are slight favorites at home (41% vs 31%), but the picture is largely balanced. The match is important for both sides as both teams are close to the top of the table and are 10-12 points off the leader. Villa are unbeaten in their last five matches, while Leeds have only won one of their last five away games. The probability of 3 or more goals is very close at 51%, so it has not been included in the strong predictions list.",
+        "es": "Aston Villa tiene una ligera ventaja como local (41% frente al 31%), pero el panorama es bastante equilibrado. El partido es importante para ambos equipos, ya que ambos están cerca de la parte alta de la tabla y a 10-12 puntos del líder. El Villa no ha perdido en sus últimos cinco partidos, mientras que el Leeds solo ha ganado uno de sus últimos cinco partidos fuera de casa. La probabilidad de 3 o más goles en el partido no se considera una predicción fuerte, ya que está muy reñida con un 51%.",
+        "de": "Aston Villa ist als Heimmannschaft leicht favorisiert (41% zu 31%), aber die Ausgeglichenheit ist groß. Da beide Teams nahe an den oberen Tabellenplätzen liegen und 10-12 Punkte vom Tabellenführer entfernt sind, ist das Spiel für beide Seiten wichtig. Villa ist seit fünf Spielen ungeschlagen, während Leeds auswärts nur eines der letzten fünf Spiele gewonnen hat. Das Spiel wurde nicht in die Top-Vorhersagen aufgenommen, da die Wahrscheinlichkeit für 3 oder mehr Tore mit 51% sehr ausgeglichen ist.",
+        "fr": "Aston Villa est légèrement favori à domicile (41 % contre 31 %), mais le tableau est largement équilibré. Le match est important pour les deux équipes, car elles sont toutes deux proches du haut du classement et à 10-12 points du leader. Villa est invaincu lors de ses cinq derniers matchs, tandis que Leeds n'a remporté qu'une seule victoire lors de ses cinq derniers matchs à l'extérieur. Le match n'est pas considéré comme une prédiction forte, car la probabilité de 3 buts ou plus est très proche à 51 %.",
+        "it": "Aston Villa è leggermente favorito in casa (41% contro 31%), ma il quadro è ampiamente equilibrato. La partita è importante per entrambe le squadre, poiché entrambe sono vicine alle prime posizioni della classifica e a 10-12 punti dalla capolista. Il Villa non perde da cinque partite, mentre il Leeds ha ottenuto solo una vittoria nelle ultime cinque partite in trasferta. La probabilità di 3 o più gol è molto vicina, al 51%, quindi non è stata inclusa nella lista delle previsioni più forti.",
+        "pt": "Aston Villa tem uma ligeira vantagem como mandante (41% contra 31%), mas o quadro geral é bastante equilibrado. A partida é importante para ambos os lados, pois as duas equipes estão próximas das primeiras posições na tabela e a 10-12 pontos do líder. O Villa está invicto nos últimos cinco jogos, enquanto o Leeds conquistou apenas uma vitória fora de casa nas últimas cinco partidas. A probabilidade de 3 ou mais gols na partida não foi incluída na lista de previsões fortes, pois está muito próxima, com 51%.",
+        "ar": "أستون فيلا لديه أفضلية طفيفة كفريق مستضيف (41% مقابل 31%)، لكن التوقعات متوازنة إلى حد كبير. المباراة مهمة لكلا الفريقين حيث أن كلاهما قريب من المراكز العليا في جدول الترتيب ويبعد 10-12 نقطة عن المتصدر. لم يخسر أستون فيلا في آخر خمس مباريات، بينما حقق ليدز فوزًا واحدًا فقط في آخر خمس مباريات خارج أرضه. لم يتم إدراج المباراة في قائمة التوقعات القوية نظرًا لأن احتمالية تسجيل 3 أهداف أو أكثر قريبة جدًا بنسبة 51%."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "4f1841a9aef77583f8479fb1c91b014b",
       "lig": "soccer_portugal_primeira_liga",
@@ -10508,36 +10548,6 @@
       "toplam_gol": 3,
       "tuttu": true,
       "alt_ust_tuttu": true,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "5089643216359c9456d425930e6c57d9",
-      "lig": "soccer_germany_bundesliga",
-      "ev_sahibi": "Augsburg",
-      "deplasman": "1. FC Köln",
-      "baslama_utc": "2026-12-05T14:30:00Z",
-      "olasiliklar": {
-        "1": 0.4688,
-        "X": 0.2447,
-        "2": 0.2865
-      },
-      "tahmin": "1",
-      "guven": 0.1823,
-      "alt_ust": null,
-      "ai_metin": "Augsburg, ev sahibi olarak %47 kazanma olasılığıyla belirgin ama dar bir farkla önde; ligin ortalamasının (%46) biraz üzerinde bir değer. 1. FC Köln'ün deplasmandaki son üç maçta hiç galibiyet alamaması ve dışarıda fazla gol yemesi, Augsburg'un avantajını destekliyor. Bağlamda bu maç güçlü tahmin listesine alınmadı; çünkü ev sahibi üstünlüğü ile beraberlik ve deplasman olasılıkları arasındaki fark bu güven düzeyi için yeterince net değil ve geçmiş tahminlerimiz bu seviyede beklenenin altında kaldı.",
-      "ai_metinler": {
-        "es": "Augsburg, como anfitrión, aparece en cabeza con una ventaja clara pero estrecha, con una probabilidad de victoria del 47%; un valor ligeramente superior al promedio de la liga (46%). La falta de victorias del 1. FC Köln en sus últimos tres partidos fuera de casa y sus numerosos goles encajados como visitante respaldan la ventaja de Augsburg. En este contexto, el partido no se ha incluido en la lista de pronósticos fuertes, ya que la diferencia entre la superioridad local y las probabilidades de empate y de victoria visitante no es lo bastante nítida para ese nivel de confianza, y nuestros pronósticos anteriores en este nivel han quedado por debajo de lo esperado.",
-        "de": "Augsburg liegt als Heimmannschaft mit einer Siegwahrscheinlichkeit von 47% klar, aber knapp vorn; das ist ein etwas höherer Wert als der Ligadurchschnitt (46%). Dass 1. FC Köln in den letzten drei Auswärtsspielen keinen Sieg holen konnte und auswärts viele Gegentore kassiert hat, stützt den Vorteil von Augsburg. Im Kontext wurde dieses Spiel nicht in die Liste der starken Einschätzungen aufgenommen, da der Unterschied zwischen der Heimvorteil-Wahrscheinlichkeit und den Wahrscheinlichkeiten für Unentschieden und Auswärtssieg für dieses Sicherheitsniveau nicht deutlich genug ist, und unsere früheren Einschätzungen auf diesem Niveau hinter den Erwartungen zurückgeblieben sind.",
-        "fr": "Augsburg, rencontre à domicile, prend un léger mais net avantage avec une probabilité de victoire de 47 %, une valeur légèrement supérieure à la moyenne du championnat (46 %). Le fait que 1. FC Köln n'ait remporté aucun de ses trois derniers matchs à l'extérieur et ait encaissé beaucoup de buts en déplacement renforce l'avantage d'Augsburg. Dans ce contexte, cette rencontre n'a pas été retenue dans la liste des pronostics forts, car l'écart entre la probabilité de victoire à domicile et celles du match nul et de la victoire à l'extérieur n'est pas suffisamment marqué pour ce niveau de confiance, et nos pronostics précédents à ce niveau ont donné des résultats inférieurs aux attentes.",
-        "it": "Augsburg, ev sahibi olarak %47 kazanma olasılığıyla belirgin ama dar bir farkla önde; bu, ligin ortalamasının (%46) biraz üzerinde bir değer. 1. FC Köln'ün deplasmandaki son üç maçta hiç galibiyet alamaması ve dışarıda fazla gol yemesi, Augsburg'un avantajını destekliyor. Bağlamda bu maç güçlü tahmin listesine alınmadı; çünkü ev sahibi üstünlüğü ile beraberlik ve deplasman olasılıkları arasındaki fark bu güven düzeyi için yeterince net değil ve geçmiş tahminlerimiz bu seviyede beklenenin altında kaldı.",
-        "pt": "Augsburg, ev sahibi olarak %47 kazanma olasılığıyla belirgin ama dar bir farkla önde; bu, ligin ortalamasının (%46) biraz üzerinde bir değer. 1. FC Köln'ün deplasmandaki son üç maçta hiç galibiyet alamaması ve dışarıda fazla gol yemesi, Augsburg'un avantajını destekliyor. Bağlamda bu maç güçlü öngörü listesine alınmadı; çünkü ev sahibi üstünlüğü ile beraberlik ve deplasman olasılıkları arasındaki fark bu güven düzeyi için yeterince net değil ve geçmiş öngörülerimiz bu seviyede beklenenin altında kaldı.",
-        "en": "Augsburg, as the home side, holds a clear but narrow lead with a 47% probability of winning, a value slightly above the league average of 46%. 1. FC Köln's lack of any win in their last three away matches, along with conceding too many goals on the road, supports Augsburg's advantage. In this context, the match was not included in the strong predictions list, because the gap between the home side's edge and the draw and away-win probabilities is not clear enough for this confidence level, and our past predictions at this level have fallen below expectations."
-      },
-      "gercek_sonuc": "1",
-      "skor": "2-0",
-      "toplam_gol": 2,
-      "tuttu": true,
-      "alt_ust_tuttu": null,
       "ucretsiz": false
     }
   ]
