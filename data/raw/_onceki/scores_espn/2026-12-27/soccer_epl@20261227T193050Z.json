@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-27T19:30:50Z",
+  "league": "soccer_epl",
+  "endpoint": "espn/eng.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-27"
+    ]
+  },
+  "response": [
+    {
+      "id": "35e5fdddd98872b3c4efe4a58ce46563",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-27T14:00:00Z",
+      "completed": true,
+      "home_team": "Coventry City",
+      "away_team": "Chelsea",
+      "scores": [
+        {
+          "name": "Coventry City",
+          "score": "1"
+        },
+        {
+          "name": "Chelsea",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878736",
+      "espn_mac": "Coventry City - Chelsea",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "5b74cd66d034e40568553b0e702b69f1",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-27T16:30:00Z",
+      "completed": true,
+      "home_team": "Manchester United",
+      "away_team": "Nottingham Forest",
+      "scores": [
+        {
+          "name": "Manchester United",
+          "score": "2"
+        },
+        {
+          "name": "Nottingham Forest",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879195",
+      "espn_mac": "Manchester United - Nottingham Forest",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
