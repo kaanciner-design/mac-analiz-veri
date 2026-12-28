@@ -1,157 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-28T19:30:50Z",
-  "mac_sayisi": 13,
+  "guncelleme_utc": "2026-12-28T20:30:46Z",
+  "mac_sayisi": 15,
   "maclar": [
-    {
-      "mac_id": "85f79b3f855635cf843b25a46139b0d8",
-      "lig": "soccer_portugal_primeira_liga",
-      "ev_sahibi": "CS Maritimo",
-      "deplasman": "Braga",
-      "baslama_utc": "2026-12-28T18:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.1718,
-        "X": 0.2489,
-        "2": 0.5793
-      },
-      "tahmin": "2",
-      "guven": 0.3304,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.4983,
-          "alt": 0.5017
-        },
-        "tahmin": "alt",
-        "guven": 0.0034,
-        "kaynak_sayisi": 13
-      },
-      "ai_metin": "Braga, Maritimo deplasmanında belirgin biçimde önde; olasılıklar Braga'nın galibiyetini ana beklenti haline getiriyor, ev sahibinin kazanma ihtimali ise düşük. Bu maç, favorinin üstünlüğünün yüksek olması nedeniyle güçlü tahmin listesinde yer alıyor.",
-      "ai_metinler": {
-        "en": "Braga is clearly ahead in their away match against Maritimo; probabilities make a Braga win the main expectation, with a low probability for the home team to win. This match is on the strong prediction list due to the high superiority of the favorite.",
-        "es": "Braga está claramente por delante en el partido fuera de casa contra Maritimo; las probabilidades hacen que la victoria de Braga sea la expectativa principal, mientras que la probabilidad de que el equipo local gane es baja. Este partido se encuentra en la lista de predicciones fuertes debido a la alta superioridad del favorito.",
-        "de": "Braga ist bei Maritimo deutlich favorisiert; die Wahrscheinlichkeiten deuten auf einen Sieg von Braga als Haupterwartung hin, während die Gewinnchancen des Heimteams gering sind. Dieses Spiel steht auf der Liste der starken Prognosen, da der Favorit eine hohe Überlegenheit aufweist.",
-        "fr": "Braga est nettement favori sur le terrain de Maritimo ; les probabilités font de la victoire de Braga l'attente principale, tandis que la probabilité de victoire de l'équipe à domicile est faible. Ce match figure dans la liste des prévisions solides en raison de la forte supériorité du favori.",
-        "it": "Braga nettamente favorito in trasferta contro il Maritimo; le probabilità indicano la vittoria del Braga come aspettativa principale, mentre la possibilità di vittoria della squadra di casa è bassa. Questa partita è inclusa nella lista delle previsioni più probabili, dato l'alto vantaggio della favorita.",
-        "pt": "Braga está claramente à frente na visita ao Marítimo; as probabilidades tornam a vitória do Braga a principal expectativa, com uma baixa probabilidade de vitória para a equipa da casa. Este jogo está na lista de previsões fortes devido à alta superioridade do favorito.",
-        "ar": "براغا يتفوق بشكل واضح خارج أرضه أمام ماريتيمو؛ الاحتمالات تجعل فوز براغا هو التوقع الرئيسي، بينما احتمالية فوز الفريق المضيف منخفضة. هذه المباراة مدرجة في قائمة التوقعات القوية نظرًا لتفوق الفريق المرشح بشكل كبير."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-20",
-              "lig": "soccer_portugal_primeira_liga",
-              "rakip": "CF Estrela",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 1,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 1,
-            "yenilen": 1,
-            "ust25": 0
-          },
-          "ic_saha": {
-            "mac": 0,
-            "galibiyet": 0,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 0,
-            "yenilen": 0,
-            "ust25": 0
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 1,
-            "yenilen": 1,
-            "ust25": 0
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "soccer_portugal_primeira_liga",
-              "rakip": "Académico de Viseu",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-14",
-              "lig": "soccer_portugal_primeira_liga",
-              "rakip": "Benfica",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 3,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 2,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 5,
-            "yenilen": 5,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 1,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 3,
-            "yenilen": 2,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 0,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 2,
-            "yenilen": 3,
-            "ust25": 1
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-22T05:37:44Z",
-        "son_utc": "2026-12-28T05:37:25Z",
-        "ilk": {
-          "1": 0.1504,
-          "X": 0.238,
-          "2": 0.6116
-        },
-        "son": {
-          "1": 0.1759,
-          "X": 0.2487,
-          "2": 0.5754
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "c8d41176481689263151f32863984f04",
       "lig": "soccer_portugal_primeira_liga",
@@ -2358,6 +2208,489 @@
           "1": 0.4541,
           "X": 0.271,
           "2": 0.2749
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "3a22512dccf13c475e6592e80fc898e3",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Aston Villa",
+      "deplasman": "Liverpool",
+      "baslama_utc": "2026-12-30T20:15:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "soccer_epl",
+              "rakip": "Leeds United",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-21",
+              "lig": "soccer_epl",
+              "rakip": "Chelsea",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-13",
+              "lig": "soccer_epl",
+              "rakip": "Coventry City",
+              "ic_saha": false,
+              "atilan": 6,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-08",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Paris Saint Germain",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Crystal Palace",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 3,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 2,
+            "maglubiyet": 0,
+            "atilan": 14,
+            "yenilen": 4,
+            "ust25": 2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 3,
+            "maglubiyet": 0,
+            "atilan": 8,
+            "yenilen": 5,
+            "ust25": 2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 14,
+            "yenilen": 7,
+            "ust25": 3
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "soccer_epl",
+              "rakip": "Hull City",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_epl",
+              "rakip": "Tottenham Hotspur",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-16",
+              "lig": "soccer_england_efl_cup",
+              "rakip": "Bournemouth",
+              "ic_saha": true,
+              "atilan": 4,
+              "yenilen": 2,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_epl",
+              "rakip": "Leeds United",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-09",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Porto",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 8,
+            "yenilen": 6,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 9,
+            "yenilen": 6,
+            "ust25": 4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 8,
+            "yenilen": 6,
+            "ust25": 3
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-21T05:37:28Z",
+        "son_utc": "2026-12-28T05:37:25Z",
+        "ilk": {
+          "1": 0.3391,
+          "X": 0.2463,
+          "2": 0.4147
+        },
+        "son": {
+          "1": 0.3649,
+          "X": 0.2479,
+          "2": 0.3872
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "9c2249676e25040a6e28e430b8067ed3",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Ipswich Town",
+      "deplasman": "Chelsea",
+      "baslama_utc": "2026-12-30T20:15:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "soccer_epl",
+              "rakip": "Brentford",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "soccer_epl",
+              "rakip": "Brighton and Hove Albion",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 4,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_epl",
+              "rakip": "Newcastle United",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 3,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Leeds United",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-01",
+              "lig": "soccer_epl",
+              "rakip": "Coventry City",
+              "ic_saha": false,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 4,
+            "atilan": 1,
+            "yenilen": 11,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 0,
+            "beraberlik": 3,
+            "maglubiyet": 2,
+            "atilan": 4,
+            "yenilen": 8,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 4,
+            "atilan": 3,
+            "yenilen": 12,
+            "ust25": 3
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-27",
+              "lig": "soccer_epl",
+              "rakip": "Coventry City",
+              "ic_saha": false,
+              "atilan": 3,
+              "yenilen": 1,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-21",
+              "lig": "soccer_epl",
+              "rakip": "Aston Villa",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_epl",
+              "rakip": "Manchester City",
+              "ic_saha": false,
+              "atilan": 3,
+              "yenilen": 3,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "soccer_epl",
+              "rakip": "Liverpool",
+              "ic_saha": true,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-02",
+              "lig": "soccer_epl",
+              "rakip": "Crystal Palace",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 11,
+            "yenilen": 7,
+            "ust25": 4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 0,
+            "maglubiyet": 2,
+            "atilan": 8,
+            "yenilen": 7,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 1,
+            "maglubiyet": 2,
+            "atilan": 10,
+            "yenilen": 8,
+            "ust25": 3
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-21T05:37:28Z",
+        "son_utc": "2026-12-28T05:37:25Z",
+        "ilk": {
+          "1": 0.203,
+          "X": 0.2257,
+          "2": 0.5714
+        },
+        "son": {
+          "1": 0.1759,
+          "X": 0.2113,
+          "2": 0.6127
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "9d9180226dc7290c9f2031a598678ed0",
+      "lig": "soccer_portugal_primeira_liga",
+      "ev_sahibi": "Estoril",
+      "deplasman": "Alverca",
+      "baslama_utc": "2026-12-30T20:15:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-22",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "Sporting Lisbon",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 3,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 1,
+            "yenilen": 3,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 1,
+            "yenilen": 3,
+            "ust25": 1
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-19",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "Gil Vicente",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 1,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 0,
+            "yenilen": 1,
+            "ust25": 0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 0,
+            "yenilen": 1,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-25T21:17:01Z",
+        "son_utc": "2026-12-28T05:37:25Z",
+        "ilk": {
+          "1": 0.3569,
+          "X": 0.2839,
+          "2": 0.3592
+        },
+        "son": {
+          "1": 0.3584,
+          "X": 0.2853,
+          "2": 0.3563
         }
       },
       "baglam": null,
