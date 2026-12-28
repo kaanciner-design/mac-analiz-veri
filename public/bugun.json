@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-27T22:30:47Z",
+  "guncelleme_utc": "2026-12-28T05:37:23Z",
   "mac_sayisi": 8,
   "maclar": [
     {
@@ -129,16 +129,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-22T05:37:44Z",
-        "son_utc": "2026-12-27T05:37:27Z",
+        "son_utc": "2026-12-28T05:37:25Z",
         "ilk": {
           "1": 0.1504,
           "X": 0.238,
           "2": 0.6116
         },
         "son": {
-          "1": 0.1718,
-          "X": 0.2489,
-          "2": 0.5793
+          "1": 0.1759,
+          "X": 0.2487,
+          "2": 0.5754
         }
       },
       "baglam": null,
@@ -270,16 +270,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-22T05:37:44Z",
-        "son_utc": "2026-12-27T05:37:27Z",
+        "son_utc": "2026-12-28T05:37:25Z",
         "ilk": {
           "1": 0.4581,
           "X": 0.2859,
           "2": 0.256
         },
         "son": {
-          "1": 0.4594,
-          "X": 0.289,
-          "2": 0.2516
+          "1": 0.4519,
+          "X": 0.2905,
+          "2": 0.2576
         }
       },
       "baglam": null,
@@ -402,16 +402,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-22T05:37:44Z",
-        "son_utc": "2026-12-27T05:37:27Z",
+        "son_utc": "2026-12-28T05:37:25Z",
         "ilk": {
           "1": 0.8643,
           "X": 0.0968,
           "2": 0.0389
         },
         "son": {
-          "1": 0.8691,
-          "X": 0.092,
-          "2": 0.039
+          "1": 0.879,
+          "X": 0.0854,
+          "2": 0.0357
         }
       },
       "baglam": null,
@@ -431,13 +431,34 @@
       "ev_sahibi": "Casa Pia",
       "deplasman": "Famalicão",
       "baslama_utc": "2026-12-29T18:45:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.3016,
+        "X": 0.2928,
+        "2": 0.4057
+      },
+      "tahmin": "2",
+      "guven": 0.1041,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.4545,
+          "alt": 0.5455
+        },
+        "tahmin": "alt",
+        "guven": 0.091,
+        "kaynak_sayisi": 11
+      },
+      "ai_metin": "Famalicão, Casa Pia'ya karşı deplasmanda hafif bir üstünlükle giriyor; ancak olasılık farkı küçük ve iki takım da birbirine yakın. Bu maç güçlü tahmin listesinde yer almıyor, çünkü favorinin rakibine üstünlüğü bu listeye girmek için yeterince belirgin değil.",
+      "ai_metinler": {
+        "en": "Famalicão enters this match with a slight advantage away against Casa Pia; however, the probability difference is small, and both teams are closely matched. This match is not on our strong prediction list, as the favorite's superiority over their opponent is not significant enough to be included.",
+        "es": "Famalicão llega con una ligera ventaja como visitante contra Casa Pia; sin embargo, la diferencia de probabilidad es pequeña y ambos equipos están igualados. Este partido no se encuentra en la lista de predicciones fuertes, ya que la superioridad del favorito sobre su rival no es lo suficientemente clara para entrar en esta lista.",
+        "de": "Famalicão geht mit einem leichten Vorteil als Gast gegen Casa Pia in das Spiel; der Wahrscheinlichkeitsunterschied ist jedoch gering und beide Teams sind eng beieinander. Dieses Spiel steht nicht auf der Liste der starken Vorhersagen, da der Vorteil des Favoriten gegenüber seinem Gegner nicht stark genug ist, um auf dieser Liste zu erscheinen.",
+        "fr": "Famalicão aborde ce match à l'extérieur contre Casa Pia avec un léger avantage ; cependant, la différence de probabilité est faible et les deux équipes sont proches. Ce match ne figure pas dans la liste des prévisions solides, car la supériorité du favori sur son adversaire n'est pas suffisamment marquée pour figurer dans cette liste.",
+        "it": "Famalicão affronta Casa Pia in trasferta con un leggero vantaggio; tuttavia, la differenza di probabilità è minima e le due squadre sono vicine. Questa partita non è presente nella lista delle previsioni forti, poiché il vantaggio del favorito sul suo avversario non è abbastanza marcato per entrare in questa lista.",
+        "pt": "Famalicão entra em campo contra o Casa Pia com uma ligeira vantagem como visitante; no entanto, a diferença de probabilidade é pequena e as duas equipes estão próximas. Esta partida não está na lista de previsões fortes, pois a superioridade do favorito sobre o adversário não é suficientemente clara para entrar nesta lista.",
+        "ar": "يدخل فاماليكاو المباراة خارج أرضه مع أفضلية طفيفة ضد كاسا بيا؛ ومع ذلك، فإن فارق الاحتمالات صغير والفريقان متقاربان. هذه المباراة ليست ضمن قائمة التوقعات القوية، لأن تفوق الفريق المفضل على خصمه ليس واضحًا بما يكفي لدخول هذه القائمة."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -522,20 +543,27 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-22T05:37:44Z",
-        "son_utc": "2026-12-27T05:37:27Z",
+        "son_utc": "2026-12-28T05:37:25Z",
         "ilk": {
           "1": 0.3241,
           "X": 0.2909,
           "2": 0.385
         },
         "son": {
-          "1": 0.3008,
-          "X": 0.2908,
-          "2": 0.4084
+          "1": 0.3016,
+          "X": 0.2928,
+          "2": 0.4057
         }
       },
       "baglam": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -544,13 +572,34 @@
       "ev_sahibi": "Tottenham Hotspur",
       "deplasman": "Brighton and Hove Albion",
       "baslama_utc": "2026-12-29T19:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.3365,
+        "X": 0.2847,
+        "2": 0.3787
+      },
+      "tahmin": "2",
+      "guven": 0.0422,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.526,
+          "alt": 0.474
+        },
+        "tahmin": "ust",
+        "guven": 0.052,
+        "kaynak_sayisi": 16
+      },
+      "ai_metin": "Brighton, 3. sırada ve lidere 5 puan yakınken son 5 maçta 13 gol atarak iyi bir form yakalamış; Tottenham ise 11. sırada, lidere 15 puan uzakta ve deplasmanda Brighton kadar güçlü değil. Olasılıklar deplasman takımını %38 ile hafifçe öne çıkarıyor, ancak fark sınırlı kalıyor. Maç, güçlü tahmin listesinde yer almıyor çünkü favorinin rakibine üstünlüğü yeterince belirgin değil.",
+      "ai_metinler": {
+        "en": "Brighton are in 3rd place, 5 points behind the leader, and have hit a good run of form, scoring 13 goals in their last 5 matches. Tottenham are in 11th place, 15 points behind the leader, and are not as strong away from home as Brighton. The probabilities slightly favor the away team at 38%, but the difference is limited. The match is not on the strong prediction list because the favorite's superiority over the opponent is not clear enough.",
+        "es": "Brighton, que está en 3ª posición y a 5 puntos del líder, ha cogido buena forma anotando 13 goles en sus últimos 5 partidos; Tottenham está en 11ª posición, a 15 puntos del líder y no es tan fuerte fuera de casa como Brighton. Las probabilidades favorecen ligeramente al equipo visitante con un 38%, pero la diferencia es limitada. El partido no se encuentra en la lista de predicciones fuertes porque la superioridad del favorito sobre su rival no es lo suficientemente clara.",
+        "de": "Brighton ist Dritter und liegt 5 Punkte hinter dem Tabellenführer. Sie haben in den letzten 5 Spielen 13 Tore erzielt und sind in guter Form. Tottenham liegt auf dem 11. Platz, 15 Punkte hinter dem Tabellenführer und ist auswärts nicht so stark wie Brighton. Die Wahrscheinlichkeit spricht mit 38% leicht für das Auswärtsteam, aber der Unterschied ist gering. Das Spiel steht nicht auf der Liste der Top-Vorhersagen, da der Vorteil des Favoriten gegenüber seinem Gegner nicht deutlich genug ist. Es wird erwartet, dass das Spiel 3 oder mehr Tore haben wird.",
+        "fr": "Brighton, 3ème et à 5 points du leader, est en bonne forme avec 13 buts marqués lors de ses 5 derniers matchs ; Tottenham est 11ème, à 15 points du leader et n'est pas aussi performant à l'extérieur que Brighton. Les probabilités donnent un léger avantage à l'équipe visiteuse avec 38 %, mais la différence reste limitée. Le match ne figure pas dans la liste des prévisions fortes car la supériorité du favori sur son adversaire n'est pas suffisamment marquée.",
+        "it": "Brighton è al 3° posto, a 5 punti dalla capolista, e ha trovato una buona forma segnando 13 gol nelle ultime 5 partite; Tottenham è all'11° posto, a 15 punti dalla capolista, e non è forte in trasferta quanto Brighton. Le probabilità favoriscono leggermente la squadra in trasferta con il 38%, ma la differenza rimane limitata. La partita non figura nella lista delle previsioni più forti perché il vantaggio del favorito sull'avversario non è sufficientemente evidente.",
+        "pt": "Brighton está em 3º lugar, a 5 pontos do líder, e vem de uma boa fase com 13 gols marcados nos últimos 5 jogos; Tottenham está em 11º lugar, a 15 pontos do líder, e não é tão forte fora de casa quanto o Brighton. As probabilidades favorecem ligeiramente a equipe visitante com 38%, mas a diferença é limitada. A partida não está na lista de previsões fortes porque a superioridade do favorito sobre o adversário não é suficientemente clara.",
+        "ar": "برايتون في المركز الثالث ويقترب من المتصدر بفارق 5 نقاط، وقد حققوا أداءً جيدًا بتسجيل 13 هدفًا في آخر 5 مباريات؛ بينما توتنهام في المركز الحادي عشر ويبعد عن المتصدر 15 نقطة، وليسوا أقوياء خارج أرضهم مثل برايتون. الاحتمالات ترجح كفة الفريق الضيف بشكل طفيف بنسبة 38%، لكن الفارق محدود. المباراة ليست ضمن قائمة التوقعات القوية لأن تفوق الفريق المفضل على خصمه ليس واضحًا بما فيه الكفاية."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -707,20 +756,40 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-21T05:37:28Z",
-        "son_utc": "2026-12-27T05:37:27Z",
+        "son_utc": "2026-12-28T05:37:25Z",
         "ilk": {
           "1": 0.3644,
           "X": 0.2783,
           "2": 0.3573
         },
         "son": {
-          "1": 0.3353,
-          "X": 0.2809,
-          "2": 0.3838
+          "1": 0.3365,
+          "X": 0.2847,
+          "2": 0.3787
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 11,
+          "puan": 23,
+          "kalan_mac": 21,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 3,
+          "puan": 33,
+          "kalan_mac": 21,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -729,13 +798,34 @@
       "ev_sahibi": "Hull City",
       "deplasman": "Leeds United",
       "baslama_utc": "2026-12-29T19:30:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2003,
+        "X": 0.2704,
+        "2": 0.5293
+      },
+      "tahmin": "2",
+      "guven": 0.2589,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.4601,
+          "alt": 0.5399
+        },
+        "tahmin": "alt",
+        "guven": 0.0798,
+        "kaynak_sayisi": 15
+      },
+      "ai_metin": "Leeds United, deplasmanda olmasına rağmen %53 olasılıkla maçın belirgin favorisi; ancak Hull City'nin son beş iç saha maçında yenilmemesi ve iki takımın da puan durumunda zirveden uzak, orta sıralarda olması farkın büyük olmadığını gösteriyor. Leeds'in deplasman formu zayıf (5 maçta 1 galibiyet), bu yüzden favorilik sahadaki performansa bağlı. Bu maç güçlü tahmin listesinde yer almıyor, çünkü favoriyle rakibi arasındaki olasılık farkı yeterince büyük değil.",
+      "ai_metinler": {
+        "en": "Despite being away, Leeds United is the clear favorite with a 53% probability. However, Hull City's undefeated streak in their last five home games and both teams' mid-table positions, far from the top, indicate that the difference is not significant. Leeds' away form is weak (1 win in 5 matches), so their favoritism depends on their performance on the field. This match is not on the strong prediction list because the probability difference between the favorite and their opponent is not large enough.",
+        "es": "Leeds United es el claro favorito con una probabilidad del 53%, a pesar de jugar fuera de casa; sin embargo, el hecho de que Hull City no haya perdido en sus últimos cinco partidos en casa y que ambos equipos se encuentren en la mitad de la tabla, lejos de la cima, indica que la diferencia no es grande. La forma de Leeds como visitante es débil (1 victoria en 5 partidos), por lo que su favoritismo dependerá del rendimiento en el campo. Este partido no se encuentra en la lista de predicciones fuertes, ya que la diferencia de probabilidad entre el favorito y su rival no es lo suficientemente grande.",
+        "de": "Leeds United ist mit einer Wahrscheinlichkeit von 53% der klare Favorit, obwohl sie auswärts spielen. Allerdings zeigt die Tatsache, dass Hull City in ihren letzten fünf Heimspielen ungeschlagen ist und beide Teams im Mittelfeld der Tabelle stehen, dass der Unterschied nicht allzu groß ist. Leeds' Auswärtsform ist schwach (1 Sieg in 5 Spielen), daher hängt die Favoritenrolle von der Leistung auf dem Spielfeld ab. Dieses Spiel steht nicht auf der Liste der starken Vorhersagen, da der Wahrscheinlichkeitsunterschied zwischen dem Favoriten und seinem Gegner nicht groß genug ist.",
+        "fr": "Leeds United est le favori clair du match avec une probabilité de 53 %, malgré le fait qu'il joue à l'extérieur. Cependant, le fait que Hull City soit invaincu lors de ses cinq derniers matchs à domicile et que les deux équipes soient dans le milieu de tableau, loin du sommet, indique que la différence n'est pas énorme. La forme de Leeds à l'extérieur est faible (1 victoire en 5 matchs), donc la faveur dépendra de la performance sur le terrain. Ce match ne figure pas dans la liste des prédictions fortes, car la différence de probabilité entre le favori et son adversaire n'est pas suffisamment importante.",
+        "it": "Leeds United è il favorito netto della partita con una probabilità del 53%, nonostante giochi in trasferta; tuttavia, il fatto che Hull City non abbia perso nelle ultime cinque partite casalinghe e che entrambe le squadre siano a metà classifica, lontane dalle prime posizioni, indica che la differenza non è così grande. La forma in trasferta del Leeds è debole (1 vittoria in 5 partite), quindi il favoritismo dipenderà dalla prestazione in campo. Questa partita non rientra nella lista delle previsioni più forti, poiché la differenza di probabilità tra il favorito e l'avversario non è sufficientemente ampia.",
+        "pt": "Leeds United é o claro favorito com 53% de probabilidade, apesar de jogar fora de casa. No entanto, o fato de o Hull City estar invicto em seus últimos cinco jogos em casa e ambas as equipes estarem no meio da tabela, longe do topo, indica que a diferença não é grande. A forma do Leeds fora de casa é fraca (1 vitória em 5 jogos), então o favoritismo depende do desempenho em campo. Esta partida não está na lista de previsões fortes, pois a diferença de probabilidade entre o favorito e o adversário não é grande o suficiente.",
+        "ar": "على الرغم من أن ليدز يونايتد هو المرشح الواضح للمباراة بنسبة احتمال 53%، إلا أن عدم هزيمة هال سيتي في آخر خمس مباريات على أرضه، وحقيقة أن كلا الفريقين في منتصف الترتيب بعيدين عن القمة، تشير إلى أن الفارق ليس كبيرًا. أداء ليدز خارج أرضه ضعيف (فوز واحد في 5 مباريات)، لذا فإن الترجيح يعتمد على الأداء في الملعب. هذه المباراة ليست ضمن قائمة التوقعات القوية، لأن فارق الاحتمالات بين المرشح والمنافس ليس كبيرًا بما يكفي."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -892,20 +982,40 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-21T05:37:28Z",
-        "son_utc": "2026-12-27T05:37:27Z",
+        "son_utc": "2026-12-28T05:37:25Z",
         "ilk": {
           "1": 0.1939,
           "X": 0.2656,
           "2": 0.5406
         },
         "son": {
-          "1": 0.2005,
-          "X": 0.2686,
-          "2": 0.5309
+          "1": 0.2003,
+          "X": 0.2704,
+          "2": 0.5293
         }
       },
-      "baglam": null,
-      "secim": null,
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 9,
+          "puan": 25,
+          "kalan_mac": 21,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 6,
+          "puan": 27,
+          "kalan_mac": 21,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     },
     {
@@ -914,13 +1024,34 @@
       "ev_sahibi": "Everton",
       "deplasman": "Manchester City",
       "baslama_utc": "2026-12-29T20:15:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.1809,
+        "X": 0.2246,
+        "2": 0.5945
+      },
+      "tahmin": "2",
+      "guven": 0.3699,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5895,
+          "alt": 0.4105
+        },
+        "tahmin": "ust",
+        "guven": 0.179,
+        "kaynak_sayisi": 13
+      },
+      "ai_metin": "Manchester City, Everton deplasmanında %59 olasılıkla kazanmaya en yakın takım ve bu, ligin açık farkla en belirgin favorilerinden biri. Everton'ın ev sahibi olması ve son beş maçta 3 mağlubiyet alması durumu zorlaştırıyor, ama City'nin lidere 4 puan uzaklıkta olması ve son beş maçta 13 gol atması da yüksek motivasyona işaret ediyor. Bu maç güçlü tahmin listesinde çünkü favorinin olasılığı rakibinden belirgin biçimde yüksek.",
+      "ai_metinler": {
+        "en": "Manchester City is the most likely team to win at Everton's home ground with a 59% probability, making them one of the league's clear favorites. Everton's home advantage and three losses in their last five matches make things difficult, but City's position 4 points behind the leader and their 13 goals in the last five matches indicate high motivation. This match is on the strong prediction list because the favorite's probability is significantly higher than their opponent's.",
+        "es": "Manchester City es el equipo con mayor probabilidad de ganar en casa del Everton, con un 59%, y es uno de los claros favoritos de la liga. Que Everton juegue en casa y haya sufrido 3 derrotas en sus últimos cinco partidos complica la situación, pero que City esté a 4 puntos del líder y haya marcado 13 goles en sus últimos cinco partidos también indica una alta motivación. Este partido está en la lista de predicciones fuertes porque la probabilidad del favorito es significativamente mayor que la de su rival.",
+        "de": "Manchester City ist mit einer Wahrscheinlichkeit von 59% der wahrscheinlichste Sieger bei Everton und damit einer der klaren Favoriten der Liga. Die Tatsache, dass Everton Heimrecht hat und in den letzten fünf Spielen 3 Niederlagen erlitten hat, erschwert die Situation, aber Citys 4 Punkte Rückstand auf den Tabellenführer und die 13 erzielten Tore in den letzten fünf Spielen deuten auf hohe Motivation hin. Dieses Spiel steht auf der Liste der starken Vorhersagen, da die Wahrscheinlichkeit für den Favoriten deutlich höher ist als für den Gegner.",
+        "fr": "Manchester City est l'équipe la plus susceptible de gagner à l'extérieur contre Everton, avec une probabilité de 59 %, ce qui en fait l'un des grands favoris du championnat. Le fait qu'Everton joue à domicile et ait subi 3 défaites lors de ses cinq derniers matchs complique la situation, mais le fait que City soit à 4 points du leader et ait marqué 13 buts lors de ses cinq derniers matchs indique également une forte motivation. Ce match figure sur la liste des prévisions solides car la probabilité du favori est nettement plus élevée que celle de son adversaire.",
+        "it": "Manchester City è la squadra più probabile a vincere in trasferta contro l'Everton, con una probabilità del 59%, confermandosi uno dei favoriti più evidenti del campionato. La situazione è resa più difficile dal fatto che l'Everton gioca in casa e ha subito 3 sconfitte nelle ultime cinque partite, ma il fatto che il City sia a 4 punti dalla vetta e abbia segnato 13 gol nelle ultime cinque partite indica anche un'alta motivazione. Questa partita è nella lista delle previsioni più forti perché la probabilità del favorito è nettamente superiore a quella dell'avversario.",
+        "pt": "O Manchester City é o time com maior probabilidade de vencer fora de casa contra o Everton, com 59% de chance, e é um dos favoritos claros da liga. O fato de o Everton jogar em casa e ter sofrido 3 derrotas nos últimos cinco jogos torna a situação desafiadora, mas o City estar a 4 pontos do líder e ter marcado 13 gols nos últimos cinco jogos indica alta motivação. Esta partida está na lista de prognósticos fortes porque a probabilidade do favorito é significativamente maior que a do adversário.",
+        "ar": "مانشستر سيتي هو الفريق الأقرب للفوز خارج أرضه ضد إيفرتون باحتمالية 59%، وهذا يجعله أحد المرشحين الواضحين في الدوري. حقيقة أن إيفرتون يلعب على أرضه وقد خسر 3 مباريات في آخر خمس مباريات تجعل الأمور صعبة، لكن حقيقة أن سيتي يتخلف عن المتصدر بفارق 4 نقاط وسجل 13 هدفًا في آخر خمس مباريات تشير إلى دافع قوي. هذه المباراة ضمن قائمة التوقعات القوية لأن احتمالية فوز المرشح أعلى بكثير من احتمالية فوز خصمه."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1077,21 +1208,41 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-21T05:37:28Z",
-        "son_utc": "2026-12-27T05:37:27Z",
+        "son_utc": "2026-12-28T05:37:25Z",
         "ilk": {
           "1": 0.1904,
           "X": 0.2299,
           "2": 0.5797
         },
         "son": {
-          "1": 0.1914,
-          "X": 0.2285,
-          "2": 0.5801
+          "1": 0.1809,
+          "X": 0.2246,
+          "2": 0.5945
         }
       },
-      "baglam": null,
-      "secim": null,
-      "ucretsiz": false
+      "baglam": {
+        "ev_sahibi": {
+          "sira": 14,
+          "puan": 18,
+          "kalan_mac": 21,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 2,
+          "puan": 34,
+          "kalan_mac": 21,
+          "durum": null
+        }
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": true
     },
     {
       "mac_id": "f5387f42bf1e682bd490c4fd05c42f4b",
@@ -1099,13 +1250,34 @@
       "ev_sahibi": "Benfica",
       "deplasman": "Sporting Lisbon",
       "baslama_utc": "2026-12-29T20:45:00Z",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "alt_ust": null,
-      "ai_metin": null,
-      "ai_metinler": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5654,
+        "X": 0.2298,
+        "2": 0.2048
+      },
+      "tahmin": "1",
+      "guven": 0.3356,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.6107,
+          "alt": 0.3893
+        },
+        "tahmin": "ust",
+        "guven": 0.2214,
+        "kaynak_sayisi": 6
+      },
+      "ai_metin": "Benfica, ev sahibi olarak belirgin biçimde önde: kazanma olasılığı %57, Sporting Lisbon'un %20 olması ise farkın net olduğunu gösteriyor. Benfica'nın son üç maçta üç galibiyet alıp 14 gol atması, Sporting'in deplasmandaki sınırlı performansıyla birleşince ev sahibinin üstünlüğü daha da anlamlı hale geliyor. Maç, güçlü tahmin listesine favorinin olasılığının rakibinden belirgin yüksek olması nedeniyle alındı.",
+      "ai_metinler": {
+        "en": "Benfica is the clear favorite at home, with a probability of winning at 57%, while Sporting Lisbon's probability stands at 20%, indicating a significant difference. Benfica's recent form, with three wins and 14 goals scored in their last three matches, combined with Sporting's limited performance away from home, further emphasizes the home team's advantage. The match has been included in the strong prediction list due to the favorite's significantly higher probability compared to their opponent.",
+        "es": "Benfica es claramente favorito como local: su probabilidad de ganar es del 57%, mientras que la de Sporting de Lisboa es del 20%, lo que demuestra una clara diferencia. Las tres victorias de Benfica en sus últimos tres partidos, con 14 goles anotados, combinadas con el rendimiento limitado de Sporting como visitante, hacen que la superioridad del equipo local sea aún más significativa. El partido se incluyó en la lista de predicciones fuertes debido a la probabilidad significativamente mayor del favorito en comparación con su rival.",
+        "de": "Benfica ist als Heimmannschaft klarer Favorit: Die Gewinnwahrscheinlichkeit liegt bei 57 %, während Sporting Lissabon bei 20 % liegt, was den deutlichen Unterschied unterstreicht. Benficas drei Siege in den letzten drei Spielen und 14 erzielte Tore, kombiniert mit Sportings begrenzter Leistung auswärts, machen die Überlegenheit des Heimteams noch bedeutsamer. Das Spiel wurde aufgrund der deutlich höheren Wahrscheinlichkeit des Favoriten im Vergleich zum Gegner in die Liste der starken Prognosen aufgenommen.",
+        "fr": "Benfica, en tant que club à domicile, est clairement favori : sa probabilité de victoire est de 57 %, tandis que celle du Sporting Lisbon n'est que de 20 %, ce qui souligne un écart significatif. Les trois victoires de Benfica lors de ses trois derniers matchs, avec 14 buts marqués, combinées à la performance limitée du Sporting à l'extérieur, rendent la supériorité de l'équipe à domicile encore plus évidente. Le match a été inclus dans la liste des prévisions solides en raison de la probabilité nettement plus élevée du favori par rapport à son adversaire.",
+        "it": "Benfica nettamente favorita in casa: la probabilità di vittoria è del 57%, mentre quella dello Sporting Lisbon è del 20%, a dimostrazione di un netto divario. Le tre vittorie consecutive del Benfica nelle ultime tre partite, con 14 gol segnati, unite alle limitate prestazioni esterne dello Sporting, rendono il vantaggio casalingo ancora più significativo. La partita è stata inclusa nella lista delle previsioni più probabili a causa dell'alta probabilità del favorito rispetto all'avversario.",
+        "pt": "Benfica, como mandante, está claramente à frente: a probabilidade de vitória é de 57%, enquanto a do Sporting Lisbon é de 20%, o que demonstra uma diferença clara. As três vitórias do Benfica nos últimos três jogos, com 14 gols marcados, combinadas com o desempenho limitado do Sporting fora de casa, tornam a superioridade do mandante ainda mais significativa. A partida foi incluída na lista de prognósticos fortes devido à probabilidade significativamente maior do favorito em relação ao seu adversário.",
+        "ar": "بنفيكا يتفوق بوضوح كفريق مستضيف: احتمالية فوزه 57%، بينما احتمالية سبورتينغ لشبونة 20%، مما يشير إلى فرق واضح. ثلاثة انتصارات لبنفيكا في آخر ثلاث مباريات وتسجيله 14 هدفًا، بالإضافة إلى أداء سبورتينغ المحدود خارج أرضه، يجعل تفوق الفريق المستضيف أكثر أهمية. تم إدراج المباراة في قائمة التوقعات القوية نظرًا لارتفاع احتمالية الفريق المفضل بشكل ملحوظ مقارنة بمنافسه."
+      },
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1244,20 +1416,27 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-25T21:17:01Z",
-        "son_utc": "2026-12-27T05:37:27Z",
+        "son_utc": "2026-12-28T05:37:25Z",
         "ilk": {
           "1": 0.5673,
           "X": 0.2284,
           "2": 0.2043
         },
         "son": {
-          "1": 0.5658,
-          "X": 0.2289,
-          "2": 0.2053
+          "1": 0.5654,
+          "X": 0.2298,
+          "2": 0.2048
         }
       },
       "baglam": null,
-      "secim": null,
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
       "ucretsiz": false
     }
   ],
@@ -1282,7 +1461,214 @@
     }
   },
   "kombinasyonlar": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-29",
+        "paketler": {
+          "saglam": {
+            "ad": "Sağlam",
+            "olasilik": 0.5991,
+            "mantik": "Manchester City ile Benfica yüksek hücum güçleriyle skor üretmekte zorlanmazken, Leeds United son haftalardaki etkili form grafiğiyle Hull City deplasmanında yenilgi almayacak güçtedir.",
+            "kaynak": "yapay_zeka",
+            "mantik_ceviri": {
+              "en": "Manchester City and Benfica are expected to score goals easily with their strong attacking power. Leeds United, with their effective recent form, is likely to avoid defeat away at Hull City.",
+              "es": "Manchester City y Benfica no tendrán problemas para marcar goles dada su alta capacidad ofensiva, mientras que Leeds United, con su buena racha en las últimas semanas, tiene la fuerza para no perder en su visita a Hull City.",
+              "de": "Manchester City und Benfica werden wahrscheinlich Tore erzielen, da sie über eine starke Offensive verfügen. Leeds United ist aufgrund seiner guten Form in den letzten Wochen stark genug, um bei Hull City nicht zu verlieren.",
+              "fr": "Manchester City et Benfica ne devraient pas avoir de mal à marquer des buts grâce à leur puissance offensive, tandis que Leeds United, fort de sa forme récente, est en mesure de ne pas perdre sur le terrain de Hull City.",
+              "it": "Manchester City e Benfica non avranno difficoltà a segnare grazie alla loro elevata potenza offensiva, mentre il Leeds United, con la sua forma efficace nelle ultime settimane, è in grado di non subire sconfitte in trasferta contro l'Hull City.",
+              "pt": "Manchester City e Benfica não terão dificuldades em marcar gols com seu alto poder ofensivo, enquanto o Leeds United, com sua forma eficaz nas últimas semanas, tem força para não perder fora de casa contra o Hull City.",
+              "ar": "مانشستر سيتي وبنفيكا لا يواجهان صعوبة في تسجيل الأهداف بفضل قوتهما الهجومية العالية، بينما ليدز يونايتد، بفضل أدائه القوي في الأسابيع الأخيرة، يمتلك القدرة على عدم الخسارة في مباراته خارج أرضه ضد هال سيتي."
+            },
+            "secimler": [
+              {
+                "mac_id": "bcbe960e6a5b39536305f784e72be6c9",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Everton",
+                "deplasman": "Manchester City",
+                "baslama_utc": "2026-12-29T20:15:00Z",
+                "kod": "dep_gol",
+                "etiket": "Manchester City en az 1 gol atar",
+                "olasilik": 0.8663,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "f5387f42bf1e682bd490c4fd05c42f4b",
+                "lig": "soccer_portugal_primeira_liga",
+                "ev_sahibi": "Benfica",
+                "deplasman": "Sporting Lisbon",
+                "baslama_utc": "2026-12-29T20:45:00Z",
+                "kod": "ev_gol",
+                "etiket": "Benfica en az 1 gol atar",
+                "olasilik": 0.8647,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "11f8dde7b5944d106be79aee8c88f4db",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Hull City",
+                "deplasman": "Leeds United",
+                "baslama_utc": "2026-12-29T19:30:00Z",
+                "kod": "X2",
+                "etiket": "Leeds United kazanır ya da maç berabere biter",
+                "olasilik": 0.7997,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          },
+          "dengeli": {
+            "ad": "Dengeli",
+            "olasilik": 0.2668,
+            "mantik": "Tottenham ile Brighton maçında gol beklentisi öne çıkarken, Manchester City deplasmanda skorla birlikte avantajı korur; Benfica derbisinde tempolu bir oyun, Casa Pia mücadelesinde ise kontrollü yapı beklenir.",
+            "kaynak": "yapay_zeka",
+            "mantik_ceviri": {
+              "en": "In the Tottenham vs. Brighton match, goal expectations are high. Manchester City will maintain their advantage with goals in their away fixture. A fast-paced game is expected in the Benfica derby, while a controlled approach is anticipated in the Casa Pia match.",
+              "es": "En el partido entre Tottenham y Brighton, se espera una alta expectativa de goles, mientras que el Manchester City mantendrá la ventaja con goles a domicilio; se espera un juego de ritmo rápido en el derbi de Benfica y una estructura controlada en el partido contra Casa Pia.",
+              "de": "Beim Spiel Tottenham gegen Brighton wird mit vielen Toren gerechnet, während Manchester City auswärts mit einem Ergebnis die Oberhand behält. Im Derby von Benfica wird ein temporeiches Spiel erwartet, und im Spiel gegen Casa Pia eine kontrollierte Spielweise.",
+              "fr": "Pour le match entre Tottenham et Brighton, une attente de buts est privilégiée, tandis que Manchester City conservera son avantage à l'extérieur avec des buts ; un jeu rythmé est attendu dans le derby de Benfica, et une structure contrôlée dans le match contre Casa Pia.",
+              "it": "Nella partita tra Tottenham e Brighton, ci si aspetta un'alta aspettativa di gol, mentre il Manchester City manterrà il vantaggio con un punteggio in trasferta; ci si aspetta un gioco frenetico nel derby del Benfica e una struttura controllata nella sfida contro il Casa Pia.",
+              "pt": "Na partida entre Tottenham e Brighton, a expectativa de gols se destaca, enquanto o Manchester City mantém a vantagem com placar fora de casa; no clássico do Benfica, espera-se um jogo com ritmo acelerado, e na disputa contra o Casa Pia, uma estrutura controlada.",
+              "ar": "في مباراة توتنهام وبرايتون، يُتوقع أن تشهد المباراة تسجيل 3 أهداف أو أكثر، بينما يحافظ مانشستر سيتي على تقدمه في المباريات الخارجية مع تسجيل الأهداف. في ديربي بنفيكا، يُتوقع لعب إيقاعي، وفي مواجهة كاسا بيا، يُتوقع أداء متحكم فيه."
+            },
+            "secimler": [
+              {
+                "mac_id": "7b8e9fbe2e01f6d226912da50200056b",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Tottenham Hotspur",
+                "deplasman": "Brighton and Hove Albion",
+                "baslama_utc": "2026-12-29T19:30:00Z",
+                "kod": "ust15",
+                "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+                "olasilik": 0.7625,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "bcbe960e6a5b39536305f784e72be6c9",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Everton",
+                "deplasman": "Manchester City",
+                "baslama_utc": "2026-12-29T20:15:00Z",
+                "kod": "X2_ust15",
+                "etiket": "Manchester City kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+                "olasilik": 0.6683,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "56324234c01b12331f7df6a9a8afcca7",
+                "lig": "soccer_portugal_primeira_liga",
+                "ev_sahibi": "Casa Pia",
+                "deplasman": "Famalicão",
+                "baslama_utc": "2026-12-29T18:45:00Z",
+                "kod": "alt35",
+                "etiket": "Maçta toplam en fazla 3 gol olur (0 ile 3 arası)",
+                "olasilik": 0.7656,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "f5387f42bf1e682bd490c4fd05c42f4b",
+                "lig": "soccer_portugal_primeira_liga",
+                "ev_sahibi": "Benfica",
+                "deplasman": "Sporting Lisbon",
+                "baslama_utc": "2026-12-29T20:45:00Z",
+                "kod": "ust",
+                "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+                "olasilik": 0.684,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          },
+          "cesur": {
+            "ad": "Cesur",
+            "olasilik": 0.0503,
+            "mantik": "Manchester City ve Benfica hedeflerine galibiyetlerle yaklaşırken, Tottenham ve Casa Pia maçlarında hücum girişimleri toplam gol sayısını artırıp karşılıklı skor ihtimalini güçlendirir.",
+            "kaynak": "yapay_zeka",
+            "mantik_ceviri": {
+              "en": "Manchester City and Benfica are approaching their goals with wins, while the attacking attempts in the Tottenham and Casa Pia matches increase the total goals and the probability of both teams scoring.",
+              "es": "Mientras Manchester City y Benfica se acercan a sus objetivos con victorias, los intentos ofensivos en los partidos de Tottenham y Casa Pia aumentan el número total de goles y fortalecen la probabilidad de que ambos equipos marquen.",
+              "de": "Manchester City und Benfica nähern sich ihren Zielen mit Siegen, während die Offensivbemühungen in den Spielen von Tottenham und Casa Pia die Gesamtzahl der Tore erhöhen und die Wahrscheinlichkeit von Toren auf beiden Seiten stärken.",
+              "fr": "Manchester City et Benfica se rapprochent de leurs objectifs avec des victoires, tandis que les tentatives offensives lors des matchs de Tottenham et Casa Pia augmentent le nombre total de buts et renforcent la probabilité de buts des deux côtés.",
+              "it": "Manchester City e Benfica si avvicinano alla vittoria, mentre i tentativi offensivi di Tottenham e Casa Pia aumentano il numero totale di gol e la probabilità di segnature da entrambe le parti.",
+              "pt": "Manchester City e Benfica se aproximam de seus objetivos com vitórias, enquanto as tentativas de ataque em Tottenham e Casa Pia aumentam o número total de gols e a probabilidade de placares com gols para ambos os lados.",
+              "ar": "بينما يقترب مانشستر سيتي وبنفيكا من أهدافهما بالانتصارات، فإن المحاولات الهجومية في مباراتي توتنهام وكاسا بيا تعزز احتمالية تسجيل 3 أهداف أو أكثر، وتزيد من احتمالية تسجيل كلا الفريقين."
+            },
+            "secimler": [
+              {
+                "mac_id": "7b8e9fbe2e01f6d226912da50200056b",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Tottenham Hotspur",
+                "deplasman": "Brighton and Hove Albion",
+                "baslama_utc": "2026-12-29T19:30:00Z",
+                "kod": "ust",
+                "etiket": "Maçta toplam 3 veya daha fazla gol olur",
+                "olasilik": 0.5891,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "11f8dde7b5944d106be79aee8c88f4db",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Hull City",
+                "deplasman": "Leeds United",
+                "baslama_utc": "2026-12-29T19:30:00Z",
+                "kod": "kg_var",
+                "etiket": "İki takım da en az 1 gol atar",
+                "olasilik": 0.5305,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "bcbe960e6a5b39536305f784e72be6c9",
+                "lig": "soccer_epl",
+                "ev_sahibi": "Everton",
+                "deplasman": "Manchester City",
+                "baslama_utc": "2026-12-29T20:15:00Z",
+                "kod": "2_ust15",
+                "etiket": "Manchester City kazanır ve maçta toplam 2 veya daha fazla gol olur",
+                "olasilik": 0.5041,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "56324234c01b12331f7df6a9a8afcca7",
+                "lig": "soccer_portugal_primeira_liga",
+                "ev_sahibi": "Casa Pia",
+                "deplasman": "Famalicão",
+                "baslama_utc": "2026-12-29T18:45:00Z",
+                "kod": "kg_var",
+                "etiket": "İki takım da en az 1 gol atar",
+                "olasilik": 0.5578,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "f5387f42bf1e682bd490c4fd05c42f4b",
+                "lig": "soccer_portugal_primeira_liga",
+                "ev_sahibi": "Benfica",
+                "deplasman": "Sporting Lisbon",
+                "baslama_utc": "2026-12-29T20:45:00Z",
+                "kod": "1",
+                "etiket": "Benfica kazanır",
+                "olasilik": 0.5728,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          }
+        }
+      }
+    ],
     "dun": null,
     "genel": {
       "saglam": {
