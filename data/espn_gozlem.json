@@ -1,9 +1,9 @@
 {
- "guncelleme_utc": "2026-12-29T21:32:30+00:00",
+ "guncelleme_utc": "2026-12-29T22:32:03+00:00",
  "ozet": {
   "uyumlu": 0,
   "UYUSMAZ": 0,
-  "sadece_espn": 8,
+  "sadece_espn": 10,
   "espn_bulamadi": 0,
   "ikisinde_de_yok": 0
  },
@@ -76,6 +76,26 @@
    "odds_api": null,
    "espn": "3-1",
    "espn_mac": "FC Porto - C.D. Nacional",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "7b8e9fbe2e01f6d226912da50200056b",
+   "mac": "Tottenham Hotspur - Brighton and Hove Albion",
+   "baslama_utc": "2026-12-29T19:30:00Z",
+   "odds_api": null,
+   "espn": "1-1",
+   "espn_mac": "Tottenham Hotspur - Brighton & Hove Albion",
+   "benzerlik": 0.95,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "11f8dde7b5944d106be79aee8c88f4db",
+   "mac": "Hull City - Leeds United",
+   "baslama_utc": "2026-12-29T19:30:00Z",
+   "odds_api": null,
+   "espn": "0-5",
+   "espn_mac": "Hull City - Leeds United",
    "benzerlik": 1.0,
    "durum": "sadece_espn"
   },
@@ -581,7 +601,7 @@
    "tarih": "2026-12-29",
    "uyumlu": 0,
    "UYUSMAZ": 0,
-   "sadece_espn": 8,
+   "sadece_espn": 10,
    "espn_bulamadi": 0,
    "ikisinde_de_yok": 0,
    "erisilemeyen": 0
