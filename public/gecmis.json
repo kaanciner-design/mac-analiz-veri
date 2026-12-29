@@ -1,7 +1,47 @@
 {
-  "guncelleme_utc": "2026-12-29T19:30:48Z",
-  "mac_sayisi": 880,
+  "guncelleme_utc": "2026-12-29T20:30:47Z",
+  "mac_sayisi": 881,
   "maclar": [
+    {
+      "mac_id": "bcbe960e6a5b39536305f784e72be6c9",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Everton",
+      "deplasman": "Manchester City",
+      "baslama_utc": "2026-12-29T20:15:00Z",
+      "olasiliklar": {
+        "1": 0.1809,
+        "X": 0.2246,
+        "2": 0.5945
+      },
+      "tahmin": "2",
+      "guven": 0.3699,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5895,
+          "alt": 0.4105
+        },
+        "tahmin": "ust",
+        "guven": 0.179,
+        "kaynak_sayisi": 13
+      },
+      "ai_metin": "Manchester City, Everton deplasmanında %59 olasılıkla kazanmaya en yakın takım ve bu, ligin açık farkla en belirgin favorilerinden biri. Everton'ın ev sahibi olması ve son beş maçta 3 mağlubiyet alması durumu zorlaştırıyor, ama City'nin lidere 4 puan uzaklıkta olması ve son beş maçta 13 gol atması da yüksek motivasyona işaret ediyor. Bu maç güçlü tahmin listesinde çünkü favorinin olasılığı rakibinden belirgin biçimde yüksek.",
+      "ai_metinler": {
+        "en": "Manchester City is the most likely team to win at Everton's home ground with a 59% probability, making them one of the league's clear favorites. Everton's home advantage and three losses in their last five matches make things difficult, but City's position 4 points behind the leader and their 13 goals in the last five matches indicate high motivation. This match is on the strong prediction list because the favorite's probability is significantly higher than their opponent's.",
+        "es": "Manchester City es el equipo con mayor probabilidad de ganar en casa del Everton, con un 59%, y es uno de los claros favoritos de la liga. Que Everton juegue en casa y haya sufrido 3 derrotas en sus últimos cinco partidos complica la situación, pero que City esté a 4 puntos del líder y haya marcado 13 goles en sus últimos cinco partidos también indica una alta motivación. Este partido está en la lista de predicciones fuertes porque la probabilidad del favorito es significativamente mayor que la de su rival.",
+        "de": "Manchester City ist mit einer Wahrscheinlichkeit von 59% der wahrscheinlichste Sieger bei Everton und damit einer der klaren Favoriten der Liga. Die Tatsache, dass Everton Heimrecht hat und in den letzten fünf Spielen 3 Niederlagen erlitten hat, erschwert die Situation, aber Citys 4 Punkte Rückstand auf den Tabellenführer und die 13 erzielten Tore in den letzten fünf Spielen deuten auf hohe Motivation hin. Dieses Spiel steht auf der Liste der starken Vorhersagen, da die Wahrscheinlichkeit für den Favoriten deutlich höher ist als für den Gegner.",
+        "fr": "Manchester City est l'équipe la plus susceptible de gagner à l'extérieur contre Everton, avec une probabilité de 59 %, ce qui en fait l'un des grands favoris du championnat. Le fait qu'Everton joue à domicile et ait subi 3 défaites lors de ses cinq derniers matchs complique la situation, mais le fait que City soit à 4 points du leader et ait marqué 13 buts lors de ses cinq derniers matchs indique également une forte motivation. Ce match figure sur la liste des prévisions solides car la probabilité du favori est nettement plus élevée que celle de son adversaire.",
+        "it": "Manchester City è la squadra più probabile a vincere in trasferta contro l'Everton, con una probabilità del 59%, confermandosi uno dei favoriti più evidenti del campionato. La situazione è resa più difficile dal fatto che l'Everton gioca in casa e ha subito 3 sconfitte nelle ultime cinque partite, ma il fatto che il City sia a 4 punti dalla vetta e abbia segnato 13 gol nelle ultime cinque partite indica anche un'alta motivazione. Questa partita è nella lista delle previsioni più forti perché la probabilità del favorito è nettamente superiore a quella dell'avversario.",
+        "pt": "O Manchester City é o time com maior probabilidade de vencer fora de casa contra o Everton, com 59% de chance, e é um dos favoritos claros da liga. O fato de o Everton jogar em casa e ter sofrido 3 derrotas nos últimos cinco jogos torna a situação desafiadora, mas o City estar a 4 pontos do líder e ter marcado 13 gols nos últimos cinco jogos indica alta motivação. Esta partida está na lista de prognósticos fortes porque a probabilidade do favorito é significativamente maior que a do adversário.",
+        "ar": "مانشستر سيتي هو الفريق الأقرب للفوز خارج أرضه ضد إيفرتون باحتمالية 59%، وهذا يجعله أحد المرشحين الواضحين في الدوري. حقيقة أن إيفرتون يلعب على أرضه وقد خسر 3 مباريات في آخر خمس مباريات تجعل الأمور صعبة، لكن حقيقة أن سيتي يتخلف عن المتصدر بفارق 4 نقاط وسجل 13 هدفًا في آخر خمس مباريات تشير إلى دافع قوي. هذه المباراة ضمن قائمة التوقعات القوية لأن احتمالية فوز المرشح أعلى بكثير من احتمالية فوز خصمه."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": true
+    },
     {
       "mac_id": "7b8e9fbe2e01f6d226912da50200056b",
       "lig": "soccer_epl",
@@ -10572,36 +10612,6 @@
       "skor": "1-1",
       "toplam_gol": 2,
       "tuttu": false,
-      "alt_ust_tuttu": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "a6378d2226c38068085412dcfe6ed2c9",
-      "lig": "soccer_spain_la_liga",
-      "ev_sahibi": "Barcelona",
-      "deplasman": "Celta Vigo",
-      "baslama_utc": "2026-12-05T20:00:00Z",
-      "olasiliklar": {
-        "1": 0.8426,
-        "X": 0.0979,
-        "2": 0.0595
-      },
-      "tahmin": "1",
-      "guven": 0.7447,
-      "alt_ust": null,
-      "ai_metin": "Barcelona, ligde lider konumunda ve son beş maçını kazanarak gelen, ev sahibi olarak belirgin favori. Celta Vigo ise 15. sırada, son beş maçta galibiyet alamamış ve deplasmanda sıkıntılı bir dönemden geçiyor. Barcelona'nın Fermín López'in yokluğunda ve Şampiyonlar Ligi maçından üç gün önce sahaya çıkacak olması, rotasyon ihtimalini akla getiriyor; bu da Celta'ya küçük bir pencere açabilir. Maç yüksek skorlu bir karşılaşma olabilir, ancak bu tahmin güçlü tahmin listesine alınmadı çünkü sonucun favori lehine olması herkesçe beklenen bir durum.",
-      "ai_metinler": {
-        "en": "Barcelona, as the league leader and having won their last five matches, is the clear favorite as the home side. Celta Vigo, in 15th place, have not won in their last five matches and are going through a difficult spell on the road. Barcelona taking the field without Fermín López and just three days before their Champions League match raises the possibility of rotation, which could open a small window for Celta. The match could turn into a high-scoring affair, but this prediction was not included in the strong picks list because a result favoring the favorite is what everyone expects.",
-        "es": "Barcelona, liderlik konumunda olan ve son beş maçını kazanarak gelen, ev sahibi olarak belirgin bir favori. Celta Vigo ise 15. sırada yer alıyor, son beş maçta galibiyet alamamış ve deplasmanda zor bir dönemden geçiyor. Barcelona'nın Fermín López'in yokluğunda ve Şampiyonlar Ligi maçından üç gün önce sahaya çıkacak olması, rotasyon ihtimalini akla getiriyor; bu da Celta'ya küçük bir fırsat penceresi açabilir. Maç yüksek skorlu bir karşılaşma olabilir, ancak bu tahmin güçlü tahmin listesine alınmadı, çünkü sonucun favori lehine olması herkesçe beklenen bir durum.",
-        "de": "Barcelona steht als Tabellenführer und Heimmannschaft klar als Favorit da, nachdem es die letzten fünf Spiele gewonnen hat. Celta Vigo belegt dagegen Platz 15, hat in den letzten fünf Spielen keinen Sieg eingefahren und befindet sich auswärts in einer schwierigen Phase. Dass Barcelona ohne Fermín López antritt und drei Tage vor dem Champions-League-Spiel auf dem Platz steht, macht eine Rotation wahrscheinlich, was Celta einen kleinen Spielraum eröffnen könnte. Die Partie könnte torreich werden, doch diese Einschätzung wurde nicht in die Liste der starken Prognosen aufgenommen, da ein Ergebnis zugunsten des Favoriten von allen erwartet wird.",
-        "fr": "Barcelone, en tête du championnat et vainqueur de ses cinq derniers matchs, est un favori net à domicile. Le Celta Vigo, quant à lui, occupe la 15e place, n'a pas remporté la moindre victoire lors de ses cinq dernières rencontres et traverse une période difficile en déplacement. L'absence de Fermín López et le fait que Barcelone jouera ce match à seulement trois jours de sa rencontre de Ligue des champions laissent envisager une rotation de l'effectif, ce qui pourrait offrir une petite fenêtre au Celta. La rencontre pourrait connaître un nombre élevé de buts, mais cette prévision n'a pas été retenue dans la liste des pronostics forts, car une victoire du favori est un scénario largement attendu.",
-        "it": "Barcellona, in testa alla classifica e reduce da cinque vittorie consecutive, è nettamente favorito in casa. Il Celta Vigo è 15°, non vince da cinque partite e attraversa un momento difficile in trasferta. L'assenza di Fermín López e il fatto che il Barcellona scenderà in campo tre giorni prima di una partita di Champions League fanno pensare a un possibile turnover, che potrebbe offrire al Celta una piccola opportunità. La partita potrebbe essere ricca di gol, ma questa previsione non è stata inserita nell'elenco delle previsioni più forti, perché un esito favorevole al favorito è un'eventualità che tutti si aspettano.",
-        "pt": "Barcelona, liderlik konumunda olan ve son beş maçını kazanarak gelen, ev sahibi olarak belirgin bir favori. Celta Vigo ise 15. sırada yer alıyor, son beş maçta galibiyet alamamış ve deplasmanda zor bir dönemden geçiyor. Barcelona'nın Fermín López'in yokluğunda ve Şampiyonlar Ligi maçından üç gün önce sahaya çıkacak olması, rotasyon ihtimalini akla getiriyor; bu da Celta'ya küçük bir fırsat penceresi açabilir. Maçın yüksek skorlu bir karşılaşma olabileceği düşünülüyor, ancak bu tahmin güçlü tahmin listesine alınmadı, çünkü sonucun favori lehine olması herkesçe beklenen bir durum."
-      },
-      "gercek_sonuc": "1",
-      "skor": "4-1",
-      "toplam_gol": 5,
-      "tuttu": true,
       "alt_ust_tuttu": null,
       "ucretsiz": false
     }
