@@ -3494,5 +3494,216 @@
       }
     },
     "kayit_utc": "2026-12-28T05:38:59Z"
+  },
+  "2026-12-30": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Fulham",
+            "deplasman": "Arsenal",
+            "baslama_utc": "2026-12-30T19:30:00Z",
+            "kod": "dep_gol",
+            "etiket": "Arsenal en az 1 gol atar",
+            "olasilik": 0.8696,
+            "olasilik_ham": 0.8696
+          },
+          {
+            "mac_id": "59173e89b34c91bdb63264dfe7bc8d44",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Coventry City",
+            "deplasman": "Brentford",
+            "baslama_utc": "2026-12-30T19:30:00Z",
+            "kod": "dep_gol",
+            "etiket": "Brentford en az 1 gol atar",
+            "olasilik": 0.8541,
+            "olasilik_ham": 0.8541
+          },
+          {
+            "mac_id": "f75d58e41afc77de7f5e1fbf892a579d",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Manchester United",
+            "deplasman": "Sunderland",
+            "baslama_utc": "2026-12-30T19:30:00Z",
+            "kod": "ev_gol",
+            "etiket": "Manchester United en az 1 gol atar",
+            "olasilik": 0.868,
+            "olasilik_ham": 0.868
+          }
+        ],
+        "olasilik": 0.6447,
+        "mantik": "Lider Arsenal eksiklerle boğuşan Fulham karşısında, formda Brentford ise düşme hattındaki Coventry deplasmanında üretken kalacaktır; Manchester United da sahasında gol bulur.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Lider Arsenal will be productive against a Fulham side struggling with absences, while in-form Brentford will also score against a Coventry team in the relegation zone. Manchester United will also find the net at home.",
+          "es": "El líder Arsenal será productivo contra un Fulham que lucha con bajas, mientras que el Brentford, en forma, será productivo en su visita al Coventry, en zona de descenso; el Manchester United también marcará goles en casa.",
+          "de": "Der Tabellenführer Arsenal wird gegen ein ersatzgeschwächtes Fulham treffsicher sein, während das formstarke Brentford auswärts bei Coventry, das sich im Abstiegskampf befindet, ebenfalls viele Tore erzielen wird. Manchester United wird zu Hause ebenfalls Tore schießen.",
+          "fr": "Lider Arsenal sera productif face à un Fulham en difficulté, tandis que Brentford, en forme, le sera également sur le terrain de Coventry, en zone de relégation ; Manchester United marquera également à domicile.",
+          "it": "L'Arsenal capolista sarà prolifico contro un Fulham in difficoltà e privo di giocatori chiave, mentre il Brentford in forma manterrà la sua prolificità in trasferta contro il Coventry, in zona retrocessione; anche il Manchester United troverà il gol in casa.",
+          "pt": "O líder Arsenal terá um jogo produtivo contra o Fulham, que está lutando com desfalques, enquanto o Brentford, em boa forma, também será produtivo fora de casa contra o Coventry, que está na zona de rebaixamento; o Manchester United também marcará gols em casa.",
+          "ar": "سيظل أرسنال المتصدر فعالاً أمام فولهام الذي يعاني من الغيابات، وسيبقى برينتفورد المتألق فعالاً في ملعب كوفنتري الذي يصارع الهبوط؛ وسيسجل مانشستر يونايتد أهدافاً على أرضه أيضاً."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Fulham",
+            "deplasman": "Arsenal",
+            "baslama_utc": "2026-12-30T19:30:00Z",
+            "kod": "X2_ust15",
+            "etiket": "Arsenal kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.6842,
+            "olasilik_ham": 0.6842
+          },
+          {
+            "mac_id": "59173e89b34c91bdb63264dfe7bc8d44",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Coventry City",
+            "deplasman": "Brentford",
+            "baslama_utc": "2026-12-30T19:30:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.6537,
+            "olasilik_ham": 0.5837
+          },
+          {
+            "mac_id": "f75d58e41afc77de7f5e1fbf892a579d",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Manchester United",
+            "deplasman": "Sunderland",
+            "baslama_utc": "2026-12-30T19:30:00Z",
+            "kod": "1X_ust15",
+            "etiket": "Manchester United kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.6764,
+            "olasilik_ham": 0.6764
+          },
+          {
+            "mac_id": "9c2249676e25040a6e28e430b8067ed3",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Ipswich Town",
+            "deplasman": "Chelsea",
+            "baslama_utc": "2026-12-30T20:15:00Z",
+            "kod": "X2_ust15",
+            "etiket": "Chelsea kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.6772,
+            "olasilik_ham": 0.6772
+          }
+        ],
+        "olasilik": 0.2049,
+        "mantik": "Eksikleri bulunan rakiplerine karşı Arsenal ve Chelsea sahadan puanla ayrılırken gollü maçlar izletir; Coventry-Brentford mücadelesinde iki ekip de skor üretir.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Arsenal and Chelsea secured points against their depleted opponents, delivering goal-filled matches; in the Coventry-Brentford clash, both teams found the net.",
+          "es": "Arsenal y Chelsea se llevan puntos de sus partidos contra rivales con ausencias, ofreciendo partidos con muchos goles; en el encuentro entre Coventry y Brentford, ambos equipos marcan.",
+          "de": "Arsenal und Chelsea trennten sich unentschieden gegen ihre geschwächten Gegner und lieferten torreiche Spiele; im Spiel zwischen Coventry und Brentford erzielten beide Teams Tore.",
+          "fr": "Face à des adversaires affaiblis, Arsenal et Chelsea repartent avec des points et offrent des matchs riches en buts ; lors de la rencontre Coventry-Brentford, les deux équipes marquent.",
+          "it": "Arsenal e Chelsea, con i loro avversari in difficoltà, lasciano il campo con punti e offrono partite ricche di gol; nella sfida tra Coventry e Brentford, entrambe le squadre segnano.",
+          "pt": "Arsenal e Chelsea saíram com pontos contra adversários com desfalques, proporcionando partidas com muitos gols; na disputa entre Coventry e Brentford, ambas as equipes marcaram.",
+          "ar": "في مواجهة خصومهم الذين يعانون من الغيابات، يخرج كل من أرسنال وتشيلسي بنقاط من الملعب ويقدمون مباريات مليئة بالأهداف؛ في مباراة كوفنتري وبرينتفورد، يسجل كلا الفريقين."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Fulham",
+            "deplasman": "Arsenal",
+            "baslama_utc": "2026-12-30T19:30:00Z",
+            "kod": "2_ust15",
+            "etiket": "Arsenal kazanır ve maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.5395,
+            "olasilik_ham": 0.5395
+          },
+          {
+            "mac_id": "614e16c3fea8e90c03ccb61f5f66eea7",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Crystal Palace",
+            "deplasman": "Bournemouth",
+            "baslama_utc": "2026-12-30T19:30:00Z",
+            "kod": "kg_ust",
+            "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
+            "olasilik": 0.4741,
+            "olasilik_ham": 0.4741
+          },
+          {
+            "mac_id": "59173e89b34c91bdb63264dfe7bc8d44",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Coventry City",
+            "deplasman": "Brentford",
+            "baslama_utc": "2026-12-30T19:30:00Z",
+            "kod": "2",
+            "etiket": "Brentford kazanır",
+            "olasilik": 0.5476,
+            "olasilik_ham": 0.5476
+          },
+          {
+            "mac_id": "f75d58e41afc77de7f5e1fbf892a579d",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Manchester United",
+            "deplasman": "Sunderland",
+            "baslama_utc": "2026-12-30T19:30:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.5962,
+            "olasilik_ham": 0.5323
+          },
+          {
+            "mac_id": "9c2249676e25040a6e28e430b8067ed3",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Ipswich Town",
+            "deplasman": "Chelsea",
+            "baslama_utc": "2026-12-30T20:15:00Z",
+            "kod": "2_ust15",
+            "etiket": "Chelsea kazanır ve maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.5156,
+            "olasilik_ham": 0.5156
+          }
+        ],
+        "olasilik": 0.0431,
+        "mantik": "Brentford formsuz rakibini geçer; Chelsea ile Arsenal eksik rakiplerine karşı kazanırken toplamda ikişer gol aşılır, Palace ve United maçlarında karşılıklı goller beklenir.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Brentford to overcome their out-of-form opponent; Chelsea and Arsenal to win against weaker opponents with 3 or more goals in total, while both teams to score is expected in Palace and United matches.",
+          "es": "Brentford supera a su rival en mala forma; mientras que Chelsea y Arsenal ganan contra rivales mermados, se superan dos goles en total en ambos partidos, se esperan goles de ambos equipos en los partidos de Palace y United.",
+          "de": "Brentford schlägt seinen formschwachen Gegner; Chelsea und Arsenal gewinnen gegen ihre geschwächten Gegner, wobei bei beiden Spielen 3 oder mehr Tore erzielt werden. Bei den Spielen von Palace und United werden gegenseitige Treffer erwartet.",
+          "fr": "Brentford bat son adversaire en difficulté ; Chelsea et Arsenal s'imposent face à des adversaires incomplets, avec 3 ou plus de buts marqués au total, tandis que des buts des deux équipes sont attendus dans les matchs de Palace et United.",
+          "it": "Brentford supera un avversario in difficoltà; Chelsea e Arsenal vincono contro avversari indeboliti, con un totale di 2 gol in ciascuna partita, mentre si prevedono gol da entrambe le squadre nelle partite di Palace e United.",
+          "pt": "Brentford vence seu rival em má fase; Chelsea e Arsenal vencem seus adversários desfalcados, com um total de 2 ou mais gols em ambas as partidas, e gols de ambos os lados são esperados em Palace e United.",
+          "ar": "برينتفورد يتغلب على خصمه المتعثر؛ تشيلسي وأرسنال يفوزان على خصومهما الناقصين، مع تسجيل 3 أهداف أو أكثر في المباراتين، ومن المتوقع تسجيل أهداف متبادلة في مباراتي بالاس ومانشستر يونايتد."
+        }
+      }
+    },
+    "aday_mac": 8,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.00735,
+    "ogrenme": {
+      "1": {
+        "n": 29,
+        "tutan": 20,
+        "beklenen": 19.4,
+        "katsayi": 1.013
+      },
+      "kg_var": {
+        "n": 49,
+        "tutan": 35,
+        "beklenen": 28.1,
+        "katsayi": 1.12
+      },
+      "ust": {
+        "n": 37,
+        "tutan": 30,
+        "beklenen": 23.6,
+        "katsayi": 1.12
+      }
+    },
+    "kayit_utc": "2026-12-29T05:41:08Z"
   }
 }
