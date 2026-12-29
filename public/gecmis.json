@@ -1,7 +1,47 @@
 {
-  "guncelleme_utc": "2026-12-29T20:30:47Z",
-  "mac_sayisi": 881,
+  "guncelleme_utc": "2026-12-29T21:30:46Z",
+  "mac_sayisi": 882,
   "maclar": [
+    {
+      "mac_id": "f5387f42bf1e682bd490c4fd05c42f4b",
+      "lig": "soccer_portugal_primeira_liga",
+      "ev_sahibi": "Benfica",
+      "deplasman": "Sporting Lisbon",
+      "baslama_utc": "2026-12-29T20:45:00Z",
+      "olasiliklar": {
+        "1": 0.5654,
+        "X": 0.2298,
+        "2": 0.2048
+      },
+      "tahmin": "1",
+      "guven": 0.3356,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.6107,
+          "alt": 0.3893
+        },
+        "tahmin": "ust",
+        "guven": 0.2214,
+        "kaynak_sayisi": 6
+      },
+      "ai_metin": "Benfica, ev sahibi olarak belirgin biçimde önde: kazanma olasılığı %57, Sporting Lisbon'un %20 olması ise farkın net olduğunu gösteriyor. Benfica'nın son üç maçta üç galibiyet alıp 14 gol atması, Sporting'in deplasmandaki sınırlı performansıyla birleşince ev sahibinin üstünlüğü daha da anlamlı hale geliyor. Maç, güçlü tahmin listesine favorinin olasılığının rakibinden belirgin yüksek olması nedeniyle alındı.",
+      "ai_metinler": {
+        "en": "Benfica is the clear favorite at home, with a probability of winning at 57%, while Sporting Lisbon's probability stands at 20%, indicating a significant difference. Benfica's recent form, with three wins and 14 goals scored in their last three matches, combined with Sporting's limited performance away from home, further emphasizes the home team's advantage. The match has been included in the strong prediction list due to the favorite's significantly higher probability compared to their opponent.",
+        "es": "Benfica es claramente favorito como local: su probabilidad de ganar es del 57%, mientras que la de Sporting de Lisboa es del 20%, lo que demuestra una clara diferencia. Las tres victorias de Benfica en sus últimos tres partidos, con 14 goles anotados, combinadas con el rendimiento limitado de Sporting como visitante, hacen que la superioridad del equipo local sea aún más significativa. El partido se incluyó en la lista de predicciones fuertes debido a la probabilidad significativamente mayor del favorito en comparación con su rival.",
+        "de": "Benfica ist als Heimmannschaft klarer Favorit: Die Gewinnwahrscheinlichkeit liegt bei 57 %, während Sporting Lissabon bei 20 % liegt, was den deutlichen Unterschied unterstreicht. Benficas drei Siege in den letzten drei Spielen und 14 erzielte Tore, kombiniert mit Sportings begrenzter Leistung auswärts, machen die Überlegenheit des Heimteams noch bedeutsamer. Das Spiel wurde aufgrund der deutlich höheren Wahrscheinlichkeit des Favoriten im Vergleich zum Gegner in die Liste der starken Prognosen aufgenommen.",
+        "fr": "Benfica, en tant que club à domicile, est clairement favori : sa probabilité de victoire est de 57 %, tandis que celle du Sporting Lisbon n'est que de 20 %, ce qui souligne un écart significatif. Les trois victoires de Benfica lors de ses trois derniers matchs, avec 14 buts marqués, combinées à la performance limitée du Sporting à l'extérieur, rendent la supériorité de l'équipe à domicile encore plus évidente. Le match a été inclus dans la liste des prévisions solides en raison de la probabilité nettement plus élevée du favori par rapport à son adversaire.",
+        "it": "Benfica nettamente favorita in casa: la probabilità di vittoria è del 57%, mentre quella dello Sporting Lisbon è del 20%, a dimostrazione di un netto divario. Le tre vittorie consecutive del Benfica nelle ultime tre partite, con 14 gol segnati, unite alle limitate prestazioni esterne dello Sporting, rendono il vantaggio casalingo ancora più significativo. La partita è stata inclusa nella lista delle previsioni più probabili a causa dell'alta probabilità del favorito rispetto all'avversario.",
+        "pt": "Benfica, como mandante, está claramente à frente: a probabilidade de vitória é de 57%, enquanto a do Sporting Lisbon é de 20%, o que demonstra uma diferença clara. As três vitórias do Benfica nos últimos três jogos, com 14 gols marcados, combinadas com o desempenho limitado do Sporting fora de casa, tornam a superioridade do mandante ainda mais significativa. A partida foi incluída na lista de prognósticos fortes devido à probabilidade significativamente maior do favorito em relação ao seu adversário.",
+        "ar": "بنفيكا يتفوق بوضوح كفريق مستضيف: احتمالية فوزه 57%، بينما احتمالية سبورتينغ لشبونة 20%، مما يشير إلى فرق واضح. ثلاثة انتصارات لبنفيكا في آخر ثلاث مباريات وتسجيله 14 هدفًا، بالإضافة إلى أداء سبورتينغ المحدود خارج أرضه، يجعل تفوق الفريق المستضيف أكثر أهمية. تم إدراج المباراة في قائمة التوقعات القوية نظرًا لارتفاع احتمالية الفريق المفضل بشكل ملحوظ مقارنة بمنافسه."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "bcbe960e6a5b39536305f784e72be6c9",
       "lig": "soccer_epl",
@@ -155,11 +195,11 @@
         "pt": "Famalicão entra em campo contra o Casa Pia com uma ligeira vantagem como visitante; no entanto, a diferença de probabilidade é pequena e as duas equipes estão próximas. Esta partida não está na lista de previsões fortes, pois a superioridade do favorito sobre o adversário não é suficientemente clara para entrar nesta lista.",
         "ar": "يدخل فاماليكاو المباراة خارج أرضه مع أفضلية طفيفة ضد كاسا بيا؛ ومع ذلك، فإن فارق الاحتمالات صغير والفريقان متقاربان. هذه المباراة ليست ضمن قائمة التوقعات القوية، لأن تفوق الفريق المفضل على خصمه ليس واضحًا بما يكفي لدخول هذه القائمة."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
-      "alt_ust_tuttu": null,
+      "gercek_sonuc": "X",
+      "skor": "2-2",
+      "toplam_gol": 4,
+      "tuttu": false,
+      "alt_ust_tuttu": false,
       "ucretsiz": false
     },
     {
@@ -10583,36 +10623,6 @@
       "toplam_gol": 4,
       "tuttu": false,
       "alt_ust_tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "0914c4bf6d6a0d17ddd946b34b4e8912",
-      "lig": "soccer_epl",
-      "ev_sahibi": "Brentford",
-      "deplasman": "Manchester City",
-      "baslama_utc": "2026-12-05T20:00:00Z",
-      "olasiliklar": {
-        "1": 0.2748,
-        "X": 0.2441,
-        "2": 0.4811
-      },
-      "tahmin": "2",
-      "guven": 0.2063,
-      "alt_ust": null,
-      "ai_metin": "Manchester City, Brentford deplasmanında belirgin biçimde önde görünüyor; ligde 2. sırada olması ve lidere 4 puan kadar yakın olması, maçı kazanmak için ciddi bir motivasyon sağlıyor. Brentford ise Yarmoliuk'un durumu belirsizken ve Thiago olmadan, puan durumunda 9 puan geride olduğu için rakibin rotasyon riskinden yararlanmak zorunda kalabilir. Bu maç güçlü tahmin listesine, City'nin 3 gün sonra Champions League maçına çıkacak olması nedeniyle rotasyon riski taşıdığı için alınmadı.",
-      "ai_metinler": {
-        "en": "Manchester City appears clearly ahead in this away match at Brentford; sitting 2nd in the league and only 4 points behind the leader gives them strong motivation to win. Brentford, with Yarmoliuk's situation uncertain and Thiago absent, and 9 points behind in the table, may have to take advantage of the rotation risk of their opponent. This match was not included in the strong picks list because City play a Champions League match 3 days later, which carries a rotation risk.",
-        "es": "Manchester City parece claramente favorito en su visita al Brentford; estar en el 2.º puesto de la liga y a solo 4 puntos del líder le da una motivación considerable para ganar el partido. El Brentford, por su parte, podría tener que aprovechar el riesgo de rotación del rival, ya que la situación de Yarmoliuk es incierta, Thiago no está disponible y se encuentra 9 puntos por detrás en la tabla. Este partido no se incluyó en la lista de predicciones destacadas debido al riesgo de rotación, dado que el City jugará un partido de Liga de Campeones 3 días después.",
-        "de": "Manchester City scheint im Auswärtsspiel bei Brentford deutlich im Vorteil zu sein; dass die Mannschaft in der Liga auf Platz 2 steht und nur 4 Punkte hinter dem Spitzenreiter liegt, verschafft ihr einen erheblichen Antrieb, das Spiel zu gewinnen. Brentford hingegen könnte, da die Lage bei Yarmoliuk unklar ist und Thiago fehlt, gezwungen sein, von dem Rotationsrisiko des Gegners zu profitieren, denn der Rückstand in der Tabelle beträgt 9 Punkte. Dieses Spiel wurde nicht in die Liste der starken Prognosen aufgenommen, weil City in 3 Tagen zu einem Champions-League-Spiel antritt und deshalb ein Rotationsrisiko besteht.",
-        "fr": "Manchester City semble nettement en avant lors de son déplacement à Brentford ; sa 2e place en championnat et son écart de seulement 4 points avec le leader lui donnent une motivation sérieuse pour s'imposer. Brentford, de son côté, pourrait devoir profiter du risque de rotation de l'adversaire, alors que la situation de Yarmoliuk reste incertaine, que Thiago est absent et que l'équipe accuse un retard de 9 points au classement. Ce match n'a pas été retenu dans la liste des pronostics forts, en raison du risque de rotation lié au match de Ligue des champions que City disputera dans 3 jours.",
-        "it": "Manchester City appare nettamente favorito in trasferta contro il Brentford; essere al 2° posto in classifica e a soli 4 punti dalla vetta fornisce una motivazione forte per vincere la partita. Il Brentford, con la situazione di Yarmoliuk incerta e senza Thiago, potrebbe dover sfruttare il rischio di turnover dell'avversario, dato che si trova a 9 punti di distacco in classifica. Questa partita non è stata inserita nell'elenco delle previsioni forti, perché il City giocherà una partita di Champions League tre giorni dopo, con un rischio di rotazione della squadra.",
-        "pt": "Manchester City está claramente em vantagem no campo do Brentford; estar em 2º lugar na liga e a apenas 4 pontos do líder dá ao time uma motivação séria para vencer a partida. Já o Brentford, com a situação de Yarmoliuk incerta e sem Thiago, pode ter que aproveitar o risco de rodízio do adversário, pois está 9 pontos atrás na classificação. Este jogo não foi incluído na lista de palpites fortes, porque o City jogará uma partida da Champions League 3 dias depois, o que traz risco de rodízio."
-      },
-      "gercek_sonuc": "X",
-      "skor": "1-1",
-      "toplam_gol": 2,
-      "tuttu": false,
-      "alt_ust_tuttu": null,
       "ucretsiz": false
     }
   ]
