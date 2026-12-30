@@ -1,10 +1,10 @@
 {
-  "fetched_at_utc": "2026-12-30T05:37:28Z",
+  "fetched_at_utc": "2026-12-30T22:30:46Z",
   "league": "soccer_epl",
   "endpoint": "espn/eng.1/scoreboard",
   "params": {
     "dates": [
-      "2026-12-29"
+      "2026-12-30"
     ]
   },
   "response": [
@@ -28,6 +28,116 @@
       "kaynak": "espn",
       "espn_id": "401879192",
       "espn_mac": "Everton - Manchester City",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "dd26c58d8d16d61459d2f466db206ed5",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-30T19:30:00Z",
+      "completed": true,
+      "home_team": "Fulham",
+      "away_team": "Arsenal",
+      "scores": [
+        {
+          "name": "Fulham",
+          "score": "1"
+        },
+        {
+          "name": "Arsenal",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879191",
+      "espn_mac": "Fulham - Arsenal",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "614e16c3fea8e90c03ccb61f5f66eea7",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-30T19:30:00Z",
+      "completed": true,
+      "home_team": "Crystal Palace",
+      "away_team": "Bournemouth",
+      "scores": [
+        {
+          "name": "Crystal Palace",
+          "score": "0"
+        },
+        {
+          "name": "Bournemouth",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879193",
+      "espn_mac": "Crystal Palace - AFC Bournemouth",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "59173e89b34c91bdb63264dfe7bc8d44",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-30T19:30:00Z",
+      "completed": true,
+      "home_team": "Coventry City",
+      "away_team": "Brentford",
+      "scores": [
+        {
+          "name": "Coventry City",
+          "score": "1"
+        },
+        {
+          "name": "Brentford",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401878730",
+      "espn_mac": "Coventry City - Brentford",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "f75d58e41afc77de7f5e1fbf892a579d",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-30T19:30:00Z",
+      "completed": true,
+      "home_team": "Manchester United",
+      "away_team": "Sunderland",
+      "scores": [
+        {
+          "name": "Manchester United",
+          "score": "2"
+        },
+        {
+          "name": "Sunderland",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879188",
+      "espn_mac": "Manchester United - Sunderland",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "7173e037440dfe4d2677523af25d7a9c",
+      "sport_key": "soccer_epl",
+      "commence_time": "2026-12-30T19:30:00Z",
+      "completed": true,
+      "home_team": "Newcastle United",
+      "away_team": "Nottingham Forest",
+      "scores": [
+        {
+          "name": "Newcastle United",
+          "score": "2"
+        },
+        {
+          "name": "Nottingham Forest",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401879187",
+      "espn_mac": "Newcastle United - Nottingham Forest",
       "espn_benzerlik": 1.0
     }
   ]
