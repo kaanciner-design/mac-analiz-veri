@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-30T20:30:46Z",
+  "guncelleme_utc": "2026-12-30T21:30:45Z",
   "mac_sayisi": 15,
   "maclar": [
     {
@@ -208,14 +208,14 @@
         "ev_sahibi": {
           "sira": 18,
           "puan": 13,
-          "kalan_mac": 21,
+          "kalan_mac": 20,
           "durum": "kume_baskisi"
         },
         "deplasman": {
           "sira": 1,
-          "puan": 38,
-          "kalan_mac": 21,
-          "durum": "sampiyonluk_yarisi"
+          "puan": 41,
+          "kalan_mac": 20,
+          "durum": null
         }
       },
       "secim": {
@@ -658,15 +658,15 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 16,
+          "sira": 17,
           "puan": 16,
-          "kalan_mac": 21,
+          "kalan_mac": 20,
           "durum": "kume_baskisi"
         },
         "deplasman": {
-          "sira": 7,
-          "puan": 26,
-          "kalan_mac": 21,
+          "sira": 6,
+          "puan": 29,
+          "kalan_mac": 20,
           "durum": null
         }
       },
@@ -884,15 +884,15 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 17,
-          "puan": 14,
-          "kalan_mac": 21,
-          "durum": "kume_baskisi"
-        },
-        "deplasman": {
           "sira": 15,
           "puan": 17,
-          "kalan_mac": 21,
+          "kalan_mac": 20,
+          "durum": null
+        },
+        "deplasman": {
+          "sira": 16,
+          "puan": 17,
+          "kalan_mac": 20,
           "durum": null
         }
       },
@@ -1111,14 +1111,14 @@
       "baglam": {
         "ev_sahibi": {
           "sira": 9,
-          "puan": 25,
-          "kalan_mac": 21,
+          "puan": 26,
+          "kalan_mac": 20,
           "durum": null
         },
         "deplasman": {
-          "sira": 14,
-          "puan": 18,
-          "kalan_mac": 21,
+          "sira": 13,
+          "puan": 19,
+          "kalan_mac": 20,
           "durum": null
         }
       },
@@ -1327,7 +1327,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 6,
+          "sira": 7,
           "puan": 28,
           "kalan_mac": 21,
           "durum": null
@@ -2596,52 +2596,50 @@
     }
   ],
   "en_guclu_3": {
-    "gunler": [
-      {
-        "tarih": "2026-12-30",
-        "maclar": [
-          {
-            "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Fulham",
-            "deplasman": "Arsenal",
-            "baslama_utc": "2026-12-30T19:30:00Z",
-            "tahmin": "2",
-            "olasilik": 0.6542,
-            "guven": 0.4431,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "f75d58e41afc77de7f5e1fbf892a579d",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Manchester United",
-            "deplasman": "Sunderland",
-            "baslama_utc": "2026-12-30T19:30:00Z",
-            "tahmin": "1",
-            "olasilik": 0.62,
-            "guven": 0.405,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "9c2249676e25040a6e28e430b8067ed3",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Ipswich Town",
-            "deplasman": "Chelsea",
-            "baslama_utc": "2026-12-30T20:15:00Z",
-            "tahmin": "2",
-            "olasilik": 0.6057,
-            "guven": 0.3885,
-            "skor": null,
-            "tuttu": null
-          }
-        ],
-        "tutan": 0,
-        "sonuclanan": 0
-      }
-    ],
-    "dun": null,
+    "gunler": [],
+    "dun": {
+      "tarih": "2026-12-30",
+      "maclar": [
+        {
+          "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Fulham",
+          "deplasman": "Arsenal",
+          "baslama_utc": "2026-12-30T19:30:00Z",
+          "tahmin": "2",
+          "olasilik": 0.6542,
+          "guven": 0.4431,
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "f75d58e41afc77de7f5e1fbf892a579d",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Manchester United",
+          "deplasman": "Sunderland",
+          "baslama_utc": "2026-12-30T19:30:00Z",
+          "tahmin": "1",
+          "olasilik": 0.62,
+          "guven": 0.405,
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "9c2249676e25040a6e28e430b8067ed3",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Ipswich Town",
+          "deplasman": "Chelsea",
+          "baslama_utc": "2026-12-30T20:15:00Z",
+          "tahmin": "2",
+          "olasilik": 0.6057,
+          "guven": 0.3885,
+          "skor": null,
+          "tuttu": null
+        }
+      ],
+      "tutan": 0,
+      "sonuclanan": 0
+    },
     "genel": {
       "gun": 35,
       "tam_isabet_gun": 20,
@@ -2650,132 +2648,130 @@
     }
   },
   "analiz_uclu": {
-    "gunler": [
-      {
-        "tarih": "2026-12-30",
-        "secimler": [
-          {
-            "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Fulham",
-            "deplasman": "Arsenal",
-            "baslama_utc": "2026-12-30T19:30:00Z",
-            "kod": "2",
-            "olasilik": 0.6542,
-            "gerekce": "Arsenal'in ligdeki lider konumu ve Fulham'ın küme hattındaki zorlu mücadelesi, Arsenal'in galibiyet olasılığını yükseltiyor. Fulham'ın son maçlardaki beraberlikleri ve Arsenal'in genel formu bu tercihi destekliyor.",
-            "gerekce_ceviri": {
-              "en": "Arsenal's league-leading position and Fulham's tough relegation battle increase the probability of an Arsenal win. Fulham's recent draws and Arsenal's overall form support this choice.",
-              "es": "La posición de liderazgo de Arsenal en la liga y la dura lucha de Fulham por salir de la zona de descenso aumentan la probabilidad de victoria de Arsenal. Los empates recientes de Fulham y la forma general de Arsenal respaldan esta elección.",
-              "de": "Die Tabellenführung von Arsenal in der Liga und der Kampf von Fulham um den Klassenerhalt erhöhen die Wahrscheinlichkeit eines Sieges für Arsenal. Die jüngsten Unentschieden von Fulham und die allgemeine Form von Arsenal stützen diese Einschätzung.",
-              "fr": "La position de leader d'Arsenal en championnat et la lutte difficile de Fulham dans la zone de relégation augmentent la probabilité d'une victoire d'Arsenal. Les matchs nuls de Fulham lors de leurs dernières rencontres et la forme générale d'Arsenal soutiennent ce choix.",
-              "it": "La posizione di vertice dell'Arsenal in campionato e la difficile lotta del Fulham nella zona retrocessione aumentano la probabilità di vittoria per l'Arsenal. I pareggi del Fulham nelle ultime partite e la forma generale dell'Arsenal supportano questa scelta.",
-              "pt": "A posição de liderança do Arsenal na liga e a luta difícil do Fulham na zona de rebaixamento aumentam a probabilidade de vitória do Arsenal. Os empates recentes do Fulham e a forma geral do Arsenal apoiam essa escolha.",
-              "ar": "الموقع الصداري لأرسنال في الدوري وصراع فولهام الشرس في منطقة الهبوط يرفعان احتمالية فوز أرسنال. التعادلات الأخيرة لفولهام وأداء أرسنال العام يدعمان هذا الاختيار."
-            },
-            "skor": null,
-            "tuttu": null
+    "gunler": [],
+    "dun": {
+      "tarih": "2026-12-30",
+      "secimler": [
+        {
+          "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Fulham",
+          "deplasman": "Arsenal",
+          "baslama_utc": "2026-12-30T19:30:00Z",
+          "kod": "2",
+          "olasilik": 0.6542,
+          "gerekce": "Arsenal'in ligdeki lider konumu ve Fulham'ın küme hattındaki zorlu mücadelesi, Arsenal'in galibiyet olasılığını yükseltiyor. Fulham'ın son maçlardaki beraberlikleri ve Arsenal'in genel formu bu tercihi destekliyor.",
+          "gerekce_ceviri": {
+            "en": "Arsenal's league-leading position and Fulham's tough relegation battle increase the probability of an Arsenal win. Fulham's recent draws and Arsenal's overall form support this choice.",
+            "es": "La posición de liderazgo de Arsenal en la liga y la dura lucha de Fulham por salir de la zona de descenso aumentan la probabilidad de victoria de Arsenal. Los empates recientes de Fulham y la forma general de Arsenal respaldan esta elección.",
+            "de": "Die Tabellenführung von Arsenal in der Liga und der Kampf von Fulham um den Klassenerhalt erhöhen die Wahrscheinlichkeit eines Sieges für Arsenal. Die jüngsten Unentschieden von Fulham und die allgemeine Form von Arsenal stützen diese Einschätzung.",
+            "fr": "La position de leader d'Arsenal en championnat et la lutte difficile de Fulham dans la zone de relégation augmentent la probabilité d'une victoire d'Arsenal. Les matchs nuls de Fulham lors de leurs dernières rencontres et la forme générale d'Arsenal soutiennent ce choix.",
+            "it": "La posizione di vertice dell'Arsenal in campionato e la difficile lotta del Fulham nella zona retrocessione aumentano la probabilità di vittoria per l'Arsenal. I pareggi del Fulham nelle ultime partite e la forma generale dell'Arsenal supportano questa scelta.",
+            "pt": "A posição de liderança do Arsenal na liga e a luta difícil do Fulham na zona de rebaixamento aumentam a probabilidade de vitória do Arsenal. Os empates recentes do Fulham e a forma geral do Arsenal apoiam essa escolha.",
+            "ar": "الموقع الصداري لأرسنال في الدوري وصراع فولهام الشرس في منطقة الهبوط يرفعان احتمالية فوز أرسنال. التعادلات الأخيرة لفولهام وأداء أرسنال العام يدعمان هذا الاختيار."
           },
-          {
-            "mac_id": "9c2249676e25040a6e28e430b8067ed3",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Ipswich Town",
-            "deplasman": "Chelsea",
-            "baslama_utc": "2026-12-30T20:15:00Z",
-            "kod": "2",
-            "olasilik": 0.6057,
-            "gerekce": "Chelsea'nin ligdeki konumu ve Ipswich'in küme hattındaki mücadelesi, Chelsea'nin galibiyet olasılığını artırıyor. Chelsea'nin son maçlardaki galibiyetleri ve Ipswich'in genel formu bu tercihi destekliyor.",
-            "gerekce_ceviri": {
-              "en": "Chelsea's league position and Ipswich's struggle at the relegation zone increase the probability of a Chelsea win. Chelsea's recent victories and Ipswich's overall form support this choice.",
-              "es": "La posición del Chelsea en la liga y la lucha del Ipswich por evitar el descenso aumentan la probabilidad de que gane el Chelsea. Las victorias recientes del Chelsea y la forma general del Ipswich respaldan esta elección.",
-              "de": "Die Tabellenposition von Chelsea in der Liga und der Kampf von Ipswich um den Klassenerhalt erhöhen die Wahrscheinlichkeit eines Sieges für Chelsea. Die jüngsten Siege von Chelsea und die allgemeine Form von Ipswich unterstützen diese Einschätzung.",
-              "fr": "La position de Chelsea dans le championnat et la lutte d'Ipswich pour éviter la relégation augmentent la probabilité d'une victoire de Chelsea. Les récentes victoires de Chelsea et la forme générale d'Ipswich soutiennent ce choix.",
-              "it": "La posizione del Chelsea in campionato e la lotta dell'Ipswich per evitare la retrocessione aumentano la probabilità di una vittoria del Chelsea. Le recenti vittorie del Chelsea e la forma generale dell'Ipswich supportano questa scelta.",
-              "pt": "A posição do Chelsea na liga e a luta do Ipswich contra o rebaixamento aumentam a probabilidade de vitória do Chelsea. As vitórias recentes do Chelsea e a forma geral do Ipswich apoiam essa escolha.",
-              "ar": "موقع تشيلسي في الدوري وصراع إبسويتش في منطقة الهبوط يزيد من احتمالية فوز تشيلسي. انتصارات تشيلسي الأخيرة وأداء إبسويتش العام يدعمان هذا الاختيار."
-            },
-            "skor": null,
-            "tuttu": null
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "9c2249676e25040a6e28e430b8067ed3",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Ipswich Town",
+          "deplasman": "Chelsea",
+          "baslama_utc": "2026-12-30T20:15:00Z",
+          "kod": "2",
+          "olasilik": 0.6057,
+          "gerekce": "Chelsea'nin ligdeki konumu ve Ipswich'in küme hattındaki mücadelesi, Chelsea'nin galibiyet olasılığını artırıyor. Chelsea'nin son maçlardaki galibiyetleri ve Ipswich'in genel formu bu tercihi destekliyor.",
+          "gerekce_ceviri": {
+            "en": "Chelsea's league position and Ipswich's struggle at the relegation zone increase the probability of a Chelsea win. Chelsea's recent victories and Ipswich's overall form support this choice.",
+            "es": "La posición del Chelsea en la liga y la lucha del Ipswich por evitar el descenso aumentan la probabilidad de que gane el Chelsea. Las victorias recientes del Chelsea y la forma general del Ipswich respaldan esta elección.",
+            "de": "Die Tabellenposition von Chelsea in der Liga und der Kampf von Ipswich um den Klassenerhalt erhöhen die Wahrscheinlichkeit eines Sieges für Chelsea. Die jüngsten Siege von Chelsea und die allgemeine Form von Ipswich unterstützen diese Einschätzung.",
+            "fr": "La position de Chelsea dans le championnat et la lutte d'Ipswich pour éviter la relégation augmentent la probabilité d'une victoire de Chelsea. Les récentes victoires de Chelsea et la forme générale d'Ipswich soutiennent ce choix.",
+            "it": "La posizione del Chelsea in campionato e la lotta dell'Ipswich per evitare la retrocessione aumentano la probabilità di una vittoria del Chelsea. Le recenti vittorie del Chelsea e la forma generale dell'Ipswich supportano questa scelta.",
+            "pt": "A posição do Chelsea na liga e a luta do Ipswich contra o rebaixamento aumentam a probabilidade de vitória do Chelsea. As vitórias recentes do Chelsea e a forma geral do Ipswich apoiam essa escolha.",
+            "ar": "موقع تشيلسي في الدوري وصراع إبسويتش في منطقة الهبوط يزيد من احتمالية فوز تشيلسي. انتصارات تشيلسي الأخيرة وأداء إبسويتش العام يدعمان هذا الاختيار."
           },
-          {
-            "mac_id": "3a22512dccf13c475e6592e80fc898e3",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Aston Villa",
-            "deplasman": "Liverpool",
-            "baslama_utc": "2026-12-30T20:15:00Z",
-            "kod": "kg_var",
-            "olasilik": 0.5813,
-            "gerekce": "Aston Villa'nın evindeki direnci ve Liverpool'un gol yollarındaki etkinliği, iki takımın da gol atma olasılığını güçlendiriyor. Son maçlardaki skorlar ve beklenen gol sayıları bu tercihi destekliyor.",
-            "gerekce_ceviri": {
-              "en": "Aston Villa's home resilience and Liverpool's effectiveness in front of goal increase the probability of both teams scoring. Recent match scores and expected goals support this choice.",
-              "es": "La resistencia del Aston Villa en casa y la eficacia del Liverpool de cara a gol refuerzan la probabilidad de que ambos equipos marquen. Los resultados de los últimos partidos y los goles esperados respaldan esta elección.",
-              "de": "Aston Villas Heimstärke und Liverpools Effektivität im Angriff erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen. Die Ergebnisse der letzten Spiele und die erwarteten Tore stützen diese Einschätzung.",
-              "fr": "La résistance d'Aston Villa à domicile et l'efficacité de Liverpool en attaque renforcent la probabilité que les deux équipes marquent. Les scores des derniers matchs et les buts attendus soutiennent cette prédiction.",
-              "it": "La resistenza dell'Aston Villa in casa e l'efficacia del Liverpool in attacco aumentano la probabilità che entrambe le squadre segnino. I risultati delle ultime partite e i gol attesi supportano questa scelta.",
-              "pt": "A resistência do Aston Villa em casa e a eficácia do Liverpool no ataque aumentam a probabilidade de ambas as equipes marcarem. Os placares recentes e os gols esperados apoiam essa escolha.",
-              "ar": "مقاومة أستون فيلا على أرضه وفعالية ليفربول في الهجوم، تعزز احتمالية تسجيل كلا الفريقين للأهداف. تشير نتائج المباريات الأخيرة والأهداف المتوقعة إلى هذا التوقع."
-            },
-            "skor": null,
-            "tuttu": null
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "3a22512dccf13c475e6592e80fc898e3",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Aston Villa",
+          "deplasman": "Liverpool",
+          "baslama_utc": "2026-12-30T20:15:00Z",
+          "kod": "kg_var",
+          "olasilik": 0.5813,
+          "gerekce": "Aston Villa'nın evindeki direnci ve Liverpool'un gol yollarındaki etkinliği, iki takımın da gol atma olasılığını güçlendiriyor. Son maçlardaki skorlar ve beklenen gol sayıları bu tercihi destekliyor.",
+          "gerekce_ceviri": {
+            "en": "Aston Villa's home resilience and Liverpool's effectiveness in front of goal increase the probability of both teams scoring. Recent match scores and expected goals support this choice.",
+            "es": "La resistencia del Aston Villa en casa y la eficacia del Liverpool de cara a gol refuerzan la probabilidad de que ambos equipos marquen. Los resultados de los últimos partidos y los goles esperados respaldan esta elección.",
+            "de": "Aston Villas Heimstärke und Liverpools Effektivität im Angriff erhöhen die Wahrscheinlichkeit, dass beide Teams ein Tor erzielen. Die Ergebnisse der letzten Spiele und die erwarteten Tore stützen diese Einschätzung.",
+            "fr": "La résistance d'Aston Villa à domicile et l'efficacité de Liverpool en attaque renforcent la probabilité que les deux équipes marquent. Les scores des derniers matchs et les buts attendus soutiennent cette prédiction.",
+            "it": "La resistenza dell'Aston Villa in casa e l'efficacia del Liverpool in attacco aumentano la probabilità che entrambe le squadre segnino. I risultati delle ultime partite e i gol attesi supportano questa scelta.",
+            "pt": "A resistência do Aston Villa em casa e a eficácia do Liverpool no ataque aumentam a probabilidade de ambas as equipes marcarem. Os placares recentes e os gols esperados apoiam essa escolha.",
+            "ar": "مقاومة أستون فيلا على أرضه وفعالية ليفربول في الهجوم، تعزز احتمالية تسجيل كلا الفريقين للأهداف. تشير نتائج المباريات الأخيرة والأهداف المتوقعة إلى هذا التوقع."
+          },
+          "skor": null,
+          "tuttu": null
+        }
+      ],
+      "elenenler": [
+        {
+          "mac_id": "f75d58e41afc77de7f5e1fbf892a579d",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Manchester United",
+          "deplasman": "Sunderland",
+          "baslama_utc": "2026-12-30T19:30:00Z",
+          "neden": "Manchester United'ın kilit oyuncularındaki sakatlıklar ve genel form düşüklüğü, galibiyet olasılığını düşürüyor.",
+          "neden_ceviri": {
+            "en": "Injuries to Manchester United's key players and a general dip in form are reducing the probability of a win.",
+            "es": "Las lesiones de jugadores clave del Manchester United y su baja forma general disminuyen la probabilidad de victoria.",
+            "de": "Verletzungen bei Schlüsselspielern von Manchester United und ein allgemeiner Formabfall verringern die Wahrscheinlichkeit eines Sieges.",
+            "fr": "Les blessures des joueurs clés de Manchester United et leur baisse de forme générale réduisent la probabilité de victoire.",
+            "it": "Gli infortuni dei giocatori chiave del Manchester United e il loro calo di forma generale riducono la probabilità di vittoria.",
+            "pt": "Lesões em jogadores-chave do Manchester United e uma queda geral na forma diminuem a probabilidade de vitória.",
+            "ar": "الإصابات في اللاعبين الأساسيين لمانشستر يونايتد وتراجع المستوى العام يقللان من احتمالية الفوز."
           }
-        ],
-        "elenenler": [
-          {
-            "mac_id": "f75d58e41afc77de7f5e1fbf892a579d",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Manchester United",
-            "deplasman": "Sunderland",
-            "baslama_utc": "2026-12-30T19:30:00Z",
-            "neden": "Manchester United'ın kilit oyuncularındaki sakatlıklar ve genel form düşüklüğü, galibiyet olasılığını düşürüyor.",
-            "neden_ceviri": {
-              "en": "Injuries to Manchester United's key players and a general dip in form are reducing the probability of a win.",
-              "es": "Las lesiones de jugadores clave del Manchester United y su baja forma general disminuyen la probabilidad de victoria.",
-              "de": "Verletzungen bei Schlüsselspielern von Manchester United und ein allgemeiner Formabfall verringern die Wahrscheinlichkeit eines Sieges.",
-              "fr": "Les blessures des joueurs clés de Manchester United et leur baisse de forme générale réduisent la probabilité de victoire.",
-              "it": "Gli infortuni dei giocatori chiave del Manchester United e il loro calo di forma generale riducono la probabilità di vittoria.",
-              "pt": "Lesões em jogadores-chave do Manchester United e uma queda geral na forma diminuem a probabilidade de vitória.",
-              "ar": "الإصابات في اللاعبين الأساسيين لمانشستر يونايتد وتراجع المستوى العام يقللان من احتمالية الفوز."
-            }
-          },
-          {
-            "mac_id": "59173e89b34c91bdb63264dfe7bc8d44",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Coventry City",
-            "deplasman": "Brentford",
-            "baslama_utc": "2026-12-30T19:30:00Z",
-            "neden": "Her iki takımın da savunma zaafları ve gol yollarındaki potansiyeli, iki takımın da gol atması seçeneğini daha olası kılıyor.",
-            "neden_ceviri": {
-              "en": "The defensive weaknesses of both teams and their potential in front of goal make the option of both teams scoring more probable.",
-              "es": "Las debilidades defensivas y el potencial ofensivo de ambos equipos hacen que la opción de que ambos marquen sea más probable.",
-              "de": "Die Abwehrschwächen beider Teams und ihr Potenzial im Angriff machen die Option, dass beide Teams treffen, wahrscheinlicher.",
-              "fr": "Les faiblesses défensives des deux équipes et leur potentiel offensif rendent l'option \"les deux équipes marquent\" plus probable.",
-              "it": "Le debolezze difensive di entrambe le squadre e il loro potenziale offensivo rendono l'opzione \"entrambe le squadre segnano\" più probabile.",
-              "pt": "As fragilidades defensivas de ambas as equipes e o potencial ofensivo tornam a opção de ambas as equipes marcarem mais provável.",
-              "ar": "نقاط ضعف الدفاع لدى كلا الفريقين وإمكانياتهما الهجومية تجعل خيار تسجيل كلا الفريقين للأهداف أكثر احتمالية."
-            }
-          },
-          {
-            "mac_id": "614e16c3fea8e90c03ccb61f5f66eea7",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Crystal Palace",
-            "deplasman": "Bournemouth",
-            "baslama_utc": "2026-12-30T19:30:00Z",
-            "neden": "Crystal Palace'ın küme hattındaki mücadelesi ve Bournemouth'un galibiyet hasreti, iki takımın da gol atması seçeneğini daha olası kılıyor.",
-            "neden_ceviri": {
-              "en": "Crystal Palace's fight at the relegation zone and Bournemouth's winless streak make the option of both teams scoring more probable.",
-              "es": "La lucha del Crystal Palace por evitar el descenso y la sequía de victorias del Bournemouth hacen que la opción de que ambos equipos marquen sea más probable.",
-              "de": "Crystal Palace's struggle in the relegation zone and Bournemouth's winless streak make the option of both teams scoring more probable.",
-              "fr": "La lutte de Crystal Palace pour rester en dehors de la zone de relégation et le besoin de victoire de Bournemouth rendent l'option que les deux équipes marquent plus probable.",
-              "it": "La lotta del Crystal Palace per rimanere fuori dalla zona retrocessione e il bisogno di vittoria del Bournemouth rendono più probabile l'opzione che entrambe le squadre segnino.",
-              "pt": "A luta do Crystal Palace contra o rebaixamento e a necessidade de vitória do Bournemouth tornam a opção de ambas as equipes marcarem gols mais provável.",
-              "ar": "صراع كريستال بالاس في منطقة الهبوط ورغبة بورنموث في تحقيق الفوز يجعل خيار تسجيل كلا الفريقين لأهداف أكثر احتمالاً."
-            }
+        },
+        {
+          "mac_id": "59173e89b34c91bdb63264dfe7bc8d44",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Coventry City",
+          "deplasman": "Brentford",
+          "baslama_utc": "2026-12-30T19:30:00Z",
+          "neden": "Her iki takımın da savunma zaafları ve gol yollarındaki potansiyeli, iki takımın da gol atması seçeneğini daha olası kılıyor.",
+          "neden_ceviri": {
+            "en": "The defensive weaknesses of both teams and their potential in front of goal make the option of both teams scoring more probable.",
+            "es": "Las debilidades defensivas y el potencial ofensivo de ambos equipos hacen que la opción de que ambos marquen sea más probable.",
+            "de": "Die Abwehrschwächen beider Teams und ihr Potenzial im Angriff machen die Option, dass beide Teams treffen, wahrscheinlicher.",
+            "fr": "Les faiblesses défensives des deux équipes et leur potentiel offensif rendent l'option \"les deux équipes marquent\" plus probable.",
+            "it": "Le debolezze difensive di entrambe le squadre e il loro potenziale offensivo rendono l'opzione \"entrambe le squadre segnano\" più probabile.",
+            "pt": "As fragilidades defensivas de ambas as equipes e o potencial ofensivo tornam a opção de ambas as equipes marcarem mais provável.",
+            "ar": "نقاط ضعف الدفاع لدى كلا الفريقين وإمكانياتهما الهجومية تجعل خيار تسجيل كلا الفريقين للأهداف أكثر احتمالية."
           }
-        ],
-        "tutan": 0,
-        "sonuclanan": 0
-      }
-    ],
-    "dun": null,
+        },
+        {
+          "mac_id": "614e16c3fea8e90c03ccb61f5f66eea7",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Crystal Palace",
+          "deplasman": "Bournemouth",
+          "baslama_utc": "2026-12-30T19:30:00Z",
+          "neden": "Crystal Palace'ın küme hattındaki mücadelesi ve Bournemouth'un galibiyet hasreti, iki takımın da gol atması seçeneğini daha olası kılıyor.",
+          "neden_ceviri": {
+            "en": "Crystal Palace's fight at the relegation zone and Bournemouth's winless streak make the option of both teams scoring more probable.",
+            "es": "La lucha del Crystal Palace por evitar el descenso y la sequía de victorias del Bournemouth hacen que la opción de que ambos equipos marquen sea más probable.",
+            "de": "Crystal Palace's struggle in the relegation zone and Bournemouth's winless streak make the option of both teams scoring more probable.",
+            "fr": "La lutte de Crystal Palace pour rester en dehors de la zone de relégation et le besoin de victoire de Bournemouth rendent l'option que les deux équipes marquent plus probable.",
+            "it": "La lotta del Crystal Palace per rimanere fuori dalla zona retrocessione e il bisogno di vittoria del Bournemouth rendono più probabile l'opzione che entrambe le squadre segnino.",
+            "pt": "A luta do Crystal Palace contra o rebaixamento e a necessidade de vitória do Bournemouth tornam a opção de ambas as equipes marcarem gols mais provável.",
+            "ar": "صراع كريستال بالاس في منطقة الهبوط ورغبة بورنموث في تحقيق الفوز يجعل خيار تسجيل كلا الفريقين لأهداف أكثر احتمالاً."
+          }
+        }
+      ],
+      "tutan": 0,
+      "sonuclanan": 0
+    },
     "genel": {
       "gun": 20,
       "tam_isabet_gun": 9,
@@ -2784,417 +2780,210 @@
     }
   },
   "kombinasyonlar": {
-    "gunler": [
-      {
-        "tarih": "2026-12-30",
-        "paketler": {
-          "saglam": {
-            "ad": "Sağlam",
-            "olasilik": 0.6447,
-            "mantik": "Lider Arsenal eksiklerle boğuşan Fulham karşısında, formda Brentford ise düşme hattındaki Coventry deplasmanında üretken kalacaktır; Manchester United da sahasında gol bulur.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Lider Arsenal will be productive against a Fulham side struggling with absences, while in-form Brentford will also score against a Coventry team in the relegation zone. Manchester United will also find the net at home.",
-              "es": "El líder Arsenal será productivo contra un Fulham que lucha con bajas, mientras que el Brentford, en forma, será productivo en su visita al Coventry, en zona de descenso; el Manchester United también marcará goles en casa.",
-              "de": "Der Tabellenführer Arsenal wird gegen ein ersatzgeschwächtes Fulham treffsicher sein, während das formstarke Brentford auswärts bei Coventry, das sich im Abstiegskampf befindet, ebenfalls viele Tore erzielen wird. Manchester United wird zu Hause ebenfalls Tore schießen.",
-              "fr": "Lider Arsenal sera productif face à un Fulham en difficulté, tandis que Brentford, en forme, le sera également sur le terrain de Coventry, en zone de relégation ; Manchester United marquera également à domicile.",
-              "it": "L'Arsenal capolista sarà prolifico contro un Fulham in difficoltà e privo di giocatori chiave, mentre il Brentford in forma manterrà la sua prolificità in trasferta contro il Coventry, in zona retrocessione; anche il Manchester United troverà il gol in casa.",
-              "pt": "O líder Arsenal terá um jogo produtivo contra o Fulham, que está lutando com desfalques, enquanto o Brentford, em boa forma, também será produtivo fora de casa contra o Coventry, que está na zona de rebaixamento; o Manchester United também marcará gols em casa.",
-              "ar": "سيظل أرسنال المتصدر فعالاً أمام فولهام الذي يعاني من الغيابات، وسيبقى برينتفورد المتألق فعالاً في ملعب كوفنتري الذي يصارع الهبوط؛ وسيسجل مانشستر يونايتد أهدافاً على أرضه أيضاً."
-            },
-            "secimler": [
-              {
-                "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Fulham",
-                "deplasman": "Arsenal",
-                "baslama_utc": "2026-12-30T19:30:00Z",
-                "kod": "dep_gol",
-                "etiket": "Arsenal en az 1 gol atar",
-                "olasilik": 0.8696,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "59173e89b34c91bdb63264dfe7bc8d44",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Coventry City",
-                "deplasman": "Brentford",
-                "baslama_utc": "2026-12-30T19:30:00Z",
-                "kod": "dep_gol",
-                "etiket": "Brentford en az 1 gol atar",
-                "olasilik": 0.8541,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "f75d58e41afc77de7f5e1fbf892a579d",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Manchester United",
-                "deplasman": "Sunderland",
-                "baslama_utc": "2026-12-30T19:30:00Z",
-                "kod": "ev_gol",
-                "etiket": "Manchester United en az 1 gol atar",
-                "olasilik": 0.868,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 0
-          },
-          "dengeli": {
-            "ad": "Dengeli",
-            "olasilik": 0.2049,
-            "mantik": "Eksikleri bulunan rakiplerine karşı Arsenal ve Chelsea sahadan puanla ayrılırken gollü maçlar izletir; Coventry-Brentford mücadelesinde iki ekip de skor üretir.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Arsenal and Chelsea secured points against their depleted opponents, delivering goal-filled matches; in the Coventry-Brentford clash, both teams found the net.",
-              "es": "Arsenal y Chelsea se llevan puntos de sus partidos contra rivales con ausencias, ofreciendo partidos con muchos goles; en el encuentro entre Coventry y Brentford, ambos equipos marcan.",
-              "de": "Arsenal und Chelsea trennten sich unentschieden gegen ihre geschwächten Gegner und lieferten torreiche Spiele; im Spiel zwischen Coventry und Brentford erzielten beide Teams Tore.",
-              "fr": "Face à des adversaires affaiblis, Arsenal et Chelsea repartent avec des points et offrent des matchs riches en buts ; lors de la rencontre Coventry-Brentford, les deux équipes marquent.",
-              "it": "Arsenal e Chelsea, con i loro avversari in difficoltà, lasciano il campo con punti e offrono partite ricche di gol; nella sfida tra Coventry e Brentford, entrambe le squadre segnano.",
-              "pt": "Arsenal e Chelsea saíram com pontos contra adversários com desfalques, proporcionando partidas com muitos gols; na disputa entre Coventry e Brentford, ambas as equipes marcaram.",
-              "ar": "في مواجهة خصومهم الذين يعانون من الغيابات، يخرج كل من أرسنال وتشيلسي بنقاط من الملعب ويقدمون مباريات مليئة بالأهداف؛ في مباراة كوفنتري وبرينتفورد، يسجل كلا الفريقين."
-            },
-            "secimler": [
-              {
-                "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Fulham",
-                "deplasman": "Arsenal",
-                "baslama_utc": "2026-12-30T19:30:00Z",
-                "kod": "X2_ust15",
-                "etiket": "Arsenal kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.6842,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "59173e89b34c91bdb63264dfe7bc8d44",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Coventry City",
-                "deplasman": "Brentford",
-                "baslama_utc": "2026-12-30T19:30:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.6537,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "f75d58e41afc77de7f5e1fbf892a579d",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Manchester United",
-                "deplasman": "Sunderland",
-                "baslama_utc": "2026-12-30T19:30:00Z",
-                "kod": "1X_ust15",
-                "etiket": "Manchester United kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.6764,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "9c2249676e25040a6e28e430b8067ed3",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Ipswich Town",
-                "deplasman": "Chelsea",
-                "baslama_utc": "2026-12-30T20:15:00Z",
-                "kod": "X2_ust15",
-                "etiket": "Chelsea kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.6772,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 0
-          },
-          "cesur": {
-            "ad": "Cesur",
-            "olasilik": 0.0431,
-            "mantik": "Brentford formsuz rakibini geçer; Chelsea ile Arsenal eksik rakiplerine karşı kazanırken toplamda ikişer gol aşılır, Palace ve United maçlarında karşılıklı goller beklenir.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Brentford to overcome their out-of-form opponent; Chelsea and Arsenal to win against weaker opponents with 3 or more goals in total, while both teams to score is expected in Palace and United matches.",
-              "es": "Brentford supera a su rival en mala forma; mientras que Chelsea y Arsenal ganan contra rivales mermados, se superan dos goles en total en ambos partidos, se esperan goles de ambos equipos en los partidos de Palace y United.",
-              "de": "Brentford schlägt seinen formschwachen Gegner; Chelsea und Arsenal gewinnen gegen ihre geschwächten Gegner, wobei bei beiden Spielen 3 oder mehr Tore erzielt werden. Bei den Spielen von Palace und United werden gegenseitige Treffer erwartet.",
-              "fr": "Brentford bat son adversaire en difficulté ; Chelsea et Arsenal s'imposent face à des adversaires incomplets, avec 3 ou plus de buts marqués au total, tandis que des buts des deux équipes sont attendus dans les matchs de Palace et United.",
-              "it": "Brentford supera un avversario in difficoltà; Chelsea e Arsenal vincono contro avversari indeboliti, con un totale di 2 gol in ciascuna partita, mentre si prevedono gol da entrambe le squadre nelle partite di Palace e United.",
-              "pt": "Brentford vence seu rival em má fase; Chelsea e Arsenal vencem seus adversários desfalcados, com um total de 2 ou mais gols em ambas as partidas, e gols de ambos os lados são esperados em Palace e United.",
-              "ar": "برينتفورد يتغلب على خصمه المتعثر؛ تشيلسي وأرسنال يفوزان على خصومهما الناقصين، مع تسجيل 3 أهداف أو أكثر في المباراتين، ومن المتوقع تسجيل أهداف متبادلة في مباراتي بالاس ومانشستر يونايتد."
-            },
-            "secimler": [
-              {
-                "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Fulham",
-                "deplasman": "Arsenal",
-                "baslama_utc": "2026-12-30T19:30:00Z",
-                "kod": "2_ust15",
-                "etiket": "Arsenal kazanır ve maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.5395,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "614e16c3fea8e90c03ccb61f5f66eea7",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Crystal Palace",
-                "deplasman": "Bournemouth",
-                "baslama_utc": "2026-12-30T19:30:00Z",
-                "kod": "kg_ust",
-                "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
-                "olasilik": 0.4741,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "59173e89b34c91bdb63264dfe7bc8d44",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Coventry City",
-                "deplasman": "Brentford",
-                "baslama_utc": "2026-12-30T19:30:00Z",
-                "kod": "2",
-                "etiket": "Brentford kazanır",
-                "olasilik": 0.5476,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "f75d58e41afc77de7f5e1fbf892a579d",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Manchester United",
-                "deplasman": "Sunderland",
-                "baslama_utc": "2026-12-30T19:30:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5962,
-                "skor": null,
-                "tuttu": null
-              },
-              {
-                "mac_id": "9c2249676e25040a6e28e430b8067ed3",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Ipswich Town",
-                "deplasman": "Chelsea",
-                "baslama_utc": "2026-12-30T20:15:00Z",
-                "kod": "2_ust15",
-                "etiket": "Chelsea kazanır ve maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.5156,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 0
-          }
-        }
-      }
-    ],
+    "gunler": [],
     "dun": {
-      "tarih": "2026-12-29",
+      "tarih": "2026-12-30",
       "paketler": {
         "saglam": {
           "ad": "Sağlam",
-          "olasilik": 0.5991,
-          "mantik": "Manchester City ile Benfica yüksek hücum güçleriyle skor üretmekte zorlanmazken, Leeds United son haftalardaki etkili form grafiğiyle Hull City deplasmanında yenilgi almayacak güçtedir.",
+          "olasilik": 0.6447,
+          "mantik": "Lider Arsenal eksiklerle boğuşan Fulham karşısında, formda Brentford ise düşme hattındaki Coventry deplasmanında üretken kalacaktır; Manchester United da sahasında gol bulur.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "Manchester City and Benfica are expected to score goals easily with their strong attacking power. Leeds United, with their effective recent form, is likely to avoid defeat away at Hull City.",
-            "es": "Manchester City y Benfica no tendrán problemas para marcar goles dada su alta capacidad ofensiva, mientras que Leeds United, con su buena racha en las últimas semanas, tiene la fuerza para no perder en su visita a Hull City.",
-            "de": "Manchester City und Benfica werden wahrscheinlich Tore erzielen, da sie über eine starke Offensive verfügen. Leeds United ist aufgrund seiner guten Form in den letzten Wochen stark genug, um bei Hull City nicht zu verlieren.",
-            "fr": "Manchester City et Benfica ne devraient pas avoir de mal à marquer des buts grâce à leur puissance offensive, tandis que Leeds United, fort de sa forme récente, est en mesure de ne pas perdre sur le terrain de Hull City.",
-            "it": "Manchester City e Benfica non avranno difficoltà a segnare grazie alla loro elevata potenza offensiva, mentre il Leeds United, con la sua forma efficace nelle ultime settimane, è in grado di non subire sconfitte in trasferta contro l'Hull City.",
-            "pt": "Manchester City e Benfica não terão dificuldades em marcar gols com seu alto poder ofensivo, enquanto o Leeds United, com sua forma eficaz nas últimas semanas, tem força para não perder fora de casa contra o Hull City.",
-            "ar": "مانشستر سيتي وبنفيكا لا يواجهان صعوبة في تسجيل الأهداف بفضل قوتهما الهجومية العالية، بينما ليدز يونايتد، بفضل أدائه القوي في الأسابيع الأخيرة، يمتلك القدرة على عدم الخسارة في مباراته خارج أرضه ضد هال سيتي."
+            "en": "Lider Arsenal will be productive against a Fulham side struggling with absences, while in-form Brentford will also score against a Coventry team in the relegation zone. Manchester United will also find the net at home.",
+            "es": "El líder Arsenal será productivo contra un Fulham que lucha con bajas, mientras que el Brentford, en forma, será productivo en su visita al Coventry, en zona de descenso; el Manchester United también marcará goles en casa.",
+            "de": "Der Tabellenführer Arsenal wird gegen ein ersatzgeschwächtes Fulham treffsicher sein, während das formstarke Brentford auswärts bei Coventry, das sich im Abstiegskampf befindet, ebenfalls viele Tore erzielen wird. Manchester United wird zu Hause ebenfalls Tore schießen.",
+            "fr": "Lider Arsenal sera productif face à un Fulham en difficulté, tandis que Brentford, en forme, le sera également sur le terrain de Coventry, en zone de relégation ; Manchester United marquera également à domicile.",
+            "it": "L'Arsenal capolista sarà prolifico contro un Fulham in difficoltà e privo di giocatori chiave, mentre il Brentford in forma manterrà la sua prolificità in trasferta contro il Coventry, in zona retrocessione; anche il Manchester United troverà il gol in casa.",
+            "pt": "O líder Arsenal terá um jogo produtivo contra o Fulham, que está lutando com desfalques, enquanto o Brentford, em boa forma, também será produtivo fora de casa contra o Coventry, que está na zona de rebaixamento; o Manchester United também marcará gols em casa.",
+            "ar": "سيظل أرسنال المتصدر فعالاً أمام فولهام الذي يعاني من الغيابات، وسيبقى برينتفورد المتألق فعالاً في ملعب كوفنتري الذي يصارع الهبوط؛ وسيسجل مانشستر يونايتد أهدافاً على أرضه أيضاً."
           },
           "secimler": [
             {
-              "mac_id": "bcbe960e6a5b39536305f784e72be6c9",
+              "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
               "lig": "soccer_epl",
-              "ev_sahibi": "Everton",
-              "deplasman": "Manchester City",
-              "baslama_utc": "2026-12-29T20:15:00Z",
+              "ev_sahibi": "Fulham",
+              "deplasman": "Arsenal",
+              "baslama_utc": "2026-12-30T19:30:00Z",
               "kod": "dep_gol",
-              "etiket": "Manchester City en az 1 gol atar",
-              "olasilik": 0.8663,
-              "skor": "0-0",
-              "tuttu": false
+              "etiket": "Arsenal en az 1 gol atar",
+              "olasilik": 0.8696,
+              "skor": null,
+              "tuttu": null
             },
             {
-              "mac_id": "f5387f42bf1e682bd490c4fd05c42f4b",
-              "lig": "soccer_portugal_primeira_liga",
-              "ev_sahibi": "Benfica",
-              "deplasman": "Sporting Lisbon",
-              "baslama_utc": "2026-12-29T20:45:00Z",
-              "kod": "ev_gol",
-              "etiket": "Benfica en az 1 gol atar",
-              "olasilik": 0.8647,
-              "skor": "3-1",
-              "tuttu": true
-            },
-            {
-              "mac_id": "11f8dde7b5944d106be79aee8c88f4db",
+              "mac_id": "59173e89b34c91bdb63264dfe7bc8d44",
               "lig": "soccer_epl",
-              "ev_sahibi": "Hull City",
-              "deplasman": "Leeds United",
-              "baslama_utc": "2026-12-29T19:30:00Z",
-              "kod": "X2",
-              "etiket": "Leeds United kazanır ya da maç berabere biter",
-              "olasilik": 0.7997,
-              "skor": "0-5",
-              "tuttu": true
+              "ev_sahibi": "Coventry City",
+              "deplasman": "Brentford",
+              "baslama_utc": "2026-12-30T19:30:00Z",
+              "kod": "dep_gol",
+              "etiket": "Brentford en az 1 gol atar",
+              "olasilik": 0.8541,
+              "skor": null,
+              "tuttu": null
+            },
+            {
+              "mac_id": "f75d58e41afc77de7f5e1fbf892a579d",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Manchester United",
+              "deplasman": "Sunderland",
+              "baslama_utc": "2026-12-30T19:30:00Z",
+              "kod": "ev_gol",
+              "etiket": "Manchester United en az 1 gol atar",
+              "olasilik": 0.868,
+              "skor": null,
+              "tuttu": null
             }
           ],
-          "tuttu": false,
-          "tutan": 2
+          "tuttu": null,
+          "tutan": 0
         },
         "dengeli": {
           "ad": "Dengeli",
-          "olasilik": 0.2668,
-          "mantik": "Tottenham ile Brighton maçında gol beklentisi öne çıkarken, Manchester City deplasmanda skorla birlikte avantajı korur; Benfica derbisinde tempolu bir oyun, Casa Pia mücadelesinde ise kontrollü yapı beklenir.",
+          "olasilik": 0.2049,
+          "mantik": "Eksikleri bulunan rakiplerine karşı Arsenal ve Chelsea sahadan puanla ayrılırken gollü maçlar izletir; Coventry-Brentford mücadelesinde iki ekip de skor üretir.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "In the Tottenham vs. Brighton match, goal expectations are high. Manchester City will maintain their advantage with goals in their away fixture. A fast-paced game is expected in the Benfica derby, while a controlled approach is anticipated in the Casa Pia match.",
-            "es": "En el partido entre Tottenham y Brighton, se espera una alta expectativa de goles, mientras que el Manchester City mantendrá la ventaja con goles a domicilio; se espera un juego de ritmo rápido en el derbi de Benfica y una estructura controlada en el partido contra Casa Pia.",
-            "de": "Beim Spiel Tottenham gegen Brighton wird mit vielen Toren gerechnet, während Manchester City auswärts mit einem Ergebnis die Oberhand behält. Im Derby von Benfica wird ein temporeiches Spiel erwartet, und im Spiel gegen Casa Pia eine kontrollierte Spielweise.",
-            "fr": "Pour le match entre Tottenham et Brighton, une attente de buts est privilégiée, tandis que Manchester City conservera son avantage à l'extérieur avec des buts ; un jeu rythmé est attendu dans le derby de Benfica, et une structure contrôlée dans le match contre Casa Pia.",
-            "it": "Nella partita tra Tottenham e Brighton, ci si aspetta un'alta aspettativa di gol, mentre il Manchester City manterrà il vantaggio con un punteggio in trasferta; ci si aspetta un gioco frenetico nel derby del Benfica e una struttura controllata nella sfida contro il Casa Pia.",
-            "pt": "Na partida entre Tottenham e Brighton, a expectativa de gols se destaca, enquanto o Manchester City mantém a vantagem com placar fora de casa; no clássico do Benfica, espera-se um jogo com ritmo acelerado, e na disputa contra o Casa Pia, uma estrutura controlada.",
-            "ar": "في مباراة توتنهام وبرايتون، يُتوقع أن تشهد المباراة تسجيل 3 أهداف أو أكثر، بينما يحافظ مانشستر سيتي على تقدمه في المباريات الخارجية مع تسجيل الأهداف. في ديربي بنفيكا، يُتوقع لعب إيقاعي، وفي مواجهة كاسا بيا، يُتوقع أداء متحكم فيه."
+            "en": "Arsenal and Chelsea secured points against their depleted opponents, delivering goal-filled matches; in the Coventry-Brentford clash, both teams found the net.",
+            "es": "Arsenal y Chelsea se llevan puntos de sus partidos contra rivales con ausencias, ofreciendo partidos con muchos goles; en el encuentro entre Coventry y Brentford, ambos equipos marcan.",
+            "de": "Arsenal und Chelsea trennten sich unentschieden gegen ihre geschwächten Gegner und lieferten torreiche Spiele; im Spiel zwischen Coventry und Brentford erzielten beide Teams Tore.",
+            "fr": "Face à des adversaires affaiblis, Arsenal et Chelsea repartent avec des points et offrent des matchs riches en buts ; lors de la rencontre Coventry-Brentford, les deux équipes marquent.",
+            "it": "Arsenal e Chelsea, con i loro avversari in difficoltà, lasciano il campo con punti e offrono partite ricche di gol; nella sfida tra Coventry e Brentford, entrambe le squadre segnano.",
+            "pt": "Arsenal e Chelsea saíram com pontos contra adversários com desfalques, proporcionando partidas com muitos gols; na disputa entre Coventry e Brentford, ambas as equipes marcaram.",
+            "ar": "في مواجهة خصومهم الذين يعانون من الغيابات، يخرج كل من أرسنال وتشيلسي بنقاط من الملعب ويقدمون مباريات مليئة بالأهداف؛ في مباراة كوفنتري وبرينتفورد، يسجل كلا الفريقين."
           },
           "secimler": [
             {
-              "mac_id": "7b8e9fbe2e01f6d226912da50200056b",
+              "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
               "lig": "soccer_epl",
-              "ev_sahibi": "Tottenham Hotspur",
-              "deplasman": "Brighton and Hove Albion",
-              "baslama_utc": "2026-12-29T19:30:00Z",
-              "kod": "ust15",
-              "etiket": "Maçta toplam 2 veya daha fazla gol olur",
-              "olasilik": 0.7625,
-              "skor": "1-1",
-              "tuttu": true
-            },
-            {
-              "mac_id": "bcbe960e6a5b39536305f784e72be6c9",
-              "lig": "soccer_epl",
-              "ev_sahibi": "Everton",
-              "deplasman": "Manchester City",
-              "baslama_utc": "2026-12-29T20:15:00Z",
+              "ev_sahibi": "Fulham",
+              "deplasman": "Arsenal",
+              "baslama_utc": "2026-12-30T19:30:00Z",
               "kod": "X2_ust15",
-              "etiket": "Manchester City kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-              "olasilik": 0.6683,
-              "skor": "0-0",
-              "tuttu": false
+              "etiket": "Arsenal kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.6842,
+              "skor": null,
+              "tuttu": null
             },
             {
-              "mac_id": "56324234c01b12331f7df6a9a8afcca7",
-              "lig": "soccer_portugal_primeira_liga",
-              "ev_sahibi": "Casa Pia",
-              "deplasman": "Famalicão",
-              "baslama_utc": "2026-12-29T18:45:00Z",
-              "kod": "alt35",
-              "etiket": "Maçta toplam en fazla 3 gol olur (0 ile 3 arası)",
-              "olasilik": 0.7656,
-              "skor": "2-2",
-              "tuttu": false
+              "mac_id": "59173e89b34c91bdb63264dfe7bc8d44",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Coventry City",
+              "deplasman": "Brentford",
+              "baslama_utc": "2026-12-30T19:30:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.6537,
+              "skor": null,
+              "tuttu": null
             },
             {
-              "mac_id": "f5387f42bf1e682bd490c4fd05c42f4b",
-              "lig": "soccer_portugal_primeira_liga",
-              "ev_sahibi": "Benfica",
-              "deplasman": "Sporting Lisbon",
-              "baslama_utc": "2026-12-29T20:45:00Z",
-              "kod": "ust",
-              "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.684,
-              "skor": "3-1",
-              "tuttu": true
+              "mac_id": "f75d58e41afc77de7f5e1fbf892a579d",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Manchester United",
+              "deplasman": "Sunderland",
+              "baslama_utc": "2026-12-30T19:30:00Z",
+              "kod": "1X_ust15",
+              "etiket": "Manchester United kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.6764,
+              "skor": null,
+              "tuttu": null
+            },
+            {
+              "mac_id": "9c2249676e25040a6e28e430b8067ed3",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Ipswich Town",
+              "deplasman": "Chelsea",
+              "baslama_utc": "2026-12-30T20:15:00Z",
+              "kod": "X2_ust15",
+              "etiket": "Chelsea kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.6772,
+              "skor": null,
+              "tuttu": null
             }
           ],
-          "tuttu": false,
-          "tutan": 2
+          "tuttu": null,
+          "tutan": 0
         },
         "cesur": {
           "ad": "Cesur",
-          "olasilik": 0.0503,
-          "mantik": "Manchester City ve Benfica hedeflerine galibiyetlerle yaklaşırken, Tottenham ve Casa Pia maçlarında hücum girişimleri toplam gol sayısını artırıp karşılıklı skor ihtimalini güçlendirir.",
+          "olasilik": 0.0431,
+          "mantik": "Brentford formsuz rakibini geçer; Chelsea ile Arsenal eksik rakiplerine karşı kazanırken toplamda ikişer gol aşılır, Palace ve United maçlarında karşılıklı goller beklenir.",
           "kaynak": "yapay_zeka",
           "mantik_ceviri": {
-            "en": "Manchester City and Benfica are approaching their goals with wins, while the attacking attempts in the Tottenham and Casa Pia matches increase the total goals and the probability of both teams scoring.",
-            "es": "Mientras Manchester City y Benfica se acercan a sus objetivos con victorias, los intentos ofensivos en los partidos de Tottenham y Casa Pia aumentan el número total de goles y fortalecen la probabilidad de que ambos equipos marquen.",
-            "de": "Manchester City und Benfica nähern sich ihren Zielen mit Siegen, während die Offensivbemühungen in den Spielen von Tottenham und Casa Pia die Gesamtzahl der Tore erhöhen und die Wahrscheinlichkeit von Toren auf beiden Seiten stärken.",
-            "fr": "Manchester City et Benfica se rapprochent de leurs objectifs avec des victoires, tandis que les tentatives offensives lors des matchs de Tottenham et Casa Pia augmentent le nombre total de buts et renforcent la probabilité de buts des deux côtés.",
-            "it": "Manchester City e Benfica si avvicinano alla vittoria, mentre i tentativi offensivi di Tottenham e Casa Pia aumentano il numero totale di gol e la probabilità di segnature da entrambe le parti.",
-            "pt": "Manchester City e Benfica se aproximam de seus objetivos com vitórias, enquanto as tentativas de ataque em Tottenham e Casa Pia aumentam o número total de gols e a probabilidade de placares com gols para ambos os lados.",
-            "ar": "بينما يقترب مانشستر سيتي وبنفيكا من أهدافهما بالانتصارات، فإن المحاولات الهجومية في مباراتي توتنهام وكاسا بيا تعزز احتمالية تسجيل 3 أهداف أو أكثر، وتزيد من احتمالية تسجيل كلا الفريقين."
+            "en": "Brentford to overcome their out-of-form opponent; Chelsea and Arsenal to win against weaker opponents with 3 or more goals in total, while both teams to score is expected in Palace and United matches.",
+            "es": "Brentford supera a su rival en mala forma; mientras que Chelsea y Arsenal ganan contra rivales mermados, se superan dos goles en total en ambos partidos, se esperan goles de ambos equipos en los partidos de Palace y United.",
+            "de": "Brentford schlägt seinen formschwachen Gegner; Chelsea und Arsenal gewinnen gegen ihre geschwächten Gegner, wobei bei beiden Spielen 3 oder mehr Tore erzielt werden. Bei den Spielen von Palace und United werden gegenseitige Treffer erwartet.",
+            "fr": "Brentford bat son adversaire en difficulté ; Chelsea et Arsenal s'imposent face à des adversaires incomplets, avec 3 ou plus de buts marqués au total, tandis que des buts des deux équipes sont attendus dans les matchs de Palace et United.",
+            "it": "Brentford supera un avversario in difficoltà; Chelsea e Arsenal vincono contro avversari indeboliti, con un totale di 2 gol in ciascuna partita, mentre si prevedono gol da entrambe le squadre nelle partite di Palace e United.",
+            "pt": "Brentford vence seu rival em má fase; Chelsea e Arsenal vencem seus adversários desfalcados, com um total de 2 ou mais gols em ambas as partidas, e gols de ambos os lados são esperados em Palace e United.",
+            "ar": "برينتفورد يتغلب على خصمه المتعثر؛ تشيلسي وأرسنال يفوزان على خصومهما الناقصين، مع تسجيل 3 أهداف أو أكثر في المباراتين، ومن المتوقع تسجيل أهداف متبادلة في مباراتي بالاس ومانشستر يونايتد."
           },
           "secimler": [
             {
-              "mac_id": "7b8e9fbe2e01f6d226912da50200056b",
+              "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
               "lig": "soccer_epl",
-              "ev_sahibi": "Tottenham Hotspur",
-              "deplasman": "Brighton and Hove Albion",
-              "baslama_utc": "2026-12-29T19:30:00Z",
-              "kod": "ust",
-              "etiket": "Maçta toplam 3 veya daha fazla gol olur",
-              "olasilik": 0.5891,
-              "skor": "1-1",
-              "tuttu": false
-            },
-            {
-              "mac_id": "11f8dde7b5944d106be79aee8c88f4db",
-              "lig": "soccer_epl",
-              "ev_sahibi": "Hull City",
-              "deplasman": "Leeds United",
-              "baslama_utc": "2026-12-29T19:30:00Z",
-              "kod": "kg_var",
-              "etiket": "İki takım da en az 1 gol atar",
-              "olasilik": 0.5305,
-              "skor": "0-5",
-              "tuttu": false
-            },
-            {
-              "mac_id": "bcbe960e6a5b39536305f784e72be6c9",
-              "lig": "soccer_epl",
-              "ev_sahibi": "Everton",
-              "deplasman": "Manchester City",
-              "baslama_utc": "2026-12-29T20:15:00Z",
+              "ev_sahibi": "Fulham",
+              "deplasman": "Arsenal",
+              "baslama_utc": "2026-12-30T19:30:00Z",
               "kod": "2_ust15",
-              "etiket": "Manchester City kazanır ve maçta toplam 2 veya daha fazla gol olur",
-              "olasilik": 0.5041,
-              "skor": "0-0",
-              "tuttu": false
+              "etiket": "Arsenal kazanır ve maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.5395,
+              "skor": null,
+              "tuttu": null
             },
             {
-              "mac_id": "56324234c01b12331f7df6a9a8afcca7",
-              "lig": "soccer_portugal_primeira_liga",
-              "ev_sahibi": "Casa Pia",
-              "deplasman": "Famalicão",
-              "baslama_utc": "2026-12-29T18:45:00Z",
+              "mac_id": "614e16c3fea8e90c03ccb61f5f66eea7",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Crystal Palace",
+              "deplasman": "Bournemouth",
+              "baslama_utc": "2026-12-30T19:30:00Z",
+              "kod": "kg_ust",
+              "etiket": "İki takım da en az 1 gol atar ve maçta toplam 3 veya daha fazla gol olur",
+              "olasilik": 0.4741,
+              "skor": null,
+              "tuttu": null
+            },
+            {
+              "mac_id": "59173e89b34c91bdb63264dfe7bc8d44",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Coventry City",
+              "deplasman": "Brentford",
+              "baslama_utc": "2026-12-30T19:30:00Z",
+              "kod": "2",
+              "etiket": "Brentford kazanır",
+              "olasilik": 0.5476,
+              "skor": null,
+              "tuttu": null
+            },
+            {
+              "mac_id": "f75d58e41afc77de7f5e1fbf892a579d",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Manchester United",
+              "deplasman": "Sunderland",
+              "baslama_utc": "2026-12-30T19:30:00Z",
               "kod": "kg_var",
               "etiket": "İki takım da en az 1 gol atar",
-              "olasilik": 0.5578,
-              "skor": "2-2",
-              "tuttu": true
+              "olasilik": 0.5962,
+              "skor": null,
+              "tuttu": null
             },
             {
-              "mac_id": "f5387f42bf1e682bd490c4fd05c42f4b",
-              "lig": "soccer_portugal_primeira_liga",
-              "ev_sahibi": "Benfica",
-              "deplasman": "Sporting Lisbon",
-              "baslama_utc": "2026-12-29T20:45:00Z",
-              "kod": "1",
-              "etiket": "Benfica kazanır",
-              "olasilik": 0.5728,
-              "skor": "3-1",
-              "tuttu": true
+              "mac_id": "9c2249676e25040a6e28e430b8067ed3",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Ipswich Town",
+              "deplasman": "Chelsea",
+              "baslama_utc": "2026-12-30T20:15:00Z",
+              "kod": "2_ust15",
+              "etiket": "Chelsea kazanır ve maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.5156,
+              "skor": null,
+              "tuttu": null
             }
           ],
-          "tuttu": false,
-          "tutan": 2
+          "tuttu": null,
+          "tutan": 0
         }
       }
     },
