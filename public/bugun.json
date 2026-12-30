@@ -1,6 +1,6 @@
 {
-  "guncelleme_utc": "2026-12-30T14:30:48Z",
-  "mac_sayisi": 13,
+  "guncelleme_utc": "2026-12-30T17:30:59Z",
+  "mac_sayisi": 14,
   "maclar": [
     {
       "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
@@ -2292,6 +2292,115 @@
             "atilan": 0,
             "yenilen": 0,
             "ust25": 0
+          }
+        }
+      },
+      "hareket": null,
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "2187e3c5549d38c194f610bb4bdabc42",
+      "lig": "soccer_saudi_arabia_pro_league",
+      "ev_sahibi": "Al-Nassr",
+      "deplasman": "Al-Hilal",
+      "baslama_utc": "2027-01-01T16:30:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-16",
+              "lig": "soccer_saudi_arabia_pro_league",
+              "rakip": "Al-Fayha",
+              "ic_saha": false,
+              "atilan": 4,
+              "yenilen": 2,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 4,
+            "yenilen": 2,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 4,
+            "yenilen": 2,
+            "ust25": 1
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-21",
+              "lig": "soccer_saudi_arabia_pro_league",
+              "rakip": "Al-Riyadh",
+              "ic_saha": false,
+              "atilan": 4,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-17",
+              "lig": "soccer_saudi_arabia_pro_league",
+              "rakip": "Abha Club",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 2,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 5,
+            "yenilen": 0,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 4,
+            "yenilen": 0,
+            "ust25": 1
           }
         }
       },
