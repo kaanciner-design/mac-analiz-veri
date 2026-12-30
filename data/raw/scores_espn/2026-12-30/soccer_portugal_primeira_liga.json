@@ -1,0 +1,34 @@
+{
+  "fetched_at_utc": "2026-12-30T05:37:28Z",
+  "league": "soccer_portugal_primeira_liga",
+  "endpoint": "espn/por.1/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-29"
+    ]
+  },
+  "response": [
+    {
+      "id": "f5387f42bf1e682bd490c4fd05c42f4b",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "commence_time": "2026-12-29T20:45:00Z",
+      "completed": true,
+      "home_team": "Benfica",
+      "away_team": "Sporting Lisbon",
+      "scores": [
+        {
+          "name": "Benfica",
+          "score": "3"
+        },
+        {
+          "name": "Sporting Lisbon",
+          "score": "1"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401885350",
+      "espn_mac": "Benfica - Sporting CP",
+      "espn_benzerlik": 0.85
+    }
+  ]
+}

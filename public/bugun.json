@@ -1,428 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-29T22:30:46Z",
-  "mac_sayisi": 10,
+  "guncelleme_utc": "2026-12-30T05:37:26Z",
+  "mac_sayisi": 11,
   "maclar": [
-    {
-      "mac_id": "bcbe960e6a5b39536305f784e72be6c9",
-      "lig": "soccer_epl",
-      "ev_sahibi": "Everton",
-      "deplasman": "Manchester City",
-      "baslama_utc": "2026-12-29T20:15:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.1809,
-        "X": 0.2246,
-        "2": 0.5945
-      },
-      "tahmin": "2",
-      "guven": 0.3699,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5895,
-          "alt": 0.4105
-        },
-        "tahmin": "ust",
-        "guven": 0.179,
-        "kaynak_sayisi": 13
-      },
-      "ai_metin": "Manchester City, Everton deplasmanında %59 olasılıkla kazanmaya en yakın takım ve bu, ligin açık farkla en belirgin favorilerinden biri. Everton'ın ev sahibi olması ve son beş maçta 3 mağlubiyet alması durumu zorlaştırıyor, ama City'nin lidere 4 puan uzaklıkta olması ve son beş maçta 13 gol atması da yüksek motivasyona işaret ediyor. Bu maç güçlü tahmin listesinde çünkü favorinin olasılığı rakibinden belirgin biçimde yüksek.",
-      "ai_metinler": {
-        "en": "Manchester City is the most likely team to win at Everton's home ground with a 59% probability, making them one of the league's clear favorites. Everton's home advantage and three losses in their last five matches make things difficult, but City's position 4 points behind the leader and their 13 goals in the last five matches indicate high motivation. This match is on the strong prediction list because the favorite's probability is significantly higher than their opponent's.",
-        "es": "Manchester City es el equipo con mayor probabilidad de ganar en casa del Everton, con un 59%, y es uno de los claros favoritos de la liga. Que Everton juegue en casa y haya sufrido 3 derrotas en sus últimos cinco partidos complica la situación, pero que City esté a 4 puntos del líder y haya marcado 13 goles en sus últimos cinco partidos también indica una alta motivación. Este partido está en la lista de predicciones fuertes porque la probabilidad del favorito es significativamente mayor que la de su rival.",
-        "de": "Manchester City ist mit einer Wahrscheinlichkeit von 59% der wahrscheinlichste Sieger bei Everton und damit einer der klaren Favoriten der Liga. Die Tatsache, dass Everton Heimrecht hat und in den letzten fünf Spielen 3 Niederlagen erlitten hat, erschwert die Situation, aber Citys 4 Punkte Rückstand auf den Tabellenführer und die 13 erzielten Tore in den letzten fünf Spielen deuten auf hohe Motivation hin. Dieses Spiel steht auf der Liste der starken Vorhersagen, da die Wahrscheinlichkeit für den Favoriten deutlich höher ist als für den Gegner.",
-        "fr": "Manchester City est l'équipe la plus susceptible de gagner à l'extérieur contre Everton, avec une probabilité de 59 %, ce qui en fait l'un des grands favoris du championnat. Le fait qu'Everton joue à domicile et ait subi 3 défaites lors de ses cinq derniers matchs complique la situation, mais le fait que City soit à 4 points du leader et ait marqué 13 buts lors de ses cinq derniers matchs indique également une forte motivation. Ce match figure sur la liste des prévisions solides car la probabilité du favori est nettement plus élevée que celle de son adversaire.",
-        "it": "Manchester City è la squadra più probabile a vincere in trasferta contro l'Everton, con una probabilità del 59%, confermandosi uno dei favoriti più evidenti del campionato. La situazione è resa più difficile dal fatto che l'Everton gioca in casa e ha subito 3 sconfitte nelle ultime cinque partite, ma il fatto che il City sia a 4 punti dalla vetta e abbia segnato 13 gol nelle ultime cinque partite indica anche un'alta motivazione. Questa partita è nella lista delle previsioni più forti perché la probabilità del favorito è nettamente superiore a quella dell'avversario.",
-        "pt": "O Manchester City é o time com maior probabilidade de vencer fora de casa contra o Everton, com 59% de chance, e é um dos favoritos claros da liga. O fato de o Everton jogar em casa e ter sofrido 3 derrotas nos últimos cinco jogos torna a situação desafiadora, mas o City estar a 4 pontos do líder e ter marcado 13 gols nos últimos cinco jogos indica alta motivação. Esta partida está na lista de prognósticos fortes porque a probabilidade do favorito é significativamente maior que a do adversário.",
-        "ar": "مانشستر سيتي هو الفريق الأقرب للفوز خارج أرضه ضد إيفرتون باحتمالية 59%، وهذا يجعله أحد المرشحين الواضحين في الدوري. حقيقة أن إيفرتون يلعب على أرضه وقد خسر 3 مباريات في آخر خمس مباريات تجعل الأمور صعبة، لكن حقيقة أن سيتي يتخلف عن المتصدر بفارق 4 نقاط وسجل 13 هدفًا في آخر خمس مباريات تشير إلى دافع قوي. هذه المباراة ضمن قائمة التوقعات القوية لأن احتمالية فوز المرشح أعلى بكثير من احتمالية فوز خصمه."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-26",
-              "lig": "soccer_epl",
-              "rakip": "Sunderland",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-20",
-              "lig": "soccer_epl",
-              "rakip": "Nottingham Forest",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "soccer_england_efl_cup",
-              "rakip": "Fleetwood Town",
-              "ic_saha": false,
-              "atilan": 4,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "soccer_epl",
-              "rakip": "Brighton and Hove Albion",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_epl",
-              "rakip": "Fulham",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 8,
-            "yenilen": 8,
-            "ust25": 4
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 6,
-            "yenilen": 8,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 4,
-            "atilan": 7,
-            "yenilen": 10,
-            "ust25": 5
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-26",
-              "lig": "soccer_epl",
-              "rakip": "Newcastle United",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-19",
-              "lig": "soccer_epl",
-              "rakip": "Hull City",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-15",
-              "lig": "soccer_england_efl_cup",
-              "rakip": "Bradford City",
-              "ic_saha": true,
-              "atilan": 5,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_epl",
-              "rakip": "Chelsea",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 3,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-08",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Barcelona",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 13,
-            "yenilen": 7,
-            "ust25": 5
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 2,
-            "maglubiyet": 0,
-            "atilan": 14,
-            "yenilen": 6,
-            "ust25": 4
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 7,
-            "yenilen": 9,
-            "ust25": 4
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-24T12:44:31Z",
-        "son_utc": "2026-12-29T05:37:29Z",
-        "ilk": {
-          "1": 0.1932,
-          "X": 0.2294,
-          "2": 0.5774
-        },
-        "son": {
-          "1": 0.1744,
-          "X": 0.2212,
-          "2": 0.6044
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 13,
-          "puan": 19,
-          "kalan_mac": 20,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 2,
-          "puan": 35,
-          "kalan_mac": 20,
-          "durum": "sampiyonluk_yarisi"
-        }
-      },
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": true
-    },
-    {
-      "mac_id": "f5387f42bf1e682bd490c4fd05c42f4b",
-      "lig": "soccer_portugal_primeira_liga",
-      "ev_sahibi": "Benfica",
-      "deplasman": "Sporting Lisbon",
-      "baslama_utc": "2026-12-29T20:45:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.5654,
-        "X": 0.2298,
-        "2": 0.2048
-      },
-      "tahmin": "1",
-      "guven": 0.3356,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.6107,
-          "alt": 0.3893
-        },
-        "tahmin": "ust",
-        "guven": 0.2214,
-        "kaynak_sayisi": 6
-      },
-      "ai_metin": "Benfica, ev sahibi olarak belirgin biçimde önde: kazanma olasılığı %57, Sporting Lisbon'un %20 olması ise farkın net olduğunu gösteriyor. Benfica'nın son üç maçta üç galibiyet alıp 14 gol atması, Sporting'in deplasmandaki sınırlı performansıyla birleşince ev sahibinin üstünlüğü daha da anlamlı hale geliyor. Maç, güçlü tahmin listesine favorinin olasılığının rakibinden belirgin yüksek olması nedeniyle alındı.",
-      "ai_metinler": {
-        "en": "Benfica is the clear favorite at home, with a probability of winning at 57%, while Sporting Lisbon's probability stands at 20%, indicating a significant difference. Benfica's recent form, with three wins and 14 goals scored in their last three matches, combined with Sporting's limited performance away from home, further emphasizes the home team's advantage. The match has been included in the strong prediction list due to the favorite's significantly higher probability compared to their opponent.",
-        "es": "Benfica es claramente favorito como local: su probabilidad de ganar es del 57%, mientras que la de Sporting de Lisboa es del 20%, lo que demuestra una clara diferencia. Las tres victorias de Benfica en sus últimos tres partidos, con 14 goles anotados, combinadas con el rendimiento limitado de Sporting como visitante, hacen que la superioridad del equipo local sea aún más significativa. El partido se incluyó en la lista de predicciones fuertes debido a la probabilidad significativamente mayor del favorito en comparación con su rival.",
-        "de": "Benfica ist als Heimmannschaft klarer Favorit: Die Gewinnwahrscheinlichkeit liegt bei 57 %, während Sporting Lissabon bei 20 % liegt, was den deutlichen Unterschied unterstreicht. Benficas drei Siege in den letzten drei Spielen und 14 erzielte Tore, kombiniert mit Sportings begrenzter Leistung auswärts, machen die Überlegenheit des Heimteams noch bedeutsamer. Das Spiel wurde aufgrund der deutlich höheren Wahrscheinlichkeit des Favoriten im Vergleich zum Gegner in die Liste der starken Prognosen aufgenommen.",
-        "fr": "Benfica, en tant que club à domicile, est clairement favori : sa probabilité de victoire est de 57 %, tandis que celle du Sporting Lisbon n'est que de 20 %, ce qui souligne un écart significatif. Les trois victoires de Benfica lors de ses trois derniers matchs, avec 14 buts marqués, combinées à la performance limitée du Sporting à l'extérieur, rendent la supériorité de l'équipe à domicile encore plus évidente. Le match a été inclus dans la liste des prévisions solides en raison de la probabilité nettement plus élevée du favori par rapport à son adversaire.",
-        "it": "Benfica nettamente favorita in casa: la probabilità di vittoria è del 57%, mentre quella dello Sporting Lisbon è del 20%, a dimostrazione di un netto divario. Le tre vittorie consecutive del Benfica nelle ultime tre partite, con 14 gol segnati, unite alle limitate prestazioni esterne dello Sporting, rendono il vantaggio casalingo ancora più significativo. La partita è stata inclusa nella lista delle previsioni più probabili a causa dell'alta probabilità del favorito rispetto all'avversario.",
-        "pt": "Benfica, como mandante, está claramente à frente: a probabilidade de vitória é de 57%, enquanto a do Sporting Lisbon é de 20%, o que demonstra uma diferença clara. As três vitórias do Benfica nos últimos três jogos, com 14 gols marcados, combinadas com o desempenho limitado do Sporting fora de casa, tornam a superioridade do mandante ainda mais significativa. A partida foi incluída na lista de prognósticos fortes devido à probabilidade significativamente maior do favorito em relação ao seu adversário.",
-        "ar": "بنفيكا يتفوق بوضوح كفريق مستضيف: احتمالية فوزه 57%، بينما احتمالية سبورتينغ لشبونة 20%، مما يشير إلى فرق واضح. ثلاثة انتصارات لبنفيكا في آخر ثلاث مباريات وتسجيله 14 هدفًا، بالإضافة إلى أداء سبورتينغ المحدود خارج أرضه، يجعل تفوق الفريق المستضيف أكثر أهمية. تم إدراج المباراة في قائمة التوقعات القوية نظرًا لارتفاع احتمالية الفريق المفضل بشكل ملحوظ مقارنة بمنافسه."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-21",
-              "lig": "soccer_portugal_primeira_liga",
-              "rakip": "Rio Ave FC",
-              "ic_saha": false,
-              "atilan": 5,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-14",
-              "lig": "soccer_portugal_primeira_liga",
-              "rakip": "Braga",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-10",
-              "lig": "soccer_uefa_europa_league",
-              "rakip": "OFI Crete",
-              "ic_saha": true,
-              "atilan": 6,
-              "yenilen": 1,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 3,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 14,
-            "yenilen": 5,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 9,
-            "yenilen": 3,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 5,
-            "yenilen": 2,
-            "ust25": 1
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "soccer_portugal_primeira_liga",
-              "rakip": "Estoril",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-08",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "AS Roma",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-25",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Manchester United",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-03",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Shakhtar Donetsk",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-10-21",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "LASK",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 3,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 8,
-            "yenilen": 6,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 7,
-            "yenilen": 6,
-            "ust25": 3
-          },
-          "deplasman": {
-            "mac": 3,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 3,
-            "yenilen": 0,
-            "ust25": 0
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-25T21:17:01Z",
-        "son_utc": "2026-12-29T05:37:29Z",
-        "ilk": {
-          "1": 0.5673,
-          "X": 0.2284,
-          "2": 0.2043
-        },
-        "son": {
-          "1": 0.6,
-          "X": 0.2221,
-          "2": 0.1779
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "dd26c58d8d16d61459d2f466db206ed5",
       "lig": "soccer_epl",
@@ -613,16 +192,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-24T12:44:31Z",
-        "son_utc": "2026-12-29T05:37:29Z",
+        "son_utc": "2026-12-30T05:37:28Z",
         "ilk": {
           "1": 0.1622,
           "X": 0.2285,
           "2": 0.6092
         },
         "son": {
-          "1": 0.1347,
-          "X": 0.2111,
-          "2": 0.6542
+          "1": 0.1361,
+          "X": 0.2219,
+          "2": 0.642
         }
       },
       "baglam": {
@@ -839,16 +418,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-24T12:44:31Z",
-        "son_utc": "2026-12-29T05:37:29Z",
+        "son_utc": "2026-12-30T05:37:28Z",
         "ilk": {
           "1": 0.2537,
           "X": 0.2532,
           "2": 0.4931
         },
         "son": {
-          "1": 0.2671,
-          "X": 0.2576,
-          "2": 0.4752
+          "1": 0.2498,
+          "X": 0.2609,
+          "2": 0.4894
         }
       },
       "baglam": {
@@ -1065,16 +644,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-24T12:44:31Z",
-        "son_utc": "2026-12-29T05:37:29Z",
+        "son_utc": "2026-12-30T05:37:28Z",
         "ilk": {
           "1": 0.2345,
           "X": 0.2396,
           "2": 0.5259
         },
         "son": {
-          "1": 0.2171,
-          "X": 0.2352,
-          "2": 0.5476
+          "1": 0.2063,
+          "X": 0.2326,
+          "2": 0.5611
         }
       },
       "baglam": {
@@ -1291,16 +870,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-24T12:44:31Z",
-        "son_utc": "2026-12-29T05:37:29Z",
+        "son_utc": "2026-12-30T05:37:28Z",
         "ilk": {
           "1": 0.5908,
           "X": 0.2347,
           "2": 0.1745
         },
         "son": {
-          "1": 0.62,
-          "X": 0.215,
-          "2": 0.1649
+          "1": 0.6134,
+          "X": 0.2195,
+          "2": 0.1671
         }
       },
       "baglam": {
@@ -1517,16 +1096,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-24T12:44:31Z",
-        "son_utc": "2026-12-29T05:37:29Z",
+        "son_utc": "2026-12-30T05:37:28Z",
         "ilk": {
           "1": 0.4513,
           "X": 0.2682,
           "2": 0.2805
         },
         "son": {
-          "1": 0.4546,
-          "X": 0.2738,
-          "2": 0.2715
+          "1": 0.4589,
+          "X": 0.2751,
+          "2": 0.266
         }
       },
       "baglam": {
@@ -1734,16 +1313,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-24T12:44:31Z",
-        "son_utc": "2026-12-29T05:37:29Z",
+        "son_utc": "2026-12-30T05:37:28Z",
         "ilk": {
           "1": 0.3511,
           "X": 0.247,
           "2": 0.4019
         },
         "son": {
-          "1": 0.3692,
-          "X": 0.2483,
-          "2": 0.3824
+          "1": 0.3808,
+          "X": 0.2517,
+          "2": 0.3674
         }
       },
       "baglam": {
@@ -1960,16 +1539,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-24T12:44:31Z",
-        "son_utc": "2026-12-29T05:37:29Z",
+        "son_utc": "2026-12-30T05:37:28Z",
         "ilk": {
           "1": 0.2043,
           "X": 0.2257,
           "2": 0.5701
         },
         "son": {
-          "1": 0.1771,
-          "X": 0.2172,
-          "2": 0.6057
+          "1": 0.1825,
+          "X": 0.2359,
+          "2": 0.5816
         }
       },
       "baglam": {
@@ -2114,16 +1693,16 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-25T21:17:01Z",
-        "son_utc": "2026-12-29T05:37:29Z",
+        "son_utc": "2026-12-30T05:37:28Z",
         "ilk": {
           "1": 0.3569,
           "X": 0.2839,
           "2": 0.3592
         },
         "son": {
-          "1": 0.3658,
-          "X": 0.2864,
-          "2": 0.3478
+          "1": 0.3691,
+          "X": 0.2863,
+          "2": 0.3446
         }
       },
       "baglam": null,
@@ -2136,6 +1715,390 @@
         "surpriz_ihtimali": null
       },
       "ucretsiz": false
+    },
+    {
+      "mac_id": "f7f562bed8d43042b53c0fab117a9f23",
+      "lig": "soccer_saudi_arabia_pro_league",
+      "ev_sahibi": "Al-Ettifaq",
+      "deplasman": "Al-Fayha",
+      "baslama_utc": "2026-12-31T13:10:00Z",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4954,
+        "X": 0.2554,
+        "2": 0.2493
+      },
+      "tahmin": "1",
+      "guven": 0.24,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.557,
+          "alt": 0.443
+        },
+        "tahmin": "ust",
+        "guven": 0.114,
+        "kaynak_sayisi": 6
+      },
+      "ai_metin": "Al-Ettifaq evinde Al-Fayha'ya karşı %50 olasılıkla önde görünüyor, ancak fark belirgin değil: beraberlik %26, Al-Fayha'nın galibiyeti %25. Gol beklentisi de dengeli; 3 veya daha fazla gol %56 ihtimalle, en fazla 2 gol %44 ihtimalle. Bu maç güçlü tahmin listesinde yer almıyor çünkü favori ile rakibi arasındaki olasılık farkı yeterince büyük değil.",
+      "ai_metinler": {
+        "en": "Al-Ettifaq is seen as having a 50% probability of leading at home against Al-Fayha, but the difference is not significant: a draw has a 26% probability, and Al-Fayha winning has a 25% probability. Goal expectation is also balanced; there is a 56% probability of 3 or more goals, and a 44% probability of at most 2 goals. This match is not on the strong prediction list because the probability difference between the favorite and their opponent is not large enough.",
+        "es": "Al-Ettifaq parece tener una probabilidad del 50% de estar por delante en casa contra Al-Fayha, pero la diferencia no es clara: un empate tiene una probabilidad del 26% y una victoria de Al-Fayha del 25%. La expectativa de goles también está equilibrada; hay una probabilidad del 56% de que haya 3 o más goles y una probabilidad del 44% de que haya como máximo 2 goles. Este partido no se encuentra en la lista de predicciones fuertes porque la diferencia de probabilidad entre el favorito y su oponente no es lo suficientemente grande.",
+        "de": "Al-Ettifaq scheint mit einer Wahrscheinlichkeit von 50% zu Hause gegen Al-Fayha die Nase vorn zu haben, aber der Unterschied ist nicht groß: 26% für ein Unentschieden, 25% für einen Sieg von Al-Fayha. Die Torerwartung ist ebenfalls ausgeglichen; 3 oder mehr Tore mit einer Wahrscheinlichkeit von 56%, höchstens 2 Tore mit einer Wahrscheinlichkeit von 44%. Dieses Spiel steht nicht auf der Liste der starken Vorhersagen, da der Wahrscheinlichkeitsunterschied zwischen dem Favoriten und seinem Gegner nicht groß genug ist.",
+        "fr": "Al-Ettifaq semble avoir une probabilité de 50 % de prendre l'avantage à domicile contre Al-Fayha, mais la différence n'est pas marquée : match nul à 26 %, victoire d'Al-Fayha à 25 %. Les attentes de buts sont également équilibrées ; 3 buts ou plus ont une probabilité de 56 %, tandis qu'au plus 2 buts ont une probabilité de 44 %. Ce match ne figure pas dans la liste des prévisions solides car la différence de probabilité entre le favori et son adversaire n'est pas suffisamment importante.",
+        "it": "Al-Ettifaq appare favorito in casa contro Al-Fayha con una probabilità del 50%, ma il divario non è netto: il pareggio ha una probabilità del 26% e la vittoria di Al-Fayha del 25%. Anche le aspettative sui gol sono equilibrate; c'è una probabilità del 56% di segnare 3 o più gol e una probabilità del 44% di segnare al massimo 2 gol. Questa partita non è presente nella lista delle previsioni più forti perché la differenza di probabilità tra la squadra favorita e l'avversaria non è sufficientemente ampia.",
+        "pt": "Al-Ettifaq parece estar em vantagem em casa contra o Al-Fayha com uma probabilidade de 50%, mas a diferença não é clara: empate tem 26% de probabilidade e vitória do Al-Fayha tem 25%. A expectativa de gols também está equilibrada; 3 ou mais gols têm 56% de probabilidade, e no máximo 2 gols têm 44% de probabilidade. Este jogo não está na lista de prognósticos fortes porque a diferença de probabilidade entre o favorito e o adversário não é grande o suficiente.",
+        "ar": "يبدو أن الاتفاق في وضع أفضل بنسبة 50% ضد الفيحاء على أرضه، لكن الفارق ليس كبيرًا: التعادل بنسبة 26%، وفوز الفيحاء بنسبة 25%. توقعات الأهداف متوازنة أيضًا؛ احتمالية 3 أهداف أو أكثر هي 56%، واحتمالية هدفين أو أقل هي 44%. هذه المباراة لا تندرج ضمن قائمة التوقعات القوية لأن فارق الاحتمالية بين الفريق المفضل ومنافسه ليس كبيرًا بما يكفي."
+      },
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-15",
+              "lig": "soccer_saudi_arabia_pro_league",
+              "rakip": "Al-Ahli",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 3,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 1,
+            "yenilen": 3,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 1,
+            "yenilen": 3,
+            "ust25": 1
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-16",
+              "lig": "soccer_saudi_arabia_pro_league",
+              "rakip": "Al-Nassr",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 4,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 2,
+            "yenilen": 4,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 2,
+            "yenilen": 4,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          }
+        }
+      },
+      "hareket": null,
+      "baglam": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "dc5c1f7c4ce632bb40e429bbfd4518cc",
+      "lig": "soccer_saudi_arabia_pro_league",
+      "ev_sahibi": "Al-Kholood",
+      "deplasman": "Al-Hazem",
+      "baslama_utc": "2026-12-31T15:10:00Z",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4647,
+        "X": 0.2592,
+        "2": 0.2761
+      },
+      "tahmin": "1",
+      "guven": 0.1886,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5549,
+          "alt": 0.4451
+        },
+        "tahmin": "ust",
+        "guven": 0.1098,
+        "kaynak_sayisi": 6
+      },
+      "ai_metin": "Al-Kholood ev sahibi olarak önde görünüyor ancak belirgin bir üstünlük yok: ev sahibinin kazanma olasılığı %46, Al-Hazem'in %28, beraberliğin %26. Maçın üç ve üzeri golle bitme olasılığı %55 olarak öne çıkıyor. Bu maç güçlü tahmin listesinde yer almıyor, çünkü favorinin rakibine karşı olasılık farkı bu listeye girmek için yeterince büyük değil.",
+      "ai_metinler": {
+        "en": "Al-Kholood appears to have the edge as the home team, but there's no clear dominance: the probability of a home win is 46%, Al-Hazem's is 28%, and a draw is 26%. The probability of the match ending with 3 or more goals stands out at 55%. This match is not on the strong prediction list because the probability difference between the favorite and their opponent is not large enough to be included.",
+        "es": "Al-Kholood parece tener ventaja como local, pero no hay una superioridad clara: la probabilidad de que gane el equipo local es del 46%, la de Al-Hazem es del 28% y la de empate es del 26%. La probabilidad de que el partido termine con 3 o más goles es del 55%. Este partido no se encuentra en la lista de predicciones fuertes, ya que la diferencia de probabilidad del favorito contra su rival no es lo suficientemente grande para entrar en esta lista.",
+        "de": "Al-Kholood scheint als Heimmannschaft im Vorteil zu sein, aber es gibt keinen klaren Favoriten: Die Wahrscheinlichkeit für einen Heimsieg liegt bei 46 %, für Al-Hazem bei 28 % und für ein Unentschieden bei 26 %. Die Wahrscheinlichkeit, dass das Spiel 3 oder mehr Tore bringt, liegt bei 55 %. Dieses Spiel steht nicht auf der Liste der starken Prognosen, da der Wahrscheinlichkeitsunterschied des Favoriten gegenüber seinem Gegner nicht groß genug ist, um auf diese Liste zu kommen.",
+        "fr": "Al-Kholood semble avoir l'avantage à domicile, mais sans domination claire : la probabilité de victoire d'Al-Kholood est de 46 %, celle d'Al-Hazem de 28 %, et le match nul de 26 %. La probabilité que le match se termine avec 3 buts ou plus est de 55 %. Ce match ne figure pas dans la liste des prédictions fortes, car la différence de probabilité du favori face à son adversaire n'est pas suffisamment importante pour y figurer.",
+        "it": "Al-Kholood appare favorito in casa, ma senza un netto predominio: la probabilità di vittoria per la squadra di casa è del 46%, per Al-Hazem del 28% e per il pareggio del 26%. La probabilità che la partita si concluda con 3 o più gol è del 55%. Questa partita non rientra nella lista delle previsioni forti, poiché la differenza di probabilità tra il favorito e l'avversario non è sufficientemente ampia per essere inclusa in tale lista.",
+        "pt": "Al-Kholood parece ter vantagem como mandante, mas não há uma superioridade clara: a probabilidade de vitória do mandante é de 46%, a de Al-Hazem é de 28% e a de empate é de 26%. A probabilidade de a partida terminar com 3 ou mais gols é de 55%. Esta partida não está na lista de prognósticos fortes, pois a diferença de probabilidade do favorito contra o adversário não é grande o suficiente para entrar nesta lista.",
+        "ar": "يبدو أن الخلود متقدم كمستضيف ولكن لا يوجد تفوق واضح: احتمالية فوز المستضيف هي 46%، واحتمالية فوز الحزم هي 28%، واحتمالية التعادل هي 26%. احتمالية انتهاء المباراة بثلاثة أهداف أو أكثر تبرز بنسبة 55%. هذه المباراة ليست ضمن قائمة التوقعات القوية، لأن فارق الاحتمالية بين الفريق المفضل ومنافسه ليس كبيراً بما يكفي للدخول في هذه القائمة."
+      },
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-16",
+              "lig": "soccer_saudi_arabia_pro_league",
+              "rakip": "Al-Fateh",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 2,
+            "yenilen": 1,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 2,
+            "yenilen": 1,
+            "ust25": 1
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-15",
+              "lig": "soccer_saudi_arabia_pro_league",
+              "rakip": "Al-Qadsiah",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 6,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 1,
+            "yenilen": 6,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 1,
+            "yenilen": 6,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          }
+        }
+      },
+      "hareket": null,
+      "baglam": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "fa8c1cc558cd781c039dcc755a0e91ae",
+      "lig": "soccer_saudi_arabia_pro_league",
+      "ev_sahibi": "Al-Ittihad",
+      "deplasman": "Al-Taawoun",
+      "baslama_utc": "2026-12-31T17:00:00Z",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6229,
+        "X": 0.2142,
+        "2": 0.1629
+      },
+      "tahmin": "1",
+      "guven": 0.4087,
+      "alt_ust": null,
+      "ai_metin": "Al-Ittihad, sahasında Al-Taawoun karşısında belirgin biçimde önde görünüyor; olasılıklar ev sahibinin galibiyetine %62, berabere kalmaya %21 ve konuk takımın kazanmasına %16 şans tanıyor. Ancak 11 veri kaynağı arasındaki görüş farkı nedeniyle sonuç hakkında belirsizlik normalin üzerinde. Bu maç güçlü tahmin listesinde yer alıyor, çünkü favorinin olasılığı rakibinden belirgin biçimde yüksek ve geçmişte bu güven düzeyindeki tahminlerimiz benzer ihtimalle tuttu.",
+      "ai_metinler": {
+        "en": "Al-Ittihad looks significantly favored at home against Al-Taawoun, with probabilities suggesting a 62% chance for a home win, 21% for a draw, and 16% for an away victory. However, there is above-average uncertainty regarding the outcome due to differing opinions across 11 data sources. This match is featured on our strong prediction list because the favorite's probability is considerably higher than their opponent's, and our predictions at this confidence level have been accurate in the past with similar probabilities.",
+        "es": "Al-Ittihad parece claramente favorito en casa contra Al-Taawoun; las probabilidades otorgan un 62% de probabilidad a la victoria local, un 21% al empate y un 16% a la victoria visitante. Sin embargo, la incertidumbre sobre el resultado es superior a la normal debido a la divergencia de opiniones entre 11 fuentes de datos. Este partido se encuentra en la lista de predicciones fuertes, ya que la probabilidad del favorito es significativamente mayor que la de su oponente y nuestras predicciones con este nivel de confianza han sido acertadas en el pasado con probabilidades similares.",
+        "de": "Al-Ittihad scheint zu Hause gegen Al-Taawoun deutlich im Vorteil zu sein; die Wahrscheinlichkeiten liegen bei 62% für einen Heimsieg, 21% für ein Unentschieden und 16% für einen Auswärtssieg. Aufgrund von Meinungsverschiedenheiten zwischen 11 Datenquellen ist die Unsicherheit über das Ergebnis jedoch höher als normal. Dieses Spiel steht auf der Liste der starken Prognosen, da die Wahrscheinlichkeit für den Favoriten deutlich höher ist als für seinen Gegner, und unsere Prognosen mit diesem Vertrauensniveau waren in der Vergangenheit mit ähnlicher Wahrscheinlichkeit erfolgreich.",
+        "fr": "Al-Ittihad semble clairement favori à domicile contre Al-Taawoun ; les probabilités donnent 62 % de chances à une victoire de l'équipe à domicile, 21 % à un match nul et 16 % à une victoire de l'équipe visiteuse. Cependant, une incertitude inhabituelle plane sur le résultat en raison de divergences d'opinions entre 11 sources de données. Ce match figure sur la liste des prédictions fortes, car la probabilité du favori est nettement plus élevée que celle de son adversaire, et nos prédictions à ce niveau de confiance ont été exactes dans le passé avec une probabilité similaire.",
+        "it": "Al-Ittihad appare nettamente favorito in casa contro Al-Taawoun; le probabilità indicano una probabilità del 62% per la vittoria della squadra di casa, del 21% per un pareggio e del 16% per la vittoria della squadra ospite. Tuttavia, l'incertezza sul risultato è superiore alla norma a causa della divergenza di opinioni tra 11 fonti di dati. Questa partita è inclusa nella lista delle previsioni forti, poiché la probabilità del favorito è significativamente più alta rispetto all'avversario e in passato le nostre previsioni a questo livello di confidenza si sono avverate con probabilità simili.",
+        "pt": "Al-Ittihad parece ter uma vantagem clara em casa contra o Al-Taawoun; as probabilidades indicam 62% de chance de vitória para o time da casa, 21% de chance de empate e 16% de chance de vitória para o time visitante. No entanto, há uma incerteza acima do normal sobre o resultado devido a divergências de opinião entre 11 fontes de dados. Esta partida está em nossa lista de previsões fortes, pois a probabilidade do favorito é significativamente maior que a do seu oponente, e nossas previsões com este nível de confiança tiveram sucesso no passado com probabilidades semelhantes.",
+        "ar": "يبدو الاتحاد متفوقًا بشكل واضح على التعاون على أرضه؛ حيث تشير الاحتمالات إلى فوز أصحاب الأرض بنسبة 62%، والتعادل بنسبة 21%، وفوز الفريق الضيف بنسبة 16%. ومع ذلك، فإن عدم اليقين بشأن النتيجة أعلى من المعتاد بسبب اختلاف الآراء بين 11 مصدر بيانات. هذه المباراة مدرجة في قائمة التوقعات القوية، لأن احتمالية الفريق المفضل أعلى بكثير من منافسه، وفي الماضي، نجحت توقعاتنا بهذا المستوى من الثقة بنفس الاحتمالية."
+      },
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-21",
+              "lig": "soccer_saudi_arabia_pro_league",
+              "rakip": "Al-Shabab",
+              "ic_saha": true,
+              "atilan": 4,
+              "yenilen": 4,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-17",
+              "lig": "soccer_saudi_arabia_pro_league",
+              "rakip": "Al-Riyadh",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 1,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 6,
+            "yenilen": 4,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 4,
+            "yenilen": 4,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 2,
+            "yenilen": 0,
+            "ust25": 0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-18",
+              "lig": "soccer_saudi_arabia_pro_league",
+              "rakip": "Al-Faisaly KSA FC",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 2,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 1,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 2,
+            "yenilen": 0,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 0,
+            "atilan": 0,
+            "yenilen": 0,
+            "ust25": 0
+          }
+        }
+      },
+      "hareket": null,
+      "baglam": null,
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "secildi": false,
+        "elenme": null,
+        "elenme_nedeni": null,
+        "surpriz_ihtimali": null
+      },
+      "ucretsiz": true
     }
   ],
   "en_guclu_3": {
@@ -2562,8 +2525,8 @@
               "kod": "dep_gol",
               "etiket": "Manchester City en az 1 gol atar",
               "olasilik": 0.8663,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-0",
+              "tuttu": false
             },
             {
               "mac_id": "f5387f42bf1e682bd490c4fd05c42f4b",
@@ -2574,8 +2537,8 @@
               "kod": "ev_gol",
               "etiket": "Benfica en az 1 gol atar",
               "olasilik": 0.8647,
-              "skor": null,
-              "tuttu": null
+              "skor": "3-1",
+              "tuttu": true
             },
             {
               "mac_id": "11f8dde7b5944d106be79aee8c88f4db",
@@ -2590,8 +2553,8 @@
               "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": false,
+          "tutan": 2
         },
         "dengeli": {
           "ad": "Dengeli",
@@ -2629,8 +2592,8 @@
               "kod": "X2_ust15",
               "etiket": "Manchester City kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.6683,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-0",
+              "tuttu": false
             },
             {
               "mac_id": "56324234c01b12331f7df6a9a8afcca7",
@@ -2653,12 +2616,12 @@
               "kod": "ust",
               "etiket": "Maçta toplam 3 veya daha fazla gol olur",
               "olasilik": 0.684,
-              "skor": null,
-              "tuttu": null
+              "skor": "3-1",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": false,
+          "tutan": 2
         },
         "cesur": {
           "ad": "Cesur",
@@ -2708,8 +2671,8 @@
               "kod": "2_ust15",
               "etiket": "Manchester City kazanır ve maçta toplam 2 veya daha fazla gol olur",
               "olasilik": 0.5041,
-              "skor": null,
-              "tuttu": null
+              "skor": "0-0",
+              "tuttu": false
             },
             {
               "mac_id": "56324234c01b12331f7df6a9a8afcca7",
@@ -2732,26 +2695,26 @@
               "kod": "1",
               "etiket": "Benfica kazanır",
               "olasilik": 0.5728,
-              "skor": null,
-              "tuttu": null
+              "skor": "3-1",
+              "tuttu": true
             }
           ],
-          "tuttu": null,
-          "tutan": 1
+          "tuttu": false,
+          "tutan": 2
         }
       }
     },
     "genel": {
       "saglam": {
-        "gun": 17,
+        "gun": 18,
         "tuttu": 11
       },
       "dengeli": {
-        "gun": 17,
+        "gun": 18,
         "tuttu": 6
       },
       "cesur": {
-        "gun": 17,
+        "gun": 18,
         "tuttu": 2
       }
     }
