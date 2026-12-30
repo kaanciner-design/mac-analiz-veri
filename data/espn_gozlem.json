@@ -1,9 +1,9 @@
 {
- "guncelleme_utc": "2026-12-29T22:32:03+00:00",
+ "guncelleme_utc": "2026-12-30T05:39:20+00:00",
  "ozet": {
   "uyumlu": 0,
   "UYUSMAZ": 0,
-  "sadece_espn": 10,
+  "sadece_espn": 12,
   "espn_bulamadi": 0,
   "ikisinde_de_yok": 0
  },
@@ -100,6 +100,16 @@
    "durum": "sadece_espn"
   },
   {
+   "mac_id": "bcbe960e6a5b39536305f784e72be6c9",
+   "mac": "Everton - Manchester City",
+   "baslama_utc": "2026-12-29T20:15:00Z",
+   "odds_api": null,
+   "espn": "0-0",
+   "espn_mac": "Everton - Manchester City",
+   "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
    "mac_id": "56324234c01b12331f7df6a9a8afcca7",
    "mac": "Casa Pia - Famalicão",
    "baslama_utc": "2026-12-29T18:45:00Z",
@@ -107,6 +117,16 @@
    "espn": "2-2",
    "espn_mac": "Casa Pia - FC Famalicao",
    "benzerlik": 1.0,
+   "durum": "sadece_espn"
+  },
+  {
+   "mac_id": "f5387f42bf1e682bd490c4fd05c42f4b",
+   "mac": "Benfica - Sporting Lisbon",
+   "baslama_utc": "2026-12-29T20:45:00Z",
+   "odds_api": null,
+   "espn": "3-1",
+   "espn_mac": "Benfica - Sporting CP",
+   "benzerlik": 0.85,
    "durum": "sadece_espn"
   }
  ],
@@ -602,6 +622,15 @@
    "uyumlu": 0,
    "UYUSMAZ": 0,
    "sadece_espn": 10,
+   "espn_bulamadi": 0,
+   "ikisinde_de_yok": 0,
+   "erisilemeyen": 0
+  },
+  {
+   "tarih": "2026-12-30",
+   "uyumlu": 0,
+   "UYUSMAZ": 0,
+   "sadece_espn": 12,
    "espn_bulamadi": 0,
    "ikisinde_de_yok": 0,
    "erisilemeyen": 0
