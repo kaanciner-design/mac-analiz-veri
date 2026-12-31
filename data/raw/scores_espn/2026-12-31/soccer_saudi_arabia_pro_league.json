@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-31T17:30:47Z",
+  "fetched_at_utc": "2026-12-31T19:31:04Z",
   "league": "soccer_saudi_arabia_pro_league",
   "endpoint": "espn/ksa.1/scoreboard",
   "params": {
@@ -28,6 +28,50 @@
       "kaynak": "espn",
       "espn_id": "401900844",
       "espn_mac": "Al Ettifaq - Al Fayha",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "dc5c1f7c4ce632bb40e429bbfd4518cc",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-31T15:10:00Z",
+      "completed": true,
+      "home_team": "Al-Kholood",
+      "away_team": "Al-Hazem",
+      "scores": [
+        {
+          "name": "Al-Kholood",
+          "score": "1"
+        },
+        {
+          "name": "Al-Hazem",
+          "score": "3"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900842",
+      "espn_mac": "Al Kholood - Al Hazem",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "fa8c1cc558cd781c039dcc755a0e91ae",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2026-12-31T17:00:00Z",
+      "completed": true,
+      "home_team": "Al-Ittihad",
+      "away_team": "Al-Taawoun",
+      "scores": [
+        {
+          "name": "Al-Ittihad",
+          "score": "2"
+        },
+        {
+          "name": "Al-Taawoun",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900843",
+      "espn_mac": "Al Ittihad - Al Taawoun",
       "espn_benzerlik": 1.0
     }
   ]
