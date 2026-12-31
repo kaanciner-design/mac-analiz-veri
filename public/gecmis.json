@@ -1,7 +1,47 @@
 {
-  "guncelleme_utc": "2026-12-31T05:37:25Z",
-  "mac_sayisi": 890,
+  "guncelleme_utc": "2026-12-31T14:30:48Z",
+  "mac_sayisi": 891,
   "maclar": [
+    {
+      "mac_id": "f7f562bed8d43042b53c0fab117a9f23",
+      "lig": "soccer_saudi_arabia_pro_league",
+      "ev_sahibi": "Al-Ettifaq",
+      "deplasman": "Al-Fayha",
+      "baslama_utc": "2026-12-31T13:10:00Z",
+      "olasiliklar": {
+        "1": 0.4954,
+        "X": 0.2554,
+        "2": 0.2493
+      },
+      "tahmin": "1",
+      "guven": 0.24,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.557,
+          "alt": 0.443
+        },
+        "tahmin": "ust",
+        "guven": 0.114,
+        "kaynak_sayisi": 6
+      },
+      "ai_metin": "Al-Ettifaq evinde Al-Fayha'ya karşı %50 olasılıkla önde görünüyor, ancak fark belirgin değil: beraberlik %26, Al-Fayha'nın galibiyeti %25. Gol beklentisi de dengeli; 3 veya daha fazla gol %56 ihtimalle, en fazla 2 gol %44 ihtimalle. Bu maç güçlü tahmin listesinde yer almıyor çünkü favori ile rakibi arasındaki olasılık farkı yeterince büyük değil.",
+      "ai_metinler": {
+        "en": "Al-Ettifaq is seen as having a 50% probability of leading at home against Al-Fayha, but the difference is not significant: a draw has a 26% probability, and Al-Fayha winning has a 25% probability. Goal expectation is also balanced; there is a 56% probability of 3 or more goals, and a 44% probability of at most 2 goals. This match is not on the strong prediction list because the probability difference between the favorite and their opponent is not large enough.",
+        "es": "Al-Ettifaq parece tener una probabilidad del 50% de estar por delante en casa contra Al-Fayha, pero la diferencia no es clara: un empate tiene una probabilidad del 26% y una victoria de Al-Fayha del 25%. La expectativa de goles también está equilibrada; hay una probabilidad del 56% de que haya 3 o más goles y una probabilidad del 44% de que haya como máximo 2 goles. Este partido no se encuentra en la lista de predicciones fuertes porque la diferencia de probabilidad entre el favorito y su oponente no es lo suficientemente grande.",
+        "de": "Al-Ettifaq scheint mit einer Wahrscheinlichkeit von 50% zu Hause gegen Al-Fayha die Nase vorn zu haben, aber der Unterschied ist nicht groß: 26% für ein Unentschieden, 25% für einen Sieg von Al-Fayha. Die Torerwartung ist ebenfalls ausgeglichen; 3 oder mehr Tore mit einer Wahrscheinlichkeit von 56%, höchstens 2 Tore mit einer Wahrscheinlichkeit von 44%. Dieses Spiel steht nicht auf der Liste der starken Vorhersagen, da der Wahrscheinlichkeitsunterschied zwischen dem Favoriten und seinem Gegner nicht groß genug ist.",
+        "fr": "Al-Ettifaq semble avoir une probabilité de 50 % de prendre l'avantage à domicile contre Al-Fayha, mais la différence n'est pas marquée : match nul à 26 %, victoire d'Al-Fayha à 25 %. Les attentes de buts sont également équilibrées ; 3 buts ou plus ont une probabilité de 56 %, tandis qu'au plus 2 buts ont une probabilité de 44 %. Ce match ne figure pas dans la liste des prévisions solides car la différence de probabilité entre le favori et son adversaire n'est pas suffisamment importante.",
+        "it": "Al-Ettifaq appare favorito in casa contro Al-Fayha con una probabilità del 50%, ma il divario non è netto: il pareggio ha una probabilità del 26% e la vittoria di Al-Fayha del 25%. Anche le aspettative sui gol sono equilibrate; c'è una probabilità del 56% di segnare 3 o più gol e una probabilità del 44% di segnare al massimo 2 gol. Questa partita non è presente nella lista delle previsioni più forti perché la differenza di probabilità tra la squadra favorita e l'avversaria non è sufficientemente ampia.",
+        "pt": "Al-Ettifaq parece estar em vantagem em casa contra o Al-Fayha com uma probabilidade de 50%, mas a diferença não é clara: empate tem 26% de probabilidade e vitória do Al-Fayha tem 25%. A expectativa de gols também está equilibrada; 3 ou mais gols têm 56% de probabilidade, e no máximo 2 gols têm 44% de probabilidade. Este jogo não está na lista de prognósticos fortes porque a diferença de probabilidade entre o favorito e o adversário não é grande o suficiente.",
+        "ar": "يبدو أن الاتفاق في وضع أفضل بنسبة 50% ضد الفيحاء على أرضه، لكن الفارق ليس كبيرًا: التعادل بنسبة 26%، وفوز الفيحاء بنسبة 25%. توقعات الأهداف متوازنة أيضًا؛ احتمالية 3 أهداف أو أكثر هي 56%، واحتمالية هدفين أو أقل هي 44%. هذه المباراة لا تندرج ضمن قائمة التوقعات القوية لأن فارق الاحتمالية بين الفريق المفضل ومنافسه ليس كبيرًا بما يكفي."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "3a22512dccf13c475e6592e80fc898e3",
       "lig": "soccer_epl",
@@ -10602,43 +10642,6 @@
       "gercek_sonuc": "X",
       "skor": "2-2",
       "toplam_gol": 4,
-      "tuttu": false,
-      "alt_ust_tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "e6ead961d2200d2a81bb31c2e3e4b09b",
-      "lig": "soccer_epl",
-      "ev_sahibi": "Newcastle United",
-      "deplasman": "Sunderland",
-      "baslama_utc": "2026-12-06T14:00:00Z",
-      "olasiliklar": {
-        "1": 0.5396,
-        "X": 0.2571,
-        "2": 0.2033
-      },
-      "tahmin": "1",
-      "guven": 0.2825,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5111,
-          "alt": 0.4889
-        },
-        "tahmin": "ust",
-        "guven": 0.0222,
-        "kaynak_sayisi": 17
-      },
-      "ai_metin": "Newcastle United, 19 puanla 10. sırada ve lidere 11 puan uzakta; Sunderland ise 9 puanla 18. sırada, küme düşme hattında. Son 4 deplasman maçında tek puan alan Sunderland'in, iç sahada form tutan ama son 4 iç saha maçında 1 galibiyeti olan Newcastle'ı deplasmanda zorlaması bekleniyor. Ev sahibinin %54 olasılıkla öne çıkması, son maçlarda dengeli bir tablo olsa da bu iki takımın puan durumu farkıyla uyumlu. Maçın güçlü tahmin listesine alınmasının nedeni, olasılıkların seçim aralığında olması ve bağlamda eleme koşulu bulunmamasıdır.",
-      "ai_metinler": {
-        "en": "Newcastle United sits 10th with 19 points, 11 points behind the leaders, while Sunderland are 18th with 9 points, in the relegation zone. Sunderland, who have taken just one point from their last 4 away matches, are expected to push Newcastle hard on the road, though Newcastle have been solid at home and have won only 1 of their last 4 home matches. The home side's probability of coming out on top is 54%. Although recent results have been fairly balanced, this fits the gap in the two teams' league positions. The match has been included in the strong picks list because its probabilities fall within the selection range and there is no elimination condition in the context.",
-        "es": "Newcastle United, con 19 puntos, ocupa el 10.º puesto y está a 11 puntos del líder; Sunderland, con 9 puntos, ocupa el 18.º puesto, en la zona de descenso. Tras sumar un solo punto en sus últimos 4 partidos como visitante, se espera que el Sunderland ponga en apuros al Newcastle, que mantiene buena forma en casa pero ha ganado solo 1 de sus últimos 4 encuentros como local. La probabilidad de que el equipo local se imponga es del 54%; aunque los resultados recientes han sido equilibrados, esta estimación es coherente con la diferencia de puntos entre ambos equipos. Este partido se ha incluido en la lista de pronósticos destacados porque sus probabilidades se sitúan dentro del rango de selección y el contexto no contempla condiciones de eliminación.",
-        "it": "Newcastle United, 19 punti al 10° posto e a 11 punti dalla vetta; il Sunderland, con 9 punti, è 18° e si trova nella zona retrocessione. Nelle ultime 4 partite in trasferta il Sunderland ha raccolto un solo punto, mentre il Newcastle, che in casa mantiene un buon rendimento, ha vinto solo 1 delle ultime 4 partite interne: ci si aspetta quindi che il Sunderland metta in difficoltà il Newcastle in trasferta. La probabilità che la squadra di casa prevalga è del 54%; sebbene i risultati recenti siano equilibrati, questo dato è coerente con la differenza di punti tra le due squadre. La partita è stata inserita nell'elenco delle previsioni più solide perché le probabilità rientrano nell'intervallo di selezione e il contesto non prevede alcuna condizione di esclusione.",
-        "pt": "Newcastle United, com 19 pontos, está em 10º lugar, a 11 pontos do líder; já o Sunderland, com 9 pontos, ocupa a 18ª posição, na zona de rebaixamento. Espera-se que o Sunderland, que somou apenas um ponto nos últimos 4 jogos fora de casa, consiga pressionar o Newcastle, que mantém boa forma em casa, mas venceu apenas 1 das últimas 4 partidas em seu estádio. A probabilidade de o mandante sair na frente é de 54%; embora o desempenho recente tenha sido equilibrado, essa estimativa está em linha com a diferença de pontuação entre as duas equipes. A partida foi incluída na lista de destaques porque as probabilidades ficam dentro da faixa de seleção e o contexto não impõe nenhuma condição de eliminação."
-      },
-      "gercek_sonuc": "2",
-      "skor": "0-1",
-      "toplam_gol": 1,
       "tuttu": false,
       "alt_ust_tuttu": false,
       "ucretsiz": false
