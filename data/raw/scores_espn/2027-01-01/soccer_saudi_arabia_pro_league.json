@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2027-01-01T17:30:41Z",
+  "league": "soccer_saudi_arabia_pro_league",
+  "endpoint": "espn/ksa.1/scoreboard",
+  "params": {
+    "dates": [
+      "2027-01-01"
+    ]
+  },
+  "response": [
+    {
+      "id": "929dbeabe3fa71d22f94182e9d60ac06",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2027-01-01T12:50:00Z",
+      "completed": true,
+      "home_team": "Abha Club",
+      "away_team": "Al-Fateh",
+      "scores": [
+        {
+          "name": "Abha Club",
+          "score": "2"
+        },
+        {
+          "name": "Al-Fateh",
+          "score": "0"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900845",
+      "espn_mac": "Abha - Al Fateh",
+      "espn_benzerlik": 1.0
+    },
+    {
+      "id": "56d0998ac0b00bb894d74b92f102a05f",
+      "sport_key": "soccer_saudi_arabia_pro_league",
+      "commence_time": "2027-01-01T14:00:00Z",
+      "completed": true,
+      "home_team": "Neom",
+      "away_team": "Al-Ahli",
+      "scores": [
+        {
+          "name": "Neom",
+          "score": "2"
+        },
+        {
+          "name": "Al-Ahli",
+          "score": "2"
+        }
+      ],
+      "kaynak": "espn",
+      "espn_id": "401900838",
+      "espn_mac": "Neom SC - Al Ahli",
+      "espn_benzerlik": 1.0
+    }
+  ]
+}
