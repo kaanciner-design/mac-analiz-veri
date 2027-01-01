@@ -1,7 +1,78 @@
 {
-  "guncelleme_utc": "2027-01-01T05:37:22Z",
-  "mac_sayisi": 893,
+  "guncelleme_utc": "2027-01-01T14:30:41Z",
+  "mac_sayisi": 895,
   "maclar": [
+    {
+      "mac_id": "56d0998ac0b00bb894d74b92f102a05f",
+      "lig": "soccer_saudi_arabia_pro_league",
+      "ev_sahibi": "Neom",
+      "deplasman": "Al-Ahli",
+      "baslama_utc": "2027-01-01T14:00:00Z",
+      "olasiliklar": {
+        "1": 0.2872,
+        "X": 0.2544,
+        "2": 0.4584
+      },
+      "tahmin": "2",
+      "guven": 0.1712,
+      "alt_ust": null,
+      "ai_metin": "Deplasman ekibi Al-Ahli, Neom'a karşı belirgin ama mutlak olmayan bir üstünlükle öne çıkıyor; olasılıklar %46 galibiyet ile ev sahibinin %29'una karşı net bir fark ortaya koyuyor. Ancak veri kaynakları bu maç üzerinde ayrışıyor ve belirsizlik normalin üzerinde, bu yüzden maç güçlü tahmin listesine alınmadı. Bu nedenle sonuç için bir yön göstermekten çok, dikkatli okunması gereken bir karşılaşma olarak değerlendirmek daha doğru.",
+      "ai_metinler": {
+        "en": "The away team Al-Ahli shows a clear but not absolute superiority against Neom; probabilities show a distinct difference with a 46% chance of victory for Al-Ahli compared to the home team's 29%. However, data sources diverge on this match, and the uncertainty is above normal, so the match was not included in the strong prediction list. Therefore, it is more accurate to assess this as a match that requires careful reading rather than pointing towards a specific outcome.",
+        "es": "El equipo visitante, Al-Ahli, se presenta con una superioridad marcada pero no absoluta frente a Neom; las probabilidades muestran una clara diferencia con un 46% de probabilidad de victoria para ellos frente a un 29% para el equipo local. Sin embargo, las fuentes de datos discrepan en este partido y la incertidumbre es mayor de lo normal, por lo que el encuentro no se ha incluido en la lista de predicciones fuertes. Por lo tanto, en lugar de indicar una dirección para el resultado, es más apropiado considerarlo un partido que debe leerse con atención.",
+        "de": "Das Auswärtsteam Al-Ahli hat eine deutliche, aber nicht absolute Überlegenheit gegenüber Neom; die Wahrscheinlichkeiten zeigen einen klaren Unterschied mit 46% Sieg für Al-Ahli gegenüber 29% für das Heimteam. Die Datenquellen sind sich bei diesem Spiel jedoch uneinig und die Unsicherheit ist überdurchschnittlich hoch, weshalb das Spiel nicht auf die Liste der starken Vorhersagen gesetzt wurde. Daher ist es richtiger, die Begegnung als eine zu betrachten, die sorgfältig gelesen werden muss, anstatt eine Richtung für das Ergebnis vorzugeben.",
+        "fr": "L'équipe visiteuse Al-Ahli se détache avec une supériorité marquée mais pas absolue face à Neom ; les probabilités indiquent une nette différence avec 46 % de victoires pour Al-Ahli contre 29 % pour l'équipe à domicile. Cependant, les sources de données divergent sur ce match et l'incertitude est supérieure à la normale, c'est pourquoi le match n'a pas été inclus dans la liste des prévisions fortes. Par conséquent, il est plus juste de considérer cette rencontre comme un match à lire avec prudence, plutôt que de donner une direction pour le résultat.",
+        "it": "La squadra in trasferta, Al-Ahli, mostra un netto ma non assoluto vantaggio contro Neom; le probabilità indicano una chiara differenza con una probabilità di vittoria del 46% contro il 29% della squadra di casa. Tuttavia, le fonti di dati divergono su questa partita e l'incertezza è superiore alla norma, pertanto la partita non è stata inclusa nella lista delle previsioni forti. Pertanto, è più corretto valutare questa partita come un incontro da leggere attentamente, piuttosto che indicare una direzione per il risultato.",
+        "pt": "A equipe visitante, Al-Ahli, apresenta uma superioridade clara, mas não absoluta, contra o Neom; as probabilidades indicam uma diferença nítida com 46% de chance de vitória para o visitante, contra 29% para o time da casa. No entanto, as fontes de dados divergem sobre esta partida, e a incerteza está acima do normal, por isso o jogo não foi incluído na lista de previsões fortes. Portanto, é mais correto avaliar este como um confronto que requer leitura atenta, em vez de indicar uma direção para o resultado.",
+        "ar": "يتفوق الفريق الضيف الأهلي بشكل واضح ولكن ليس مطلقًا على نيوم؛ حيث تشير الاحتمالات إلى فرق واضح بنسبة 46% للفوز مقابل 29% للفريق المضيف. ومع ذلك، تتباين مصادر البيانات حول هذه المباراة، ويزيد عدم اليقين عن المعتاد، ولذلك لم يتم إدراج المباراة في قائمة التوقعات القوية. لذلك، من الأنسب تقييمها كمباراة تتطلب قراءة متأنية بدلاً من توجيه نحو نتيجة معينة."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "929dbeabe3fa71d22f94182e9d60ac06",
+      "lig": "soccer_saudi_arabia_pro_league",
+      "ev_sahibi": "Abha Club",
+      "deplasman": "Al-Fateh",
+      "baslama_utc": "2027-01-01T12:50:00Z",
+      "olasiliklar": {
+        "1": 0.38,
+        "X": 0.2817,
+        "2": 0.3383
+      },
+      "tahmin": "1",
+      "guven": 0.0417,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5118,
+          "alt": 0.4882
+        },
+        "tahmin": "ust",
+        "guven": 0.0236,
+        "kaynak_sayisi": 7
+      },
+      "ai_metin": "Abha Club ev sahibi olarak Al-Fateh karşısında hafif bir üstünlüğe sahip, ancak maç oldukça dengeli görünüyor; Al-Fateh'in %34 olasılığı, ev sahibinin avantajını ciddi biçimde kapatmıyor. Toplam golde 3 veya daha fazla gol olasılığı %51, bu yüzden gol beklentisi hafif yukarı yönlü. Bu maç, favorinin rakibine karşı olasılık farkı yeterince büyük olmadığı için güçlü tahmin listesine alınmadı.",
+      "ai_metinler": {
+        "en": "Abha Club has a slight advantage at home against Al-Fateh, but the match appears quite balanced; Al-Fateh's 34% probability does not significantly close the gap for the home team. The probability of 3 or more goals in total is 51%, so the goal expectation is slightly upwards. This match was not included in the strong prediction list because the probability difference between the favorite and the opponent is not large enough.",
+        "es": "Abha Club tiene una ligera ventaja como local contra Al-Fateh, pero el partido parece bastante equilibrado; la probabilidad del 34% para Al-Fateh no reduce significativamente la ventaja del equipo local. La probabilidad de 3 o más goles en total es del 51%, por lo que la expectativa de goles es ligeramente al alza. Este partido no se ha incluido en la lista de predicciones fuertes, ya que la diferencia de probabilidad del favorito contra su rival no es lo suficientemente grande.",
+        "de": "Abha Club hat einen leichten Vorteil als Heimmannschaft gegen Al-Fateh, aber das Spiel scheint ziemlich ausgeglichen zu sein; die Wahrscheinlichkeit von 34% für Al-Fateh schränkt den Heimvorteil nicht wesentlich ein. Die Wahrscheinlichkeit für 3 oder mehr Tore liegt bei 51%, daher ist die Torerwartung leicht nach oben gerichtet. Dieses Spiel wurde nicht in die Liste der Top-Vorhersagen aufgenommen, da der Wahrscheinlichkeitsunterschied des Favoriten gegenüber seinem Gegner nicht groß genug ist.",
+        "fr": "Abha Club a un léger avantage à domicile contre Al-Fateh, mais le match semble assez équilibré ; la probabilité de 34 % pour Al-Fateh ne réduit pas sérieusement l'avantage de l'équipe à domicile. La probabilité de 3 buts ou plus est de 51 %, donc les attentes de buts sont légèrement à la hausse. Ce match n'a pas été inclus dans la liste des prédictions fortes car la différence de probabilité du favori face à son adversaire n'est pas suffisamment importante.",
+        "it": "Abha Club ha un leggero vantaggio in casa contro Al-Fateh, ma la partita sembra piuttosto equilibrata; la probabilità del 34% per Al-Fateh non annulla significativamente il vantaggio dei padroni di casa. La probabilità di 3 o più gol è del 51%, quindi l'aspettativa di gol è leggermente al rialzo. Questa partita non è stata inclusa nella lista delle previsioni più affidabili, poiché la differenza di probabilità del favorito contro l'avversario non è abbastanza grande.",
+        "pt": "O Abha Club tem uma ligeira vantagem como mandante contra o Al-Fateh, mas a partida parece bastante equilibrada; a probabilidade de 34% para o Al-Fateh não diminui significativamente a vantagem do mandante. A probabilidade de 3 ou mais gols no total é de 51%, então a expectativa de gols é ligeiramente para cima. Esta partida não foi incluída na lista de previsões fortes, pois a diferença de probabilidade do favorito contra o adversário não é grande o suficiente.",
+        "ar": "يتمتع نادي أبها بفضل طفيف على أرضه ضد الفتح، لكن المباراة تبدو متوازنة إلى حد كبير؛ احتمالية الفتح بنسبة 34% لا تلغي بشكل كبير أفضلية الفريق المضيف. احتمالية تسجيل 3 أهداف أو أكثر هي 51%، لذا فإن توقع الأهداف يميل قليلاً إلى الأعلى. لم يتم إدراج هذه المباراة في قائمة التوقعات القوية لأن فارق الاحتمالات بين الفريق المفضل ومنافسه ليس كبيرًا بما يكفي."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "fa8c1cc558cd781c039dcc755a0e91ae",
       "lig": "soccer_saudi_arabia_pro_league",
@@ -10568,84 +10639,6 @@
       "toplam_gol": 2,
       "tuttu": false,
       "alt_ust_tuttu": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "ae7b345fdd4831586d7a2adb95bde2e7",
-      "lig": "soccer_fa_cup",
-      "ev_sahibi": "Crewe Alexandra",
-      "deplasman": "Plymouth Argyle",
-      "baslama_utc": "2026-12-06T15:15:00Z",
-      "olasiliklar": {
-        "1": 0.2432,
-        "X": 0.2504,
-        "2": 0.5064
-      },
-      "tahmin": "2",
-      "guven": 0.256,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5852,
-          "alt": 0.4148
-        },
-        "tahmin": "ust",
-        "guven": 0.1704,
-        "kaynak_sayisi": 8
-      },
-      "ai_metin": "Plymouth Argyle, olasılıklara göre %51 ile deplasmanda belirgin biçimde önde; Crewe Alexandra'nın kazanma ihtimali %24, beraberlik ise %25. Maçın asıl hikâyesi, 3 veya daha fazla golün %59 olasılıkla gerçekleşmesi. Bu maç güçlü tahmin listesine, olasılık seçim aralığında olması ve eleme koşullarının hiçbirini taşımaması nedeniyle alındı.",
-      "ai_metinler": {
-        "en": "Plymouth Argyle, according to the probabilities, clearly leads on the road with 51%; Crewe Alexandra's chance of winning is 24%, while the probability of a draw is 25%. The real story of the match is the 59% probability of 3 or more goals being scored. This match was included in the strong prediction list because its probability falls within the selection range and it meets none of the exclusion conditions.",
-        "es": "Plymouth Argyle, las probabilidades lo sitúan claramente por delante como visitante, con un 51%; la probabilidad de victoria de Crewe Alexandra es del 24%, y el empate, del 25%. La verdadera historia del partido es que la probabilidad de que se marquen 3 goles o más es del 59%. Este partido fue incluido en la lista de pronósticos destacados porque su probabilidad está dentro del rango de selección y no cumple ninguna de las condiciones de exclusión.",
-        "de": "Plymouth Argyle liegt laut Wahrscheinlichkeiten mit 51% deutlich vorn, und zwar auswärts; die Wahrscheinlichkeit für einen Sieg von Crewe Alexandra beträgt 24%, für ein Unentschieden 25%. Die eigentliche Geschichte des Spiels ist, dass mit einer Wahrscheinlichkeit von 59% 3 oder mehr Tore fallen. Diese Partie wurde in die Liste der starken Einschätzungen aufgenommen, weil sie im Auswahlbereich der Wahrscheinlichkeiten liegt und keine der Ausschlussbedingungen erfüllt.",
-        "fr": "Plymouth Argyle, selon les probabilités, est nettement favori à l'extérieur avec 51 %; la probabilité de victoire de Crewe Alexandra est de 24 %, et celle d'un match nul de 25 %. L'élément central de cette rencontre est la probabilité de 59 % que 3 buts ou plus soient marqués. Ce match a été retenu dans la liste des pronostics forts, car sa probabilité se situe dans la fourchette de sélection et qu'il ne présente aucune des conditions d'exclusion.",
-        "it": "Il Plymouth Argyle è nettamente favorito in trasferta secondo le probabilità, con il 51%; la probabilità di vittoria del Crewe Alexandra è del 24%, mentre il pareggio ha una probabilità del 25%. Il punto centrale della partita è la probabilità del 59% che si segnino 3 o più gol. Questo incontro è stato inserito nell'elenco delle previsioni forti perché la probabilità rientra nell'intervallo di selezione e non presenta alcuna delle condizioni di esclusione.",
-        "pt": "Plymouth Argyle, de acordo com as probabilidades, está em clara vantagem como visitante, com 51%; a probabilidade de vitória do Crewe Alexandra é de 24%, e a de empate é de 25%. A verdadeira história da partida é a probabilidade de 59% de que ocorram 3 ou mais gols. Este jogo entrou na lista de destaques fortes porque sua probabilidade está dentro da faixa de seleção e because não atende a nenhuma das condições de exclusão."
-      },
-      "gercek_sonuc": "X",
-      "skor": "2-2",
-      "toplam_gol": 4,
-      "tuttu": false,
-      "alt_ust_tuttu": true,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
-      "lig": "soccer_germany_bundesliga",
-      "ev_sahibi": "FC Schalke 04",
-      "deplasman": "Borussia Dortmund",
-      "baslama_utc": "2026-12-06T14:30:00Z",
-      "olasiliklar": {
-        "1": 0.1802,
-        "X": 0.2245,
-        "2": 0.5953
-      },
-      "tahmin": "2",
-      "guven": 0.3708,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5998,
-          "alt": 0.4002
-        },
-        "tahmin": "ust",
-        "guven": 0.1996,
-        "kaynak_sayisi": 11
-      },
-      "ai_metin": "Dortmund, Schalke'yi deplasmanda ağırlamadan önce hem yüksek ihtimalle üstün gelen taraf, hem de ligde zirveye yakın bir takım olarak büyük avantajla çıkıyor; yüzde 60 kazanma olasılığı bu farkı net gösteriyor. Schalke ise 16. sırada, küme düşme hattına yakın ve son beş maçta yalnızca iki gol atabildi; iç sahada da henüz galibiyeti yok. Bu tablo, maçın Dortmund'un kontrolünde ve gollü geçebileceğini düşündürüyor. Bu maç güçlü tahmin listesine, olasılıkların seçim aralığında olması ve eleme koşullarının bulunmaması nedeniyle alındı.",
-      "ai_metinler": {
-        "en": "Dortmund goes into its away match against Schalke as the clear favorite, both as the side more likely to win and as a team near the top of the league; a 60% probability of winning shows that gap clearly. Schalke, meanwhile, sits 16th, close to the relegation zone, and has scored just two goals in its last five matches; it has also yet to win at home. This picture suggests the match is likely to be under Dortmund's control and could produce 3 or more goals. This match was included in the strong predictions list because its probabilities fall within the selection range and there are no elimination conditions.",
-        "es": "Dortmund, Schalke'yi deplasmanda ağırlamadan önce hem yüksek probabilidad de ser el equipo favorito como también un equipo cercano a la cima de la liga, y sale con una ventaja considerable; una probabilidad de victoria del 60% muestra claramente esa diferencia. Schalke, por su parte, ocupa el puesto 16, cerca de la zona de descenso, y en los últimos cinco partidos solo ha logrado marcar 2 goles; además, todavía no ha ganado en casa. Este panorama sugiere que el partido estará controlado por el Dortmund y que podría tener 3 o más goles. Este encuentro fue incluido en la lista de pronósticos sólidos porque sus probabilidades se encuentran dentro del rango de selección y no existen condiciones de eliminación.",
-        "de": "Dortmund steht vor dem Auswärtsspiel gegen Schalke in der Rolle des klaren Favoriten: Die Mannschaft gilt als deutlich stärker und liegt in der Tabelle nahe der Spitze; die Gewinnwahrscheinlichkeit von 60% macht diesen Unterschied deutlich. Schalke dagegen steht auf Platz 16, in Abstiegsnähe, und hat in den letzten fünf Spielen nur zwei Tore erzielt; zudem wartet die Mannschaft auf heimischem Platz noch auf einen Sieg. Dieses Bild spricht dafür, dass das Spiel unter der Kontrolle von Dortmund stehen und torreich verlaufen könnte. Die Partie wurde in die Liste der starken Vorhersagen aufgenommen, da die Wahrscheinlichkeiten im Auswahlbereich liegen und keine Ausschlusskriterien vorliegen.",
-        "fr": "Dortmund aborde ce match à l'extérieur contre Schalke en tant que favori net et équipe proche du sommet du championnat, avec une probabilité de victoire de 60 % qui illustre clairement cet écart. Schalke, classé 16e, proche de la zone de relégation, n'a marqué que deux buts lors de ses cinq derniers matchs et n'a pas encore remporté de victoire à domicile. Ce tableau laisse penser que la rencontre devrait être contrôlée par Dortmund et qu'elle pourrait voir plusieurs buts. Ce match a été retenu dans la liste des pronostics forts, car ses probabilités se situent dans la fourchette de sélection et il ne présente aucune condition d'élimination.",
-        "it": "Il Dortmund, prima di ospitare lo Schalke in trasferta, appare come la squadra favorita e con un vantaggio netto, sia per la probabilità elevata di imporsi, sia perché è una formazione vicina al vertice della classifica; una probabilità di vittoria del 60% mostra chiaramente questa differenza. Lo Schalke, invece, è al 16° posto, vicino alla zona retrocessione, e nelle ultime cinque partite ha segnato solo due gol; in casa non ha ancora ottenuto nemmeno una vittoria. Questo quadro suggerisce che la partita potrebbe essere controllata dal Dortmund e che potrebbe vedere 3 o più gol. Questa partita è stata inserita nell'elenco dei pronostici forti perché le probabilità rientrano nell'intervallo di selezione e non ci sono condizioni di esclusione.",
-        "pt": "Dortmund, Schalke'yi deplasmanda ağırlamadan önce hem yüksek ihtimalle üstün gelen taraf, hem de ligde zirveye yakın bir takım olarak büyük avantajla çıkıyor; yüzde 60 kazanma olasılığı bu farkı net gösteriyor. Schalke ise 16. sırada, küme düşme hattına yakın ve son beş maçta yalnızca iki gol atabildi; iç sahada da henüz galibiyeti yok. Bu tablo, maçın Dortmund'un kontrolünde ve gollü geçebileceğini düşündürüyor. Bu maç güçlü tahmin listesine, olasılıkların seçim aralığında olması ve eleme koşullarının bulunmaması nedeniyle alındı."
-      },
-      "gercek_sonuc": "2",
-      "skor": "0-1",
-      "toplam_gol": 1,
-      "tuttu": true,
-      "alt_ust_tuttu": false,
       "ucretsiz": false
     }
   ]
