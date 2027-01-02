@@ -3916,5 +3916,216 @@
       }
     },
     "kayit_utc": "2027-01-01T05:45:04Z"
+  },
+  "2027-01-03": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "fc024ad509a94c943ee4a8f95afbd47a",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Real Madrid",
+            "deplasman": "Getafe",
+            "baslama_utc": "2027-01-03T15:15:00Z",
+            "kod": "1",
+            "etiket": "Real Madrid kazanır",
+            "olasilik": 0.9186,
+            "olasilik_ham": 0.8988
+          },
+          {
+            "mac_id": "4a44ba4af189b53114dec27d2732e98e",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Inter Milan",
+            "deplasman": "Sassuolo",
+            "baslama_utc": "2027-01-03T11:30:00Z",
+            "kod": "1X",
+            "etiket": "Inter Milan kazanır ya da maç berabere biter",
+            "olasilik": 0.9181,
+            "olasilik_ham": 0.9181
+          },
+          {
+            "mac_id": "e38c9cf0c412a729c225fa2b844f4ee4",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Como",
+            "deplasman": "Lecce",
+            "baslama_utc": "2027-01-03T14:00:00Z",
+            "kod": "ev_gol",
+            "etiket": "Como en az 1 gol atar",
+            "olasilik": 0.9229,
+            "olasilik_ham": 0.9229
+          }
+        ],
+        "olasilik": 0.7783,
+        "mantik": "Real Madrid küme hattındaki rakibine karşı çok üstün; Inter evinde formunu korurken, formda Como iç sahada skor üretmekte zorlanmıyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Real Madrid is dominant against their relegation-threatened opponent; Inter maintains their home form, while in-form Como finds it easy to score at home.",
+          "es": "El Real Madrid es muy superior a su rival en la zona de descenso; el Inter mantiene su forma en casa, mientras que el Como, en buena forma, no tiene problemas para marcar en casa.",
+          "de": "Real Madrid ist gegen den Tabellenletzten klar überlegen; Inter behält seine Heimform, und das formstarke Como erzielt zu Hause leicht Tore.",
+          "fr": "Real Madrid est largement supérieur à son adversaire dans la zone de relégation ; l'Inter conserve sa forme à domicile, tandis que Como, en forme, n'a pas de mal à marquer à domicile.",
+          "it": "Il Real Madrid è nettamente superiore contro un avversario in zona retrocessione; l'Inter mantiene la sua forma in casa, mentre il Como, in buona forma, non ha difficoltà a segnare in casa.",
+          "pt": "Real Madrid está muito superior contra seu rival na zona de rebaixamento; a Inter mantém sua forma em casa, enquanto o Como, em boa fase, não tem dificuldades em marcar em casa.",
+          "ar": "ريال مدريد يتفوق بشكل كبير على منافسه في منطقة الهبوط؛ إنتر يحافظ على سجله الجيد على أرضه، بينما كومو، الذي في حالة جيدة، لا يجد صعوبة في التسجيل على أرضه."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "fc024ad509a94c943ee4a8f95afbd47a",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Real Madrid",
+            "deplasman": "Getafe",
+            "baslama_utc": "2027-01-03T15:15:00Z",
+            "kod": "1_fark2",
+            "etiket": "Real Madrid en az 2 gol farkla kazanır",
+            "olasilik": 0.7614,
+            "olasilik_ham": 0.7614
+          },
+          {
+            "mac_id": "a4b6f876d00cf267fe28f4bca33b3f4e",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Parma",
+            "deplasman": "Napoli",
+            "baslama_utc": "2027-01-03T17:00:00Z",
+            "kod": "2",
+            "etiket": "Napoli kazanır",
+            "olasilik": 0.6883,
+            "olasilik_ham": 0.6883
+          },
+          {
+            "mac_id": "21a1e2ea6ee3772f08e760905c541ce9",
+            "lig": "soccer_france_ligue_one",
+            "ev_sahibi": "Paris FC",
+            "deplasman": "Le Havre",
+            "baslama_utc": "2027-01-03T16:15:00Z",
+            "kod": "1",
+            "etiket": "Paris FC kazanır",
+            "olasilik": 0.7386,
+            "olasilik_ham": 0.7227
+          },
+          {
+            "mac_id": "53155e04237a95a51fdf43b877839d10",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Villarreal",
+            "deplasman": "Sevilla",
+            "baslama_utc": "2027-01-03T13:00:00Z",
+            "kod": "kg_var",
+            "etiket": "İki takım da en az 1 gol atar",
+            "olasilik": 0.6735,
+            "olasilik_ham": 0.6013
+          }
+        ],
+        "olasilik": 0.2607,
+        "mantik": "Zirveye oynayan Napoli ve Paris FC zayıf rakiplerini aşacak güçte; Real Madrid yüksek gol beklentisiyle kazanırken, Villarreal ve Sevilla hücumda üretken.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Napoli and Paris FC, who are competing for the top spot, are strong enough to overcome their weaker opponents; Real Madrid is expected to win with a high goal expectation, while Villarreal and Sevilla are productive in attack.",
+          "es": "Napoli y Paris FC, que compiten por la cima, tienen la fuerza para superar a sus rivales más débiles; el Real Madrid ganará con una alta expectativa de goles, mientras que el Villarreal y el Sevilla son productivos en ataque.",
+          "de": "Napoli und Paris FC, die um die Tabellenspitze kämpfen, sind stark genug, um ihre schwächeren Gegner zu überwinden; Real Madrid wird voraussichtlich mit vielen Toren gewinnen, während Villarreal und Sevilla offensiv produktiv sind.",
+          "fr": "Napoli et Paris FC, qui jouent le titre, ont la force de surmonter leurs adversaires plus faibles ; le Real Madrid devrait gagner avec une forte attente de buts, tandis que Villarreal et Séville sont productifs en attaque.",
+          "it": "Napoli e Paris FC, che lottano per la vetta, hanno la forza di superare i loro avversari più deboli; il Real Madrid vincerà con un'alta aspettativa di gol, mentre Villarreal e Sevilla sono prolifici in attacco.",
+          "pt": "Napoli e Paris FC, que disputam a liderança, têm força para superar seus adversários mais fracos; Real Madrid vence com alta expectativa de gols, enquanto Villarreal e Sevilla são produtivos no ataque.",
+          "ar": "نابولي وباريس إف سي، المتنافسان على القمة، يمتلكان القوة الكافية لتجاوز منافسيهما الأضعف؛ ريال مدريد سيفوز مع توقعات بتسجيل 3 أهداف أو أكثر، بينما فياريال وإشبيلية يتمتعان بإنتاجية هجومية."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "6776264263d5e568f589adf3611aea7b",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Chelsea",
+            "deplasman": "Newcastle United",
+            "baslama_utc": "2027-01-03T14:00:00Z",
+            "kod": "1",
+            "etiket": "Chelsea kazanır",
+            "olasilik": 0.555,
+            "olasilik_ham": 0.5431
+          },
+          {
+            "mac_id": "71ae98755d91051c7f0644ef3f811520",
+            "lig": "soccer_epl",
+            "ev_sahibi": "Manchester City",
+            "deplasman": "Tottenham Hotspur",
+            "baslama_utc": "2027-01-03T16:30:00Z",
+            "kod": "1",
+            "etiket": "Manchester City kazanır",
+            "olasilik": 0.5883,
+            "olasilik_ham": 0.5756
+          },
+          {
+            "mac_id": "b5903f892ee330960d3215c42390d6af",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Real Racing Club de Santander",
+            "deplasman": "Athletic Bilbao",
+            "baslama_utc": "2027-01-03T17:30:00Z",
+            "kod": "2",
+            "etiket": "Athletic Bilbao kazanır",
+            "olasilik": 0.5689,
+            "olasilik_ham": 0.5689
+          },
+          {
+            "mac_id": "6c6e37e9f543534624f7d133c221021f",
+            "lig": "soccer_spain_la_liga",
+            "ev_sahibi": "Celta Vigo",
+            "deplasman": "Deportivo La Coruña",
+            "baslama_utc": "2027-01-03T20:00:00Z",
+            "kod": "1X_ust15",
+            "etiket": "Celta Vigo kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.5586,
+            "olasilik_ham": 0.5586
+          },
+          {
+            "mac_id": "a4b6f876d00cf267fe28f4bca33b3f4e",
+            "lig": "soccer_italy_serie_a",
+            "ev_sahibi": "Parma",
+            "deplasman": "Napoli",
+            "baslama_utc": "2027-01-03T17:00:00Z",
+            "kod": "2_ust15",
+            "etiket": "Napoli kazanır ve maçta toplam 2 veya daha fazla gol olur",
+            "olasilik": 0.5822,
+            "olasilik_ham": 0.5822
+          }
+        ],
+        "olasilik": 0.0604,
+        "mantik": "Eksikleri bulunan rakiplerine karşı Chelsea ve Manchester City sahasında üstün; Athletic Bilbao ile Napoli deplasmanda hedefe yakın, Celta Vigo evinde gol buluyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Chelsea and Manchester City are dominant at home against their opponents with absences; Athletic Bilbao and Napoli are close to their target away, Celta Vigo scores at home.",
+          "es": "Chelsea y Manchester City son superiores en casa contra rivales con ausencias; Athletic Bilbao y Napoli están cerca de marcar a domicilio, Celta Vigo anota en casa.",
+          "de": "Gegen ihre Gegner mit Ausfällen ist Chelsea zu Hause überlegen; Athletic Bilbao ist auswärts dem Ziel nahe, Celta Vigo erzielt zu Hause Tore.",
+          "fr": "Face à des adversaires diminués, Chelsea et Manchester City sont favoris à domicile ; Athletic Bilbao et Naples sont proches de marquer à l'extérieur, Celta Vigo marque à domicile.",
+          "it": "Contro avversari con assenze, Chelsea e Manchester City sono favoriti in casa; Athletic Bilbao e Napoli sono vicini al gol in trasferta, Celta Vigo segna in casa.",
+          "pt": "Contra adversários com desfalques, Chelsea e Manchester City são superiores em casa; Athletic Bilbao e Napoli estão próximos de marcar fora de casa, e o Celta Vigo marca em casa.",
+          "ar": "تشيلسي ومانشستر سيتي متفوقان على أرضهما ضد خصوم يعانون من غيابات؛ أتلتيك بلباو ونابولي قريبان من التسجيل خارج أرضهما، وسيلتا فيغو يسجل على أرضه."
+        }
+      }
+    },
+    "aday_mac": 14,
+    "model": "google/gemini-3.8-flash",
+    "maliyet_usd": 0.02009,
+    "ogrenme": {
+      "1": {
+        "n": 30,
+        "tutan": 21,
+        "beklenen": 20.0,
+        "katsayi": 1.022
+      },
+      "kg_var": {
+        "n": 54,
+        "tutan": 38,
+        "beklenen": 30.8,
+        "katsayi": 1.12
+      },
+      "ust": {
+        "n": 39,
+        "tutan": 31,
+        "beklenen": 24.8,
+        "katsayi": 1.12
+      }
+    },
+    "kayit_utc": "2027-01-02T05:46:09Z"
   }
 }
